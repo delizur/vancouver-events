@@ -1,0 +1,13 @@
+{
+  "name": "vancouver-events",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Daily collector and calendar of events around Vancouver, BC",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "collect": "node collect.mjs",
+    "sample": "node collect.mjs --offline --today 2026-11-28",
+    "test": "node --test"
+  }
+}

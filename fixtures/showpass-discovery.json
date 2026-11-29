@@ -1,0 +1,89 @@
+{
+  "_note": "SAMPLE DATA. The first two results were copied field-by-field from a real Showpass Discovery API response on 2026-11-28 (not every field was kept). The third result is invented test data, marked [TEST].",
+  "count": 3,
+  "next": null,
+  "previous": null,
+  "page_number": 1,
+  "num_pages": 1,
+  "results": [
+    {
+      "uuid": "6bf4ebda-49ec-483f-9139-3e08363cafad",
+      "item_id": 1566273,
+      "type": "event",
+      "name": "VANDUSEN FESTIVAL OF LIGHTS",
+      "slug": "vandusen-festival-of-lights-126",
+      "starts_on": "2026-11-28T23:00:00Z",
+      "ends_on": "2027-01-04T04:00:00Z",
+      "timezone": "America/Vancouver",
+      "is_recurring": false,
+      "external_link": null,
+      "frontend_details_url": "https://www.showpass.com/vandusen-festival-of-lights-126/",
+      "inventory": null,
+      "sold_out": false,
+      "status": "sp_event_active",
+      "venue": { "id": 11281, "name": "VanDusen Festival of Lights", "slug": "festival-of-lights", "currency": "CAD" },
+      "location": {
+        "city": "Vancouver",
+        "name": "VanDusen Botanical Garden",
+        "country": "Canada",
+        "province": "British Columbia",
+        "postal_code": "V6M 4H1",
+        "street_name": "5251 Oak St",
+        "position": "49.2385564,-123.1287215"
+      },
+      "categories": ["fairs_and_festivals", "family_friendly", "seasonal_and_holiday"],
+      "tags": ["vancouver", "vandusen", "festival of light"],
+      "sub_items": [{ "id": null, "name": null, "price": null }]
+    },
+    {
+      "uuid": "1d81bbbe-c521-4562-9f3b-2c938306e8db",
+      "item_id": 1513143,
+      "type": "event",
+      "name": "Vancouver Christmas Market 2026",
+      "slug": "vancouver-christmas-market-2026",
+      "starts_on": "2026-11-28T18:30:00Z",
+      "ends_on": "2026-12-25T03:00:00Z",
+      "timezone": "Canada/Pacific",
+      "is_recurring": false,
+      "external_link": "https://tickets.vancouverchristmasmarket.com/",
+      "frontend_details_url": "https://tickets.vancouverchristmasmarket.com/",
+      "inventory": 400,
+      "sold_out": false,
+      "status": "sp_event_active",
+      "venue": { "id": 10944, "name": "Vancouver Christmas Market", "slug": "vancouver-christmas-market", "currency": "CAD" },
+      "location": {
+        "city": "Vancouver",
+        "name": "Vancouver Christmas Market",
+        "country": "Canada",
+        "province": "British Columbia",
+        "postal_code": "V6C 3L5",
+        "street_name": "1055 Canada Pl",
+        "position": "49.2883921,-123.115542"
+      },
+      "categories": ["fairs_and_festivals", "food_and_beverage", "seasonal_and_holiday"],
+      "tags": ["christmas", "seasonal", "timeslot"],
+      "sub_items": [
+        { "name": "High Price", "price": "22.99" },
+        { "name": "Low Price", "price": "0.00" }
+      ]
+    },
+    {
+      "uuid": "test-0000-0000-0000-000000000001",
+      "item_id": 900001,
+      "type": "event",
+      "name": "[TEST] Example Night Market 2026",
+      "slug": "test-example-night-market",
+      "starts_on": "2026-12-13T00:00:00Z",
+      "ends_on": "2026-12-13T05:00:00Z",
+      "timezone": "America/Vancouver",
+      "external_link": null,
+      "frontend_details_url": "https://example.com/showpass/test-example-night-market/",
+      "status": "sp_event_active",
+      "venue": { "name": "Example Hall", "currency": "CAD" },
+      "location": { "city": "Vancouver", "name": "Example Hall", "street_name": "1 Example St", "position": "49.2800,-123.1000" },
+      "categories": ["fairs_and_festivals", "food_and_beverage"],
+      "tags": [],
+      "sub_items": [{ "name": "General", "price": "5.00" }]
+    }
+  ]
+}

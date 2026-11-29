@@ -1,0 +1,89 @@
+{
+  "_note": "TEST DATA. Every event here is invented. The layout follows the Ticketmaster Discovery API v2 response format so the parser can be tested before you have an API key.",
+  "_embedded": {
+    "events": [
+      {
+        "id": "TEST0001",
+        "name": "[TEST] Example Techno Night",
+        "type": "event",
+        "url": "https://example.com/ticketmaster/TEST0001",
+        "dates": {
+          "start": { "localDate": "2026-12-05", "localTime": "22:00:00", "dateTime": "2026-12-06T05:00:00Z", "dateTBD": false, "dateTBA": false, "timeTBA": false, "noSpecificTime": false },
+          "end": { "localDate": "2026-12-06", "localTime": "03:00:00", "dateTime": "2026-12-06T10:00:00Z", "approximate": false, "noSpecificTime": false },
+          "timezone": "America/Vancouver",
+          "status": { "code": "onsale" }
+        },
+        "classifications": [{ "primary": true, "segment": { "name": "Music" }, "genre": { "name": "Dance/Electronic" }, "subGenre": { "name": "Techno" } }],
+        "priceRanges": [{ "type": "standard", "currency": "CAD", "min": 25, "max": 40 }],
+        "_embedded": { "venues": [{ "name": "Example Club", "city": { "name": "Vancouver" }, "address": { "line1": "2 Example St" }, "location": { "latitude": "49.2810", "longitude": "-123.1050" } }] }
+      },
+      {
+        "id": "TEST0002",
+        "name": "[TEST] Example Band - Live in Concert",
+        "type": "event",
+        "url": "https://example.com/ticketmaster/TEST0002",
+        "dates": {
+          "start": { "localDate": "2026-12-06", "localTime": "19:30:00", "dateTime": "2026-12-07T02:30:00Z", "timeTBA": false, "noSpecificTime": false },
+          "status": { "code": "onsale" }
+        },
+        "classifications": [{ "primary": true, "segment": { "name": "Music" }, "genre": { "name": "Rock" }, "subGenre": { "name": "Alternative Rock" } }],
+        "priceRanges": [{ "type": "standard", "currency": "CAD", "min": 35, "max": 55 }, { "type": "standard including fees", "currency": "CAD", "min": 42.5, "max": 66 }],
+        "_embedded": { "venues": [{ "name": "Example Theatre", "city": { "name": "Vancouver" }, "address": { "line1": "3 Example St" } }] }
+      },
+      {
+        "id": "TEST0003",
+        "name": "[TEST] Example Comedy Hour",
+        "type": "event",
+        "url": "https://example.com/ticketmaster/TEST0003",
+        "dates": {
+          "start": { "localDate": "2026-12-07", "timeTBA": true, "noSpecificTime": false },
+          "status": { "code": "onsale" }
+        },
+        "classifications": [{ "primary": true, "segment": { "name": "Arts & Theatre" }, "genre": { "name": "Comedy" } }],
+        "_embedded": { "venues": [{ "name": "Example Comedy Club", "city": { "name": "Vancouver" } }] }
+      },
+      {
+        "id": "TEST0004",
+        "name": "[TEST] Cancelled Example Show",
+        "type": "event",
+        "url": "https://example.com/ticketmaster/TEST0004",
+        "dates": { "start": { "localDate": "2026-12-08", "localTime": "20:00:00", "dateTime": "2026-12-09T03:00:00Z" }, "status": { "code": "cancelled" } },
+        "classifications": [{ "segment": { "name": "Music" } }],
+        "_embedded": { "venues": [{ "name": "Example Theatre" }] }
+      },
+      {
+        "id": "TEST0005",
+        "name": "[TEST] Example Night Market",
+        "type": "event",
+        "url": "https://example.com/ticketmaster/TEST0005",
+        "dates": {
+          "start": { "localDate": "2026-12-12", "localTime": "17:00:00", "dateTime": "2026-12-13T00:00:00Z" },
+          "status": { "code": "onsale" }
+        },
+        "classifications": [{ "segment": { "name": "Miscellaneous" }, "genre": { "name": "Fairs & Festivals" } }],
+        "_embedded": { "venues": [{ "name": "Example Hall", "city": { "name": "Vancouver" }, "location": { "latitude": "49.2801", "longitude": "-123.1002" } }] }
+      },
+      {
+        "id": "TEST0006",
+        "name": "[TEST] Example FC vs. Sample United",
+        "type": "event",
+        "url": "https://example.com/ticketmaster/TEST0006",
+        "dates": {
+          "start": { "localDate": "2026-12-13", "localTime": "13:00:00", "dateTime": "2026-12-13T20:00:00Z" },
+          "status": { "code": "postponed" }
+        },
+        "classifications": [{ "segment": { "name": "Sports" }, "genre": { "name": "Soccer" } }],
+        "_embedded": { "venues": [{ "name": "Example Stadium", "city": { "name": "Vancouver" } }] }
+      },
+      {
+        "id": "TEST0007",
+        "name": "[TEST] Example Tour - Date To Be Announced",
+        "type": "event",
+        "url": "https://example.com/ticketmaster/TEST0007",
+        "dates": { "start": { "dateTBD": true, "dateTBA": true }, "status": { "code": "offsale" } },
+        "classifications": [{ "segment": { "name": "Music" } }]
+      }
+    ]
+  },
+  "page": { "size": 200, "totalElements": 7, "totalPages": 1, "number": 0 }
+}

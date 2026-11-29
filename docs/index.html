@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vancouver events — data check</title>
+<style>
+  :root { color-scheme: light dark; --muted: #6b7280; --line: #e5e7eb; --bad: #b91c1c; --ok: #15803d; }
+  @media (prefers-color-scheme: dark) { :root { --muted: #9ca3af; --line: #374151; --bad: #f87171; --ok: #4ade80; } }
+  body { font: 15px/1.45 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; margin: 0 auto; max-width: 760px; padding: 16px; }
+  h1 { font-size: 1.3rem; margin: 0 0 4px; }
+  .muted { color: var(--muted); }
+  .banner { background: #fef3c7; color: #78350f; padding: 8px 12px; border-radius: 8px; margin: 12px 0; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  .ok { color: var(--ok); } .error { color: var(--bad); }
+  h2 { font-size: 1rem; margin: 22px 0 6px; position: sticky; top: 0; background: Canvas; padding: 4px 0; }
+  .ev { padding: 8px 0; border-bottom: 1px solid var(--line); }
+  .ev .t { font-weight: 600; }
+  .tag { display: inline-block; font-size: 12px; padding: 1px 7px; border-radius: 99px; border: 1px solid var(--line); margin-right: 4px; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+<h1>Vancouver events — data check</h1>
+<p class="muted">A plain list to check the collected data. The calendar app replaces this page in the next stage.</p>
+<div id="app">Loading…</div>
+<script>
+(async () => {
+  const app = document.getElementById('app');
+  const el = (tag, props = {}, ...kids) => {
+    const n = Object.assign(document.createElement(tag), props);
+    for (const k of kids) n.append(k);
+    return n;
+  };
+  let data;
+  try {
+    const res = await fetch('data/events.json', { cache: 'no-store' });
+    if (!res.ok) throw new Error(res.status);
+    data = await res.json();
+  } catch {
+    app.textContent = 'No events collected yet. In GitHub, open Actions → Collect events → Run workflow, then reload this page in a minute or two.';
+    return;
+  }
+  app.textContent = '';
+  if (data.testData) app.append(el('div', { className: 'banner', textContent: 'TEST DATA — built from saved sample files, not a live collection.' }));
+
+  const types = Object.fromEntries(data.types.map((t) => [t.id, t.label]));
+  const updated = new Date(data.generatedAt).toLocaleString('en-CA', { timeZone: 'America/Vancouver', dateStyle: 'medium', timeStyle: 'short' });
+  app.append(el('p', { className: 'muted', textContent: `Updated ${updated} · ${data.events.length} events · times are Vancouver time` }));
+
+  const t = el('table');
+  t.append(el('tr', {}, el('th', { textContent: 'Source' }), el('th', { textContent: 'Status' }), el('th', { textContent: 'Events' }), el('th', { textContent: 'Last worked' })));
+  for (const s of data.sources) {
+    const last = s.lastSuccess ? new Date(s.lastSuccess).toLocaleString('en-CA', { timeZone: 'America/Vancouver', dateStyle: 'short', timeStyle: 'short' }) : '—';
+    const status = el('td', { className: s.status === 'ok' ? 'ok' : s.status === 'error' ? 'error' : 'muted', textContent: s.status.replace('_', ' ') });
+    if (s.message) status.append(el('div', { className: 'muted', textContent: s.message }));
+    t.append(el('tr', {}, el('td', { textContent: s.name }), status, el('td', { textContent: String(s.count) }), el('td', { textContent: last })));
+  }
+  app.append(t);
+
+  const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-CA', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' });
+  const card = (e) => {
+    const time = e.start ? `${e.start}${e.end ? '–' + e.end : ''}` : 'Time not listed';
+    const when = e.multiDay ? `${time} · ${e.longRunning ? fmtDate(e.date) + ' to ' : 'until '}${fmtDate(e.endDate)}` : time;
+    const links = el('div');
+    e.sources.forEach((s, i) => {
+      if (i) links.append(' · ');
+      links.append(el('a', { href: s.url, textContent: s.name, target: '_blank', rel: 'noopener' }));
+    });
+    return el('div', { className: 'ev' },
+      el('div', {}, el('span', { className: 'tag', textContent: types[e.type] || e.type }), el('span', { className: 't', textContent: e.title })),
+      el('div', { className: 'muted', textContent: [when, e.venue, e.priceLabel, e.status].filter(Boolean).join(' · ') }),
+      links);
+  };
+
+  const ongoing = data.events.filter((e) => e.longRunning);
+  if (ongoing.length) {
+    app.append(el('h2', { textContent: `Ongoing (runs for days or weeks) · ${ongoing.length}` }));
+    for (const e of ongoing) app.append(card(e));
+  }
+  let current = null;
+  for (const e of data.events.filter((x) => !x.longRunning)) {
+    if (e.date !== current) {
+      current = e.date;
+      app.append(el('h2', { textContent: fmtDate(e.date) }));
+    }
+    app.append(card(e));
+  }
+})();
+</script>
+</body>
+</html>

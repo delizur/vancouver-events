@@ -1,0 +1,18 @@
+{
+  "contact": "",
+  "center": { "name": "Downtown Vancouver", "lat": 49.2827, "lon": -123.1207 },
+  "radiusKm": 35,
+  "daysAhead": 90,
+  "sources": {
+    "ticketmaster": { "enabled": true },
+    "showpass": { "enabled": true },
+    "cityofvancouver": {
+      "enabled": true,
+      "feed": "https://www.trumba.com/calendars/city-of-vancouver-events.ics",
+      "exclude": [
+        "public hearing", "council meeting", "committee meeting", "q&a period", "rezoning",
+        "development permit", "budget consultation", "board meeting", "election outreach"
+      ]
+    }
+  }
+}

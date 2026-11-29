@@ -1,0 +1,67 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Trumba Corporation//Trumba Calendar Services 0.11.7//EN
+X-WR-CALNAME:City of Vancouver Events
+X-WR-TIMEZONE:America/Vancouver
+X-NOTE:SAMPLE DATA. The first three events were copied from the real City of Vancouver Trumba calendar on 2026-11-28 (title\, date\, time\, location\, event type). Everything marked [TEST] is invented to check the parser.
+BEGIN:VEVENT
+UID:http://uid.trumba.com/event/190000001
+SUMMARY:Mini Pop-up Recycling Event
+DTSTART:20261128T170000Z
+DTEND:20261128T200000Z
+LOCATION:Dunbar Community Centre
+X-TRUMBA-CUSTOMFIELD;NAME="Event type";ID=21;TYPE=SingleLine:Community
+X-TRUMBA-CUSTOMFIELD;NAME="Ticket price";ID=22;TYPE=SingleLine:Free
+END:VEVENT
+BEGIN:VEVENT
+UID:http://uid.trumba.com/event/190000002
+SUMMARY:VanDusen Festival of lights
+DTSTART;TZID=America/Vancouver:20261128T160000
+DTEND;TZID=America/Vancouver:20261128T220000
+LOCATION:VanDusen Botanical Garden
+X-TRUMBA-CUSTOMFIELD;NAME="Event type";ID=21;TYPE=SingleLine:Celebration / festival
+END:VEVENT
+BEGIN:VEVENT
+UID:http://uid.trumba.com/event/190000003
+SUMMARY:VanDusen Festival of lights
+DTSTART;TZID=America/Vancouver:20261129T160000
+DTEND;TZID=America/Vancouver:20261129T220000
+LOCATION:VanDusen Botanical Garden
+X-TRUMBA-CUSTOMFIELD;NAME="Event type";ID=21;TYPE=SingleLine:Celebration / festival
+END:VEVENT
+BEGIN:VEVENT
+UID:test-weekly-1
+SUMMARY:[TEST] Weekly Life Drawing Workshop
+DTSTART;TZID=America/Vancouver:20261202T183000
+DTEND;TZID=America/Vancouver:20261202T203000
+RRULE:FREQ=WEEKLY;BYDAY=WE;COUNT=4
+EXDATE;TZID=America/Vancouver:20261216T183000
+LOCATION:Example Community Centre\n100 Example Ave\, Vancouver
+URL:https://example.com/city/life-drawing
+X-TRUMBA-CUSTOMFIELD;NAME="Event type";ID=21;TYPE=SingleLine:Workshop / class
+END:VEVENT
+BEGIN:VEVENT
+UID:test-allday-1
+SUMMARY:[TEST] Example Craft Fair
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261207
+LOCATION:Example Plaza
+URL:https://example.com/city/craft-fair
+X-TRUMBA-CUSTOMFIELD;NAME="Event type";ID=21;TYPE=SingleLine:Community
+END:VEVENT
+BEGIN:VEVENT
+UID:test-hearing-1
+SUMMARY:[TEST] Public Hearing - Example Rezoning
+DTSTART;TZID=America/Vancouver:20261203T180000
+DTEND;TZID=America/Vancouver:20261203T210000
+LOCATION:Vancouver City Hall
+X-TRUMBA-CUSTOMFIELD;NAME="Event type";ID=21;TYPE=SingleLine:Public hearing
+END:VEVENT
+BEGIN:VEVENT
+UID:test-cancelled-1
+SUMMARY:[TEST] Cancelled Example Concert
+STATUS:CANCELLED
+DTSTART;TZID=America/Vancouver:20261210T190000
+LOCATION:Example Park
+END:VEVENT
+END:VCALENDAR

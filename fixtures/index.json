@@ -1,0 +1,5 @@
+{
+  "ticketmaster": { "test": true, "note": "All invented ([TEST]); same layout as the real API." },
+  "showpass": { "test": true, "note": "First 2 events copied from a real Showpass response on 2026-11-28; 1 invented [TEST] event." },
+  "cityofvancouver": { "test": true, "note": "First 3 events copied from the real City of Vancouver calendar on 2026-11-28; the rest invented [TEST]." }
+}
