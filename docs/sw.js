@@ -4,7 +4,7 @@
 // - events.json: always fetched fresh when online; the last copy is used
 //   offline.
 
-const CACHE = 've-app-v4';
+const CACHE = 've-app-v5';
 const DATA = 've-data-v1';
 const SHELL = [
   './', 'index.html', 'app.css', 'manifest.webmanifest',

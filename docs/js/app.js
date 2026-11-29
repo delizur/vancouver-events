@@ -79,6 +79,7 @@ function savePrefs(p) {
   state.prefs = p;
   indexEvents();
   render();
+
 }
 
 /** Events to show: collected ones of the chosen types (not hidden), plus all of your own. */
@@ -124,20 +125,21 @@ function step(dir) {
 
 // --- pieces -----------------------------------------------------------------------
 
-function chip(e, { time = true, range = false, sub = false } = {}) {
+function chip(e, { time = true, range = false, sub = false, date = false } = {}) {
   const t = typeOf(e);
   const info = typeInfo(t);
   const struck = e.status && /cancel/i.test(e.status);
   const tm = range ? `<span class="tm">${esc(range)}</span>` : time && e.start ? `<span class="tm">${fmtTime(e.start)}</span>` : '';
-  const subline = sub ? `<span class="sub">${esc([timeText(e), e.venue].filter(Boolean).join(' · '))}</span>` : '';
+  const when = date ? (e.multipleDates || e.multiDay ? whenText(e, today()) : `${fmtDate(e.date, today())} · ${timeText(e)}`) : timeText(e);
+  const subline = sub ? `<span class="sub">${esc([when, e.venue].filter(Boolean).join(' · '))}</span>` : '';
   const label = `${e.title}. ${info.label}${e.start ? `, ${fmtTime(e.start)}` : ''}${e._liked ? '. Liked' : e._similar ? '. You might like this' : ''}`;
   const mark = e._liked ? `<span class="mark liked">${icon('heart', { size: 12 })}</span>` : e._similar ? `<span class="mark similar">${icon('sparkle', { size: 12 })}</span>` : '';
   const cls = `chip type-${t}${e.mine ? ' mine' : ''}${struck ? ' struck' : ''}${e._liked ? ' liked' : ''}`;
   if (sub) {
-    return `<button class="${cls} has-sub" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
+    return `<button type="button" class="${cls} has-sub" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
       + `<span class="top">${icon(info.icon, { size: 14 })}<span class="t">${esc(e.title)}</span>${mark}</span>${subline}</button>`;
   }
-  return `<button class="${cls}" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
+  return `<button type="button" class="${cls}" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
     + `${icon(info.icon, { size: 14 })}${range ? '' : tm}<span class="t">${esc(e.title)}</span>${mark}${range ? tm : ''}</button>`;
 }
 
@@ -234,7 +236,7 @@ function timeGrid(days, evs, { day = false } = {}) {
   const hours = 24 - startH;
   const n = days.length;
   let html = `<div class="tgrid-wrap${day ? ' day' : ''}" style="--days:${n}">`;
-  html += '<div class="tg-head"><span></span>';
+  html += `<div class="tg-head"><span class="zoom"><button type="button" data-zoom="-1" aria-label="Zoom out (less space per hour)">−</button><button type="button" data-zoom="1" aria-label="Zoom in (more space per hour)">+</button></span>`;
   for (const d of days) {
     const [dow] = fmtDate(d, t).split(',');
     html += `<button data-day="${d}" class="${d === t ? 'is-today' : ''}" aria-label="${esc(fmtDate(d, t, { long: true }))}"><span class="d">${dow}</span><span class="n">${Number(d.slice(8))}</span></button>`;
@@ -304,6 +306,7 @@ function render() {
   state.moreLists = [];
   main.innerHTML = state.view === 'month' ? renderMonth(evs) : state.view === 'week' ? renderWeek(evs) : renderDay(evs);
   document.documentElement.style.setProperty('--bar-h', `${$('.bar').offsetHeight}px`);
+  if ($('#filters').open && $('#filters').dataset.first !== '1') renderLists();
 }
 
 // --- event details ----------------------------------------------------------------
@@ -471,40 +474,112 @@ function openList(list) {
 
 // --- type filters -----------------------------------------------------------------
 
-function openFilters({ first = false } = {}) {
+function openFilters({ first = false, tab = 'types' } = {}) {
   const counts = {};
   for (const e of state.data?.events || []) counts[typeOf(e)] = (counts[typeOf(e)] || 0) + 1;
   const chosen = new Set(state.selected ?? state.types.map((t) => t.id));
   $('#type-list').innerHTML = state.types.map((t) => `<label class="type-opt type-${t.id}">${icon(t.icon)}<span>${esc(t.label)} <span class="n">${counts[t.id] || 0}</span></span><input type="checkbox" name="type" value="${esc(t.id)}"${chosen.has(t.id) ? ' checked' : ''}></label>`).join('');
   $('#filters-intro').hidden = !first;
   $('#curate-opts').hidden = first;
-  const p = state.prefs;
+  $('#menu-tabs').hidden = first;
+  $('#filters-title').textContent = first ? 'Which events do you want to see?' : 'Menu';
   $('#only-liked').checked = state.onlyLiked;
-  $('#liked-label').innerHTML = `${icon('heart', { size: 18 })} Only show events I liked <span class="n">${p.liked.length}</span>`;
-  renderHiddenList();
   $('[data-backup]').innerHTML = `${icon('download', { size: 16 })}Save backup`;
   $('[data-restore]').innerHTML = `${icon('upload', { size: 16 })}Restore backup`;
   $('#filters').dataset.first = first ? '1' : '';
-  $('#filters').showModal();
+  renderLists();
+  showTab(first ? 'types' : tab);
+  if (!$('#filters').open) $('#filters').showModal();
+}
+
+function showTab(name) {
+  state.menuTab = name;
+  for (const b of $$('#menu-tabs [data-tab]')) b.setAttribute('aria-selected', String(b.dataset.tab === name));
+  for (const p of $$('#filters [data-panel]')) p.hidden = p.dataset.panel !== name;
+}
+
+const byDate = (a, b) => a.date.localeCompare(b.date) || (a.start || '').localeCompare(b.start || '');
+const isPast = (e) => (e.endDate || e.date) < today();
+
+/** A list of events, upcoming first then (folded away) past ones. `extra(e)` adds a row under each. */
+function eventList(events, empty, extra = () => '') {
+  if (!events.length) return empty ? `<p class="small muted">${empty}</p>` : '';
+  const up = events.filter((e) => !isPast(e)).sort(byDate);
+  const past = events.filter(isPast).sort(byDate).reverse();
+  const item = (e) => `<div class="list-item">${chip(e, { sub: true, date: true })}${extra(e)}</div>`;
+  return up.map(item).join('')
+    + (past.length ? `<details class="past"><summary>Past · ${past.length}</summary>${past.map(item).join('')}</details>` : '');
+}
+
+/** The Liked, My events, Hidden and Fixed tabs, and the counts on the tabs. */
+function renderLists() {
+  const p = state.prefs;
+  const liked = state.all.filter((e) => e._liked);
+  const mine = state.all.filter((e) => e.mine);
+  const fixed = state.all.filter((e) => e._fixedHere);
+  const sentFixes = state.all.filter((e) => e.typeCorrected && !e._fixedHere);
+  $('#liked-label').innerHTML = `${icon('heart', { size: 18 })} Only show events I liked <span class="n">${liked.length}</span>`;
+
+  $('[data-panel="liked"]').innerHTML = eventList(liked, 'Nothing liked yet. Tap ♥ Like on an event to save it here.');
+  $('[data-panel="mine"]').innerHTML = `<div class="row"><span class="spacer"></span><button type="button" class="text-btn" data-add-mine>${icon('plus', { size: 16 })} Add an event</button></div>`
+    + eventList(mine, 'You haven’t added any events yet (for example something you found on Resident Advisor).');
+  renderHiddenList();
+  $('[data-panel="fixed"]').innerHTML = eventList(fixed, sentFixes.length ? '' : 'No type changes yet. Use “Wrong type?” on an event.',
+    (e) => `<div class="row gap small list-extra"><span class="muted">Was ${esc(typeInfo(e._origType).label)}</span><span class="spacer"></span><button type="button" class="text-btn" data-undo-fix="${esc(e._key)}">Undo</button></div>`)
+    + (sentFixes.length ? `<h3 class="list-h">Fixed for every device <span class="muted">· ${sentFixes.length}</span></h3>${eventList(sentFixes, '')}` : '');
+
+  const counts = {
+    liked: liked.length,
+    mine: mine.length,
+    hidden: p.hidden.events.length + p.hidden.titles.length + p.hidden.venues.length,
+    fixed: fixed.length + sentFixes.length,
+  };
+  for (const b of $$('#menu-tabs [data-tab]')) {
+    b.dataset.label ||= b.textContent.trim();
+    const n = counts[b.dataset.tab];
+    b.innerHTML = `${esc(b.dataset.label)}${n ? `<span class="badge">${n}</span>` : ''}`;
+  }
 }
 
 function renderHiddenList() {
   const h = state.prefs.hidden;
-  const rows = [];
-  for (const key of h.events) {
-    const e = state.byKey.get(key);
-    rows.push({ kind: 'events', value: key, label: e ? `${e.title} (${fmtDate(e.date, today())})` : 'An event that has passed' });
+  const show = (kind, value) => `<button type="button" class="text-btn" data-unhide="${esc(kind)}" data-value="${esc(value)}">Show again</button>`;
+  const parts = [];
+  const single = h.events.map((k) => state.byKey.get(k)).filter(Boolean);
+  const gone = h.events.length - single.length;
+  if (single.length || gone) {
+    parts.push('<h3 class="list-h">Single events</h3>'
+      + single.sort(byDate).map((e) => `<div class="list-item">${chip(e, { sub: true, date: true })}<div class="row small list-extra"><span class="spacer"></span>${show('events', e._key)}</div></div>`).join('')
+      + (gone ? `<p class="small muted">${gone} hidden event(s) have passed.</p>` : ''));
   }
-  for (const t of h.titles) rows.push({ kind: 'titles', value: t, label: `Every date of “${t}”` });
-  for (const v of h.venues) rows.push({ kind: 'venues', value: v, label: `Everything at ${v}` });
-  $('#hidden-summary').textContent = `Hidden · ${rows.length}`;
-  $('#hidden-list').innerHTML = rows.length
-    ? rows.map((r) => `<div class="row gap hidden-row"><span>${esc(r.label)}</span><span class="spacer"></span><button type="button" class="text-btn" data-unhide="${esc(r.kind)}" data-value="${esc(r.value)}">Show again</button></div>`).join('')
+  const rule = (kind, value, label, match) => {
+    const n = state.all.filter((e) => !e.mine && match(e)).length;
+    return `<div class="row gap hidden-row"><span>${esc(label)} <span class="muted">· ${n} event${n === 1 ? '' : 's'}</span></span><span class="spacer"></span>${show(kind, value)}</div>`;
+  };
+  // Show the real name (hidden rules store a simplified one).
+  const realName = (field, v) => state.all.find((e) => store.norm(e[field]) === v)?.[field] || v;
+  if (h.titles.length) parts.push('<h3 class="list-h">Every date of</h3>' + h.titles.map((v) => rule('titles', v, `“${realName('title', v)}”`, (e) => store.norm(e.title) === v)).join(''));
+  if (h.venues.length) parts.push('<h3 class="list-h">Everything at</h3>' + h.venues.map((v) => rule('venues', v, realName('venue', v), (e) => store.norm(e.venue) === v)).join(''));
+  $('#hidden-list').innerHTML = parts.length ? parts.join('')
     : '<p class="small muted">Nothing hidden. Use “Hide…” on an event to hide it, every date of it, or everything at its venue.</p>';
 }
 
 /** Buttons inside the filter sheet. Returns true if handled. */
 function filterAction(ev) {
+  const tab = ev.target.closest('[data-tab]');
+  if (tab) {
+    showTab(tab.dataset.tab);
+    return true;
+  }
+  if (ev.target.closest('[data-add-mine]')) {
+    openAdd();
+    return true;
+  }
+  const undo = ev.target.closest('[data-undo-fix]');
+  if (undo) {
+    savePrefs(store.setTypeFix(undo.dataset.undoFix, null));
+    return true;
+  }
   const u = ev.target.closest('[data-unhide]');
   if (u) {
     savePrefs(store.unhide(u.dataset.unhide, u.dataset.value));
@@ -663,7 +738,7 @@ function submitAdd(ev) {
 function wire() {
   $('#prev').innerHTML = icon('left');
   $('#next').innerHTML = icon('right');
-  $('#filter-btn').innerHTML = icon('filter');
+  $('#filter-btn').innerHTML = icon('menu');
   $('#refresh-btn').innerHTML = icon('refresh');
   $('#add-btn').innerHTML = icon('plus');
   for (const b of $$('[data-close]')) if (!b.textContent.trim() && b.classList.contains('icon-btn')) b.innerHTML = icon('close');
@@ -762,6 +837,67 @@ function wire() {
   }, { passive: true });
 }
 
+// --- vertical zoom of the week/day time grid (like Google Calendar) ---------------
+
+const HOUR_MIN = 24;
+const HOUR_MAX = 160;
+const HOUR_KEY = 've.hourHeight.v1';
+
+function hourHeight() {
+  return parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--hour')) || 52;
+}
+
+/**
+ * Set the height of one hour in pixels, keeping the time at screen position
+ * `anchorY` (default: middle of the screen) where it was.
+ */
+function setHourHeight(px, anchorY = innerHeight / 2) {
+  const body = $('.tg-body');
+  const old = hourHeight();
+  const next = Math.round(Math.min(HOUR_MAX, Math.max(HOUR_MIN, px)));
+  if (next === old) return;
+  let hoursAtAnchor = null;
+  if (body) hoursAtAnchor = (anchorY - body.getBoundingClientRect().top) / old;
+  document.documentElement.style.setProperty('--hour', `${next}px`);
+  try { localStorage.setItem(HOUR_KEY, String(next)); } catch { /* private mode */ }
+  if (body && hoursAtAnchor != null) {
+    const drift = body.getBoundingClientRect().top + hoursAtAnchor * next - anchorY;
+    window.scrollBy(0, drift);
+  }
+}
+
+function wireZoom() {
+  const saved = Number(localStorage.getItem(HOUR_KEY));
+  if (saved >= HOUR_MIN && saved <= HOUR_MAX) document.documentElement.style.setProperty('--hour', `${saved}px`);
+
+  const main = $('#main');
+  main.addEventListener('click', (ev) => {
+    const z = ev.target.closest('[data-zoom]');
+    if (z) setHourHeight(hourHeight() * (z.dataset.zoom === '1' ? 1.25 : 0.8));
+  });
+  // Ctrl/⌘ + mouse wheel (or trackpad pinch on a computer).
+  main.addEventListener('wheel', (ev) => {
+    if (!(ev.ctrlKey || ev.metaKey) || !ev.target.closest('.tgrid-wrap')) return;
+    ev.preventDefault();
+    setHourHeight(hourHeight() * Math.exp(-ev.deltaY * 0.004), ev.clientY);
+  }, { passive: false });
+  // Two-finger pinch on a phone: stretch or squeeze the hours.
+  let pinch = null;
+  const gap = (t) => Math.max(30, Math.abs(t[0].clientY - t[1].clientY));
+  main.addEventListener('touchstart', (ev) => {
+    if (ev.touches.length === 2 && ev.target.closest('.tgrid-wrap')) {
+      pinch = { d: gap(ev.touches), h: hourHeight() };
+    }
+  }, { passive: true });
+  main.addEventListener('touchmove', (ev) => {
+    if (!pinch || ev.touches.length !== 2) return;
+    ev.preventDefault();
+    const mid = (ev.touches[0].clientY + ev.touches[1].clientY) / 2;
+    setHourHeight(pinch.h * (gap(ev.touches) / pinch.d), mid);
+  }, { passive: false });
+  main.addEventListener('touchend', (ev) => { if (ev.touches.length < 2) pinch = null; });
+}
+
 /** A link shared to the app from the phone's share menu (Web Share Target). */
 function handleShare() {
   const p = new URLSearchParams(location.search);
@@ -776,6 +912,7 @@ window.vancouverEventsShare = (payload) => openAdd({ ...store.fromShare(payload 
 async function start() {
   readHash();
   wire();
+  wireZoom();
   if (!location.hash) history.replaceState(null, '', `#${state.view}/${state.date}`);
 
   const cached = store.getCachedData();
