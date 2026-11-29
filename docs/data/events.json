@@ -1080,7 +1080,7 @@
   {
    "id": "7c6efbee44037479",
    "title": "Yung Gravy @ Vogue Theatre",
-   "type": "stage",
+   "type": "concert",
    "date": "2026-11-29",
    "start": "20:00",
    "end": null,
@@ -1104,7 +1104,8 @@
    ],
    "lat": 49.27981,
    "lon": -123.12164,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "28b268a45aec7b7e",
