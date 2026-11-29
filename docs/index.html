@@ -25,7 +25,8 @@
 <h1>Vancouver events — data check</h1>
 <p class="muted">A plain list to check the collected data. The calendar app replaces this page in the next stage.</p>
 <div id="app">Loading…</div>
-<script>
+<script type="module">
+import { vancouverNow, fmtDate, whenText, sourceLinks, moreText } from './js/format.js';
 (async () => {
   const app = document.getElementById('app');
   const el = (tag, props = {}, ...kids) => {
@@ -42,6 +43,7 @@
     app.textContent = 'No events collected yet. In GitHub, open Actions → Collect events → Run workflow, then reload this page in a minute or two.';
     return;
   }
+  const today = vancouverNow().date;
   app.textContent = '';
   if (data.testData) app.append(el('div', { className: 'banner', textContent: 'TEST DATA — built from saved sample files, not a live collection.' }));
 
@@ -59,15 +61,15 @@
   }
   app.append(t);
 
-  const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-CA', { timeZone: 'UTC', weekday: 'long', month: 'long', day: 'numeric' });
-  const card = (e) => {
-    const time = e.start ? `${e.start}${e.end ? '–' + e.end : ''}` : 'Time not listed';
-    const when = e.multiDay ? `${time} · ${e.longRunning ? fmtDate(e.date) + ' to ' : 'until '}${fmtDate(e.endDate)}` : time;
+  const card = (e, withDate) => {
     const links = el('div');
-    e.sources.forEach((s, i) => {
+    sourceLinks(e.sources).forEach((s, i) => {
       if (i) links.append(' · ');
       links.append(el('a', { href: s.url, textContent: s.name, target: '_blank', rel: 'noopener' }));
+      if (s.more) links.append(el('span', { className: 'muted', textContent: ` ${moreText(s.more)}` }));
     });
+    let when = whenText(e, today);
+    if (!withDate && !e.multiDay && !e.multipleDates) when = when.split(' · ').slice(1).join(' · ');
     return el('div', { className: 'ev' },
       el('div', {}, el('span', { className: 'tag', textContent: types[e.type] || e.type }), el('span', { className: 't', textContent: e.title })),
       el('div', { className: 'muted', textContent: [when, e.venue, e.priceLabel, e.status].filter(Boolean).join(' · ') }),
@@ -76,16 +78,21 @@
 
   const ongoing = data.events.filter((e) => e.longRunning);
   if (ongoing.length) {
-    app.append(el('h2', { textContent: `Ongoing (runs for days or weeks) · ${ongoing.length}` }));
-    for (const e of ongoing) app.append(card(e));
+    app.append(el('h2', { textContent: `Ongoing (open every day for days or weeks) · ${ongoing.length}` }));
+    for (const e of ongoing) app.append(card(e, true));
+  }
+  const series = data.events.filter((e) => e.multipleDates);
+  if (series.length) {
+    app.append(el('h2', { textContent: `Multiple dates (see the link for each date) · ${series.length}` }));
+    for (const e of series) app.append(card(e, true));
   }
   let current = null;
-  for (const e of data.events.filter((x) => !x.longRunning)) {
+  for (const e of data.events.filter((x) => !x.longRunning && !x.multipleDates)) {
     if (e.date !== current) {
       current = e.date;
-      app.append(el('h2', { textContent: fmtDate(e.date) }));
+      app.append(el('h2', { textContent: fmtDate(e.date, today, { long: true }) }));
     }
-    app.append(card(e));
+    app.append(card(e, false));
   }
 })();
 </script>
