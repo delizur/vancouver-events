@@ -1,18 +1,38 @@
 {
   "contact": "",
-  "center": { "name": "Downtown Vancouver", "lat": 49.2827, "lon": -123.1207 },
+  "center": {
+    "name": "Downtown Vancouver",
+    "lat": 49.2827,
+    "lon": -123.1207
+  },
   "radiusKm": 35,
   "daysAhead": 90,
   "sources": {
-    "ticketmaster": { "enabled": true },
-    "showpass": { "enabled": true },
+    "ticketmaster": {
+      "enabled": true
+    },
+    "showpass": {
+      "enabled": true
+    },
     "cityofvancouver": {
       "enabled": true,
       "feed": "https://www.trumba.com/calendars/city-of-vancouver-events.ics",
       "exclude": [
-        "public hearing", "council meeting", "committee meeting", "q&a period", "rezoning",
-        "development permit", "budget consultation", "board meeting", "election outreach"
+        "public hearing",
+        "council meeting",
+        "committee meeting",
+        "q&a period",
+        "rezoning",
+        "development permit",
+        "budget consultation",
+        "board meeting",
+        "election outreach"
       ]
+    },
+    "ical": {
+      "enabled": true,
+      "feeds": [],
+      "_help": "Add public venue/promoter iCal feeds as { \"name\": \"Venue name\", \"url\": \"https://.../?ical=1\", \"homepage\": \"https://.../events/\" }. Your own calendar link goes in the PRIVATE_ICAL_URL secret, never here."
     }
   }
 }

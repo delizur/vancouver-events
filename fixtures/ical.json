@@ -1,0 +1,21 @@
+{
+ "_note": "TEST DATA. Venue feed: the first event is copied from the real City of Vancouver calendar (2026-11-28) standing in for a venue feed; [TEST] events are invented. Private feed: all invented, to check that only Bandsintown events are kept.",
+ "feeds": [
+  {
+   "feed": {
+    "name": "Example Venue",
+    "url": "https://example.org/events/?ical=1",
+    "homepage": "https://example.org/events/"
+   },
+   "ics": "BEGIN:VCALENDAR\nVERSION:2.0\nX-WR-TIMEZONE:America/Vancouver\nBEGIN:VEVENT\nUID:http://uid.trumba.com/event/190000001\nSUMMARY:Mini Pop-up Recycling Event\nDTSTART:20261128T170000Z\nDTEND:20261128T200000Z\nLOCATION:Dunbar Community Centre\nX-TRUMBA-CUSTOMFIELD;NAME=\"Event type\";ID=21;TYPE=SingleLine:Community\nX-TRUMBA-CUSTOMFIELD;NAME=\"Ticket price\";ID=22;TYPE=SingleLine:Free\nEND:VEVENT\nBEGIN:VEVENT\nUID:test-venue-1\nSUMMARY:[TEST] Example Venue Jazz Night\nDTSTART;TZID=America/Vancouver:20261210T200000\nDTEND;TZID=America/Vancouver:20261210T230000\nLOCATION:Example Hall, 100 Example St\nURL:https://example.org/events/jazz\nEND:VEVENT\nEND:VCALENDAR"
+  },
+  {
+   "feed": {
+    "name": "my calendar",
+    "url": "https://calendar.example/private.ics",
+    "private": true
+   },
+   "ics": "BEGIN:VCALENDAR\nVERSION:2.0\nX-WR-TIMEZONE:America/Vancouver\nBEGIN:VEVENT\nUID:test-bit-1\nSUMMARY:[TEST] Example Band at Example Club\nDTSTART:20261212T040000Z\nLOCATION:Example Club, Vancouver\nDESCRIPTION:Tickets: https://www.bandsintown.com/e/1000000001 (added by Bandsintown)\nEND:VEVENT\nBEGIN:VEVENT\nUID:test-private-1\nSUMMARY:[TEST] Dentist appointment\nDTSTART:20261211T170000Z\nDESCRIPTION:Private - must never be published https://example.org/dentist\nEND:VEVENT\nEND:VCALENDAR"
+  }
+ ]
+}

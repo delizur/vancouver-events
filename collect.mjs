@@ -26,8 +26,9 @@ import { userAgent, redact } from './lib/http.mjs';
 import * as ticketmaster from './sources/ticketmaster.mjs';
 import * as showpass from './sources/showpass.mjs';
 import * as cityofvancouver from './sources/cityofvancouver.mjs';
+import * as ical from './sources/ical.mjs';
 
-export const SOURCES = [ticketmaster, showpass, cityofvancouver];
+export const SOURCES = [ticketmaster, showpass, cityofvancouver, ical];
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 
@@ -72,6 +73,11 @@ export async function runSource(src, ctx, previous) {
       events: [],
     };
   }
+  // A source with nothing to read yet (no feeds listed, no account set up).
+  const missing = !ctx.offline && src.notConfigured ? src.notConfigured(ctx) : null;
+  if (missing) {
+    return { status: { ...base, status: 'not_configured', count: 0, message: missing }, events: [] };
+  }
 
   try {
     let raw;
@@ -98,6 +104,7 @@ export async function runSource(src, ctx, previous) {
     const dropped = kept.length - events.length;
     const notes = [];
     if (dropped) notes.push(`${dropped} listing(s) skipped (no date or no link)`);
+    for (const w of raw.warnings || []) notes.push(w);
     const nSkipped = Object.values(skipped).reduce((a, b) => a + b, 0);
     if (nSkipped) {
       notes.push(`${nSkipped} listing(s) left out (not events or no date): `

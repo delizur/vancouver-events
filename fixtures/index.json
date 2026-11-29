@@ -1,5 +1,18 @@
 {
-  "ticketmaster": { "test": true, "note": "All invented ([TEST]); same layout as the real API." },
-  "showpass": { "test": true, "note": "Page 1: 2 events copied from a real Showpass response on 2026-11-28 and 1 invented [TEST] event. Page 2 and the series details: real records copied from Showpass on 2026-11-29 (descriptions shortened)." },
-  "cityofvancouver": { "test": true, "note": "First 3 events copied from the real City of Vancouver calendar on 2026-11-28; the rest invented [TEST]." }
+  "ticketmaster": {
+    "test": true,
+    "note": "All invented ([TEST]); same layout as the real API."
+  },
+  "showpass": {
+    "test": true,
+    "note": "Page 1: 2 events copied from a real Showpass response on 2026-11-28 and 1 invented [TEST] event. Page 2 and the series details: real records copied from Showpass on 2026-11-29 (descriptions shortened)."
+  },
+  "cityofvancouver": {
+    "test": true,
+    "note": "First 3 events copied from the real City of Vancouver calendar on 2026-11-28; the rest invented [TEST]."
+  },
+  "ical": {
+    "test": true,
+    "note": "Venue feed: 1 real City of Vancouver event standing in for a venue, plus invented [TEST] events. Private calendar: invented."
+  }
 }
