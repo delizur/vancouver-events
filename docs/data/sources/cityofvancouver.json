@@ -1,8 +1,8 @@
 {
  "id": "cityofvancouver",
  "name": "City of Vancouver",
- "lastAttempt": "2026-11-29T11:13:53.817Z",
- "lastSuccess": "2026-11-29T11:13:53.817Z",
+ "lastAttempt": "2026-11-29T12:33:30.128Z",
+ "lastSuccess": "2026-11-29T12:33:30.128Z",
  "status": "ok",
  "count": 49,
  "message": null,
@@ -23,6 +23,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -55,6 +56,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -87,6 +89,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -119,6 +122,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -151,6 +155,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -183,6 +188,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -220,6 +226,7 @@
     "text": "Free"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Community Campaign, project, or topic: Share, reuse, repair events Neighbourhoods: All of Vancouver Ticket price: Free Registration website: https://www.eventbrite.ca/e/vancouver-community-clothing-swap-tickets-2005091681194?utm_campaign=social&utm_content=attendeeshare&utm_medium=disco…",
    "image": null,
    "sources": [
@@ -251,6 +258,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -283,6 +291,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Community Campaign, project, or topic: Flag observance Neighbourhoods: All of Vancouver Audiences: All ages Languages: English Organizer type: City of Vancouver Organizer name: External Protocol Citywide, flags will be at half-mast in honour of&#160;National Day of Remembrance and Actio…",
    "image": null,
    "sources": [
@@ -314,6 +323,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -346,6 +356,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -383,6 +394,7 @@
     "text": "21"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Arts / film / exhibit Neighbourhoods: Downtown Ticket price: 21 Buy tickets: https://vancouvercivictheatres.com/events/vct-silent-movie-mondays-chaplin-shorts-dec-7-2026/ Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivic…",
    "image": null,
    "sources": [
@@ -416,6 +428,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -448,6 +461,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -480,6 +494,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -512,6 +527,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -549,6 +565,7 @@
     "text": "Free"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Community Campaign, project, or topic: Share, reuse, repair events Neighbourhoods: All of Vancouver Ticket price: Free Organizer type: City of Vancouver Organizer name: Solid Waste Services Organizer website: https://vancouver.ca/green-vancouver/share-reuse-and-repair.aspx Organizer ema…",
    "image": null,
    "sources": [
@@ -580,6 +597,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -612,6 +630,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -644,6 +663,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -676,6 +696,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -708,6 +729,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -740,6 +762,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -772,6 +795,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -804,6 +828,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -836,6 +861,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -868,6 +894,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -900,6 +927,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -932,6 +960,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -964,6 +993,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -996,6 +1026,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1028,6 +1059,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1060,6 +1092,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1092,6 +1125,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1124,6 +1158,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1156,6 +1191,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1188,6 +1224,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1220,6 +1257,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Neighbourhoods: West End Organizer type: Vancouver Park Board Organizer name: Parks and Recreation Organizer website: https://vancouver.ca/polarbearswim Jump into 2027 with a splash and take an invigorating dip in English Bay! Come and enjoy 2027 Vancouver Polar B…",
    "image": null,
    "sources": [
@@ -1252,6 +1290,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1284,6 +1323,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1316,6 +1356,7 @@
    "address": null,
    "price": null,
    "status": null,
+   "timeNote": null,
    "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
    "image": null,
    "sources": [
@@ -1353,6 +1394,7 @@
     "text": "$12.14"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
    "image": null,
    "sources": [
@@ -1390,6 +1432,7 @@
     "text": "$12.14"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
    "image": null,
    "sources": [
@@ -1427,6 +1470,7 @@
     "text": "$12.14"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
    "image": null,
    "sources": [
@@ -1464,6 +1508,7 @@
     "text": "$12.14"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
    "image": null,
    "sources": [
@@ -1501,6 +1546,7 @@
     "text": "Starting at $18.00"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Arts / film / exhibit Neighbourhoods: All of Vancouver Ticket price: Starting at $18.00 Buy tickets: https://vancouvercivictheatres.com/events/vct-presents-silent-movie-mondays-2027 Organizer type: Business Organizer name: Vancouver Civic Theatres Organizer website: https://vancouverciv…",
    "image": null,
    "sources": [
@@ -1539,6 +1585,7 @@
     "text": "$24 - $34"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Arts / film / exhibit Neighbourhoods: Downtown Ticket price: $24 - $34 Buy tickets: https://www.ticketmaster.ca/silent-movie-mondays-my-best-girl-vancouver-british-columbia-02-08-2027/event/110065709A984332 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organ…",
    "image": null,
    "sources": [
@@ -1577,6 +1624,7 @@
     "text": "$12.14"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
    "image": null,
    "sources": [
@@ -1614,6 +1662,7 @@
     "text": "$12.14"
    },
    "status": null,
+   "timeNote": null,
    "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
    "image": null,
    "sources": [
