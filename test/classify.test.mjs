@@ -42,3 +42,24 @@ test('look-alike words do not mislead', () => {
   assert.notEqual(t('Martial Arts Demo'), 'arts');
   assert.equal(t('Neighbourhood Meeting'), 'other');
 });
+
+test('types reviewed against the first live run (real titles and Showpass categories)', () => {
+  assert.equal(t('Gastown Historic Walking Food Tour', ['travel_and_outdoor', 'community_and_culture', 'family_friendly']), 'tours');
+  assert.equal(t('Dinner with Santa – Christmas Dinner Cruise', ['food_and_beverage', 'family_friendly']), 'tours');
+  assert.equal(t('Orpheum Tours 100th Anniversary Edition', ['Education', 'lecture']), 'tours');
+  assert.equal(t('The Bad Plus - Farewell Tour', ['music']), 'concert');
+  assert.equal(t("YUK YUK'S", ['comedy', 'community_and_culture']), 'stage');
+  assert.equal(t('A Christmas Story', ['arts_and_theatres', 'community_and_culture']), 'stage');
+  assert.equal(t('Classical Masters', ['music', 'community_and_culture']), 'concert');
+  assert.equal(t('Hatha Yoga Class (Sundays)', ['health_and_wellness', 'community_and_culture']), 'sports');
+  assert.equal(t('FLAMES @ STEELERS', ['community_and_culture']), 'sports');
+  assert.equal(t('Sauder Capital Markets Challenge 2027', ['business_and_professional']), 'other');
+  assert.equal(t('Fifty-Third Annual General Meeting: Dec 8, 2026 | 6 PM', ['arts_and_theatres']), 'other');
+  assert.equal(t('Musical Murder Mystery Dinner Theatre', ['comedy', 'arts_and_theatres', 'food_and_beverage']), 'stage');
+  assert.equal(t('Vancouver Christmas Boat Party 2026 | Xmas After Dark', ['automotive_boats_air', 'travel_and_outdoor']), 'rave');
+  // Plain titles, club-night descriptions (paraphrased from real listings).
+  assert.equal(t('Opiuo at SUBculture Saturdays', ['film_media_and_entertainment', 'music'], 'Heavy beats and bass all night, a true electronic rave.'), 'rave');
+  assert.equal(t('The Bad Plus - Farewell Tour', ['music'], 'Piano, bass and drums that fill the dance floor.'), 'concert');
+  assert.equal(t('Handel\'s Messiah', ['music', 'arts_and_theatres']), 'concert');
+  assert.equal(t('Astra Lumina at Stanley Park', ['music', 'film_media_and_entertainment']), 'festival');
+});
