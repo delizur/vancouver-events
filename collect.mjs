@@ -27,8 +27,9 @@ import * as ticketmaster from './sources/ticketmaster.mjs';
 import * as showpass from './sources/showpass.mjs';
 import * as cityofvancouver from './sources/cityofvancouver.mjs';
 import * as ical from './sources/ical.mjs';
+import * as instagram from './sources/instagram.mjs';
 
-export const SOURCES = [ticketmaster, showpass, cityofvancouver, ical];
+export const SOURCES = [ticketmaster, showpass, cityofvancouver, ical, instagram];
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 
@@ -105,6 +106,7 @@ export async function runSource(src, ctx, previous) {
     const notes = [];
     if (dropped) notes.push(`${dropped} listing(s) skipped (no date or no link)`);
     for (const w of raw.warnings || []) notes.push(w);
+    if (raw.posts?.length) notes.push(`${raw.posts.length} recent post(s) without a clear date: listed under "Check post for details"`);
     const nSkipped = Object.values(skipped).reduce((a, b) => a + b, 0);
     if (nSkipped) {
       notes.push(`${nSkipped} listing(s) left out (not events or no date): `
@@ -117,6 +119,7 @@ export async function runSource(src, ctx, previous) {
       return {
         status: { ...base, status: 'error', count: prevCount, message: 'Returned no events this time; kept the previous ones' },
         events: previous.events,
+        posts: previous.posts || [],
       };
     }
 
@@ -130,6 +133,7 @@ export async function runSource(src, ctx, previous) {
         skipped: nSkipped ? skipped : undefined,
       },
       events,
+      posts: raw.posts || [],
     };
   } catch (err) {
     const kept = (previous?.events || []).filter((e) => (e.endDate || e.date) >= ctx.from);
@@ -141,6 +145,7 @@ export async function runSource(src, ctx, previous) {
         message: `${redact(err.message || String(err))}${kept.length ? ' (showing events from the last successful update)' : ''}`,
       },
       events: kept,
+      posts: previous?.posts || [],
     };
   }
 }
@@ -175,6 +180,8 @@ export function buildOutput(perSource, ctx) {
     types: TYPES,
     sources: perSource.map((p) => p.status),
     events: merged,
+    // Recent posts with no clear date ("Check post for details").
+    posts: perSource.flatMap((p) => (p.posts || []).map((post) => ({ ...post, source: p.status.name }))),
   };
 }
 
@@ -226,11 +233,11 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
     let result;
     if (selected.includes(src)) {
       result = await runSource(src, ctx, previous);
-      await writeFile(file, JSON.stringify({ ...result.status, events: result.events }, null, 1));
+      await writeFile(file, JSON.stringify({ ...result.status, events: result.events, posts: result.posts?.length ? result.posts : undefined }, null, 1));
     } else {
       // --only: other sources keep what they had.
-      const { events = [], ...status } = previous || { id: src.id, name: src.name, status: 'not_run', count: 0 };
-      result = { status, events };
+      const { events = [], posts = [], ...status } = previous || { id: src.id, name: src.name, status: 'not_run', count: 0 };
+      result = { status, events, posts };
     }
     perSource.push(result);
     const s = result.status;

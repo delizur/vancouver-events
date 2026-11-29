@@ -33,6 +33,16 @@
       "enabled": true,
       "feeds": [],
       "_help": "Add public venue/promoter iCal feeds as { \"name\": \"Venue name\", \"url\": \"https://.../?ical=1\", \"homepage\": \"https://.../events/\" }. Your own calendar link goes in the PRIVATE_ICAL_URL secret, never here."
+    },
+    "instagram": {
+      "enabled": true,
+      "accounts": [
+        "vancom.events",
+        "vanravecommunity",
+        "vantekgroup",
+        "vancouverislame",
+        "yvrunderground"
+      ]
     }
   }
 }

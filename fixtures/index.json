@@ -14,5 +14,9 @@
   "ical": {
     "test": true,
     "note": "Venue feed: 1 real City of Vancouver event standing in for a venue, plus invented [TEST] events. Private calendar: invented."
+  },
+  "instagram": {
+    "test": true,
+    "note": "All invented ([TEST]) in the layout of the real Business Discovery response."
   }
 }

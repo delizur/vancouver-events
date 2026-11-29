@@ -1,0 +1,48 @@
+{
+ "_note": "TEST DATA: invented posts in the layout of the Instagram Business Discovery API response. Not real accounts or posts.",
+ "accounts": {
+  "example.collective": {
+   "username": "example.collective",
+   "name": "[TEST] Example Collective",
+   "media": {
+    "data": [
+     {
+      "id": "TEST1",
+      "caption": "[TEST] WAREHOUSE NIGHT\nSAT DEC 12 · 10PM-4AM\n📍 Example Warehouse, East Van\ntickets in bio",
+      "timestamp": "2026-11-25T19:00:00+0000",
+      "permalink": "https://www.instagram.com/p/TEST1/",
+      "media_type": "IMAGE"
+     },
+     {
+      "id": "TEST2",
+      "caption": "[TEST] Lineup announcement coming this Friday 👀",
+      "timestamp": "2026-11-26T19:00:00+0000",
+      "permalink": "https://www.instagram.com/p/TEST2/",
+      "media_type": "IMAGE"
+     },
+     {
+      "id": "TEST3",
+      "caption": "[TEST] Thank you Vancouver for last night!",
+      "timestamp": "2026-11-27T19:00:00+0000",
+      "permalink": "https://www.instagram.com/p/TEST3/",
+      "media_type": "IMAGE"
+     },
+     {
+      "id": "TEST4",
+      "caption": "[TEST] Old post, no date, too old for the check list",
+      "timestamp": "2026-11-01T19:00:00+0000",
+      "permalink": "https://www.instagram.com/p/TEST4/",
+      "media_type": "IMAGE"
+     },
+     {
+      "id": "TEST5",
+      "caption": "[TEST] Two cities: Dec 12 Vancouver, Dec 19 Victoria",
+      "timestamp": "2026-11-24T19:00:00+0000",
+      "permalink": "https://www.instagram.com/p/TEST5/",
+      "media_type": "IMAGE"
+     }
+    ]
+   }
+  }
+ }
+}
