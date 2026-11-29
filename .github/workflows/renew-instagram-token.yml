@@ -1,0 +1,49 @@
+name: Renew Instagram token
+
+# Every Monday, swap the Instagram token for a fresh 60-day one so it never
+# runs out. Needs these repository secrets (see README):
+#   INSTAGRAM_ACCESS_TOKEN, META_APP_ID, META_APP_SECRET
+#   GH_SECRETS_TOKEN: a GitHub fine-grained token allowed to edit this
+#   repository's secrets (GitHub's own workflow token can't).
+
+on:
+  schedule:
+    - cron: '41 11 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  renew:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Get a fresh token
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_ACCESS_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+        run: node scripts/renew-instagram-token.mjs "$RUNNER_TEMP/new-token"
+
+      - name: Save it as the INSTAGRAM_ACCESS_TOKEN secret
+        env:
+          GH_TOKEN: ${{ secrets.GH_SECRETS_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "Add the GH_SECRETS_TOKEN secret (see README) so the new token can be saved."
+            exit 1
+          fi
+          if [ ! -s "$RUNNER_TEMP/new-token" ]; then
+            echo "No new token was made; the old one is unchanged."
+            exit 1
+          fi
+          gh secret set INSTAGRAM_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/new-token"
+          rm -f "$RUNNER_TEMP/new-token"
+          echo "Saved."
