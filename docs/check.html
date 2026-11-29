@@ -23,7 +23,7 @@
 </head>
 <body>
 <h1>Vancouver events — data check</h1>
-<p class="muted">A plain list to check the collected data. The calendar app replaces this page in the next stage.</p>
+<p class="muted">A plain list to check the collected data. <a href="./">Open the calendar</a></p>
 <div id="app">Loading…</div>
 <script type="module">
 import { vancouverNow, fmtDate, whenText, sourceLinks, moreText } from './js/format.js';
@@ -72,7 +72,7 @@ import { vancouverNow, fmtDate, whenText, sourceLinks, moreText } from './js/for
     if (!withDate && !e.multiDay && !e.multipleDates) when = when.split(' · ').slice(1).join(' · ');
     return el('div', { className: 'ev' },
       el('div', {}, el('span', { className: 'tag', textContent: types[e.type] || e.type }), el('span', { className: 't', textContent: e.title })),
-      el('div', { className: 'muted', textContent: [when, e.venue, e.priceLabel, e.status].filter(Boolean).join(' · ') }),
+      el('div', { className: 'muted', textContent: [when, e.timeNote, e.venue, e.priceLabel, e.status].filter(Boolean).join(' · ') }),
       links);
   };
 

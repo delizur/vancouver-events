@@ -1,0 +1,607 @@
+// Vancouver Events calendar app. Reads data/events.json (written daily by
+// collect.mjs) and shows it as a month, week or day calendar, always in
+// Vancouver time.
+
+import { vancouverNow, fmtDate, fmtTime, timeText, whenText, sourceLinks, moreText, addDays } from './format.js';
+import * as cal from './calendar.js';
+import { icon } from './icons.js';
+import * as store from './store.js';
+import { dataUrl, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative } from './config.js';
+
+const $ = (s, root = document) => root.querySelector(s);
+const $$ = (s, root = document) => [...root.querySelectorAll(s)];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safeUrl = (u) => {
+  try {
+    const x = new URL(u);
+    return x.protocol === 'https:' || x.protocol === 'http:' ? x.href : null;
+  } catch {
+    return null;
+  }
+};
+
+const VIEWS = ['month', 'week', 'day'];
+const state = {
+  data: null,
+  types: FALLBACK_TYPES,
+  selected: store.getTypes(), // null until chosen on first launch
+  mine: store.getMine(),
+  view: 'month',
+  date: vancouverNow().date,
+  byKey: new Map(),
+  stripOpen: { ongoing: true, series: false },
+  moreLists: [],
+};
+
+const today = () => vancouverNow().date;
+const typeInfo = (id) => state.types.find((t) => t.id === id) || state.types.find((t) => t.id === 'other') || FALLBACK_TYPES.at(-1);
+const typeOf = (e) => (state.types.some((t) => t.id === e.type) ? e.type : 'other');
+const keyOf = (e) => (e.mine ? `m:${e.id}` : `e:${e.id}`);
+
+// --- data ----------------------------------------------------------------------
+
+function setData(data) {
+  state.data = data;
+  if (Array.isArray(data?.types) && data.types.length) state.types = data.types;
+  indexEvents();
+}
+
+function indexEvents() {
+  state.byKey = new Map();
+  for (const e of [...(state.data?.events || []), ...state.mine]) state.byKey.set(keyOf(e), e);
+}
+
+/** Events to show: collected ones of the chosen types, plus all of your own. */
+function visibleEvents() {
+  const chosen = state.selected ?? state.types.map((t) => t.id);
+  return [...cal.filterTypes(state.data?.events || [], chosen), ...state.mine];
+}
+
+async function loadData({ fresh = false } = {}) {
+  const res = await fetch(dataUrl(), { cache: fresh ? 'reload' : 'no-cache' });
+  if (!res.ok) throw new Error(`HTTP ${res.status}`);
+  const data = await res.json();
+  if (!Array.isArray(data?.events)) throw new Error('events.json has no events');
+  setData(data);
+  store.setCachedData(data);
+  return data;
+}
+
+// --- routing: #view/date ---------------------------------------------------------
+
+function readHash() {
+  const [v, d] = location.hash.replace(/^#\/?/, '').split('/');
+  if (VIEWS.includes(v)) state.view = v;
+  if (/^\d{4}-\d{2}-\d{2}$/.test(d || '')) state.date = d;
+}
+
+function go(view = state.view, date = state.date) {
+  state.view = view;
+  state.date = date;
+  const hash = `#${view}/${date}`;
+  if (location.hash !== hash) history.replaceState(null, '', hash);
+  render();
+}
+
+function step(dir) {
+  const d = state.date;
+  if (state.view === 'month') go('month', cal.addMonths(d, dir));
+  else if (state.view === 'week') go('week', addDays(d, 7 * dir));
+  else go('day', addDays(d, dir));
+}
+
+// --- pieces -----------------------------------------------------------------------
+
+function chip(e, { time = true, range = false, sub = false } = {}) {
+  const t = typeOf(e);
+  const info = typeInfo(t);
+  const struck = e.status && /cancel/i.test(e.status);
+  const tm = range ? `<span class="tm">${esc(range)}</span>` : time && e.start ? `<span class="tm">${fmtTime(e.start)}</span>` : '';
+  const subline = sub ? `<span class="sub">${esc([timeText(e), e.venue].filter(Boolean).join(' · '))}</span>` : '';
+  const label = `${e.title}. ${info.label}${e.start ? `, ${fmtTime(e.start)}` : ''}`;
+  if (sub) {
+    return `<button class="chip has-sub type-${t}${e.mine ? ' mine' : ''}${struck ? ' struck' : ''}" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
+      + `<span class="top">${icon(info.icon, { size: 14 })}<span class="t">${esc(e.title)}</span></span>${subline}</button>`;
+  }
+  return `<button class="chip type-${t}${e.mine ? ' mine' : ''}${struck ? ' struck' : ''}" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
+    + `${icon(info.icon, { size: 14 })}${range ? '' : tm}<span class="t">${esc(e.title)}</span>${range ? tm : ''}</button>`;
+}
+
+/** "Ongoing" and "Multiple dates" strips for from..to. `days` adds a bar showing which days. */
+function strips(evs, from, to, days = null) {
+  const ongoing = cal.ongoingIn(evs, from, to);
+  const series = cal.seriesIn(evs, from, to);
+  if (!ongoing.length && !series.length) return '';
+  const t = today();
+  const until = (e) => `until ${fmtDate(e.endDate, t, { weekday: false })}`;
+  const bar = (e) => (days
+    ? `<div class="span-cells type-${typeOf(e)}" aria-hidden="true">${days.map((d) => `<i class="${cal.ongoingVisibleOn(e, d) ? 'on' : ''}"></i>`).join('')}</div>`
+    : '');
+  let html = '<div class="strips">';
+  if (ongoing.length) {
+    html += `<details class="strip" data-strip="ongoing"${state.stripOpen.ongoing ? ' open' : ''}><summary>Ongoing <span class="muted">· ${ongoing.length}</span></summary><div class="strip-body">`
+      + ongoing.map((e) => chip(e, { range: until(e) }) + bar(e)).join('') + '</div></details>';
+  }
+  if (series.length) {
+    html += `<details class="strip" data-strip="series"${state.stripOpen.series ? ' open' : ''}><summary>Multiple dates – see link <span class="muted">· ${series.length}</span></summary><div class="strip-body">`
+      + series.map((e) => chip(e, { range: until(e) })).join('') + '</div></details>';
+  }
+  return html + '</div>';
+}
+
+// --- views ------------------------------------------------------------------------
+
+const DOW = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const MONTH_NAMES = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+function renderMonth(evs) {
+  const weeks = cal.monthGrid(state.date);
+  const month = state.date.slice(0, 7);
+  const first = `${month}-01`;
+  const last = addDays(cal.addMonths(first, 1), -1);
+  const t = today();
+  const wide = matchMedia('(min-width: 760px)').matches;
+  const max = 4;
+  if (!state.pick || state.pick.slice(0, 7) !== month) state.pick = t.slice(0, 7) === month ? t : first;
+  const pick = state.pick;
+  let html = strips(evs, first, last);
+  html += `<div class="month"><div class="dow">${DOW.map((d) => `<span>${d}</span>`).join('')}</div><div class="mgrid">`;
+  for (const week of weeks) {
+    for (const d of week) {
+      const { timed, allday } = cal.forDate(evs, d);
+      const items = [...allday, ...timed];
+      const cls = [d.slice(0, 7) !== month && 'other-month', d === t && 'is-today', !wide && d === pick && 'is-picked'].filter(Boolean).join(' ');
+      const aria = `${fmtDate(d, t, { long: true })}${items.length ? `, ${items.length} event${items.length === 1 ? '' : 's'}` : ', nothing on'}`;
+      if (wide) {
+        html += `<div class="mcell ${cls}"><button class="mdate" data-day="${d}" aria-label="${esc(aria)}">${Number(d.slice(8))}</button>`;
+        html += items.slice(0, max).map((e) => chip(e, { time: cal.kind(e) === 'timed' })).join('');
+        if (items.length > max) html += `<button class="more" data-day="${d}">+${items.length - max} more</button>`;
+        html += '</div>';
+      } else {
+        // Phone: titles don't fit, so each cell shows type icons; the picked
+        // day's events are listed in full below the grid.
+        const ICONS = 5;
+        const icons = items.slice(0, ICONS).map((e) => `<span class="type-${typeOf(e)}">${icon(typeInfo(typeOf(e)).icon, { size: 14 })}</span>`).join('');
+        html += `<button class="mcell ${cls}" data-pick="${d}" aria-label="${esc(aria)}" aria-pressed="${d === pick}"><span class="mdate">${Number(d.slice(8))}</span>`
+          + `<span class="micons">${icons}${items.length > ICONS ? `<span class="mmore">+${items.length - ICONS}</span>` : ''}</span></button>`;
+      }
+    }
+  }
+  html += '</div>';
+  if (!wide) {
+    const { timed, allday, ongoing } = cal.forDate(evs, pick);
+    const items = [...allday, ...timed];
+    html += `<section class="agenda" aria-label="Events on ${esc(fmtDate(pick, t, { long: true }))}">
+      <div class="agenda-head"><h2>${esc(fmtDate(pick, t, { long: true }))}</h2><button class="text-btn" data-day="${pick}">Day view</button></div>
+      ${items.length ? items.map((e) => chip(e, { sub: true })).join('') : '<p class="muted">Nothing listed on this day.</p>'}
+      ${ongoing.length ? `<p class="muted small">Also ongoing: ${ongoing.map((e) => esc(e.title)).join(', ')}</p>` : ''}
+    </section>`;
+  }
+  return `${html}</div>`;
+}
+
+function timeGrid(days, evs, { day = false } = {}) {
+  const t = today();
+  const per = days.map((d) => cal.forDate(evs, d));
+  const wide = matchMedia('(min-width: 760px)').matches;
+  const maxCols = day ? (wide ? 6 : 3) : (wide ? 3 : 2);
+  const layouts = per.map((p) => cal.layoutCapped(p.timed, maxCols));
+  const startH = Math.min(...layouts.map((l) => cal.gridStartHour(l)));
+  const hours = 24 - startH;
+  const n = days.length;
+  let html = `<div class="tgrid-wrap${day ? ' day' : ''}" style="--days:${n}">`;
+  html += '<div class="tg-head"><span></span>';
+  for (const d of days) {
+    const [dow] = fmtDate(d, t).split(',');
+    html += `<button data-day="${d}" class="${d === t ? 'is-today' : ''}" aria-label="${esc(fmtDate(d, t, { long: true }))}"><span class="d">${dow}</span><span class="n">${Number(d.slice(8))}</span></button>`;
+  }
+  html += '</div>';
+  if (per.some((p) => p.allday.length)) {
+    html += '<div class="tg-allday"><span class="lbl">All day</span>';
+    for (const p of per) html += `<div>${p.allday.map((e) => chip(e, { time: false, sub: day })).join('')}</div>`;
+    html += '</div>';
+  }
+  html += `<div class="tg-body"><div class="tg-hours">${Array.from({ length: hours }, (_, i) => `<div>${i ? fmtTime(`${String(startH + i).padStart(2, '0')}:00`) : ''}</div>`).join('')}</div>`;
+  const now = vancouverNow();
+  days.forEach((d, i) => {
+    html += `<div class="tg-col${d === t ? ' is-today' : ''}" style="height:calc(var(--hour) * ${hours})">`;
+    for (const l of layouts[i]) {
+      const top = (l.start - startH * 60) / 60;
+      const h = (l.end - l.start) / 60;
+      const pos = `top:calc(var(--hour) * ${top});height:max(22px, calc(var(--hour) * ${h}));left:${(l.col / l.cols) * 100}%;width:${100 / l.cols}%`;
+      if (l.more) {
+        state.moreLists.push({ date: d, events: l.more });
+        const label = `${l.more.length} more events from ${fmtTime(cal.minutes2time(l.start))}`;
+        html += `<div class="tg-ev" style="${pos}"><button class="more-block" data-more="${state.moreLists.length - 1}" aria-label="${esc(label)}">+${l.more.length}<span>more</span></button></div>`;
+      } else {
+        html += `<div class="tg-ev" style="${pos}">${chip(l.event, { time: !day, sub: day })}</div>`;
+      }
+    }
+    if (d === now.date) {
+      const m = cal.minutes(now.time) - startH * 60;
+      if (m >= 0) html += `<div class="now-line" style="top:calc(var(--hour) * ${m / 60})" aria-hidden="true"></div>`;
+    }
+    html += '</div>';
+  });
+  html += '</div>';
+  const empty = per.every((p) => !p.timed.length && !p.allday.length);
+  if (empty && day) html += `<p class="empty">Nothing on this day${state.selected && state.selected.length < state.types.length ? ' for the types you chose' : ''}.</p>`;
+  return `${html}</div>`;
+}
+
+function renderWeek(evs) {
+  const days = cal.daysOfWeek(state.date);
+  return strips(evs, days[0], days[6], days) + timeGrid(days, evs);
+}
+
+function renderDay(evs) {
+  return strips(evs, state.date, state.date) + timeGrid([state.date], evs, { day: true });
+}
+
+function headerLabel() {
+  const t = today();
+  const d = state.date;
+  if (state.view === 'month') return `${MONTH_NAMES[Number(d.slice(5, 7)) - 1]} ${d.slice(0, 4)}`;
+  if (state.view === 'week') {
+    const days = cal.daysOfWeek(d);
+    const a = fmtDate(days[0], t, { weekday: false });
+    const b = fmtDate(days[6], t, { weekday: false });
+    return days[0].slice(5, 7) === days[6].slice(5, 7) ? `${a} – ${Number(days[6].slice(8))}${b.includes(',') ? b.slice(b.indexOf(',')) : ''}` : `${a} – ${b}`;
+  }
+  return fmtDate(d, t);
+}
+
+function render() {
+  $('#label').textContent = headerLabel();
+  for (const b of $$('.seg button')) b.setAttribute('aria-selected', String(b.dataset.view === state.view));
+  const main = $('#main');
+  if (!state.data && !state.mine.length) return;
+  const evs = visibleEvents();
+  state.moreLists = [];
+  main.innerHTML = state.view === 'month' ? renderMonth(evs) : state.view === 'week' ? renderWeek(evs) : renderDay(evs);
+  document.documentElement.style.setProperty('--bar-h', `${$('.bar').offsetHeight}px`);
+}
+
+// --- event details ----------------------------------------------------------------
+
+function mapsUrl(e) {
+  const q = e.lat != null && e.lon != null ? `${e.lat},${e.lon}` : [e.venue, e.address].filter(Boolean).join(', ');
+  return q ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}` : null;
+}
+
+function openDetail(e) {
+  const t = today();
+  const info = typeInfo(typeOf(e));
+  const fact = (ic, html) => `<div class="fact">${icon(ic)}<div>${html}</div></div>`;
+
+  let when;
+  if (e.multipleDates || e.multiDay) {
+    when = esc(whenText(e, t));
+  } else {
+    when = `${esc(fmtDate(e.date, t, { long: true }))}<br>${esc(timeText(e))}`;
+  }
+  if (e.timeNote) when += `<br><span class="err">${esc(e.timeNote)}</span>`;
+  const facts = [fact('calendar', when)];
+  if (e.venue || e.address) {
+    const m = mapsUrl(e);
+    facts.push(fact('map', `${e.venue ? `<strong>${esc(e.venue)}</strong>` : ''}${e.venue && e.address ? '<br>' : ''}${esc(e.address || '')}${m ? `<br><a href="${esc(m)}" target="_blank" rel="noopener">Open in maps</a>` : ''}`));
+  }
+  facts.push(fact('ticket', esc(e.priceLabel || 'Price not listed')));
+
+  const groups = new Map();
+  for (const s of e.sources || []) {
+    const u = safeUrl(s.url);
+    if (!u) continue;
+    if (!groups.has(s.name)) groups.set(s.name, []);
+    if (!groups.get(s.name).includes(u)) groups.get(s.name).push(u);
+  }
+  const links = sourceLinks(e.sources).filter((s) => safeUrl(s.url)).map((s) => {
+    const all = groups.get(s.name) || [];
+    const extra = all.slice(1);
+    return `<div class="link-row"><a class="link-btn" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${icon('link', { size: 16 })}${esc(s.name)}</a>`
+      + (extra.length ? `<details class="more-links"><summary>${esc(moreText(s.more))}</summary><ul>${extra.map((u, i) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.name)} link ${i + 2}</a></li>`).join('')}</ul></details>` : '')
+      + '</div>';
+  }).join('');
+
+  const status = e.status ? `<span class="status-badge">${esc(e.status)}</span>` : '';
+  const testBadge = e.test || state.data?.testData ? '<span class="status-badge">Test data</span>' : '';
+  const mineBadge = e.mine ? '<span class="muted small">Added by you</span>' : '';
+
+  const dlg = $('#detail');
+  dlg.innerHTML = `<div class="sheet-in">
+    <div class="sheet-head"><h2 id="detail-title">${esc(e.title)}</h2><button class="icon-btn" data-close aria-label="Close">${icon('close')}</button></div>
+    <div><span class="type-badge type-${typeOf(e)}">${icon(info.icon, { size: 16 })}${esc(info.label)}</span>${status}${testBadge} ${mineBadge}</div>
+    <div class="facts">${facts.join('')}</div>
+    ${e.description ? `<div class="desc">${esc(e.description)}</div>` : ''}
+    ${links ? `<div class="links"><div class="muted small">${e.mine ? 'Link' : 'Where it’s listed'}</div>${links}</div>` : ''}
+    ${e.mine ? `<div class="row gap"><span class="spacer"></span><button class="text-btn" data-edit="${esc(e.id)}">${icon('edit', { size: 16 })} Edit</button></div>` : ''}
+  </div>`;
+  dlg.showModal();
+}
+
+/** The events behind a "+N" block, as a list to pick from. */
+function openList(list) {
+  if (!list) return;
+  const t = today();
+  const first = list.events[0];
+  const dlg = $('#detail');
+  dlg.innerHTML = `<div class="sheet-in">
+    <div class="sheet-head"><h2 id="detail-title">${esc(fmtDate(list.date, t))} · from ${esc(fmtTime(first.start))}</h2><button class="icon-btn" data-close aria-label="Close">${icon('close')}</button></div>
+    <div class="agenda list">${list.events.map((e) => chip(e, { sub: true })).join('')}</div>
+  </div>`;
+  dlg.showModal();
+}
+
+// --- type filters -----------------------------------------------------------------
+
+function openFilters({ first = false } = {}) {
+  const counts = {};
+  for (const e of state.data?.events || []) counts[typeOf(e)] = (counts[typeOf(e)] || 0) + 1;
+  const chosen = new Set(state.selected ?? state.types.map((t) => t.id));
+  $('#type-list').innerHTML = state.types.map((t) => `<label class="type-opt type-${t.id}">${icon(t.icon)}<span>${esc(t.label)} <span class="n">${counts[t.id] || 0}</span></span><input type="checkbox" name="type" value="${esc(t.id)}"${chosen.has(t.id) ? ' checked' : ''}></label>`).join('');
+  $('#filters-intro').hidden = !first;
+  $('#filters').dataset.first = first ? '1' : '';
+  $('#filters').showModal();
+}
+
+function saveFilters() {
+  const ids = $$('#type-list input:checked').map((i) => i.value);
+  state.selected = ids;
+  store.setTypes(ids);
+  render();
+}
+
+// --- refresh and source status --------------------------------------------------------
+
+function fmtStamp(iso) {
+  if (!iso) return 'never';
+  const d = new Date(iso);
+  const now = Date.now();
+  const mins = Math.round((now - d.getTime()) / 60000);
+  const local = d.toLocaleString('en-CA', { timeZone: 'America/Vancouver', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  if (mins < 2) return `just now (${local})`;
+  if (mins < 90) return `${mins} min ago (${local})`;
+  const h = Math.round(mins / 60);
+  if (h < 36) return `${h} h ago (${local})`;
+  return `${Math.round(h / 24)} days ago (${local})`;
+}
+
+function statusHtml({ loading = false, error = null } = {}) {
+  const d = state.data;
+  const label = { ok: 'Working', error: 'Problem', not_configured: 'Not set up', disabled: 'Turned off', not_run: 'Not run yet' };
+  const sources = (d?.sources || []).map((s) => `<div class="src">
+      <div class="row"><span class="dot ${esc(s.status)}"></span><strong>${esc(s.name)}</strong><span class="spacer"></span><span class="muted small">${esc(label[s.status] || s.status)} · ${Number(s.count) || 0} events</span></div>
+      <div class="small">Last updated: ${esc(fmtStamp(s.lastSuccess))}</div>
+      ${s.message ? `<div class="small muted">${esc(s.message)}</div>` : ''}
+    </div>`).join('');
+  return `<div class="sheet-in">
+    <div class="sheet-head"><h2 id="status-title">Event sources</h2><button class="icon-btn" data-close aria-label="Close">${icon('close')}</button></div>
+    ${loading ? '<p class="muted">Checking for the latest events…</p>' : ''}
+    ${error ? `<p class="err">Couldn’t load new events (${esc(error)}). Showing the last ones saved on this device.</p>` : ''}
+    ${d ? `<p>Collected ${esc(fmtStamp(d.generatedAt))} · ${d.events.length} events.</p>` : ''}
+    <div>${sources}</div>
+    <p class="small muted">Events are collected automatically every night at about 3:15 AM. To collect them now, open GitHub, tap <strong>Run workflow</strong>, wait 2–5 minutes, then refresh here.</p>
+    <div class="row gap" style="flex-wrap:wrap">
+      <a class="link-btn" href="${esc(RUN_WORKFLOW_URL)}" target="_blank" rel="noopener">${icon('link', { size: 16 })}Run workflow on GitHub</a>
+      ${isNative() ? '' : '<a class="link-btn" href="check.html">Data check page</a>'}
+      <span class="spacer"></span>
+      <button class="primary" data-reload>${icon('refresh', { size: 16 })} Refresh</button>
+    </div>
+  </div>`;
+}
+
+async function refresh() {
+  const dlg = $('#status');
+  dlg.innerHTML = statusHtml({ loading: true });
+  if (!dlg.open) dlg.showModal();
+  try {
+    await loadData({ fresh: true });
+    dlg.innerHTML = statusHtml();
+    showNotice();
+    render();
+  } catch (err) {
+    dlg.innerHTML = statusHtml({ error: err.message });
+  }
+}
+
+function showNotice() {
+  const n = $('#notice');
+  const d = state.data;
+  const msgs = [];
+  if (d?.testData) msgs.push('TEST DATA — built from saved sample files, not a live collection.');
+  if (d?.generatedAt && Date.now() - Date.parse(d.generatedAt) > 36 * 3600 * 1000) {
+    msgs.push(`These events were collected ${fmtStamp(d.generatedAt)}. Tap refresh to check for newer ones.`);
+  }
+  const broken = (d?.sources || []).filter((s) => s.status === 'error');
+  if (broken.length) msgs.push(`${broken.map((s) => s.name).join(', ')} had a problem at the last update; its earlier events are still shown.`);
+  n.textContent = msgs.join(' ');
+  n.hidden = !msgs.length;
+}
+
+// --- your own events ----------------------------------------------------------------
+
+function openAdd(values = {}) {
+  const form = $('#add-form');
+  form.reset();
+  $('#add-type').innerHTML = state.types.map((t) => `<option value="${esc(t.id)}">${esc(t.label)}</option>`).join('');
+  for (const el of $$('.err', form)) el.textContent = '';
+  const v = { date: state.view === 'month' ? '' : state.date, type: 'other', ...values };
+  for (const [k, val] of Object.entries(v)) {
+    if (form.elements[k] && val != null) form.elements[k].value = val;
+  }
+  $('#add-title').textContent = v.id ? 'Edit my event' : 'Add to my calendar';
+  $('#add-delete').hidden = !v.id;
+  $('#add').showModal();
+  (v.title ? form.elements.date : form.elements.title).focus();
+}
+
+function editValues(e) {
+  return {
+    id: e.id, title: e.title, date: e.date, endDate: e.overnight ? '' : e.endDate || '', start: e.start || '', end: e.end || '',
+    type: e.type, venue: e.venue || '', address: e.address || '', url: e.sources?.[0]?.url || '', price: e.priceLabel || '', notes: e.description || '',
+  };
+}
+
+function submitAdd(ev) {
+  ev.preventDefault();
+  const form = ev.target;
+  const values = Object.fromEntries(new FormData(form));
+  const res = store.validateMine(values);
+  for (const el of $$('.err', form)) el.textContent = res.errors?.[el.dataset.for] || '';
+  if (res.errors) {
+    form.elements[Object.keys(res.errors)[0]]?.focus();
+    return;
+  }
+  state.mine = store.saveMine(res.event);
+  indexEvents();
+  $('#add').close();
+  go(state.view === 'month' ? 'month' : 'day', res.event.date);
+}
+
+// --- start up -------------------------------------------------------------------------
+
+function wire() {
+  $('#prev').innerHTML = icon('left');
+  $('#next').innerHTML = icon('right');
+  $('#filter-btn').innerHTML = icon('filter');
+  $('#refresh-btn').innerHTML = icon('refresh');
+  $('#add-btn').innerHTML = icon('plus');
+  for (const b of $$('[data-close]')) if (!b.textContent.trim() && b.classList.contains('icon-btn')) b.innerHTML = icon('close');
+
+  $('#prev').onclick = () => step(-1);
+  $('#next').onclick = () => step(1);
+  $('#today').onclick = () => go(state.view, today());
+  for (const b of $$('.seg button')) b.onclick = () => go(b.dataset.view, state.date);
+  $('#filter-btn').onclick = () => openFilters();
+  $('#refresh-btn').onclick = refresh;
+  $('#add-btn').onclick = () => openAdd();
+
+  $('#main').addEventListener('click', (ev) => {
+    const c = ev.target.closest('[data-key]');
+    if (c) return openDetail(state.byKey.get(c.dataset.key));
+    const d = ev.target.closest('[data-day]');
+    if (d) return go('day', d.dataset.day);
+    const m = ev.target.closest('[data-more]');
+    if (m) return openList(state.moreLists[Number(m.dataset.more)]);
+    const p = ev.target.closest('[data-pick]');
+    if (p) {
+      state.pick = p.dataset.pick;
+      render();
+      $('.agenda')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+    }
+  });
+  $('#main').addEventListener('toggle', (ev) => {
+    const s = ev.target.closest?.('[data-strip]');
+    if (s) state.stripOpen[s.dataset.strip] = s.open;
+  }, true);
+
+  // Dialogs: close buttons, tapping outside, and actions inside.
+  for (const dlg of $$('dialog')) {
+    dlg.addEventListener('click', (ev) => {
+      if (ev.target === dlg || ev.target.closest('[data-close]')) {
+        ev.preventDefault();
+        dlg.close();
+        return;
+      }
+      if (ev.target.closest('[data-reload]')) refresh();
+      const k = ev.target.closest('[data-key]');
+      if (k) openDetail(state.byKey.get(k.dataset.key));
+      const edit = ev.target.closest('[data-edit]');
+      if (edit) {
+        const e = state.mine.find((x) => x.id === edit.dataset.edit);
+        dlg.close();
+        if (e) openAdd(editValues(e));
+      }
+    });
+  }
+  $('#filters-form').addEventListener('submit', (ev) => {
+    if (ev.submitter?.value === 'save') saveFilters();
+  });
+  $('#filters').addEventListener('close', () => {
+    // First launch closed without choosing: show everything (changeable later).
+    if (state.selected == null) {
+      state.selected = state.types.map((t) => t.id);
+      store.setTypes(state.selected);
+      render();
+    }
+  });
+  $('#types-all').onclick = () => $$('#type-list input').forEach((i) => { i.checked = true; });
+  $('#types-none').onclick = () => $$('#type-list input').forEach((i) => { i.checked = false; });
+  $('#add-form').addEventListener('submit', submitAdd);
+  $('#add-delete').onclick = () => {
+    const id = $('#add-form').elements.id.value;
+    if (id && confirm('Delete this event from your calendar?')) {
+      state.mine = store.deleteMine(id);
+      indexEvents();
+      $('#add').close();
+      render();
+    }
+  };
+
+  window.addEventListener('hashchange', () => { readHash(); render(); });
+  window.addEventListener('keydown', (ev) => {
+    if (document.querySelector('dialog[open]') || /input|select|textarea/i.test(ev.target.tagName)) return;
+    if (ev.key === 'ArrowLeft') step(-1);
+    if (ev.key === 'ArrowRight') step(1);
+  });
+  let resizeT;
+  window.addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(render, 150); });
+
+  // Swipe left/right to move between months, weeks or days.
+  let touch = null;
+  $('#main').addEventListener('touchstart', (ev) => { touch = ev.touches.length === 1 ? { x: ev.touches[0].clientX, y: ev.touches[0].clientY } : null; }, { passive: true });
+  $('#main').addEventListener('touchend', (ev) => {
+    if (!touch) return;
+    const dx = ev.changedTouches[0].clientX - touch.x;
+    const dy = ev.changedTouches[0].clientY - touch.y;
+    touch = null;
+    if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2) step(dx < 0 ? 1 : -1);
+  }, { passive: true });
+}
+
+/** A link shared to the app from the phone's share menu (Web Share Target). */
+function handleShare() {
+  const p = new URLSearchParams(location.search);
+  if (!p.has('share-target')) return;
+  const values = store.fromShare({ title: p.get('title') || '', text: p.get('text') || '', url: p.get('url') || '' });
+  history.replaceState(null, '', location.pathname + location.hash);
+  openAdd({ ...values, date: '' }); // the date is never guessed from a shared link
+}
+// The Android app passes shared links here (stage 4).
+window.vancouverEventsShare = (payload) => openAdd({ ...store.fromShare(payload || {}), date: '' });
+
+async function start() {
+  readHash();
+  wire();
+  if (!location.hash) history.replaceState(null, '', `#${state.view}/${state.date}`);
+
+  const cached = store.getCachedData();
+  if (cached?.events) {
+    setData(cached);
+    render();
+  } else {
+    indexEvents();
+  }
+  try {
+    await loadData();
+  } catch (err) {
+    if (!state.data) {
+      $('#main').innerHTML = `<p class="empty">Couldn’t load events (${esc(err.message)}).<br>Check your connection and tap refresh. Your own events are still here.</p>`;
+      if (!state.mine.length) {
+        handleShare();
+        return;
+      }
+    }
+  }
+  showNotice();
+  render();
+  if (state.selected == null) openFilters({ first: true });
+  handleShare();
+
+  if ('serviceWorker' in navigator && !isNative() && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+    navigator.serviceWorker.register('sw.js').catch(() => {});
+  }
+}
+
+start();
+

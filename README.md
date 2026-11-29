@@ -1,28 +1,55 @@
-# Vancouver Events — stage 2: collecting events
+# Vancouver Events — stage 3: the calendar app
 
-This collects events around Vancouver once a day, sorts them by type, merges
-duplicates and saves them for the calendar app (stage 3).
+A personal calendar of events around Vancouver. Events are collected from
+several sources once a day, sorted by type, merged when two sources list the
+same thing, and shown in an installable web app:
+**https://delizur.github.io/vancouver-events/**
 
 ## What works now
 
-- **Sources:** Ticketmaster (needs a free key), Showpass and the City of
-  Vancouver calendar.
+- **Calendar:** month, week and day views. Timed events sit at their times;
+  events with no listed time are in the "All day" row. On a phone, the month
+  view shows type icons; tap a day to list its events below. Busy evenings
+  show a "+N more" block you can tap.
+- **Ongoing** (open every day for weeks, e.g. the Christmas Market) is a
+  separate strip, hidden on days where the same thing is also listed as a
+  single date. **Multiple dates – see link** collects series whose individual
+  dates aren't published (e.g. Candlelight concerts).
+- **Event details:** tap any event for its date and time, venue (with a map
+  link), price, type, status (postponed, sold out) and a link to every source.
 - **Types:** rave / club night, concert, market / craft fair, arts workshop /
-  art crawl, plus festival / community, comedy / theatre, sports and other.
-- **Times:** always Vancouver time. If a source doesn't publish a time, the
-  event says "Time not listed"; times are never guessed. A club night that
-  runs past midnight counts as one night.
-- **Duplicates:** the same event from two sources becomes one event with both
-  links.
-- **Repeating and multi-day events** are handled. Events that run for weeks
-  (light festivals, Christmas markets) are kept in an "Ongoing" group.
-- **If a source breaks,** the others keep working, its last good events stay,
-  and the page shows when each source last worked.
-- **A temporary data-check page** lists everything collected. The real
-  calendar replaces it in stage 3.
+  art crawl, festival / community, comedy / theatre, sports / fitness, tours /
+  food & drink, other. The app asks which you want the first time; the filter
+  button changes it.
+- **Refresh:** the refresh button loads the latest events and shows when each
+  source last updated, with a link to run a fresh collection on GitHub.
+- **Add to my calendar:** the + button adds your own events (saved on this
+  phone only, always shown whatever types you picked). Sharing a link to the
+  app from another app fills in the name and link; you add the date.
+- **Times** are always Vancouver time, whatever time zone your phone is in. If
+  a source doesn't publish a time, the event says "Time not listed"; times are
+  never guessed. If a listing was set up in another time zone, the event says
+  so.
+- **Works offline** with the last events it loaded. Light and dark mode follow
+  your phone.
+- **Sources:** Showpass (repeating series split into their dates) and the City
+  of Vancouver calendar. Ticketmaster is built but switched off (it doesn't
+  accept personal Gmail developer accounts). Memberships, fees, passes and
+  other non-events are left out.
 
-Not built yet: the calendar and filters, the Android app, web search,
-Instagram, and venue calendars.
+Not built yet: the Android app (stage 4), web search, Instagram and venue
+calendars (stage 5). The old plain list is still at `check.html`.
+
+## Install it on your Android phone
+
+1. Open **https://delizur.github.io/vancouver-events/** in **Chrome**.
+2. Tap the **⋮** menu → **Add to Home screen** (or **Install app**) →
+   **Install**.
+3. Open it from your home screen. The first time, pick the types you want.
+
+To add an event you found elsewhere (e.g. on Resident Advisor or Instagram):
+in that app tap **Share → YVR Events**, then fill in the date and save. This
+share option appears once the app is installed.
 
 ## One-time setup (about 20 minutes, easiest on a computer)
 
@@ -78,16 +105,25 @@ browser too.
 
 ## For developers
 
-Needs Node 22 and has no dependencies.
+Needs Node 22 or newer and has no dependencies.
 
-- `npm test` runs the tests.
+- `npm test` runs the tests (the daily job runs them too).
 - `npm run sample` builds `sample-output/` from the saved files in
-  `fixtures/`. These are clearly labelled test data: a few listings copied
-  from real Showpass and City of Vancouver data on 2026-11-28, plus invented
-  `[TEST]` events.
+  `fixtures/`. These are clearly labelled test data: listings copied from real
+  Showpass and City of Vancouver data on 2026-11-28/29, plus invented `[TEST]`
+  events.
 - `node collect.mjs --only showpass` runs one source.
+- To try the app on your computer, serve the `docs/` folder with any static
+  web server (for example `npx serve docs`) and open it in a browser.
 
 Each source lives in `sources/`. Shared code in `lib/` handles time zones
 (B.C. has been UTC-7 all year since March 8, 2026, and this is built in, so
 old time zone databases can't shift times), iCal feeds, type sorting,
-duplicate merging and polite HTTP requests (with a robots.txt check).
+non-event filtering, duplicate merging and polite HTTP requests (with a
+robots.txt check).
+
+The app is plain HTML, CSS and JavaScript in `docs/` (no build step):
+`js/app.js` draws the screens; `js/calendar.js` (which events go on which
+day, and where), `js/format.js` (dates, times, links) and `js/store.js`
+(things saved on the phone) have no screen code and are tested with
+`node --test`. `sw.js` keeps the app working offline.
