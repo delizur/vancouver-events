@@ -6,7 +6,7 @@ import { vancouverNow, fmtDate, fmtTime, timeText, whenText, sourceLinks, moreTe
 import * as cal from './calendar.js';
 import { icon } from './icons.js';
 import * as store from './store.js';
-import { dataUrl, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative } from './config.js';
+import { dataUrl, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative, REPO } from './config.js';
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -31,6 +31,9 @@ const state = {
   byKey: new Map(),
   stripOpen: { ongoing: true, series: false },
   moreLists: [],
+  prefs: store.getPrefs(), // likes, hidden events, type fixes (this device only)
+  onlyLiked: false,
+  all: [],
 };
 
 const today = () => vancouverNow().date;
@@ -46,15 +49,44 @@ function setData(data) {
   indexEvents();
 }
 
+/**
+ * Every event as it should be shown: your type fixes applied, and marked as
+ * liked / hidden / "you might like".
+ */
 function indexEvents() {
+  const p = state.prefs;
   state.byKey = new Map();
-  for (const e of [...(state.data?.events || []), ...state.mine]) state.byKey.set(keyOf(e), e);
+  state.all = [];
+  for (const raw of [...(state.data?.events || []), ...state.mine]) {
+    const key = keyOf(raw);
+    const fix = p.typeFix[key];
+    const e = {
+      ...raw,
+      type: fix || raw.type,
+      _key: key,
+      _fixedHere: !!fix && fix !== raw.type,
+      _origType: raw.type,
+      _liked: p.liked.includes(key),
+      _hidden: !raw.mine && store.isHidden(p, key, raw),
+      _similar: raw.mine ? null : store.similarReason(p, key, raw),
+    };
+    state.byKey.set(key, e);
+    state.all.push(e);
+  }
 }
 
-/** Events to show: collected ones of the chosen types, plus all of your own. */
+function savePrefs(p) {
+  state.prefs = p;
+  indexEvents();
+  render();
+}
+
+/** Events to show: collected ones of the chosen types (not hidden), plus all of your own. */
 function visibleEvents() {
   const chosen = state.selected ?? state.types.map((t) => t.id);
-  return [...cal.filterTypes(state.data?.events || [], chosen), ...state.mine];
+  const collected = cal.filterTypes(state.all.filter((e) => !e.mine && !e._hidden), chosen);
+  const list = [...collected, ...state.all.filter((e) => e.mine)];
+  return state.onlyLiked ? list.filter((e) => e._liked || e.mine) : list;
 }
 
 async function loadData({ fresh = false } = {}) {
@@ -98,13 +130,15 @@ function chip(e, { time = true, range = false, sub = false } = {}) {
   const struck = e.status && /cancel/i.test(e.status);
   const tm = range ? `<span class="tm">${esc(range)}</span>` : time && e.start ? `<span class="tm">${fmtTime(e.start)}</span>` : '';
   const subline = sub ? `<span class="sub">${esc([timeText(e), e.venue].filter(Boolean).join(' · '))}</span>` : '';
-  const label = `${e.title}. ${info.label}${e.start ? `, ${fmtTime(e.start)}` : ''}`;
+  const label = `${e.title}. ${info.label}${e.start ? `, ${fmtTime(e.start)}` : ''}${e._liked ? '. Liked' : e._similar ? '. You might like this' : ''}`;
+  const mark = e._liked ? `<span class="mark liked">${icon('heart', { size: 12 })}</span>` : e._similar ? `<span class="mark similar">${icon('sparkle', { size: 12 })}</span>` : '';
+  const cls = `chip type-${t}${e.mine ? ' mine' : ''}${struck ? ' struck' : ''}${e._liked ? ' liked' : ''}`;
   if (sub) {
-    return `<button class="chip has-sub type-${t}${e.mine ? ' mine' : ''}${struck ? ' struck' : ''}" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
-      + `<span class="top">${icon(info.icon, { size: 14 })}<span class="t">${esc(e.title)}</span></span>${subline}</button>`;
+    return `<button class="${cls} has-sub" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
+      + `<span class="top">${icon(info.icon, { size: 14 })}<span class="t">${esc(e.title)}</span>${mark}</span>${subline}</button>`;
   }
-  return `<button class="chip type-${t}${e.mine ? ' mine' : ''}${struck ? ' struck' : ''}" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
-    + `${icon(info.icon, { size: 14 })}${range ? '' : tm}<span class="t">${esc(e.title)}</span>${range ? tm : ''}</button>`;
+  return `<button class="${cls}" data-key="${esc(keyOf(e))}" aria-label="${esc(label)}">`
+    + `${icon(info.icon, { size: 14 })}${range ? '' : tm}<span class="t">${esc(e.title)}</span>${mark}${range ? tm : ''}</button>`;
 }
 
 /** "Ongoing" and "Multiple dates" strips for from..to. `days` adds a bar showing which days. */
@@ -307,16 +341,109 @@ function openDetail(e) {
   const testBadge = e.test || state.data?.testData ? '<span class="status-badge">Test data</span>' : '';
   const mineBadge = e.mine ? '<span class="muted small">Added by you</span>' : '';
 
+  const fixedNote = e._fixedHere
+    ? `<div class="small muted">You changed the type from ${esc(typeInfo(e._origType).label)}. <button class="link" data-undo-type>Undo</button></div>`
+    : e.typeCorrected ? '<div class="small muted">Type corrected by you.</div>' : '';
+  const similar = e._similar ? `<div class="small similar-note">${icon('sparkle', { size: 14 })} You might like this: ${esc(e._similar)}</div>` : '';
+  const typeOptions = state.types.map((ty) => `<option value="${esc(ty.id)}"${ty.id === typeOf(e) ? ' selected' : ''}>${esc(ty.label)}</option>`).join('');
+  const actions = e.mine ? '' : `
+    <div class="actions">
+      <button class="act${e._liked ? ' on' : ''}" data-like aria-pressed="${e._liked}">${icon('heart', { size: 18 })}${e._liked ? 'Liked' : 'Like'}</button>
+      <button class="act" data-panel-open="hide" aria-expanded="false">${icon('eyeOff', { size: 18 })}Hide…</button>
+      <button class="act" data-panel-open="type" aria-expanded="false">${icon('tag', { size: 18 })}Wrong type?</button>
+    </div>
+    <div class="act-panel" data-panel="hide" hidden>
+      <button class="text-btn" data-hide="event">Hide just this event</button>
+      <button class="text-btn" data-hide="title">Hide every “${esc(e.title.length > 40 ? `${e.title.slice(0, 39)}…` : e.title)}” date</button>
+      ${e.venue ? `<button class="text-btn" data-hide="venue">Hide everything at ${esc(e.venue)}</button>` : ''}
+      <p class="small muted">You can bring hidden events back from the filter button.</p>
+    </div>
+    <div class="act-panel" data-panel="type" hidden>
+      <label>What type is it really? <select data-typefix>${typeOptions}</select></label>
+      <p class="small muted"><strong>Save</strong> changes it on this device. <strong>Save and send fix</strong> also fixes it in the collected events for every device: it opens GitHub with the fix filled in; tap <strong>Submit new issue</strong> there.</p>
+      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-savetype>Save</button><button class="primary" data-sendfix>Save and send fix</button></div>
+    </div>`;
+
   const dlg = $('#detail');
+  dlg.dataset.ev = keyOf(e);
   dlg.innerHTML = `<div class="sheet-in">
     <div class="sheet-head"><h2 id="detail-title">${esc(e.title)}</h2><button class="icon-btn" data-close aria-label="Close">${icon('close')}</button></div>
     <div><span class="type-badge type-${typeOf(e)}">${icon(info.icon, { size: 16 })}${esc(info.label)}</span>${status}${testBadge} ${mineBadge}</div>
+    ${fixedNote}${similar}
+    ${actions}
     <div class="facts">${facts.join('')}</div>
     ${e.description ? `<div class="desc">${esc(e.description)}</div>` : ''}
     ${links ? `<div class="links"><div class="muted small">${e.mine ? 'Link' : 'Where it’s listed'}</div>${links}</div>` : ''}
     ${e.mine ? `<div class="row gap"><span class="spacer"></span><button class="text-btn" data-edit="${esc(e.id)}">${icon('edit', { size: 16 })} Edit</button></div>` : ''}
   </div>`;
   dlg.showModal();
+}
+
+/** Like / hide / wrong-type buttons on the details sheet. Returns true if handled. */
+function curate(ev, dlg) {
+  const key = dlg.dataset.ev;
+  const e = state.byKey.get(key);
+  if (!e) return false;
+  const btn = (sel) => ev.target.closest(sel);
+
+  if (btn('[data-like]')) {
+    savePrefs(store.toggleLike(key, { ...e, type: e._origType }));
+    openDetail(state.byKey.get(key));
+    return true;
+  }
+  const open = btn('[data-panel-open]');
+  if (open) {
+    for (const p of $$('[data-panel]', dlg)) p.hidden = p.dataset.panel !== open.dataset.panelOpen || !p.hidden;
+    for (const b of $$('[data-panel-open]', dlg)) b.setAttribute('aria-expanded', String(!$(`[data-panel="${b.dataset.panelOpen}"]`, dlg).hidden));
+    return true;
+  }
+  const h = btn('[data-hide]');
+  if (h) {
+    savePrefs(store.hide(h.dataset.hide, key, e));
+    dlg.close();
+    toast(h.dataset.hide === 'event' ? 'Event hidden.' : h.dataset.hide === 'title' ? 'All dates of this event hidden.' : `Everything at ${e.venue} hidden.`);
+    return true;
+  }
+  if (btn('[data-undo-type]')) {
+    savePrefs(store.setTypeFix(key, null));
+    openDetail(state.byKey.get(key));
+    return true;
+  }
+  const save = btn('[data-savetype]');
+  const send = btn('[data-sendfix]');
+  if (save || send) {
+    const type = $('[data-typefix]', dlg).value;
+    savePrefs(store.setTypeFix(key, type === e._origType ? null : type));
+    if (send) window.open(fixIssueUrl(e, type), '_blank', 'noopener');
+    openDetail(state.byKey.get(key));
+    toast(send ? 'Saved. Finish sending the fix on GitHub.' : 'Type changed on this device.');
+    return true;
+  }
+  return false;
+}
+
+/** A pre-filled GitHub issue that the "Save type fix" workflow turns into a correction. */
+function fixIssueUrl(e, type) {
+  const fix = { title: e.title, url: e.sources?.[0]?.url || null, type, was: e._origType, date: e.date };
+  const label = typeInfo(type).label;
+  const body = `Sent from the Vancouver Events app. Tap **Submit new issue**; it's saved automatically and this issue closes itself.\n\n**${e.title}** (${e.date}) should be **${label}**, not ${typeInfo(e._origType).label}.\n\n\`\`\`json\n${JSON.stringify(fix, null, 1)}\n\`\`\`\n`;
+  const title = `Type fix: ${e.title.slice(0, 80)} → ${label}`;
+  return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+}
+
+function toast(msg) {
+  let t = $('#toast');
+  if (!t) {
+    t = document.createElement('div');
+    t.id = 'toast';
+    t.setAttribute('role', 'status');
+  }
+  // Inside an open sheet, or it would sit behind it.
+  (document.querySelector('dialog[open]') || document.body).append(t);
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(t._timer);
+  t._timer = setTimeout(() => t.classList.remove('show'), 3000);
 }
 
 /** The events behind a "+N" block, as a list to pick from. */
@@ -340,11 +467,74 @@ function openFilters({ first = false } = {}) {
   const chosen = new Set(state.selected ?? state.types.map((t) => t.id));
   $('#type-list').innerHTML = state.types.map((t) => `<label class="type-opt type-${t.id}">${icon(t.icon)}<span>${esc(t.label)} <span class="n">${counts[t.id] || 0}</span></span><input type="checkbox" name="type" value="${esc(t.id)}"${chosen.has(t.id) ? ' checked' : ''}></label>`).join('');
   $('#filters-intro').hidden = !first;
+  $('#curate-opts').hidden = first;
+  const p = state.prefs;
+  $('#only-liked').checked = state.onlyLiked;
+  $('#liked-label').innerHTML = `${icon('heart', { size: 18 })} Only show events I liked <span class="n">${p.liked.length}</span>`;
+  renderHiddenList();
+  $('[data-backup]').innerHTML = `${icon('download', { size: 16 })}Save backup`;
+  $('[data-restore]').innerHTML = `${icon('upload', { size: 16 })}Restore backup`;
   $('#filters').dataset.first = first ? '1' : '';
   $('#filters').showModal();
 }
 
+function renderHiddenList() {
+  const h = state.prefs.hidden;
+  const rows = [];
+  for (const key of h.events) {
+    const e = state.byKey.get(key);
+    rows.push({ kind: 'events', value: key, label: e ? `${e.title} (${fmtDate(e.date, today())})` : 'An event that has passed' });
+  }
+  for (const t of h.titles) rows.push({ kind: 'titles', value: t, label: `Every date of “${t}”` });
+  for (const v of h.venues) rows.push({ kind: 'venues', value: v, label: `Everything at ${v}` });
+  $('#hidden-summary').textContent = `Hidden · ${rows.length}`;
+  $('#hidden-list').innerHTML = rows.length
+    ? rows.map((r) => `<div class="row gap hidden-row"><span>${esc(r.label)}</span><span class="spacer"></span><button type="button" class="text-btn" data-unhide="${esc(r.kind)}" data-value="${esc(r.value)}">Show again</button></div>`).join('')
+    : '<p class="small muted">Nothing hidden. Use “Hide…” on an event to hide it, every date of it, or everything at its venue.</p>';
+}
+
+/** Buttons inside the filter sheet. Returns true if handled. */
+function filterAction(ev) {
+  const u = ev.target.closest('[data-unhide]');
+  if (u) {
+    savePrefs(store.unhide(u.dataset.unhide, u.dataset.value));
+    renderHiddenList();
+    return true;
+  }
+  if (ev.target.closest('[data-backup]')) {
+    const blob = new Blob([store.exportBackup()], { type: 'application/json' });
+    const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(blob), download: `vancouver-events-backup-${today()}.json` });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    toast('Backup saved to your downloads.');
+    return true;
+  }
+  if (ev.target.closest('[data-restore]')) {
+    $('#restore-file').click();
+    return true;
+  }
+  return false;
+}
+
+async function restoreFrom(file) {
+  try {
+    const r = store.importBackup(await file.text());
+    state.selected = store.getTypes();
+    state.mine = store.getMine();
+    state.prefs = store.getPrefs();
+    indexEvents();
+    render();
+    $('#filters').close();
+    toast(`Restored: ${r.liked} liked, ${r.myEvents} of your own events.`);
+  } catch (err) {
+    toast(err instanceof SyntaxError ? 'That file isn’t a backup.' : err.message);
+  }
+}
+
 function saveFilters() {
+  state.onlyLiked = $('#only-liked').checked;
   const ids = $$('#type-list input:checked').map((i) => i.value);
   state.selected = ids;
   store.setTypes(ids);
@@ -504,6 +694,8 @@ function wire() {
         return;
       }
       if (ev.target.closest('[data-reload]')) refresh();
+      if (dlg.id === 'detail' && curate(ev, dlg)) return;
+      if (dlg.id === 'filters' && filterAction(ev)) return;
       const k = ev.target.closest('[data-key]');
       if (k) openDetail(state.byKey.get(k.dataset.key));
       const edit = ev.target.closest('[data-edit]');
@@ -528,6 +720,7 @@ function wire() {
   $('#types-all').onclick = () => $$('#type-list input').forEach((i) => { i.checked = true; });
   $('#types-none').onclick = () => $$('#type-list input').forEach((i) => { i.checked = false; });
   $('#add-form').addEventListener('submit', submitAdd);
+  $('#restore-file').addEventListener('change', (ev) => { const f = ev.target.files?.[0]; if (f) restoreFrom(f); ev.target.value = ''; });
   $('#add-delete').onclick = () => {
     const id = $('#add-form').elements.id.value;
     if (id && confirm('Delete this event from your calendar?')) {

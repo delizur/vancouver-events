@@ -45,3 +45,31 @@ test('a shared link fills in the name and link, but no date', () => {
   assert.equal(linkName('https://www.instagram.com/p/x'), 'Instagram');
   assert.equal(linkName('https://example.org/e'), 'example.org');
 });
+
+test('likes, hiding and type fixes (saved on this device)', async () => {
+  const s = await import('../docs/js/store.js');
+  const ev = { title: '[TEST] Candlelight: Example 2026', venue: 'Example Church', type: 'concert' };
+  let p = s.toggleLike('e:1', ev);
+  assert.deepEqual(p.liked, ['e:1']);
+  assert.equal(s.similarReason(p, 'e:2', { title: '[TEST] Candlelight: Example', venue: 'Elsewhere' }), 'Another date of something you liked');
+  assert.match(s.similarReason(p, 'e:3', { title: 'Other', venue: 'example church' }), /Example Church|example church/);
+  assert.equal(s.similarReason(p, 'e:1', ev), null, 'already liked');
+  p = s.toggleLike('e:1', ev);
+  assert.deepEqual(p.liked, []);
+
+  p = s.hide('title', 'e:5', ev);
+  assert.ok(s.isHidden(p, 'e:9', { title: '[TEST] candlelight - example', venue: 'x' }), 'every date of a series');
+  p = s.hide('venue', 'e:5', { venue: 'Club X' });
+  assert.ok(s.isHidden(p, 'e:7', { title: 'Y', venue: 'CLUB X' }));
+  p = s.unhide('venues', 'club x');
+  assert.ok(!s.isHidden(p, 'e:7', { title: 'Y', venue: 'CLUB X' }));
+
+  p = s.setTypeFix('e:5', 'other');
+  assert.equal(p.typeFix['e:5'], 'other');
+
+  const backup = s.exportBackup();
+  s.setPrefs({ liked: [], hidden: { events: [], titles: [], venues: [] }, typeFix: {}, likedInfo: {} });
+  s.importBackup(backup);
+  assert.equal(s.getPrefs().typeFix['e:5'], 'other');
+  assert.throws(() => s.importBackup('{"app":"other"}'), /not a Vancouver Events backup/);
+});

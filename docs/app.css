@@ -258,3 +258,34 @@ textarea { resize: vertical; }
   .mcell .chip { font-size: 12px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* --- curating: like, hide, wrong type --- */
+.actions { display: flex; gap: 6px; flex-wrap: wrap; }
+.act {
+  display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--surface);
+  border-radius: 999px; padding: 8px 14px; font-weight: 600; cursor: pointer; min-height: 40px;
+}
+.act:hover { background: var(--surface-2); }
+.act.on { color: #e03131; border-color: color-mix(in srgb, #e03131 40%, transparent); background: color-mix(in srgb, #e03131 10%, var(--surface)); }
+.act.on .icon { fill: currentColor; }
+@media (prefers-color-scheme: dark) { .act.on { color: #ff8787; } }
+.act-panel { display: grid; gap: 4px; background: var(--surface-2); border-radius: var(--radius); padding: 8px 10px; }
+.act-panel .text-btn { text-align: left; justify-content: flex-start; }
+.mark { display: inline-grid; flex: none; margin-left: 2px; }
+.mark.liked { color: #e03131; }
+.mark.liked .icon { fill: currentColor; }
+.mark.similar { color: var(--t-market); }
+.chip.liked { box-shadow: inset 0 0 0 1px color-mix(in srgb, #e03131 45%, transparent); }
+.similar-note { color: var(--t-market); display: flex; align-items: center; gap: 6px; }
+button.link { border: 0; background: none; color: var(--accent); padding: 0; cursor: pointer; font: inherit; text-decoration: underline; }
+button.link-btn { border: 0; cursor: pointer; font: inherit; }
+.liked-opt { --c: #e03131; margin-top: 6px; }
+.liked-opt .icon { display: inline-block; vertical-align: -4px; margin-right: 4px; }
+.hidden-row { font-size: 14px; border-top: 1px solid var(--line); padding-top: 4px; }
+#curate-opts { display: grid; gap: 8px; }
+#toast {
+  position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom)); transform: translate(-50%, 30px);
+  background: var(--text); color: var(--bg); padding: 10px 16px; border-radius: 999px; font-size: 14px; font-weight: 600;
+  opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 100; max-width: calc(100vw - 32px);
+}
+#toast.show { opacity: 1; transform: translate(-50%, 0); }

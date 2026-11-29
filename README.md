@@ -21,6 +21,15 @@ same thing, and shown in an installable web app:
   art crawl, festival / community, comedy / theatre, sports / fitness, tours /
   food & drink, other. The app asks which you want the first time; the filter
   button changes it.
+- **Curate:** on any event, **♥ Like** it, **Hide** it (just this event,
+  every date of it, or everything at that venue), or say it has the **wrong
+  type**. Events similar to ones you liked (same series or venue) get a ✦.
+  The filter button has "only show liked", your hidden list (to undo), and
+  backup / restore. Likes and hides stay on your phone.
+- **Type fixes for everyone:** "Wrong type? → Save and send fix" opens a
+  pre-filled GitHub issue; tap **Submit new issue**. A small workflow adds it
+  to `corrections.json` (only issues you open are used), fixes today's events
+  and closes the issue. The collector applies these fixes every day.
 - **Refresh:** the refresh button loads the latest events and shows when each
   source last updated, with a link to run a fresh collection on GitHub.
 - **Add to my calendar:** the + button adds your own events (saved on this

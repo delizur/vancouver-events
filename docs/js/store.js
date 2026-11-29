@@ -145,6 +145,114 @@ export function deleteMine(id) {
   return list;
 }
 
+// --- curating: likes, hidden events, type fixes ----------------------------
+//
+// prefs = {
+//   liked:   [eventKey],            // ♥
+//   hidden:  { events: [eventKey], titles: [normTitle], venues: [normVenue] },
+//   typeFix: { eventKey: typeId },  // "wrong type?" corrections on this device
+//   likedInfo: { eventKey: { title, venue, type } } // to spot similar events later
+// }
+
+const PREFS = 've.prefs.v1';
+const emptyPrefs = () => ({ liked: [], hidden: { events: [], titles: [], venues: [] }, typeFix: {}, likedInfo: {} });
+
+/** Lower-case, no punctuation or years: "Candlelight: Coldplay 2026" -> "candlelight coldplay". */
+export const norm = (s) => String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
+  .replace(/\b(19|20)\d\d\b/g, ' ').replace(/[^a-z0-9]+/g, ' ').trim();
+
+export function getPrefs() {
+  const p = readJson(PREFS, null);
+  const e = emptyPrefs();
+  if (!p || typeof p !== 'object') return e;
+  return {
+    liked: Array.isArray(p.liked) ? p.liked : [],
+    hidden: {
+      events: Array.isArray(p.hidden?.events) ? p.hidden.events : [],
+      titles: Array.isArray(p.hidden?.titles) ? p.hidden.titles : [],
+      venues: Array.isArray(p.hidden?.venues) ? p.hidden.venues : [],
+    },
+    typeFix: p.typeFix && typeof p.typeFix === 'object' ? p.typeFix : {},
+    likedInfo: p.likedInfo && typeof p.likedInfo === 'object' ? p.likedInfo : {},
+  };
+}
+
+export function setPrefs(p) {
+  storage.set(PREFS, JSON.stringify(p));
+  return p;
+}
+
+export function toggleLike(key, e) {
+  const p = getPrefs();
+  if (p.liked.includes(key)) {
+    p.liked = p.liked.filter((k) => k !== key);
+    delete p.likedInfo[key];
+  } else {
+    p.liked.push(key);
+    p.likedInfo[key] = { title: e?.title || '', venue: e?.venue || '', type: e?.type || '' };
+  }
+  return setPrefs(p);
+}
+
+/** how: 'event' | 'title' | 'venue'. */
+export function hide(how, key, e) {
+  const p = getPrefs();
+  const add = (list, v) => { if (v && !list.includes(v)) list.push(v); };
+  if (how === 'event') add(p.hidden.events, key);
+  if (how === 'title') add(p.hidden.titles, norm(e.title));
+  if (how === 'venue') add(p.hidden.venues, norm(e.venue));
+  return setPrefs(p);
+}
+
+export function unhide(kind, value) {
+  const p = getPrefs();
+  p.hidden[kind] = p.hidden[kind].filter((v) => v !== value);
+  return setPrefs(p);
+}
+
+export function isHidden(p, key, e) {
+  return p.hidden.events.includes(key)
+    || (e.title && p.hidden.titles.includes(norm(e.title)))
+    || (e.venue && p.hidden.venues.includes(norm(e.venue)));
+}
+
+export function setTypeFix(key, type) {
+  const p = getPrefs();
+  if (type) p.typeFix[key] = type;
+  else delete p.typeFix[key];
+  return setPrefs(p);
+}
+
+/**
+ * "You might like": not liked yet, but the same series (name) or venue as
+ * something you liked. Returns a short reason or null.
+ */
+export function similarReason(p, key, e) {
+  if (p.liked.includes(key)) return null;
+  const t = norm(e.title);
+  const v = norm(e.venue);
+  for (const info of Object.values(p.likedInfo)) {
+    if (t && norm(info.title) === t) return 'Another date of something you liked';
+    if (v && norm(info.venue) === v) return `At ${e.venue}, where you liked an event`;
+  }
+  return null;
+}
+
+/** Everything saved on this device, as a backup file's contents. */
+export function exportBackup() {
+  return JSON.stringify({ app: 'vancouver-events', version: 1, savedAt: new Date().toISOString(), types: getTypes(), myEvents: getMine(), prefs: getPrefs() }, null, 1);
+}
+
+/** Restore a backup (replaces what's on this device). Returns a summary or throws. */
+export function importBackup(text) {
+  const b = JSON.parse(text);
+  if (b?.app !== 'vancouver-events') throw new Error('This is not a Vancouver Events backup file.');
+  if (Array.isArray(b.types)) setTypes(b.types);
+  if (Array.isArray(b.myEvents)) storage.set(KEYS.mine, JSON.stringify(b.myEvents.filter((e) => e && e.id && e.title && e.date)));
+  if (b.prefs) setPrefs({ ...emptyPrefs(), ...b.prefs });
+  return { myEvents: getMine().length, liked: getPrefs().liked.length };
+}
+
 // --- last downloaded data (shown instantly next time and offline) ------------
 
 export function getCachedData() {
