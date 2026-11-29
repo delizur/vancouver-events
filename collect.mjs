@@ -156,14 +156,14 @@ export function buildOutput(perSource, ctx) {
   for (const { events } of perSource) {
     for (const e of events) {
       const copy = structuredClone(e);
-      copy.type = copy.type && copy.type !== 'other' ? copy.type : classify(copy);
+      copy.type = copy._typeFixed || (copy.type && copy.type !== 'other') ? copy.type : classify(copy);
       all.push(copy);
     }
   }
   const merged = dedupe(all)
     .filter((e) => (e.endDate || e.date) >= ctx.from && e.date <= ctx.to)
     .map((e) => {
-      const { _hints, ...rest } = e;
+      const { _hints, _typeFixed, ...rest } = e;
       rest.priceLabel = priceLabel(rest.price);
       return rest;
     })

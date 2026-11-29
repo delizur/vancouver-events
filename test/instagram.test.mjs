@@ -5,6 +5,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import * as instagram from '../sources/instagram.mjs';
 import { runSource, buildOutput } from '../collect.mjs';
+import { makeEvent } from '../lib/event.mjs';
 import { redact } from '../lib/http.mjs';
 
 const fixture = JSON.parse(readFileSync(new URL('../fixtures/instagram.TEST.json', import.meta.url), 'utf8'));
@@ -36,4 +37,38 @@ test('set-up checks and token safety', () => {
   assert.match(instagram.notConfigured({ ...ctx, env: {} }), /INSTAGRAM_USER_ID/);
   assert.equal(instagram.notConfigured({ ...ctx, env: { INSTAGRAM_USER_ID: '1' } }), null);
   assert.ok(!redact('https://graph.facebook.com/debug_token?input_token=EAAsecret&access_token=EAAsecret').includes('EAAsecret'));
+});
+
+test('This Week in Van: carousel slides read by OCR become events of the slide\'s type', async () => {
+  const twiv = JSON.parse(readFileSync(new URL('../fixtures/thisweekinvan-ocr.json', import.meta.url), 'utf8'));
+  const cfg = { ...config, sources: { ...config.sources, instagram: { ...config.sources.instagram, ocrAccounts: ['thisweekinvan'] } } };
+  const post = {
+    id: 'TEST-post', caption: '[TEST] This week in Van! Swipe for every day', timestamp: '2026-11-22T18:00:00+0000',
+    permalink: 'https://www.instagram.com/p/TESTTWIV/', media_type: 'CAROUSEL_ALBUM',
+    children: { data: [
+      { id: twiv.slides[1].id, media_type: 'IMAGE', media_url: 'https://cdn.test/1.jpg' },
+      { id: twiv.slides[0].id, media_type: 'IMAGE', media_url: 'https://cdn.test/2.jpg' },
+    ] },
+  };
+  const data = { accounts: { thisweekinvan: { username: 'thisweekinvan', media: { data: [post] } } }, ocr: Object.fromEntries(twiv.slides.map((s) => [s.id, s.text])) };
+  const c = { ...ctx, config: cfg, from: '2026-11-22' };
+  const evs = instagram.parse(data, c);
+  assert.equal(evs.length, 28);
+  assert.equal(evs.posts.length, 0, 'not also listed as "check post"');
+  const e = evs.find((x) => x.title.startsWith('RHYS'));
+  assert.deepEqual([e.date, e.start, e.venue, e.type, e.typeFixed], ['2026-11-23', null, 'Guilt & Co.', 'concert', true]);
+  assert.equal(e.sources[0].url, 'https://www.instagram.com/p/TESTTWIV/?img_index=2', 'links to the slide');
+  assert.match(e.description, /^Early show\. Listed by @thisweekinvan under LIVE MUSIC/);
+
+  // The slide's category wins over the type rules ("TRIVIA" stays other, a film stays stage).
+  const out = buildOutput([{ status: { name: 'Instagram' }, events: evs.map(makeEvent).filter(Boolean) }], { ...c, to: '2027-02-27' });
+  assert.equal(out.events.find((x) => x.title === 'MAGIC MONDAYS').type, 'other');
+  assert.equal(out.events.find((x) => x.title === 'FORWARD').type, 'stage');
+  assert.ok(!('_typeFixed' in out.events[0]), 'internal flag not published');
+
+  // Slides with no clear date heading: the post is listed to check instead.
+  const noDate = { ...data, ocr: { [twiv.slides[1].id]: twiv.slides[1].text } };
+  const r = instagram.parse(noDate, c);
+  assert.equal(r.length, 0);
+  assert.equal(r.posts[0].reason, 'no clear date heading on the slides');
 });

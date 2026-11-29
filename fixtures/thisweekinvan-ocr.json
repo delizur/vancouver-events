@@ -1,0 +1,14 @@
+{
+ "_note": "TEST DATA. OCR text (Tesseract, page mode 6) of a real This Week in Van slide (@thisweekinvan, Monday Nov 23), from a screenshot the project owner shared on 2026-11-29. The image itself is not stored in this public repository. postDate is an assumed posting date for the test.",
+ "postDate": "2026-11-22",
+ "slides": [
+  {
+   "id": "TEST-slide-1",
+   "text": "THIS WEEK IN VAN br\nMONDAY, NOV 23 hi\n/ LIVE MUSIC\n+ AMANDA MARSHALL w/ Kellie Loder - Orpheum\n+ JAKE MCINTYRE-PAUL TRIO - District Bar Restaurant\n+ JOHN KORSRUD'S BIGGER BAND - VCC Auditorium\n«LIVE IRISH SESSIONS - The Wolf & Hound\n+ MARK HOEPNER - The Lobby Lounge & Rawbar “Late\n+ PATRICK GAVIGAN (Soul/Roots) - The Lobby Lounge & Rawbar *Early\n+ PETUNIA & THE VIPERS (Alt-Country/Blues/Western Swing) - Princeton Pub\n+ PUB SING IN LOUNGE - Wise Lounge\n+ RHYS FIELDING - Guilt & Co. “Early\n« THE HARRISON IVAZ TRIO - Guilt & Co. “Late\n+ TRADING PLACES + UN ECHANGE - Tyrant Studios\n+ TRUEQUE: Trading Places - BEAST\nI, TRIVIA/GAMES\n@LLOCKTOWER - Slice of Life ©\n- DRAWING FROM MEMORY - The American\n+ DREW'S CLUES TRIVIA - Good Co. Granville\n+ FREE POOL AND BOARD GAMES - Ivanhoe Pub\n+1Q 2000 TRIVIA NIGHT - The Junction\n+ MAGIC MONDAYS - Strange Fellows Brewery\n+ ROCK & ROLL FLEA MARKET & BINGO - The Cobalt\n«TRIVIA - Fable Diner\n« TRIVIA - Good Co. Granville\n+ VANCOUVER BEER CHESS: Beginners Night - Courtside Main\n+ WOO HOO! CLASSIC SIMPSONS TRIVIA - Anza Club\n#FILM/MOVIE\n+ CRAFT CLUB CINEMA: Shakespeare in Love, Applique Workshop - Hollywood Theatre\n« FIGHT! FIGHT! FIGHT! - Rio Theatre\n+ FORWARD - Rio Theatre\n+1Q 2000 TRIVIA NIGHT - The Painted Ship\n+ THE PORTUGUESE - The Cinematheque rs\n"
+  },
+  {
+   "id": "TEST-slide-2",
+   "text": "[TEST] invented slide without a date heading\nLIVE MUSIC\n+ EXAMPLE BAND - Example Hall"
+  }
+ ]
+}

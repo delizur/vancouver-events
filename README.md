@@ -85,6 +85,15 @@ Facebook password), redo steps C-E of the Meta setup to make a new one.
 To read more accounts, add their usernames to `sources.instagram.accounts`
 in `config.json`. Only public Business or Creator accounts can be read.
 
+**Listings in images (This Week in Van):** for accounts in
+`sources.instagram.ocrAccounts`, the daily job also reads the text in each
+slide of recent posts with free OCR (Tesseract), and turns "NAME - Venue"
+lines under a "MONDAY, NOV 23" heading into events, typed by the slide's
+category. Only that listing layout is understood so far. OCR can misread a
+letter or two in names (e.g. "1Q 2000" for "IQ 2000"); dates are only taken
+from a clear heading, otherwise the post goes to "Check post for details".
+Each image is read once; results are kept in `cache/ocr.json` for 45 days.
+
 ## Your own calendar (Bandsintown)
 
 If Bandsintown's **Calendar Sync** adds concerts to your Google Calendar,

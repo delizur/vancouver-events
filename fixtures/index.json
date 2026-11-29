@@ -22,5 +22,9 @@
   "tavily": {
     "test": true,
     "note": "Search results in the Tavily layout ([TEST]); one real page (The Cultch JSON-LD, 2026-11-29) and invented [TEST] pages."
+  },
+  "thisweekinvan": {
+    "test": true,
+    "note": "OCR text of one real This Week in Van slide (screenshot shared 2026-11-29) plus one invented [TEST] slide."
   }
 }

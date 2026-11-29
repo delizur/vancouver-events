@@ -13,6 +13,15 @@
 import { fetchJson, sleep, redact } from '../lib/http.mjs';
 import { toLocal, daysBetween } from '../lib/time.mjs';
 import { readCaption, captionTitle } from '../lib/captions.mjs';
+import { parseSlide } from '../lib/twiv.mjs';
+import { ocrAvailable, ocrImage, readOcrCache, writeOcrCache } from '../lib/ocr.mjs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const OCR_CACHE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'ocr.json');
+// Slides of posts from the last 10 days are read by OCR.
+const OCR_DAYS = 10;
+const OCR_MAX_IMAGES = 60; // per run
 
 export const id = 'instagram';
 export const name = 'Instagram';
@@ -32,6 +41,8 @@ export function notConfigured(ctx) {
   return null;
 }
 
+const ocrAccountsOf = (ctx) => new Set((ctx.config.sources?.[id]?.ocrAccounts || []).map((a) => String(a).replace(/^@/, '').trim().toLowerCase()));
+
 const accountsOf = (ctx) => (ctx.config.sources?.[id]?.accounts || [])
   .map((a) => String(a).replace(/^@/, '').trim().toLowerCase())
   .filter((a) => /^[a-z0-9._]{1,30}$/.test(a));
@@ -41,27 +52,114 @@ export async function collect(ctx) {
   const igId = ctx.env.INSTAGRAM_USER_ID;
   const accounts = {};
   const warnings = [];
+  const ocrAccounts = ocrAccountsOf(ctx);
   for (const username of accountsOf(ctx)) {
-    const fields = `business_discovery.username(${username}){username,name,media.limit(${POSTS_PER_ACCOUNT}){id,caption,timestamp,permalink,media_type}}`;
-    const url = `${GRAPH}/${encodeURIComponent(igId)}?${new URLSearchParams({ fields, access_token: token })}`;
+    // Accounts whose events are in the images: also ask for each slide's image.
+    const slides = ocrAccounts.has(username) ? ',media_url,children{id,media_type,media_url}' : '';
+    const fieldsFor = (extra) => `business_discovery.username(${username}){username,name,media.limit(${POSTS_PER_ACCOUNT}){id,caption,timestamp,permalink,media_type${extra}}}`;
+    const urlFor = (extra) => `${GRAPH}/${encodeURIComponent(igId)}?${new URLSearchParams({ fields: fieldsFor(extra), access_token: token })}`;
     try {
-      const data = await fetchJson(url, { ua: ctx.ua, retries: 1 });
+      const data = await fetchJson(urlFor(slides), { ua: ctx.ua, retries: 1 });
       accounts[username] = data.business_discovery;
     } catch (err) {
-      warnings.push(`@${username}: ${explain(err)}`);
+      if (slides) {
+        // Slide images refused: read captions only, and say so.
+        try {
+          const data = await fetchJson(urlFor(''), { ua: ctx.ua, retries: 1 });
+          accounts[username] = data.business_discovery;
+          warnings.push(`@${username}: slide images not available (${explain(err)}); read captions only`);
+        } catch (err2) {
+          warnings.push(`@${username}: ${explain(err2)}`);
+        }
+      } else {
+        warnings.push(`@${username}: ${explain(err)}`);
+      }
     }
     await sleep(800);
   }
   if (!Object.keys(accounts).length && warnings.length) throw new Error(warnings.join('; '));
 
   const expiry = await tokenExpiry(token, ctx).catch(() => null);
-  const out = parse({ accounts }, ctx);
+  const ocr = await readSlides(accounts, ctx, warnings);
+  const out = parse({ accounts, ocr }, ctx);
   out.warnings = [...warnings, ...(out.warnings || [])];
   if (expiry) {
     const days = Math.floor((expiry - Date.now()) / 86400000);
     if (days <= WARN_DAYS) out.warnings.push(`The Instagram token expires in ${days} day(s); renew it (see README)`);
   }
   return out;
+}
+
+/** Recent slide images of the OCR accounts -> { slideId: text }, using the cache. */
+async function readSlides(accounts, ctx, warnings) {
+  const ocrAccounts = ocrAccountsOf(ctx);
+  const todo = [];
+  for (const [username, bd] of Object.entries(accounts)) {
+    if (!ocrAccounts.has(username)) continue;
+    for (const m of bd?.media?.data || []) {
+      const posted = m.timestamp && toLocal(m.timestamp);
+      if (!posted || daysBetween(posted.date, ctx.from) > OCR_DAYS) continue;
+      for (const sl of slidesOf(m)) if (sl.media_url) todo.push(sl);
+    }
+  }
+  if (!todo.length) return {};
+  const cache = await readOcrCache(OCR_CACHE);
+  const missing = todo.filter((sl) => !cache[sl.id]);
+  let read = 0;
+  let failed = 0;
+  if (missing.length) {
+    if (!(await ocrAvailable())) {
+      warnings.push(`${missing.length} slide image(s) not read: Tesseract OCR is not installed here`);
+    } else {
+      for (const sl of missing.slice(0, OCR_MAX_IMAGES)) {
+        try {
+          cache[sl.id] = { text: await ocrImage(sl.media_url, { ua: ctx.ua }), at: new Date().toISOString() };
+          read++;
+        } catch {
+          failed++;
+        }
+      }
+      await writeOcrCache(OCR_CACHE, cache);
+    }
+  }
+  warnings.push(`OCR: ${todo.length} recent slide(s); ${read} read now, ${todo.length - missing.length} from earlier runs${failed ? `, ${failed} failed` : ''}`);
+  return Object.fromEntries(todo.filter((sl) => cache[sl.id]).map((sl) => [sl.id, cache[sl.id].text]));
+}
+
+/** A post's image slides: the carousel's children, or the post itself. */
+export function slidesOf(m) {
+  if (m.media_type === 'CAROUSEL_ALBUM') {
+    return (m.children?.data || []).filter((c) => c.media_type === 'IMAGE').map((c, i) => ({ id: c.id, media_url: c.media_url, index: i + 1 }));
+  }
+  return m.media_type === 'IMAGE' ? [{ id: m.id, media_url: m.media_url, index: 1 }] : [];
+}
+
+/** Events read from a post's slides (This Week in Van layout), or null if none. */
+function slideEvents(m, handle, posted, ocr, ctx) {
+  const out = [];
+  let read = 0;
+  for (const sl of slidesOf(m)) {
+    const text = ocr?.[sl.id];
+    if (text == null) continue;
+    read++;
+    const { date, events } = parseSlide(text, posted.date);
+    if (!date) continue;
+    const url = sl.index > 1 ? `${m.permalink}${m.permalink.includes('?') ? '&' : '?'}img_index=${sl.index}` : m.permalink;
+    events.forEach((e, i) => out.push({
+      sourceId: `${sl.id}|${i}`,
+      title: e.title,
+      date,
+      start: null,
+      venue: e.venue,
+      type: e.type,
+      typeFixed: !!e.type,
+      description: [e.note, `Listed by @${handle} under ${e.category || 'their weekly guide'} (read from the post's image).`].filter(Boolean).join('. '),
+      hints: [`instagram:${handle}`],
+      sources: [{ name: `Instagram @${handle}`, url }],
+      test: ctx.test || undefined,
+    }));
+  }
+  return { events: out, read };
 }
 
 /** A Graph API error in plain words. */
@@ -98,7 +196,14 @@ export function parse(data, ctx = {}) {
       const posted = toLocal(m.timestamp);
       if (!posted) continue;
       const caption = String(m.caption || '');
+      // Listing slides read by OCR take priority over the caption.
+      const fromSlides = slideEvents(m, handle, posted, data.ocr, ctx);
+      if (fromSlides.events.length) {
+        out.push(...fromSlides.events);
+        continue;
+      }
       const info = readCaption(caption, posted.date);
+      if (fromSlides.read && !info.date) info.reason = 'no clear date heading on the slides';
       if (info.date) {
         out.push({
           sourceId: m.id,

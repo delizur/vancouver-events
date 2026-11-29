@@ -43,7 +43,11 @@
         "vancouverislame",
         "yvrunderground",
         "thisweekinvan"
-      ]
+      ],
+      "ocrAccounts": [
+        "thisweekinvan"
+      ],
+      "_help": "ocrAccounts: accounts whose events are in the post images (read with OCR). Only the This Week in Van listing layout is understood so far."
     },
     "tavily": {
       "enabled": true,
