@@ -1,0 +1,10 @@
+{
+ "id": "ticketmaster",
+ "name": "Ticketmaster",
+ "lastAttempt": "2026-11-29T09:52:50.623Z",
+ "lastSuccess": null,
+ "status": "not_configured",
+ "count": 0,
+ "message": "Add the TICKETMASTER_API_KEY secret to turn this on",
+ "events": []
+}

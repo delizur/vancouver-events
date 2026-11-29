@@ -1,0 +1,1585 @@
+{
+ "id": "cityofvancouver",
+ "name": "City of Vancouver",
+ "lastAttempt": "2026-11-29T09:53:02.497Z",
+ "lastSuccess": "2026-11-29T09:53:02.497Z",
+ "status": "ok",
+ "count": 49,
+ "message": null,
+ "events": [
+  {
+   "id": "7f2073c4bcda21ea",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-11-29",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339146"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "566a63bec3d1a540",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-11-30",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339147"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "a33cea72737ea225",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-01",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339148"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "a85bbd20841033f0",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-02",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339149"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "724b1c004b2e8648",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-03",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339150"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "7146d02648460ea3",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-04",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339151"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "e14454000d00bc16",
+   "title": "Clothing Swap",
+   "type": null,
+   "date": "2026-12-05",
+   "start": "13:00",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Creekside Community Recreation Centre",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "Free"
+   },
+   "status": null,
+   "description": "Event type: Community Campaign, project, or topic: Share, reuse, repair events Neighbourhoods: All of Vancouver Ticket price: Free Registration website: https://www.eventbrite.ca/e/vancouver-community-clothing-swap-tickets-2005091681194?utm_campaign=social&utm_content=attendeeshare&utm_medium=disco…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214471035"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Community",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "5078c69d28509d00",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-05",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339152"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "34ae602f09a18a8b",
+   "title": "National Day of Remembrance and Action on Violence Against Women",
+   "type": null,
+   "date": "2026-12-06",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Citywide Vancouver",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Community Campaign, project, or topic: Flag observance Neighbourhoods: All of Vancouver Audiences: All ages Languages: English Organizer type: City of Vancouver Organizer name: External Protocol Citywide, flags will be at half-mast in honour of&#160;National Day of Remembrance and Actio…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D150182640"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Community",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "2f1032bc8f8035ad",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-06",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339153"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "34ea112f20f5b7ec",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-07",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339154"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "d8ebe3c5a8b8c924",
+   "title": "Silent Movie Mondays: Charlie Chaplin Shorts",
+   "type": null,
+   "date": "2026-12-07",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Orpheum",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "21"
+   },
+   "status": null,
+   "description": "Event type: Arts / film / exhibit Neighbourhoods: Downtown Ticket price: 21 Buy tickets: https://vancouvercivictheatres.com/events/vct-silent-movie-mondays-chaplin-shorts-dec-7-2026/ Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivic…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D206229905"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Arts",
+    "film",
+    "exhibit",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "743e9a1912eb0682",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-08",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339155"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "68c3d0e27fa61418",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-09",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339156"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "42ecc9ea5685c661",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-10",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339157"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "18b29ad66263df4a",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-11",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339158"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "6d5e378e589df3e6",
+   "title": "Santa Swap",
+   "type": null,
+   "date": "2026-12-12",
+   "start": "10:00",
+   "end": "13:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Douglas Park Community Centre",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "Free"
+   },
+   "status": null,
+   "description": "Event type: Community Campaign, project, or topic: Share, reuse, repair events Neighbourhoods: All of Vancouver Ticket price: Free Organizer type: City of Vancouver Organizer name: Solid Waste Services Organizer website: https://vancouver.ca/green-vancouver/share-reuse-and-repair.aspx Organizer ema…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214421119"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Community",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "48a6088e5a4c35dc",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-12",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339159"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "ec598a2e59b8b9b5",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-13",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339160"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "4cc04886cf711d49",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-14",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339161"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "278256fade012535",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-15",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339162"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "5fb6d7ca125c17a9",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-16",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339163"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "7256f19b412fb368",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-17",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339164"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "727d6d05cdb5961f",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-18",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339165"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "9d5895e8d294cb1c",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-19",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339166"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "6503ce1ba5130c42",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-20",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339167"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "a91749d0492e720e",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-21",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339168"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "30335b0149c55282",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-22",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339169"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "fd2805289ab65923",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-23",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339170"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "7abbb68aaf120db1",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-24",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339171"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "2f633e42cf0e22b0",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-25",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339172"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "c1bdd149fc989e59",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-26",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339173"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "a94992f6834acd60",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-27",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339174"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "f7a32e9c37f91467",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-28",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339175"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "51817c6b892e263c",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-29",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339176"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "e539ea6331ff2773",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-30",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339177"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "d81e7d4018487168",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2026-12-31",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339178"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "9b8f9325358528b4",
+   "title": "Vancouver Polar Bear Swim",
+   "type": null,
+   "date": "2027-01-01",
+   "start": "11:30",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "English Bay Beach",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Neighbourhoods: West End Organizer type: Vancouver Park Board Organizer name: Parks and Recreation Organizer website: https://vancouver.ca/polarbearswim Jump into 2027 with a splash and take an invigorating dip in English Bay! Come and enjoy 2027 Vancouver Polar B…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D193452731"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "873eb9b653368b2f",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2027-01-01",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339179"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "f9b86443169edf76",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2027-01-02",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339180"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "14a8dcbdce1e3130",
+   "title": "VanDusen Festival of lights",
+   "type": null,
+   "date": "2027-01-03",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "description": "Event type: Celebration / festival Campaign, project, or topic: Vandusen Neighbourhoods: All of Vancouver Audiences: All ages Registration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx Buy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.asp…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339181"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "4ba4c637bbb5f11f",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": null,
+   "date": "2027-01-09",
+   "start": "11:00",
+   "end": "12:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543402"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "1fc8a28cd3b6afd0",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": null,
+   "date": "2027-01-09",
+   "start": "13:00",
+   "end": "14:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543404"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "05a7199b3167419a",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": null,
+   "date": "2027-01-23",
+   "start": "11:00",
+   "end": "12:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543406"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "fb226db313d6366e",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": null,
+   "date": "2027-01-23",
+   "start": "13:00",
+   "end": "14:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543405"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "66d1383440fc8b74",
+   "title": "Orpheum 100: Centennial Programming Lineup",
+   "type": null,
+   "date": "2027-02-08",
+   "start": "18:30",
+   "end": "22:00",
+   "endDate": "2027-11-01",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "venue": "Orpheum Theater Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "Starting at $18.00"
+   },
+   "status": null,
+   "description": "Event type: Arts / film / exhibit Neighbourhoods: All of Vancouver Ticket price: Starting at $18.00 Buy tickets: https://vancouvercivictheatres.com/events/vct-presents-silent-movie-mondays-2027 Organizer type: Business Organizer name: Vancouver Civic Theatres Organizer website: https://vancouverciv…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214603717"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Arts",
+    "film",
+    "exhibit",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "6429b7b4ebaaf1d5",
+   "title": "VCT Presents Silent Movie Mondays: My Best Girl (1927)",
+   "type": null,
+   "date": "2027-02-08",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Orpheum 601 Smithe St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$24 - $34"
+   },
+   "status": null,
+   "description": "Event type: Arts / film / exhibit Neighbourhoods: Downtown Ticket price: $24 - $34 Buy tickets: https://www.ticketmaster.ca/silent-movie-mondays-my-best-girl-vancouver-british-columbia-02-08-2027/event/110065709A984332 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organ…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543428"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Arts",
+    "film",
+    "exhibit",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "da6fc03354d91708",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": null,
+   "date": "2027-02-20",
+   "start": "11:00",
+   "end": "12:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543407"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ]
+  },
+  {
+   "id": "35cc55bd52526fd5",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": null,
+   "date": "2027-02-20",
+   "start": "13:00",
+   "end": "14:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "description": "Event type: Education / lecture Neighbourhoods: Downtown Languages: English Ticket price: $12.14 Buy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92 Organizer type: City of Vancouver Organizer name: Vancouver Civic Theatres Organizer website: https://vancouvercivictheatres.com…",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543409"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ]
+  }
+ ]
+}
