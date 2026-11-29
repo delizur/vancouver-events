@@ -16,6 +16,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { makeEvent, priceLabel } from './lib/event.mjs';
 import { nonEventReason } from './lib/nonevent.mjs';
+import { applyCorrections } from './lib/corrections.mjs';
 import { timeText, sourceLinks, moreText } from './docs/js/format.js';
 import { classify, TYPES } from './lib/classify.mjs';
 import { dedupe } from './lib/dedupe.mjs';
@@ -156,6 +157,8 @@ export function buildOutput(perSource, ctx) {
     .sort((a, b) => a.date.localeCompare(b.date)
       || (a.start || '').localeCompare(b.start || '')
       || a.title.localeCompare(b.title));
+  // Your "wrong type" fixes from the app (corrections.json) have the last word.
+  applyCorrections(merged, ctx.corrections);
 
   return {
     generatedAt: new Date().toISOString(),
@@ -203,6 +206,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
     from: today,
     to: addDays(today, config.daysAhead || 90),
     ua: userAgent(config),
+    corrections: await readJson(path.join(ROOT, 'corrections.json'), { corrections: [] }),
   };
 
   await mkdir(path.join(outDir, 'sources'), { recursive: true });

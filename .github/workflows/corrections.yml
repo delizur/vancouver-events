@@ -1,0 +1,63 @@
+name: Save type fix
+
+# The app's "Wrong type? → Send fix" opens a GitHub issue titled
+# "Type fix: ...". This adds it to corrections.json and closes the issue.
+# Only issues opened by the repository owner are used.
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: collect-events
+  cancel-in-progress: false
+
+jobs:
+  save:
+    if: startsWith(github.event.issue.title, 'Type fix:') && github.event.issue.user.login == github.repository_owner
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Add the correction
+        id: add
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: |
+          set +e
+          node scripts/add-correction.mjs > result.txt
+          code=$?
+          cat result.txt
+          echo "ok=$([ $code -eq 0 ] && echo yes || echo no)" >> "$GITHUB_OUTPUT"
+
+      - name: Save it
+        if: steps.add.outputs.ok == 'yes'
+        run: |
+          git config user.name "events-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add corrections.json docs/data/events.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Type fix from issue #${{ github.event.issue.number }}"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - name: Reply and close the issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file result.txt
+          if [ "${{ steps.add.outputs.ok }}" = "yes" ]; then
+            gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"
+          fi
