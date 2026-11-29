@@ -359,3 +359,6 @@ html.gate .gate-msg { display: block; text-align: center; color: var(--muted); p
 /* --- long descriptions: See more / See less --- */
 .desc-wrap { display: grid; gap: 4px; justify-items: start; }
 .see-more { font-weight: 600; font-size: 14px; text-decoration: none; padding: 6px 0; min-height: 32px; }
+.row.wrap { flex-wrap: wrap; gap: 0 4px; }
+.import-box { display: grid; gap: 8px; background: var(--surface-2); border-radius: var(--radius); padding: 10px 12px; }
+.text-btn { display: inline-flex; align-items: center; gap: 6px; }

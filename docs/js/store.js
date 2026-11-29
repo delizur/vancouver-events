@@ -139,6 +139,14 @@ export function saveMine(event) {
   return list;
 }
 
+/** Add or update several of your events at once (e.g. from a calendar file). */
+export function saveManyMine(events) {
+  const ids = new Set(events.map((e) => e.id));
+  const list = [...getMine().filter((e) => !ids.has(e.id)), ...events];
+  storage.set(KEYS.mine, JSON.stringify(list));
+  return list;
+}
+
 export function deleteMine(id) {
   const list = getMine().filter((e) => e.id !== id);
   storage.set(KEYS.mine, JSON.stringify(list));

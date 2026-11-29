@@ -5,6 +5,7 @@
 import { vancouverNow, fmtDate, fmtTime, timeText, whenText, sourceLinks, moreText, addDays, previewText } from './format.js';
 import * as cal from './calendar.js';
 import { icon } from './icons.js';
+import { googleCalendarUrl, buildIcs, importIcs } from './gcal.js';
 import * as store from './store.js';
 import { dataBase, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative, REPO } from './config.js';
 import { fetchEvents, askPassword, LockedError, isProtected, hasSavedKey, forgetPassword } from './lock.js';
@@ -392,6 +393,7 @@ function openDetail(e) {
     <div class="facts">${facts.join('')}</div>
     ${e.description ? descHtml(e.description) : ''}
     ${links ? `<div class="links"><div class="muted small">${e.mine ? 'Link' : 'Where it’s listed'}</div>${links}</div>` : ''}
+    ${e.multipleDates ? '' : `<div class="link-row"><a class="link-btn" href="${esc(googleCalendarUrl(e))}" target="_blank" rel="noopener">${icon('calendar', { size: 16 })}Add to Google Calendar</a></div>`}
     ${e.mine ? `<div class="row gap"><span class="spacer"></span><button class="text-btn" data-edit="${esc(e.id)}">${icon('edit', { size: 16 })} Edit</button></div>` : ''}
   </div>`;
   dlg.showModal();
@@ -546,8 +548,15 @@ function renderLists() {
   const sentFixes = state.all.filter((e) => e.typeCorrected && !e._fixedHere);
   $('#liked-label').innerHTML = `${icon('heart', { size: 18 })} Only show events I liked <span class="n">${liked.length}</span>`;
 
-  $('[data-panel="liked"]').innerHTML = eventList(liked, 'Nothing liked yet. Tap ♥ Like on an event to save it here.');
-  $('[data-panel="mine"]').innerHTML = `<div class="row"><span class="spacer"></span><button type="button" class="text-btn" data-add-mine>${icon('plus', { size: 16 })} Add an event</button></div>`
+  const exportBtn = (liked.length || mine.length)
+    ? `<button type="button" class="text-btn" data-export-ics>${icon('download', { size: 16 })} Export liked + my events (.ics)</button>` : '';
+  $('[data-panel="liked"]').innerHTML = `<div class="row wrap">${exportBtn}</div>`
+    + eventList(liked, 'Nothing liked yet. Tap ♥ Like on an event to save it here.');
+  $('[data-panel="mine"]').innerHTML = `<div class="row wrap"><button type="button" class="text-btn" data-add-mine>${icon('plus', { size: 16 })} Add an event</button>`
+    + `<button type="button" class="text-btn" data-import-ics>${icon('upload', { size: 16 })} Import a calendar file (.ics)</button>${exportBtn}</div>`
+    + `<div class="import-box" hidden><label>Type for the imported events <select id="import-type">${state.types.map((t) => `<option value="${esc(t.id)}">${esc(t.label)}</option>`).join('')}</select></label>`
+    + '<p class="small muted">Events from today to 6 months ahead are added to My events on this device. Importing the same file again updates them instead of adding copies.</p>'
+    + '<div class="row gap"><span class="spacer"></span><button type="button" class="primary" data-pick-ics>Choose file…</button></div></div>'
     + eventList(mine, 'You haven’t added any events yet (for example something you found on Resident Advisor).');
   renderHiddenList();
   $('[data-panel="fixed"]').innerHTML = eventList(fixed, sentFixes.length ? '' : 'No type changes yet. Use “Wrong type?” on an event.',
@@ -601,6 +610,19 @@ function filterAction(ev) {
     openAdd();
     return true;
   }
+  if (ev.target.closest('[data-export-ics]')) {
+    exportIcs();
+    return true;
+  }
+  if (ev.target.closest('[data-import-ics]')) {
+    const box = $('.import-box');
+    box.hidden = !box.hidden;
+    return true;
+  }
+  if (ev.target.closest('[data-pick-ics]')) {
+    $('#import-file').click();
+    return true;
+  }
   const undo = ev.target.closest('[data-undo-fix]');
   if (undo) {
     savePrefs(store.setTypeFix(undo.dataset.undoFix, null));
@@ -627,6 +649,35 @@ function filterAction(ev) {
     return true;
   }
   return false;
+}
+
+/** Download liked events and your own events as one calendar file. */
+function exportIcs() {
+  const events = state.all.filter((e) => e._liked || e.mine);
+  const { text, count, skipped } = buildIcs(events);
+  download(text, `vancouver-events-${today()}.ics`, 'text/calendar');
+  toast(`${count} event${count === 1 ? '' : 's'} saved to a calendar file${skipped ? ` (${skipped} with multiple dates left out)` : ''}.`);
+}
+
+function download(text, filename, type) {
+  const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(new Blob([text], { type })), download: filename });
+  document.body.append(a);
+  a.click();
+  a.remove();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
+async function importFrom(file) {
+  try {
+    const t = today();
+    const events = importIcs(await file.text(), { from: t, to: addDays(t, 182), type: $('#import-type')?.value || 'other' });
+    state.mine = store.saveManyMine(events);
+    indexEvents();
+    render();
+    toast(events.length ? `Imported ${events.length} event${events.length === 1 ? '' : 's'} into My events.` : 'No events from today on in that file.');
+  } catch (err) {
+    toast(err.message || 'That file couldn’t be read.');
+  }
 }
 
 async function restoreFrom(file) {
@@ -835,6 +886,7 @@ function wire() {
     forgetPassword();
     location.reload();
   };
+  $('#import-file').addEventListener('change', (ev) => { const f = ev.target.files?.[0]; if (f) importFrom(f); ev.target.value = ''; });
   $('#restore-file').addEventListener('change', (ev) => { const f = ev.target.files?.[0]; if (f) restoreFrom(f); ev.target.value = ''; });
   $('#add-delete').onclick = () => {
     const id = $('#add-form').elements.id.value;

@@ -82,6 +82,38 @@ password was turned on (they're in the repository's history). Each password
 guess is deliberately slow, but a short, common phrase can still be guessed
 by someone determined; a longer password is stronger.
 
+## Google Calendar
+
+**One event:** open it and tap **Add to Google Calendar**. Google's own
+"new event" page opens with everything filled in; check it and tap **Save**.
+
+**Your liked events and your own events, all at once:**
+1. In the app: **☰ menu → Liked** (or **My events**) → **Export liked + my
+   events (.ics)**. A file is saved to your downloads.
+2. On a computer, open **calendar.google.com** → the gear → **Settings** →
+   **Import & export** (left side) → **Select file from your computer** →
+   pick the file → choose which calendar → **Import**.
+
+Tip: import into a separate calendar (Settings → **Add calendar → Create new
+calendar**, e.g. "Vancouver Events"), so you can delete it and import a
+fresh file later without duplicates. "Multiple dates" series aren't exported
+(their dates aren't known); ongoing events are exported as all-day spans.
+
+**Bringing a Google Calendar into the app:**
+1. On a computer, open **calendar.google.com** → the gear → **Settings** →
+   under **Settings for my calendars**, click the calendar → **Integrate
+   calendar** → copy **Secret address in iCal format**.
+2. Paste that address into your browser's address bar: a `.ics` file
+   downloads. (Keep the address private: anyone with it can read that
+   calendar.)
+3. In the app: **☰ menu → My events → Import a calendar file (.ics)**, pick a
+   type for the events, then **Choose file…**.
+
+Events from today to six months ahead are added to My events on that device.
+Importing the same file again updates them instead of adding copies. (The app
+can't read the secret address directly: Google doesn't allow other websites
+to fetch it.)
+
 ## Instagram: keeping the token renewed
 
 The Instagram token lasts 60 days. A weekly job (**Actions → Renew Instagram
