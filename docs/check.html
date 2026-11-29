@@ -27,6 +27,7 @@
 <div id="app">Loading…</div>
 <script type="module">
 import { vancouverNow, fmtDate, whenText, sourceLinks, moreText } from './js/format.js';
+import { fetchEvents, LockedError } from './js/lock.js';
 (async () => {
   const app = document.getElementById('app');
   const el = (tag, props = {}, ...kids) => {
@@ -36,10 +37,12 @@ import { vancouverNow, fmtDate, whenText, sourceLinks, moreText } from './js/for
   };
   let data;
   try {
-    const res = await fetch('data/events.json', { cache: 'no-store' });
-    if (!res.ok) throw new Error(res.status);
-    data = await res.json();
-  } catch {
+    data = await fetchEvents('data/', { fresh: true });
+  } catch (err) {
+    if (err instanceof LockedError) {
+      app.innerHTML = 'The data is password-protected. <a href="./">Open the calendar</a>, enter the password, then come back to this page.';
+      return;
+    }
     app.textContent = 'No events collected yet. In GitHub, open Actions → Collect events → Run workflow, then reload this page in a minute or two.';
     return;
   }

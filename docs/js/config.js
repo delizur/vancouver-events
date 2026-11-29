@@ -7,8 +7,9 @@ export const RUN_WORKFLOW_URL = `https://github.com/${REPO}/actions/workflows/co
 
 export const isNative = () => !!globalThis.Capacitor?.isNativePlatform?.();
 
-export function dataUrl() {
-  return isNative() ? `${PAGES_URL}data/events.json` : 'data/events.json';
+/** Folder holding events.json (or events.enc.json when password-protected). */
+export function dataBase() {
+  return isNative() ? `${PAGES_URL}data/` : 'data/';
 }
 
 // Used if events.json can't be loaded at all (same list as lib/classify.mjs).

@@ -4,11 +4,11 @@
 // - events.json: always fetched fresh when online; the last copy is used
 //   offline.
 
-const CACHE = 've-app-v5';
+const CACHE = 've-app-v6';
 const DATA = 've-data-v1';
 const SHELL = [
   './', 'index.html', 'app.css', 'manifest.webmanifest',
-  'js/app.js', 'js/format.js', 'js/calendar.js', 'js/icons.js', 'js/store.js', 'js/config.js',
+  'js/app.js', 'js/format.js', 'js/calendar.js', 'js/icons.js', 'js/store.js', 'js/config.js', 'js/lock.js', 'js/crypto.js',
   'icons/icon.svg', 'icons/icon-192.png',
 ];
 
@@ -30,7 +30,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
 
-  if (url.pathname.endsWith('/data/events.json')) {
+  if (url.pathname.includes('/data/')) {
     event.respondWith(
       fetch(req)
         .then((res) => {

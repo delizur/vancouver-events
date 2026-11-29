@@ -32,6 +32,7 @@ jobs:
         id: add
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
+          DATA_PASSWORD: ${{ secrets.DATA_PASSWORD }}
         run: |
           set +e
           node scripts/add-correction.mjs > result.txt
@@ -44,7 +45,7 @@ jobs:
         run: |
           git config user.name "events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add corrections.json docs/data/events.json
+          git add corrections.json docs/data
           if ! git diff --cached --quiet; then
             git commit -m "Type fix from issue #${{ github.event.issue.number }}"
             git pull --rebase --autostash

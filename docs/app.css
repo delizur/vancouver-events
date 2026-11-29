@@ -341,3 +341,17 @@ button.link-btn { border: 0; cursor: pointer; font: inherit; }
 .tg-head .zoom button { display: block; min-height: 0; padding: 0; }
 .tabs button { padding: 10px 7px; font-size: 14px; }
 @media (max-width: 380px) { .tabs button { padding: 10px 5px; font-size: 13px; } }
+
+/* --- password screen --- */
+html.gate body > :not(.gate-msg),
+html.locked body > :not(#lock) { display: none !important; }
+.gate-msg { display: none; }
+html.gate .gate-msg { display: block; text-align: center; color: var(--muted); padding: 40vh 0 0; margin: 0; }
+.lock { min-height: 100dvh; display: grid; place-items: center; padding: 20px; }
+.lock-card { width: min(380px, 100%); display: grid; gap: 12px; justify-items: center; text-align: center; background: var(--surface); border-radius: 20px; padding: 28px 22px; box-shadow: var(--shadow); }
+.lock-card img { border-radius: 14px; }
+.lock-card h1 { font-size: 22px; margin: 0; }
+.lock-card p { margin: 0; }
+.lock-card input { text-align: center; font-size: 17px; }
+.lock-card .primary { width: 100%; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

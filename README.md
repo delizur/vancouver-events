@@ -61,6 +61,27 @@ same thing, and shown in an installable web app:
 Not built yet: the Android app (stage 4). The old plain list is still at
 `check.html`.
 
+## Password protection
+
+The calendar can be locked behind a password. The daily job then publishes
+the events **encrypted** (AES-GCM, with a key made from the password), and the
+app asks for the password before showing anything. Each device remembers it
+after the first time; the menu's **Lock this device** forgets it again.
+
+To turn it on: **Settings → Secrets and variables → Actions → New repository
+secret**, name `DATA_PASSWORD`, value = your password. Then run **Actions →
+Collect events → Run workflow** once. The password is never written in the
+code; to change it, edit the secret and run the workflow again (every device
+will ask for the new one).
+
+What it protects, and what it doesn't: anyone can still download the app's
+code and the encrypted files, but the events are unreadable without the
+password. `config.json` (accounts, search terms), `corrections.json` and
+`cache/ocr.json` stay public, and so do the event files committed before the
+password was turned on (they're in the repository's history). Each password
+guess is deliberately slow, but a short, common phrase can still be guessed
+by someone determined; a longer password is stronger.
+
 ## Instagram: keeping the token renewed
 
 The Instagram token lasts 60 days. A weekly job (**Actions → Renew Instagram

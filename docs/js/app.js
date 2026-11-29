@@ -6,7 +6,8 @@ import { vancouverNow, fmtDate, fmtTime, timeText, whenText, sourceLinks, moreTe
 import * as cal from './calendar.js';
 import { icon } from './icons.js';
 import * as store from './store.js';
-import { dataUrl, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative, REPO } from './config.js';
+import { dataBase, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative, REPO } from './config.js';
+import { fetchEvents, askPassword, LockedError, isProtected, hasSavedKey, forgetPassword } from './lock.js';
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -91,9 +92,13 @@ function visibleEvents() {
 }
 
 async function loadData({ fresh = false } = {}) {
-  const res = await fetch(dataUrl(), { cache: fresh ? 'reload' : 'no-cache' });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
+  let data;
+  try {
+    data = await fetchEvents(dataBase(), { fresh });
+  } catch (err) {
+    if (!(err instanceof LockedError)) throw err;
+    data = await askPassword(err.cause, dataBase()); // e.g. the password was changed
+  }
   if (!Array.isArray(data?.events)) throw new Error('events.json has no events');
   setData(data);
   store.setCachedData(data);
@@ -484,6 +489,7 @@ function openFilters({ first = false, tab = 'types' } = {}) {
   $('#menu-tabs').hidden = first;
   $('#filters-title').textContent = first ? 'Which events do you want to see?' : 'Menu';
   $('#only-liked').checked = state.onlyLiked;
+  $('#lock-device').hidden = !isProtected();
   $('[data-backup]').innerHTML = `${icon('download', { size: 16 })}Save backup`;
   $('[data-restore]').innerHTML = `${icon('upload', { size: 16 })}Restore backup`;
   $('#filters').dataset.first = first ? '1' : '';
@@ -805,6 +811,10 @@ function wire() {
   $('#types-all').onclick = () => $$('#type-list input').forEach((i) => { i.checked = true; });
   $('#types-none').onclick = () => $$('#type-list input').forEach((i) => { i.checked = false; });
   $('#add-form').addEventListener('submit', submitAdd);
+  $('#lock-device').onclick = () => {
+    forgetPassword();
+    location.reload();
+  };
   $('#restore-file').addEventListener('change', (ev) => { const f = ev.target.files?.[0]; if (f) restoreFrom(f); ev.target.value = ''; });
   $('#add-delete').onclick = () => {
     const id = $('#add-form').elements.id.value;
@@ -915,16 +925,28 @@ async function start() {
   wireZoom();
   if (!location.hash) history.replaceState(null, '', `#${state.view}/${state.date}`);
 
-  const cached = store.getCachedData();
-  if (cached?.events) {
-    setData(cached);
-    render();
-  } else {
-    indexEvents();
-  }
+  // A password-protected site shows nothing until it is unlocked.
+  let loadErr = null;
   try {
     await loadData();
   } catch (err) {
+    loadErr = err;
+  }
+  if (!state.data && isProtected() && !hasSavedKey()) {
+    // Protected, not unlocked on this device, and the data couldn't be loaded.
+    const data = await askPassword(null, dataBase());
+    setData(data);
+    store.setCachedData(data);
+    loadErr = null;
+  }
+  document.documentElement.classList.remove('gate');
+  if (!state.data) {
+    const cached = store.getCachedData();
+    if (cached?.events) setData(cached);
+    else indexEvents();
+  }
+  if (loadErr) {
+    const err = loadErr;
     if (!state.data) {
       $('#main').innerHTML = `<p class="empty">Couldn’t load events (${esc(err.message)}).<br>Check your connection and tap refresh. Your own events are still here.</p>`;
       if (!state.mine.length) {

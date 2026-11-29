@@ -9,7 +9,7 @@
 // A source that fails keeps the events it collected last time, and its status
 // (with the time it last worked) is written next to the events.
 
-import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
+import { readFile, writeFile, mkdir, appendFile, rm } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -18,6 +18,7 @@ import { makeEvent, priceLabel } from './lib/event.mjs';
 import { nonEventReason } from './lib/nonevent.mjs';
 import { applyCorrections } from './lib/corrections.mjs';
 import { timeText, sourceLinks, moreText } from './docs/js/format.js';
+import { keyFromPassword, encryptJson, decryptJson, isEnvelope } from './docs/js/crypto.js';
 import { classify, TYPES } from './lib/classify.mjs';
 import { dedupe } from './lib/dedupe.mjs';
 import { todayLocal, addDays, TZ } from './lib/time.mjs';
@@ -186,7 +187,7 @@ export function buildOutput(perSource, ctx) {
   };
 }
 
-function summaryMarkdown(out) {
+function summaryMarkdown(out, { listEvents = true } = {}) {
   const lines = [];
   lines.push(`## Vancouver events update`);
   if (out.testData) lines.push(`> **TEST DATA** — built from saved sample files, not a live collection.`);
@@ -198,6 +199,10 @@ function summaryMarkdown(out) {
   for (const e of out.events) byType[e.type] = (byType[e.type] || 0) + 1;
   lines.push('', `**${out.events.length} events** from ${out.window.from} to ${out.window.to}: `
     + TYPES.filter((t) => byType[t.id]).map((t) => `${t.label} ${byType[t.id]}`).join(' · '));
+  if (!listEvents) {
+    lines.push('', '_Event list not shown: the data is password-protected._');
+    return lines.join('\n') + '\n';
+  }
   lines.push('', '| Date | Time | Type | Event | Venue | Sources |', '|---|---|---|---|---|---|');
   for (const e of out.events.slice(0, 25)) {
     const date = e.endDate && (e.multiDay || e.multipleDates) ? `${e.date} → ${e.endDate}` : e.date;
@@ -226,15 +231,30 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
 
   await mkdir(path.join(outDir, 'sources'), { recursive: true });
 
+  // With the DATA_PASSWORD secret set, everything published is encrypted
+  // (the website asks for the password to read it).
+  const key = env.DATA_PASSWORD && !a.offline ? await keyFromPassword(env.DATA_PASSWORD) : null;
+  const load = async (file) => {
+    const v = existsSync(file) ? await readJson(file) : null;
+    if (!isEnvelope(v)) return v;
+    if (!key) return null; // encrypted earlier, no password now: start fresh
+    try {
+      return await decryptJson(v, key);
+    } catch {
+      return null; // password changed: start fresh
+    }
+  };
+  const save = async (file, value) => writeFile(file, JSON.stringify(key ? await encryptJson(value, key) : value, null, key ? 0 : 1));
+
   const selected = SOURCES.filter((s) => !a.only || s.id === a.only);
   const perSource = [];
   for (const src of SOURCES) {
     const file = path.join(outDir, 'sources', `${src.id}.json`);
-    const previous = existsSync(file) ? await readJson(file) : null;
+    const previous = await load(file);
     let result;
     if (selected.includes(src)) {
       result = await runSource(src, ctx, previous);
-      await writeFile(file, JSON.stringify({ ...result.status, events: result.events, posts: result.posts?.length ? result.posts : undefined }, null, 1));
+      await save(file, { ...result.status, events: result.events, posts: result.posts?.length ? result.posts : undefined });
     } else {
       // --only: other sources keep what they had.
       const { events = [], posts = [], ...status } = previous || { id: src.id, name: src.name, status: 'not_run', count: 0 };
@@ -246,10 +266,14 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   }
 
   const out = buildOutput(perSource, ctx);
-  await writeFile(path.join(outDir, 'events.json'), JSON.stringify(out, null, 1));
-  console.log(`\nWrote ${out.events.length} events to ${path.relative(ROOT, path.join(outDir, 'events.json'))}`);
+  // events.enc.json when protected, events.json otherwise (never both).
+  const [name, other] = key ? ['events.enc.json', 'events.json'] : ['events.json', 'events.enc.json'];
+  await save(path.join(outDir, name), out);
+  await rm(path.join(outDir, other), { force: true });
+  console.log(`\nWrote ${out.events.length} events to ${path.relative(ROOT, path.join(outDir, name))}${key ? ' (encrypted)' : ''}`);
 
-  const md = summaryMarkdown(out);
+  // The Actions log of a public repository is public: no event list when protected.
+  const md = summaryMarkdown(out, { listEvents: !key });
   if (env.GITHUB_STEP_SUMMARY) await appendFile(env.GITHUB_STEP_SUMMARY, md);
   else if (a.offline) await writeFile(path.join(outDir, 'summary.md'), md);
 
