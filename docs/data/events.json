@@ -1507,7 +1507,7 @@
   {
    "id": "91e20853d9aa7715",
    "title": "Amorphis @ Rickshaw Theatre",
-   "type": "stage",
+   "type": "concert",
    "date": "2026-11-30",
    "start": "20:30",
    "end": null,
@@ -1531,7 +1531,8 @@
    ],
    "lat": 49.28102,
    "lon": -123.09853,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "8b4b9fadf3b62f19",
