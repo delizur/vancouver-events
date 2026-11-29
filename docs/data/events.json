@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T12:35:52.529Z",
+ "generatedAt": "2026-11-29T18:45:33.579Z",
  "timezone": "America/Vancouver",
  "window": {
   "from": "2026-11-29",
@@ -56,7 +56,7 @@
   {
    "id": "ticketmaster",
    "name": "Ticketmaster",
-   "lastAttempt": "2026-11-29T12:32:56.264Z",
+   "lastAttempt": "2026-11-29T18:43:03.423Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -65,8 +65,8 @@
   {
    "id": "showpass",
    "name": "Showpass",
-   "lastAttempt": "2026-11-29T12:32:56.270Z",
-   "lastSuccess": "2026-11-29T12:32:56.270Z",
+   "lastAttempt": "2026-11-29T18:43:03.431Z",
+   "lastSuccess": "2026-11-29T18:43:03.431Z",
    "status": "ok",
    "count": 431,
    "message": "144 listing(s) left out (not events or no date): membership 105, pass 15, no date 5, admission 4, package 3, program 2, registration 2, fee 2, merchandise 2, subscription 1, test listing 1, trial 1, rental 1",
@@ -89,8 +89,8 @@
   {
    "id": "cityofvancouver",
    "name": "City of Vancouver",
-   "lastAttempt": "2026-11-29T12:33:30.128Z",
-   "lastSuccess": "2026-11-29T12:33:30.128Z",
+   "lastAttempt": "2026-11-29T18:43:38.423Z",
+   "lastSuccess": "2026-11-29T18:43:38.423Z",
    "status": "ok",
    "count": 49,
    "message": null
@@ -98,7 +98,7 @@
   {
    "id": "ical",
    "name": "Venue calendars",
-   "lastAttempt": "2026-11-29T12:33:30.448Z",
+   "lastAttempt": "2026-11-29T18:43:38.797Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -107,8 +107,8 @@
   {
    "id": "instagram",
    "name": "Instagram",
-   "lastAttempt": "2026-11-29T12:33:30.449Z",
-   "lastSuccess": "2026-11-29T12:33:30.449Z",
+   "lastAttempt": "2026-11-29T18:43:38.798Z",
+   "lastSuccess": "2026-11-29T18:43:38.798Z",
    "status": "ok",
    "count": 37,
    "message": "12 recent post(s) without a clear date: listed under \"Check post for details\""
@@ -116,16 +116,16 @@
   {
    "id": "tavily",
    "name": "Web search",
-   "lastAttempt": "2026-11-29T12:33:38.601Z",
-   "lastSuccess": "2026-11-29T12:33:38.601Z",
+   "lastAttempt": "2026-11-29T18:43:45.426Z",
+   "lastSuccess": "2026-11-29T18:43:45.426Z",
    "status": "ok",
-   "count": 104,
-   "message": "15 searches (15 credits); 50 pages read, 2 not allowed by robots.txt, 0 on blocked sites, 8 failed"
+   "count": 142,
+   "message": "15 searches (15 credits); 42 pages read, 1 not allowed by robots.txt, 0 on blocked sites, 8 failed"
   }
  ],
  "events": [
   {
-   "id": "0cb7a3cfc032b37d",
+   "id": "cd3d95c5bc7d5c0c",
    "title": "Candlelight Valentine's Day: Classical Romance at Christ Church Cathedral",
    "type": "concert",
    "date": "2025-02-14",
@@ -159,7 +159,7 @@
    "priceLabel": "$40–$75"
   },
   {
-   "id": "70d86b82a5f6a4f5",
+   "id": "cb03907c07df5fe2",
    "title": "Candlelight: Coldplay & Imagine Dragons at White Rock Baptist Church",
    "type": "concert",
    "date": "2025-05-24",
@@ -193,7 +193,7 @@
    "priceLabel": "$36.50–$69.50"
   },
   {
-   "id": "3791e6b5a8bc50d2",
+   "id": "25156b7ae69f3d9f",
    "title": "Gastown Historic Walking Food Tour",
    "type": "tours",
    "date": "2025-11-25",
@@ -227,7 +227,7 @@
    "priceLabel": "$101.73"
   },
   {
-   "id": "988f39e331561f97",
+   "id": "a8bf3d397a9cd7d9",
    "title": "Ballet Vancouver’s 2026/27 Season",
    "type": "stage",
    "date": "2026-09-11",
@@ -261,7 +261,7 @@
    "priceLabel": "$59.50–$204"
   },
   {
-   "id": "cec806c691a31ea3",
+   "id": "0eb21af4b58c6330",
    "title": "Term 1 Classes",
    "type": "arts",
    "date": "2026-09-15",
@@ -299,7 +299,7 @@
    "priceLabel": "$5–$110"
   },
   {
-   "id": "bedbc4e045775f49",
+   "id": "ec2c6d440b451cc7",
    "title": "UBC Muay Thai Class Drop-In (2026/27)",
    "type": "sports",
    "date": "2026-09-21",
@@ -333,7 +333,7 @@
    "priceLabel": "$7–$10"
   },
   {
-   "id": "771ccbcafd15551c",
+   "id": "6603246c83a6c59c",
    "title": "UBC REC x GSS: Yoga Class Fall 2026",
    "type": "sports",
    "date": "2026-10-13",
@@ -362,7 +362,7 @@
    "priceLabel": null
   },
   {
-   "id": "74c2cf90e7ad52f4",
+   "id": "0e55e4b711a5af7c",
    "title": "UBC REC x GSS: Pilates Class Fall 2026",
    "type": "sports",
    "date": "2026-10-14",
@@ -391,7 +391,7 @@
    "priceLabel": null
   },
   {
-   "id": "d047d5af13aaae13",
+   "id": "dd061c265b597c6a",
    "title": "UBC REC x GSS: Spin Class Fall 2026",
    "type": "sports",
    "date": "2026-10-15",
@@ -420,7 +420,7 @@
    "priceLabel": null
   },
   {
-   "id": "fdcccf07ee1c0d8b",
+   "id": "dc654504446f5609",
    "title": "Astra Lumina at Stanley Park",
    "type": "festival",
    "date": "2026-11-08",
@@ -454,7 +454,7 @@
    "priceLabel": "$31.40–$41.90"
   },
   {
-   "id": "f36fffd0f601fca5",
+   "id": "c08195d3afbff141",
    "title": "SVPRO Tour and Walk-Through",
    "type": "tours",
    "date": "2026-11-10",
@@ -488,7 +488,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "69343039418c77df",
+   "id": "d398f290b0ab0f4a",
    "title": "Mixed Media Sketchbook: A Process-Led Practice Fall 2026",
    "type": "arts",
    "date": "2026-11-15",
@@ -522,7 +522,7 @@
    "priceLabel": "$150"
   },
   {
-   "id": "af28560f84365355",
+   "id": "cc8d60ad3ce90895",
    "title": "CAP: Business Fundamentals Event",
    "type": "other",
    "date": "2026-11-29",
@@ -551,7 +551,7 @@
    "priceLabel": null
   },
   {
-   "id": "d67867a5cac3f716",
+   "id": "c90dd474ded11d28",
    "title": "Hebrew story time and breakfast",
    "type": "festival",
    "date": "2026-11-29",
@@ -619,7 +619,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "81a80a7bbaa5c83e",
+   "id": "e8460228fe9be1fd",
    "title": "MUNSA One-Day Crisis Conference: Cuban Missile Crisis",
    "type": "other",
    "date": "2026-11-29",
@@ -687,7 +687,7 @@
    "priceLabel": "$7"
   },
   {
-   "id": "01393f1a54464c3a",
+   "id": "3ee9239b7cd3532b",
    "title": "Vancouver Christmas Market 2026",
    "type": "market",
    "date": "2026-11-29",
@@ -721,7 +721,7 @@
    "priceLabel": "Free–$22.99"
   },
   {
-   "id": "3ae4abbe3889e4f5",
+   "id": "073cbc29ed2937ac",
    "title": "UBC Yoga x WISp Mobility Workshop",
    "type": "sports",
    "date": "2026-11-29",
@@ -755,7 +755,7 @@
    "priceLabel": "Free–$5"
   },
   {
-   "id": "dc2ca8df8f9ec4cb",
+   "id": "d58598b82ed9be12",
    "title": "Alice by Heart - UBC MTT - Sunday, November 29th, 1:00pm",
    "type": "stage",
    "date": "2026-11-29",
@@ -789,7 +789,7 @@
    "priceLabel": "$20–$24"
   },
   {
-   "id": "1f4fe18218462bd8",
+   "id": "c9f2cc111e15e7d7",
    "title": "Wild Dyes of the Pacific Northwest: Author Talk",
    "type": "arts",
    "date": "2026-11-29",
@@ -823,7 +823,7 @@
    "priceLabel": "Free–$12"
   },
   {
-   "id": "6947df246a3da954",
+   "id": "f492345fea7ca3d3",
    "title": "Noel Surrey with the Magic of Bright Nights",
    "type": "other",
    "date": "2026-11-29",
@@ -885,7 +885,7 @@
    "priceLabel": null
   },
   {
-   "id": "f5c45f2e61640768",
+   "id": "6211adf03037617a",
    "title": "VANDUSEN FESTIVAL OF LIGHTS",
    "type": "festival",
    "date": "2026-11-29",
@@ -952,7 +952,7 @@
    "priceLabel": null
   },
   {
-   "id": "ce0e84e412db8c33",
+   "id": "fd7baf256b1ac8f8",
    "title": "ICE HAWKS @ STEELERS",
    "type": "sports",
    "date": "2026-11-29",
@@ -986,7 +986,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "ff54c86b681a2778",
+   "id": "7b6861500fcdfb03",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-11-29",
@@ -1049,7 +1049,7 @@
    "priceLabel": null
   },
   {
-   "id": "e0d02e89aa956b92",
+   "id": "340010ef3ced2a3d",
    "title": "Niki & Friends: A monthly stand-up show",
    "type": "stage",
    "date": "2026-11-29",
@@ -1108,7 +1108,7 @@
    "typeCorrected": true
   },
   {
-   "id": "28b268a45aec7b7e",
+   "id": "32b0543d25526544",
    "title": "Enactus UBC Samosa Sale",
    "type": "tours",
    "date": "2026-11-30",
@@ -1121,12 +1121,7 @@
    "multipleDates": false,
    "venue": "Enactus UBC",
    "address": "6133 University Blvd, Vancouver",
-   "price": {
-    "min": 7,
-    "max": 9,
-    "currency": "CAD",
-    "text": null
-   },
+   "price": null,
    "status": null,
    "timeNote": null,
    "description": "Enactus UBC Samosa Sale Fundraiser! Looking for the perfect midday snack? Treat yourself to warm, crispy samosas while supporting Enactus UBC, a student-led organization dedicated to creating positive social, environmental, and economic impact in our community through entrepreneurial action. Every…",
@@ -1139,10 +1134,10 @@
    ],
    "lat": 49.26647790000001,
    "lon": -123.2498647,
-   "priceLabel": "$7–$9"
+   "priceLabel": null
   },
   {
-   "id": "c0407527c76edb85",
+   "id": "6722519b472f5982",
    "title": "RAPS Group Volunteering",
    "type": "other",
    "date": "2026-11-30",
@@ -1243,7 +1238,7 @@
    "priceLabel": null
   },
   {
-   "id": "d8ebb9398dd7c948",
+   "id": "31354dae44b6a1a7",
    "title": "GSSXSHEEP: Sleep Health 101",
    "type": "other",
    "date": "2026-11-30",
@@ -1277,7 +1272,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "1164f15085b65747",
+   "id": "706ba94dcba7ba8c",
    "title": "Gingerbread Battles",
    "type": "other",
    "date": "2026-11-30",
@@ -1345,7 +1340,7 @@
    "priceLabel": "$45"
   },
   {
-   "id": "4c16d510a3c6f1d7",
+   "id": "cf211704a32e7390",
    "title": "TACS Meets Tax",
    "type": "other",
    "date": "2026-11-30",
@@ -1379,7 +1374,7 @@
    "priceLabel": "Free–$10"
   },
   {
-   "id": "df7766f138824008",
+   "id": "0914607770c7e400",
    "title": "Cookies and Christmas Classics",
    "type": "other",
    "date": "2026-11-30",
@@ -1413,7 +1408,7 @@
    "priceLabel": "$5"
   },
   {
-   "id": "3b628e9f795d69f2",
+   "id": "2f19c7cc9ea3a3bb",
    "title": "Cozy Connections: Interwoven",
    "type": "other",
    "date": "2026-11-30",
@@ -1602,7 +1597,7 @@
    "priceLabel": null
   },
   {
-   "id": "3547f8851019a42a",
+   "id": "139dd6786e949cb8",
    "title": "Early Curfew",
    "type": "concert",
    "date": "2026-12-01",
@@ -1636,7 +1631,7 @@
    "priceLabel": "$10–$12"
   },
   {
-   "id": "4c41d419dce6abb6",
+   "id": "0543939f130c3252",
    "title": "Olivia Rodrigo - Rogers Arena",
    "type": "concert",
    "date": "2026-12-01",
@@ -1766,7 +1761,7 @@
    "priceLabel": null
   },
   {
-   "id": "b546913ac5a96fdd",
+   "id": "ee4ed59538c35d2a",
    "title": "I Love the Moon, the Grass, and the Stars - Multidisciplinary Event & Workshop",
    "type": "arts",
    "date": "2026-12-01",
@@ -1800,7 +1795,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "b3d6f45817980d93",
+   "id": "80736f4fd1fa0c72",
    "title": "An ABBA Christmas",
    "type": "stage",
    "date": "2026-12-01",
@@ -1829,7 +1824,7 @@
    "priceLabel": null
   },
   {
-   "id": "f7b166022a5b08b8",
+   "id": "9dfb6f00b388aedd",
    "title": "BOOK LAUNCH - ROBERT SILVERMAN/ Schumann, Vienna and the Cat",
    "type": "arts",
    "date": "2026-12-01",
@@ -1955,7 +1950,7 @@
    "priceLabel": "$45"
   },
   {
-   "id": "bdf165167f16a143",
+   "id": "e72d6c4a9b4b541b",
    "title": "Roz Kennery - Assigned Funny at Birth",
    "type": "stage",
    "date": "2026-12-01",
@@ -1989,7 +1984,7 @@
    "priceLabel": "$18–$20"
   },
   {
-   "id": "dd8d31111ea891b1",
+   "id": "602e10a5ed5e78bf",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-01",
@@ -2052,7 +2047,7 @@
    "priceLabel": null
   },
   {
-   "id": "9b3f9488141bcc3c",
+   "id": "136d136654541a68",
    "title": "MAN U VIEWING PARTY RSVP - Wednesday, December 2nd",
    "type": "sports",
    "date": "2026-12-02",
@@ -2187,7 +2182,7 @@
    "priceLabel": "$7"
   },
   {
-   "id": "a8a39ba698ad8edd",
+   "id": "9af68a2769b62519",
    "title": "Archery Drop-In | Wed, Dec. 2, 2026",
    "type": "sports",
    "date": "2026-12-02",
@@ -2221,7 +2216,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "47b687eb099c42a7",
+   "id": "6ced5c69bb748513",
    "title": "🔎FYC Murder Mystery Night",
    "type": "other",
    "date": "2026-12-02",
@@ -2255,7 +2250,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "e2ddc48470ae5079",
+   "id": "5125588148eafadd",
    "title": "Olivia Rodrigo - Rogers Arena",
    "type": "concert",
    "date": "2026-12-02",
@@ -2327,7 +2322,7 @@
    "priceLabel": "$35"
   },
   {
-   "id": "1db3a8e0857f7ca4",
+   "id": "30df2e67645b607c",
    "title": "The Out Conference",
    "type": "other",
    "date": "2026-12-02",
@@ -2361,7 +2356,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "ed8e958d5e7f526c",
+   "id": "d25a3a000c0dec4f",
    "title": "A Holly Jolly Christmas",
    "type": "stage",
    "date": "2026-12-02",
@@ -2487,7 +2482,7 @@
    "priceLabel": "$45"
   },
   {
-   "id": "a553d49722fbea71",
+   "id": "97725aa07cd814bd",
    "title": "Fool Disclosure",
    "type": "stage",
    "date": "2026-12-02",
@@ -2579,7 +2574,7 @@
    "priceLabel": null
   },
   {
-   "id": "04ad785c176a33e1",
+   "id": "c9810ab8d494c244",
    "title": "NEON SOCIETY /SHIELD",
    "type": "concert",
    "date": "2026-12-02",
@@ -2613,7 +2608,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "739fa85b1361929a",
+   "id": "22545f2f5c5978ab",
    "title": "Student Showcase- Long Form Improv Night!",
    "type": "stage",
    "date": "2026-12-02",
@@ -2647,7 +2642,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "64b5dfd22bbe7a62",
+   "id": "d376e16b12828ec9",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-02",
@@ -2777,7 +2772,7 @@
    "priceLabel": null
   },
   {
-   "id": "4d528ee5d506e85c",
+   "id": "7c26530002d46b43",
    "title": "Connect Trek",
    "type": "other",
    "date": "2026-12-03",
@@ -2811,7 +2806,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "237810df2af3a392",
+   "id": "d3790c39eaa592ac",
    "title": "Keralam Winter Exchange",
    "type": "other",
    "date": "2026-12-03",
@@ -2845,7 +2840,7 @@
    "priceLabel": "$3–$6"
   },
   {
-   "id": "861a530fb7474af3",
+   "id": "8c3ba5f067f095e1",
    "title": "Opening Reception - December Exhibition",
    "type": "arts",
    "date": "2026-12-03",
@@ -2966,7 +2961,7 @@
    "priceLabel": null
   },
   {
-   "id": "ac9e0bb138eb2911",
+   "id": "3666a6f1faf634f0",
    "title": "Tolu Amore: Himself",
    "type": "stage",
    "date": "2026-12-03",
@@ -3000,7 +2995,7 @@
    "priceLabel": "$12–$15"
   },
   {
-   "id": "014cb0492ed0cb7b",
+   "id": "c12e0919c0011583",
    "title": "SISU x UBC Cooking Club: Cookie Workshop",
    "type": "arts",
    "date": "2026-12-03",
@@ -3034,7 +3029,7 @@
    "priceLabel": "$3"
   },
   {
-   "id": "5f04c856f413cfca",
+   "id": "ca1b00c83aca8531",
    "title": "TG Poker Night",
    "type": "other",
    "date": "2026-12-03",
@@ -3068,7 +3063,7 @@
    "priceLabel": "$10–$30"
   },
   {
-   "id": "0819493ecaf00ff0",
+   "id": "782684e16300108a",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-03",
@@ -3102,7 +3097,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "7987891d3524741f",
+   "id": "1910359f2044c79c",
    "title": "CFE Marks Night!",
    "type": "rave",
    "date": "2026-12-03",
@@ -3136,7 +3131,7 @@
    "priceLabel": "$20"
   },
   {
-   "id": "0ebe292d4ffdd657",
+   "id": "d6c3fcff5e05873c",
    "title": "Don't Tell Vancouver, BC: West End",
    "type": "stage",
    "date": "2026-12-03",
@@ -3199,7 +3194,7 @@
    "priceLabel": null
   },
   {
-   "id": "0c0407fb37a8e1d1",
+   "id": "b59423d00b0a3f9b",
    "title": "Jingle Mingle",
    "type": "sports",
    "date": "2026-12-03",
@@ -3262,7 +3257,7 @@
    "priceLabel": null
   },
   {
-   "id": "19e560374c0a99f3",
+   "id": "a517571862c735dd",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-03",
@@ -3364,7 +3359,7 @@
    "priceLabel": "$7"
   },
   {
-   "id": "a6d712ee656e0b7e",
+   "id": "a8091576258b2681",
    "title": "Yoga in your Christmas Sweaters!",
    "type": "sports",
    "date": "2026-12-04",
@@ -3431,7 +3426,7 @@
    "priceLabel": null
   },
   {
-   "id": "142f848a220ea0a1",
+   "id": "a43380fa0ab3299c",
    "title": "Dodgeball Faculty Face-Off",
    "type": "sports",
    "date": "2026-12-04",
@@ -3465,7 +3460,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "ab4cb4e3a76c7944",
+   "id": "4c755c79042b05a4",
    "title": "MMC x WiS: Calm Before the Storm 🌿",
    "type": "other",
    "date": "2026-12-04",
@@ -3499,7 +3494,7 @@
    "priceLabel": "Free–$5"
   },
   {
-   "id": "d1e7391af98ae679",
+   "id": "ca29c00d14e8a925",
    "title": "JA UNDOUKAI",
    "type": "other",
    "date": "2026-12-04",
@@ -3533,7 +3528,7 @@
    "priceLabel": "$7–$10"
   },
   {
-   "id": "cde8310b11f3243e",
+   "id": "bf10e117daccb6f9",
    "title": "COG-sino: 2027 CSS Winter Formal",
    "type": "tours",
    "date": "2026-12-04",
@@ -3654,7 +3649,7 @@
    "priceLabel": null
   },
   {
-   "id": "aa496bb89babada7",
+   "id": "afbdde08ee98a4ac",
    "title": "CCR TRIBUTE LIVE @ WINGS PORT MOODY!",
    "type": "concert",
    "date": "2026-12-04",
@@ -3688,7 +3683,7 @@
    "priceLabel": "$20–$30"
   },
   {
-   "id": "ba665a3cd4e8dc73",
+   "id": "19d010b357cb8214",
    "title": "home game #15 ... December 4, 26 vs Ridge Meadows at 7pm",
    "type": "sports",
    "date": "2026-12-04",
@@ -3722,7 +3717,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "42a2adfe2f514115",
+   "id": "e290d621c080bdae",
    "title": "Spontaneous Shakespeare",
    "type": "stage",
    "date": "2026-12-04",
@@ -3756,7 +3751,7 @@
    "priceLabel": "$16.94"
   },
   {
-   "id": "b2d0ec14ba16526c",
+   "id": "534c4dfea7a744e2",
    "title": "BCMFF World Tour",
    "type": "concert",
    "date": "2026-12-04",
@@ -3790,7 +3785,7 @@
    "priceLabel": "$20–$30"
   },
   {
-   "id": "876f9ce782948a5b",
+   "id": "38b09f5b4eab5e6e",
    "title": "GSA x Baking Club: Yule Log Event",
    "type": "stage",
    "date": "2026-12-04",
@@ -3858,7 +3853,7 @@
    "priceLabel": "$29–$38"
   },
   {
-   "id": "e021fc32555c8041",
+   "id": "dc743fd27fce2434",
    "title": "Santa’s Little Helpers",
    "type": "stage",
    "date": "2026-12-04",
@@ -3887,7 +3882,7 @@
    "priceLabel": null
   },
   {
-   "id": "c0e9a50353607746",
+   "id": "852219fe32ff9182",
    "title": "Seasoned (Improv Comedy)",
    "type": "stage",
    "date": "2026-12-04",
@@ -3921,7 +3916,7 @@
    "priceLabel": "$20"
   },
   {
-   "id": "b75819eee449cf32",
+   "id": "c8d59ce558446f08",
    "title": "Shik Shak Shawarma",
    "type": "festival",
    "date": "2026-12-04",
@@ -3955,7 +3950,7 @@
    "priceLabel": "$8–$10"
   },
   {
-   "id": "e2326a8dcd8a3d72",
+   "id": "96df4630a730b358",
    "title": "The Big Christmas Roast",
    "type": "stage",
    "date": "2026-12-04",
@@ -4018,7 +4013,7 @@
    "priceLabel": null
   },
   {
-   "id": "5d9f9e1d320b5f94",
+   "id": "03b2b88e16c53945",
    "title": "Dance or Get Lost Vol. 6",
    "type": "rave",
    "date": "2026-12-04",
@@ -4052,7 +4047,7 @@
    "priceLabel": "$15–$20"
   },
   {
-   "id": "3a0116273f8ea20f",
+   "id": "c0bdd13b156c3e56",
    "title": "FEAST II",
    "type": "stage",
    "date": "2026-12-04",
@@ -4086,7 +4081,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "dab3c9a829383ea1",
+   "id": "ed97a938a767856f",
    "title": "TRAGICALLY HIP TRIBUTE LIVE! @ WINGS PORT MOODY!",
    "type": "concert",
    "date": "2026-12-04",
@@ -4120,7 +4115,7 @@
    "priceLabel": "$20–$30"
   },
   {
-   "id": "0b1ef47ee4cdd924",
+   "id": "f64a7a1cbef48bb0",
    "title": "GIFT SHOP ( TRIBUTE TO THE TRAGICALLY HIP )",
    "type": "concert",
    "date": "2026-12-04",
@@ -4154,7 +4149,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "d74e873b84cd6818",
+   "id": "69b6bdbbcee5ca3b",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-04",
@@ -4188,7 +4183,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "260a9b283ef48b6a",
+   "id": "bd52832ae0d3d7d2",
    "title": "Holiday Spiritss",
    "type": "stage",
    "date": "2026-12-04",
@@ -4222,7 +4217,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "2d2c2a9fbb2d0fef",
+   "id": "ab57fc32d08cad8b",
    "title": "SIAAH",
    "type": "rave",
    "date": "2026-12-04",
@@ -4319,7 +4314,7 @@
    "priceLabel": null
   },
   {
-   "id": "b18cc170a5fdffe9",
+   "id": "d452fb4d3827034e",
    "title": "PYRAMIDO AT AURA NIGHTCLUB (Dec 4)",
    "type": "rave",
    "date": "2026-12-04",
@@ -4498,7 +4493,7 @@
    "priceLabel": null
   },
   {
-   "id": "2b7cd65477268870",
+   "id": "0e21636708b2395c",
    "title": "BIG 3 SEMINAR 2026 + FOOD DRIVE",
    "type": "other",
    "date": "2026-12-05",
@@ -4532,7 +4527,7 @@
    "priceLabel": "Free–$5"
   },
   {
-   "id": "77cb9c8c49e7d998",
+   "id": "04cffcd629527fe1",
    "title": "Vancity Reds Holiday Party",
    "type": "festival",
    "date": "2026-12-05",
@@ -4566,7 +4561,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "5657b3890962b1f6",
+   "id": "ef2df59f9b60a360",
    "title": "Steamworks Mount Pleasant Christmas Brunch",
    "type": "tours",
    "date": "2026-12-05",
@@ -4634,7 +4629,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "909ffac2c1707e86",
+   "id": "ffe3693c8f910b85",
    "title": "SISU x YYOGA",
    "type": "sports",
    "date": "2026-12-05",
@@ -4702,7 +4697,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "5eec2190815b3559",
+   "id": "1fa271cbfde90bd7",
    "title": "Vancouver Youth Choir presents All is Bright - 2:30pm show",
    "type": "concert",
    "date": "2026-12-05",
@@ -4890,7 +4885,7 @@
    "priceLabel": "$37–$45"
   },
   {
-   "id": "6697212b4e1bc190",
+   "id": "6dc270645d61435f",
    "title": "Fistful of Crime: An Improvised Hong Kong Gangster Film",
    "type": "stage",
    "date": "2026-12-05",
@@ -4953,7 +4948,7 @@
    "priceLabel": null
   },
   {
-   "id": "8a9b606011d2ba97",
+   "id": "8447cedf105b4c8c",
    "title": "Jacob Samuel and Friends",
    "type": "stage",
    "date": "2026-12-05",
@@ -5055,7 +5050,7 @@
    "priceLabel": "$20–$48"
   },
   {
-   "id": "fce26b368fc914a5",
+   "id": "2ce56ac534ddac78",
    "title": "Vancouver Youth Choir presents All is Bright - 7:30pm show",
    "type": "concert",
    "date": "2026-12-05",
@@ -5122,7 +5117,7 @@
    "priceLabel": null
   },
   {
-   "id": "6fefb5b7816e26b0",
+   "id": "b283ed35daaffa64",
    "title": "The Sounds of Christmas (Saturday)",
    "type": "concert",
    "date": "2026-12-05",
@@ -5156,7 +5151,7 @@
    "priceLabel": "$20–$26"
   },
   {
-   "id": "b3724ef756b62a88",
+   "id": "acc79fd0f6d1ac8d",
    "title": "UMI Unplugged x Baldylox Vintage",
    "type": "concert",
    "date": "2026-12-05",
@@ -5219,7 +5214,7 @@
    "priceLabel": null
   },
   {
-   "id": "5a1674149cd7292f",
+   "id": "09ae25497f5d8fd0",
    "title": "People You May Know: an improv comedy show",
    "type": "stage",
    "date": "2026-12-05",
@@ -5253,7 +5248,7 @@
    "priceLabel": "$12.12"
   },
   {
-   "id": "38b026ed47e2885b",
+   "id": "ce0944b2d18a180f",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2026-12-05",
@@ -5287,7 +5282,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "068cfb964c909f7e",
+   "id": "a4e0ec0e968fe6ac",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-05",
@@ -5413,7 +5408,7 @@
    "priceLabel": null
   },
   {
-   "id": "61ee52021db60e01",
+   "id": "f3c68bbfdfd27bc2",
    "title": "Neon Steve with Burchill at SUBculture Saturdays",
    "type": "rave",
    "date": "2026-12-05",
@@ -5505,7 +5500,7 @@
    "priceLabel": null
   },
   {
-   "id": "dbfa329c7fe4d22c",
+   "id": "7a64005b3009a2f8",
    "title": "JCC CHANUKAH PAJAMAKA PARTY 2026",
    "type": "festival",
    "date": "2026-12-06",
@@ -5602,7 +5597,7 @@
    "priceLabel": "$37–$45"
   },
   {
-   "id": "45e3378aadd333a1",
+   "id": "a50ade129a7e1f46",
    "title": "Christmas with the Bach Choir 2026",
    "type": "concert",
    "date": "2026-12-06",
@@ -5636,7 +5631,7 @@
    "priceLabel": "Free–$65"
   },
   {
-   "id": "4a87579e1f4a1d97",
+   "id": "dbdc3075619de940",
    "title": "The Sounds of Christmas (Sunday)",
    "type": "concert",
    "date": "2026-12-06",
@@ -5670,7 +5665,7 @@
    "priceLabel": "$20–$26"
   },
   {
-   "id": "e0cf4ed5ab8b02bd",
+   "id": "28d9b17281360eb2",
    "title": "(Matinee) UBC A Cappella PRESENTS Acavengers: Tunesday",
    "type": "concert",
    "date": "2026-12-06",
@@ -5834,7 +5829,7 @@
    "priceLabel": null
   },
   {
-   "id": "1444dbeb9a66f2e2",
+   "id": "7ef0fe29b5b15361",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2026-12-06",
@@ -5897,7 +5892,7 @@
    "priceLabel": null
   },
   {
-   "id": "af2fea1fc3782d4a",
+   "id": "e53baf9e31f66fd8",
    "title": "(Evening) UBC A Cappella PRESENTS Acavengers: Tunesday",
    "type": "concert",
    "date": "2026-12-06",
@@ -5994,7 +5989,7 @@
    "priceLabel": "$37–$45"
   },
   {
-   "id": "e0a5a8f62ee3fe02",
+   "id": "448078a12e3718d9",
    "title": "The 2026 Audit",
    "type": "stage",
    "date": "2026-12-06",
@@ -6028,7 +6023,7 @@
    "priceLabel": "$12.95"
   },
   {
-   "id": "0bf488fbe0d5007e",
+   "id": "6f1b0025c3c0ee4e",
    "title": "Chris Robinson Live in Vancouver!",
    "type": "stage",
    "date": "2026-12-06",
@@ -6062,7 +6057,7 @@
    "priceLabel": "$20"
   },
   {
-   "id": "971156b43b0c9e90",
+   "id": "68589821b80d700e",
    "title": "The Bad Plus - Farewell Tour",
    "type": "concert",
    "date": "2026-12-06",
@@ -6096,7 +6091,7 @@
    "priceLabel": "$45"
   },
   {
-   "id": "5ee824be0fde70f3",
+   "id": "c477c4beb097f008",
    "title": "Club Suits",
    "type": "sports",
    "date": "2026-12-06",
@@ -6192,7 +6187,7 @@
    "priceLabel": null
   },
   {
-   "id": "0e6d759f501c8316",
+   "id": "26813dad5ea081cb",
    "title": "NUS Winter Soiree",
    "type": "other",
    "date": "2026-12-07",
@@ -6260,7 +6255,7 @@
    "priceLabel": "21"
   },
   {
-   "id": "948736cfda8af892",
+   "id": "2d83a068c624440b",
    "title": "MAN U VIEWING PARTY - Tuesday, December 8th",
    "type": "sports",
    "date": "2026-12-08",
@@ -6327,7 +6322,7 @@
    "priceLabel": null
   },
   {
-   "id": "1cc8ae5e16a03f0a",
+   "id": "2ecfb30476ef996a",
    "title": "Fifty-Third Annual General Meeting: Dec 8, 2026 | 6 PM",
    "type": "other",
    "date": "2026-12-08",
@@ -6419,7 +6414,7 @@
    "priceLabel": null
   },
   {
-   "id": "95c1580a86f1ac8e",
+   "id": "8d2f54e083504dcc",
    "title": "open mic(helle)",
    "type": "stage",
    "date": "2026-12-08",
@@ -6482,7 +6477,7 @@
    "priceLabel": null
   },
   {
-   "id": "ad3938d75a0b9075",
+   "id": "7f8cb8dc37115e78",
    "title": "GLASS CITY / PANGEA / FLY CASUAL",
    "type": "concert",
    "date": "2026-12-08",
@@ -6516,7 +6511,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "38d0920b2124ed3d",
+   "id": "3cc3a72e7fd8853c",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-08",
@@ -6612,7 +6607,7 @@
    "priceLabel": null
   },
   {
-   "id": "722cc3acc46b0f58",
+   "id": "22ba062947b54e67",
    "title": "Isaiah Jones and the Seekers of The Lost Christmas Treasure",
    "type": "stage",
    "date": "2026-12-09",
@@ -6646,7 +6641,7 @@
    "priceLabel": "$5–$10"
   },
   {
-   "id": "ffdc28dc2e180430",
+   "id": "bdc57a8587a0cf60",
    "title": "Cagematch Improv Throwdown",
    "type": "stage",
    "date": "2026-12-09",
@@ -6680,7 +6675,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "3ee1a8a097647c01",
+   "id": "cd00073b5f898b9f",
    "title": "Incite: Tales of Christmas",
    "type": "stage",
    "date": "2026-12-09",
@@ -6777,7 +6772,7 @@
    "priceLabel": "$25–$54"
   },
   {
-   "id": "b5c3c227a5115de7",
+   "id": "8c7a538daaaae9c1",
    "title": "LIGHTNING TEMPLE WIZARDS /CHRISTOPHER HERNANDEZ",
    "type": "concert",
    "date": "2026-12-09",
@@ -6840,7 +6835,7 @@
    "priceLabel": null
   },
   {
-   "id": "d85751dfe2ed58b9",
+   "id": "e0fcaf3b60d4bc3c",
    "title": "Scrappy Twenties: A Comedy Show",
    "type": "stage",
    "date": "2026-12-09",
@@ -6874,7 +6869,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "a811de3eed9b5a7b",
+   "id": "e03135f4d83da34f",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-09",
@@ -6941,7 +6936,7 @@
    "priceLabel": null
   },
   {
-   "id": "3633fac2c84ba4c5",
+   "id": "bac547f7ebbbb1ff",
    "title": "5PM | Le Nutcracker Showgirl Spectacular",
    "type": "stage",
    "date": "2026-12-10",
@@ -6975,7 +6970,7 @@
    "priceLabel": "$40–$70"
   },
   {
-   "id": "4374a3b115bd3dc2",
+   "id": "80fe7a394b087d28",
    "title": "Date Night: Parol Lantern Making - 16+",
    "type": "festival",
    "date": "2026-12-10",
@@ -7038,7 +7033,7 @@
    "priceLabel": null
   },
   {
-   "id": "5753519e4040e53e",
+   "id": "9f058cbee3bae3d7",
    "title": "Student Showcase- Duoprov Night!",
    "type": "stage",
    "date": "2026-12-10",
@@ -7106,7 +7101,7 @@
    "priceLabel": "$25–$54"
   },
   {
-   "id": "e5b14b3fe34bc9fd",
+   "id": "fa5df74292927f33",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-10",
@@ -7140,7 +7135,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "a1d21275c02dfae7",
+   "id": "6c7810e22acc4891",
    "title": "8pm | Le Nutcracker Showgirl Spectacular",
    "type": "stage",
    "date": "2026-12-10",
@@ -7174,7 +7169,7 @@
    "priceLabel": "$50–$82"
   },
   {
-   "id": "3473078c1c472c80",
+   "id": "fe12c81745ff1654",
    "title": "Danielle Ryan with Jac Matthew",
    "type": "concert",
    "date": "2026-12-10",
@@ -7208,7 +7203,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "5ba1303fad956cc1",
+   "id": "8d4bafe584816136",
    "title": "Scandalgate",
    "type": "concert",
    "date": "2026-12-10",
@@ -7242,7 +7237,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "5ae23be28a9b128d",
+   "id": "cec10b1bebce85ca",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-10",
@@ -7338,7 +7333,7 @@
    "priceLabel": null
   },
   {
-   "id": "20a9c3b76e55c14e",
+   "id": "22e81026951dfd7b",
    "title": "home game #16... December 11, 2026 vs Langley at 7pm",
    "type": "sports",
    "date": "2026-12-11",
@@ -7372,7 +7367,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "fc98e2e734bff281",
+   "id": "fbd1fbcfc1efcb0f",
    "title": "The Blind Tiger Comedy Show! - Stand Up Night",
    "type": "stage",
    "date": "2026-12-11",
@@ -7440,7 +7435,7 @@
    "priceLabel": "$25–$54"
   },
   {
-   "id": "427f680db814385d",
+   "id": "dfab0e0a6eb2002a",
    "title": "Musical Murder Mystery Dinner Theatre",
    "type": "stage",
    "date": "2026-12-11",
@@ -7474,7 +7469,7 @@
    "priceLabel": "$49.95"
   },
   {
-   "id": "8a3a89994554a257",
+   "id": "ca690a7a73401375",
    "title": "Hell Night with Gorbman & Aaron",
    "type": "stage",
    "date": "2026-12-11",
@@ -7508,7 +7503,7 @@
    "priceLabel": "$12.06–$18"
   },
   {
-   "id": "c6e153bafe572f95",
+   "id": "7875014ee5766ef1",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-11",
@@ -7542,7 +7537,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "81b4579d5ec32671",
+   "id": "8d7764c76c97b711",
    "title": "NICKELCHICK ( NICKELBACK TRIBUTE )",
    "type": "concert",
    "date": "2026-12-11",
@@ -7576,7 +7571,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "6daba8169a6d0d71",
+   "id": "7237da7cfd076c04",
    "title": "Test Drive with Bria Hiebert",
    "type": "stage",
    "date": "2026-12-11",
@@ -7644,7 +7639,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "702f59dc8bc67a41",
+   "id": "0d005f34c7d6b505",
    "title": "SABO AT MONARCA SUPPERCLUB",
    "type": "rave",
    "date": "2026-12-11",
@@ -7678,7 +7673,7 @@
    "priceLabel": "$40–$100"
   },
   {
-   "id": "6cf8b13815271dd1",
+   "id": "cdb2c69c8ac46b14",
    "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
    "type": "stage",
    "date": "2026-12-12",
@@ -7775,7 +7770,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "5ac9e0965b69b799",
+   "id": "5c261740517ef624",
    "title": "A Holiday Wish",
    "type": "stage",
    "date": "2026-12-12",
@@ -7837,7 +7832,7 @@
    "priceLabel": null
   },
   {
-   "id": "528356ea0628eecc",
+   "id": "873650b4067c6195",
    "title": "Bloodfeud: Stand-up vs Improv",
    "type": "stage",
    "date": "2026-12-12",
@@ -7871,7 +7866,7 @@
    "priceLabel": "$10–$18"
   },
   {
-   "id": "d6816e926a7059b2",
+   "id": "04a00b4290591b7e",
    "title": "Surrey Youth Orchestra 'Sounds of the Season' Concert",
    "type": "concert",
    "date": "2026-12-12",
@@ -7905,7 +7900,7 @@
    "priceLabel": "$25–$30"
   },
   {
-   "id": "546f896c1489d890",
+   "id": "d87d819254da4ecd",
    "title": "Handel's Messiah",
    "type": "concert",
    "date": "2026-12-12",
@@ -7939,7 +7934,7 @@
    "priceLabel": "$20–$65"
   },
   {
-   "id": "4d4f96dcaffee5a7",
+   "id": "6ccdd365250c3662",
    "title": "VANCOUVER NOISE FEST XII",
    "type": "festival",
    "date": "2026-12-12",
@@ -7973,7 +7968,7 @@
    "priceLabel": "$25"
   },
   {
-   "id": "2106ad243d9e884c",
+   "id": "8c765a36d1da2e96",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2026-12-12",
@@ -8007,7 +8002,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "a3202bc0283d383d",
+   "id": "1a0a767bc8961f24",
    "title": "Sin City 🎅 XXX-Mas Fetish Ball 🤶 Get Tickets!",
    "type": "rave",
    "date": "2026-12-12",
@@ -8041,7 +8036,7 @@
    "priceLabel": "$20–$125"
   },
   {
-   "id": "b18a8370a49bf25a",
+   "id": "be4e6afcc2062874",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-12",
@@ -8075,7 +8070,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "ccdc38d009d99939",
+   "id": "1ed5845de993e2b6",
    "title": "What Else?",
    "type": "stage",
    "date": "2026-12-12",
@@ -8143,7 +8138,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "2cf114590c92c0c8",
+   "id": "197d711c8ac7749b",
    "title": "JUNGLE CAKES feat DEEKLINE // ED SOLO // BENNY PAGE [Vancouver]",
    "type": "rave",
    "date": "2026-12-12",
@@ -8177,7 +8172,7 @@
    "priceLabel": "$25–$150"
   },
   {
-   "id": "1086d1990ddd4200",
+   "id": "66c35b05fdff4a13",
    "title": "ZAP #29 *Special Edition #2*",
    "type": "rave",
    "date": "2026-12-12",
@@ -8211,7 +8206,7 @@
    "priceLabel": "$20–$35"
   },
   {
-   "id": "f2676b1cc0761563",
+   "id": "feab055ae3c4bcf8",
    "title": "Bossa Burnaby Card Show - Sun, Dec 13, 2026",
    "type": "market",
    "date": "2026-12-13",
@@ -8308,7 +8303,7 @@
    "priceLabel": null
   },
   {
-   "id": "25c021dde1df320c",
+   "id": "931c5efc9488029c",
    "title": "Holiday Spectacular 2026",
    "type": "stage",
    "date": "2026-12-13",
@@ -8342,7 +8337,7 @@
    "priceLabel": "$30–$39.70"
   },
   {
-   "id": "6d7a87519700ca72",
+   "id": "d6c4e29874a6f979",
    "title": "MAN U VIEWING PARTY - Sunday, December 13th",
    "type": "sports",
    "date": "2026-12-13",
@@ -8374,6 +8369,35 @@
    "lat": 49.28277199999999,
    "lon": -123.1039827,
    "priceLabel": "Free"
+  },
+  {
+   "id": "77702ce316581cdc",
+   "title": "Peach Pit @ Commodore Ballroom",
+   "type": "other",
+   "date": "2026-12-13",
+   "start": "12:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Peach Pit and Janky Bungag at Commodore Ballroom at 2026-12-13T12:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43527571-peach-pit-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "priceLabel": null
   },
   {
    "id": "4eb61fad267a46c1",
@@ -8438,7 +8462,36 @@
    "priceLabel": null
   },
   {
-   "id": "046d086412c6378b",
+   "id": "8e539480e930defb",
+   "title": "Peach Pit @ Commodore Ballroom",
+   "type": "other",
+   "date": "2026-12-13",
+   "start": "17:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Peach Pit, Concrete Vehicles, and Kingfishr at Commodore Ballroom at 2026-12-13T17:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43527550-peach-pit-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "priceLabel": null
+  },
+  {
+   "id": "ec5912e9f0e627d4",
    "title": "ICE HAWKS @ STEELERS",
    "type": "sports",
    "date": "2026-12-13",
@@ -8472,7 +8525,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "e3b26d1e36564e00",
+   "id": "c451e97ae3845cfb",
    "title": "Bekhand (بخند): YALDA in English",
    "type": "stage",
    "date": "2026-12-13",
@@ -8506,7 +8559,7 @@
    "priceLabel": "$18–$25"
   },
   {
-   "id": "037099344722e477",
+   "id": "5217ce6d63ae37e8",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-13",
@@ -8540,7 +8593,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "35d57720a7b9b643",
+   "id": "cfde955d8b64375f",
    "title": "Franc(open) Mic",
    "type": "stage",
    "date": "2026-12-13",
@@ -8574,7 +8627,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "016ca772a60b5a3b",
+   "id": "7d4236cf5515d661",
    "title": "Bekhand (بخند): YALDA in Farsi",
    "type": "stage",
    "date": "2026-12-13",
@@ -8608,7 +8661,7 @@
    "priceLabel": "$18–$25"
   },
   {
-   "id": "4864ff749d9bf2ec",
+   "id": "b297d41e03f647e5",
    "title": "GSSXCUPE2278: Marking Party",
    "type": "other",
    "date": "2026-12-14",
@@ -8675,6 +8728,35 @@
    "priceLabel": null
   },
   {
+   "id": "ea0243eec1de518f",
+   "title": "Rush @ Rogers Arena",
+   "type": "other",
+   "date": "2026-12-15",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rogers Arena",
+   "address": "800 Griffiths Way, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Rush at Rogers Arena at 2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/42990197-rush-at-rogers-arena?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27766,
+   "lon": -123.10811,
+   "priceLabel": null
+  },
+  {
    "id": "278256fade012535",
    "title": "VanDusen Festival of lights",
    "type": "festival",
@@ -8708,7 +8790,7 @@
    "priceLabel": null
   },
   {
-   "id": "7a513b32a2324476",
+   "id": "1b8b60f20b1ca440",
    "title": "Info Session: New Works Call for Applications 2027",
    "type": "other",
    "date": "2026-12-15",
@@ -8742,7 +8824,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "4eef3f51954aec75",
+   "id": "3f46b3c5cfb7432a",
    "title": "Cringemas!",
    "type": "stage",
    "date": "2026-12-15",
@@ -8776,7 +8858,7 @@
    "priceLabel": "$26–$31"
   },
   {
-   "id": "23d0c92301764276",
+   "id": "4c504827d5b2a8d5",
    "title": "False Creek Fools Improv",
    "type": "stage",
    "date": "2026-12-15",
@@ -8810,7 +8892,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "d54943f23e91c096",
+   "id": "7077022ebf18cc8e",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-15",
@@ -8844,7 +8926,7 @@
    "priceLabel": "Free–$7"
   },
   {
-   "id": "7608e83333584bfe",
+   "id": "293da17f6d2f8574",
    "title": "TWNTY20 / JILLIAN MARKS / TUESDAY GROOVE / ORFAE",
    "type": "concert",
    "date": "2026-12-15",
@@ -8878,7 +8960,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "f27d64365c47f0c6",
+   "id": "5f1e888a69890775",
    "title": "2026 Digital Festival",
    "type": "festival",
    "date": "2026-12-16",
@@ -8979,7 +9061,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "32bef71763a9a58c",
+   "id": "3b0679eab2b8988d",
    "title": "Happy Hour Comedy",
    "type": "stage",
    "date": "2026-12-16",
@@ -9013,7 +9095,7 @@
    "priceLabel": "$15–$18"
   },
   {
-   "id": "88abb3ee557c497f",
+   "id": "83e6bf99536335dc",
    "title": "Student Showcase - Stand Up 3 Showcase",
    "type": "stage",
    "date": "2026-12-16",
@@ -9047,7 +9129,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "1db0744cdc66aa95",
+   "id": "061a17dff3f3f6e3",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-16",
@@ -9079,6 +9161,35 @@
    "lat": 49.2837602,
    "lon": -123.1069523,
    "priceLabel": "$10"
+  },
+  {
+   "id": "084ef7ef4598a7c1",
+   "title": "Rush @ Rogers Arena",
+   "type": "other",
+   "date": "2026-12-17",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rogers Arena",
+   "address": "800 Griffiths Way, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Rush at Rogers Arena at 2026-12-17",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/42990201-rush-at-rogers-arena?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27766,
+   "lon": -123.10811,
+   "priceLabel": null
   },
   {
    "id": "7256f19b412fb368",
@@ -9114,7 +9225,7 @@
    "priceLabel": null
   },
   {
-   "id": "9f839b15b971b3b4",
+   "id": "c5b5b531ea0305eb",
    "title": "(Please don’t sue us) Unaffiliated Task-Based Show",
    "type": "stage",
    "date": "2026-12-17",
@@ -9148,7 +9259,7 @@
    "priceLabel": "$20"
   },
   {
-   "id": "afe35d407b30339b",
+   "id": "b6d78e16164c39c6",
    "title": "Evicshen + guests at the ANNEX",
    "type": "concert",
    "date": "2026-12-17",
@@ -9216,7 +9327,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "79c0a8b226d14cf2",
+   "id": "6ab72ed1a91144ce",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-17",
@@ -9250,7 +9361,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "8759f5e3650a628f",
+   "id": "641f375adf673082",
    "title": "Throne of Glass Trivia Series: Night 5- Tower of Dawn",
    "type": "other",
    "date": "2026-12-17",
@@ -9284,7 +9395,7 @@
    "priceLabel": "$8"
   },
   {
-   "id": "5b3d0749fa5dd4ff",
+   "id": "3b6c3f1c40f225f3",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-17",
@@ -9318,7 +9429,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "75bdb9fc5330fce8",
+   "id": "36b6b2662eee37e5",
    "title": "Workshop Comedy",
    "type": "stage",
    "date": "2026-12-17",
@@ -9385,7 +9496,7 @@
    "priceLabel": null
   },
   {
-   "id": "cad3dea33071c603",
+   "id": "17c056ade40efe2c",
    "title": "Christmas At Fezziwig's",
    "type": "festival",
    "date": "2026-12-18",
@@ -9419,7 +9530,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "00af66fd7efa6760",
+   "id": "67eebb139e7ff4ac",
    "title": "home game #9... Dec 18, 2026 vs Richmond (rescheduled to this date)",
    "type": "sports",
    "date": "2026-12-18",
@@ -9487,7 +9598,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "028911c417e98ba5",
+   "id": "9ee315e6a70b8e96",
    "title": "The Vancouver Rock Choir",
    "type": "concert",
    "date": "2026-12-18",
@@ -9521,7 +9632,36 @@
    "priceLabel": "$26"
   },
   {
-   "id": "c2e2f3dc7ecb016c",
+   "id": "ef802bb1eaff9836",
+   "title": "Matthew Good @ Casino Vancouver",
+   "type": "other",
+   "date": "2026-12-18",
+   "start": "19:50",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Casino Vancouver",
+   "address": "Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Matthew Good at Casino Vancouver at 2026-12-18T19:50:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43407215-matthew-good-at-casino-vancouver?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.22768,
+   "lon": -122.83765,
+   "priceLabel": null
+  },
+  {
+   "id": "b99ae5325ab22cb3",
    "title": "That's Gay! Comedy",
    "type": "stage",
    "date": "2026-12-18",
@@ -9555,7 +9695,7 @@
    "priceLabel": "$25"
   },
   {
-   "id": "a0ac08e6c74f219e",
+   "id": "e74983553585fca2",
    "title": "BADASS BITCHES ( 80'S TRIBUTE )",
    "type": "concert",
    "date": "2026-12-18",
@@ -9589,7 +9729,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "22a925e3b2bfffec",
+   "id": "a6cd61135123c9c8",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-18",
@@ -9623,7 +9763,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "82a66f6ec2b2357a",
+   "id": "acddc8407b27eefe",
    "title": "The Next Top Comedy Line Up",
    "type": "stage",
    "date": "2026-12-18",
@@ -9725,7 +9865,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "9daef50ceb5bacff",
+   "id": "864599b01ccca5f0",
    "title": "A Very Merry Heistmas",
    "type": "stage",
    "date": "2026-12-19",
@@ -9792,7 +9932,7 @@
    "priceLabel": null
   },
   {
-   "id": "53c76712763e9751",
+   "id": "f54a323048171453",
    "title": "4th Annual C3 Jingle Mingle",
    "type": "festival",
    "date": "2026-12-19",
@@ -9826,7 +9966,7 @@
    "priceLabel": "$38"
   },
   {
-   "id": "59cb51d33fac52b1",
+   "id": "09349be25961b9e0",
    "title": "Christmas on the Waves | Annual Xmas Boat Cruise Vancouver 2026",
    "type": "tours",
    "date": "2026-12-19",
@@ -9860,7 +10000,7 @@
    "priceLabel": "$40–$65"
   },
   {
-   "id": "232e1452e3e320cc",
+   "id": "c547ee01ae14917d",
    "title": "Gay AF Christmas Spectacular!",
    "type": "stage",
    "date": "2026-12-19",
@@ -9894,7 +10034,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "99db5ccb4b45d273",
+   "id": "6278fc0558b25f46",
    "title": "Holiday Concert: Four Seasons with Mark Fewer",
    "type": "concert",
    "date": "2026-12-19",
@@ -9928,7 +10068,7 @@
    "priceLabel": "$25–$40"
   },
   {
-   "id": "e3847cc3647eca67",
+   "id": "4391f5177afce057",
    "title": "Coast Improv's Holiday Improv Extravaganza",
    "type": "stage",
    "date": "2026-12-19",
@@ -9962,7 +10102,7 @@
    "priceLabel": "$10–$20"
   },
   {
-   "id": "1f7c64f3ee845c0e",
+   "id": "ee77c8f6e757566f",
    "title": "Messiah",
    "type": "concert",
    "date": "2026-12-19",
@@ -9996,7 +10136,7 @@
    "priceLabel": "Free–$35"
   },
   {
-   "id": "172a7fdf60de766b",
+   "id": "f78f818b76331a12",
    "title": "The Next Top Comedy Line Up",
    "type": "stage",
    "date": "2026-12-19",
@@ -10030,7 +10170,36 @@
    "priceLabel": "$18"
   },
   {
-   "id": "8c1c471373408948",
+   "id": "84b8ac4e128799c1",
+   "title": "Matthew Good @ Casino Vancouver",
+   "type": "other",
+   "date": "2026-12-19",
+   "start": "19:50",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Casino Vancouver",
+   "address": "Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Matthew Good at Casino Vancouver at 2026-12-19T19:50:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43407212-matthew-good-at-casino-vancouver?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.22768,
+   "lon": -122.83765,
+   "priceLabel": null
+  },
+  {
+   "id": "50fa04e88b537c0d",
    "title": "Corporate Christmas Party Vancouver | Holiday Boat Party 2026",
    "type": "rave",
    "date": "2026-12-19",
@@ -10064,7 +10233,7 @@
    "priceLabel": "$40–$65"
   },
   {
-   "id": "168d018cea735c2d",
+   "id": "4895c55d7a447350",
    "title": "Things to Do in Vancouver This Christmas | Xmas Boat Party 2026",
    "type": "rave",
    "date": "2026-12-19",
@@ -10098,7 +10267,7 @@
    "priceLabel": "$40–$65"
   },
   {
-   "id": "1bbc04cfd6f96fc4",
+   "id": "4b4ea65619c2d053",
    "title": "Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise",
    "type": "tours",
    "date": "2026-12-19",
@@ -10132,7 +10301,7 @@
    "priceLabel": "$40–$65"
   },
   {
-   "id": "7fe249d24f62bb60",
+   "id": "9c2db51b47827e8f",
    "title": "Vancouver Christmas Boat Party 2026 | Xmas After Dark",
    "type": "rave",
    "date": "2026-12-19",
@@ -10166,7 +10335,7 @@
    "priceLabel": "$40–$65"
   },
   {
-   "id": "2fe92948bbf4952e",
+   "id": "bab1fdad0ed60d34",
    "title": "Vancouver Christmas Nightlife Party 2026 | Xmas Boat Cruise",
    "type": "rave",
    "date": "2026-12-19",
@@ -10200,7 +10369,7 @@
    "priceLabel": "$40–$65"
   },
   {
-   "id": "9da6a72e9f8c0c3e",
+   "id": "4565d4977628707b",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2026-12-19",
@@ -10234,7 +10403,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "0a31905206faacc4",
+   "id": "08ab77398b7b3ad8",
    "title": "Candy - A Red & White affair",
    "type": "concert",
    "date": "2026-12-19",
@@ -10268,7 +10437,7 @@
    "priceLabel": "$40–$50"
   },
   {
-   "id": "1f672fbf4a3e7d35",
+   "id": "49c8c6c6d98d91e7",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2026-12-19",
@@ -10302,7 +10471,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "26b2600e95ad6e0b",
+   "id": "2b4a4fc8fe3280ef",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-19",
@@ -10336,7 +10505,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "40a96ff38898a9ff",
+   "id": "df6e4e31c196e0d6",
    "title": "Opiuo at SUBculture Saturdays",
    "type": "rave",
    "date": "2026-12-19",
@@ -10404,7 +10573,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "840f9fd2fe4bc13c",
+   "id": "e8effd09e4727276",
    "title": "MAN U VIEWING PARTY - Sunday, December 20th – 9:30 AM",
    "type": "sports",
    "date": "2026-12-20",
@@ -10505,7 +10674,7 @@
    "priceLabel": null
   },
   {
-   "id": "46b0ee63d89332ef",
+   "id": "51b96b5a63d8aca1",
    "title": "SOCKEYES @ STEELERS",
    "type": "sports",
    "date": "2026-12-20",
@@ -10539,7 +10708,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "07a6951407778d03",
+   "id": "ede0b517b2f874ff",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-20",
@@ -10573,7 +10742,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "a99c2a33a8a6c319",
+   "id": "d10e5d20b15dc288",
    "title": "BRAIN BLEED COMEDY With Amar & Sean",
    "type": "stage",
    "date": "2026-12-20",
@@ -10607,7 +10776,7 @@
    "priceLabel": "$15–$20"
   },
   {
-   "id": "8fded31a9ef01392",
+   "id": "4287e0f2f3ea8ab8",
    "title": "The City of Music",
    "type": "stage",
    "date": "2026-12-20",
@@ -10641,7 +10810,7 @@
    "priceLabel": "$39–$69"
   },
   {
-   "id": "79ca1ed23bb137a7",
+   "id": "6d134b4074ac7636",
    "title": "U7,U9,U11 WINTER CAMP",
    "type": "sports",
    "date": "2026-12-21",
@@ -10775,7 +10944,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "58384b2e888610a9",
+   "id": "fd4be4aa8849ef23",
    "title": "WINTER GOALIE SESSION",
    "type": "sports",
    "date": "2026-12-23",
@@ -10942,7 +11111,7 @@
    "priceLabel": null
   },
   {
-   "id": "81f89c5fff330fac",
+   "id": "ddae3b20f1ab6105",
    "title": "BACKDOOR: XMAS EVE LOVE-IN",
    "type": "other",
    "date": "2026-12-24",
@@ -11009,7 +11178,7 @@
    "priceLabel": null
   },
   {
-   "id": "cb15fb50cc25ef6f",
+   "id": "80bb55df0e744834",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-25",
@@ -11235,7 +11404,36 @@
    "priceLabel": null
   },
   {
-   "id": "2000f1f32d469aa8",
+   "id": "f503a625cdce5c5f",
+   "title": "Felix Cartal @ Commodore Ballroom",
+   "type": "other",
+   "date": "2026-12-26",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Felix Cartal at Commodore Ballroom at 2026-12-26T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43447123-felix-cartal-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "priceLabel": null
+  },
+  {
+   "id": "db02318a91218fca",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-26",
@@ -11269,7 +11467,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "0666ac9eef6a376b",
+   "id": "ce3ded2b1f32645f",
    "title": "FUNHOUSE - Kinky Circus End Of Year Party - TICKETS",
    "type": "rave",
    "date": "2026-12-26",
@@ -11337,7 +11535,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "0d6414c0d36756c3",
+   "id": "f080c9562023fc8c",
    "title": "Wraz x Hypho - Global Tour ~ Boxing Day Showdown",
    "type": "concert",
    "date": "2026-12-26",
@@ -11371,7 +11569,7 @@
    "priceLabel": "$25–$150"
   },
   {
-   "id": "2753e9bf18b58d73",
+   "id": "fbe25fe081d4157b",
    "title": "MAN U VIEWING PARTY - Sunday, December 27th – 9:30 AM",
    "type": "sports",
    "date": "2026-12-27",
@@ -11405,7 +11603,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "0aab78fc4e3deb1b",
+   "id": "376cc1ed65a39576",
    "title": "Bossa Casino Card Show - Delta Marriott Grand Villa Casino - Sun, Dec 27, 2026",
    "type": "market",
    "date": "2026-12-27",
@@ -11506,7 +11704,7 @@
    "priceLabel": null
   },
   {
-   "id": "f155f1df6b370444",
+   "id": "ba6939d88b0df33a",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-27",
@@ -11574,7 +11772,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "a2630be5de6b4a98",
+   "id": "4e23c0804b01b4b8",
    "title": "Vancouver Head to Head Swim Clinic Series",
    "type": "sports",
    "date": "2026-12-28",
@@ -11608,7 +11806,7 @@
    "priceLabel": "$199.99–$449.99"
   },
   {
-   "id": "4042103f91c07f21",
+   "id": "4dad17912cd45d3a",
    "title": "Bossa Casino Card Show - Delta Marriott Grand Villa Casino - Mon, Dec 28, 2026",
    "type": "market",
    "date": "2026-12-28",
@@ -11742,7 +11940,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "dcf54598164549fd",
+   "id": "2041f9e557a5c19d",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-29",
@@ -11776,7 +11974,7 @@
    "priceLabel": "Free–$7"
   },
   {
-   "id": "9d80eea3ee8c9b9b",
+   "id": "ee55a8c549009622",
    "title": "MAN U VIEWING PARTY - Wednesday, December 30th – 12:30 PM",
    "type": "sports",
    "date": "2026-12-30",
@@ -11877,7 +12075,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "f9ede8d4a2eb57ce",
+   "id": "374b6b65408231e3",
    "title": "JM6",
    "type": "concert",
    "date": "2026-12-30",
@@ -11911,7 +12109,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "96ccf7274207ad0a",
+   "id": "5dd4aa1808374857",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-30",
@@ -11978,7 +12176,7 @@
    "priceLabel": null
   },
   {
-   "id": "4561f4fec226e09d",
+   "id": "92f2acc68fe74d80",
    "title": "MASQUERADE: NYE @ GRETA VANCOUVER",
    "type": "concert",
    "date": "2026-12-31",
@@ -12046,7 +12244,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "9bbf22fc3d3b85e4",
+   "id": "8b6ef80ad92a3093",
    "title": "DRUM N BASS NYE 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -12080,7 +12278,7 @@
    "priceLabel": "$25"
   },
   {
-   "id": "c3b8884bb210b01d",
+   "id": "92a590c7f05b3698",
    "title": "Chinatown After Dark · New Year's Eve 2027 at Meo",
    "type": "festival",
    "date": "2026-12-31",
@@ -12114,7 +12312,7 @@
    "priceLabel": "$75"
   },
   {
-   "id": "542598e439c9e036",
+   "id": "515d7947488c75d3",
    "title": "KISS ME AT MIDNIGHT NYE 2027",
    "type": "concert",
    "date": "2026-12-31",
@@ -12148,7 +12346,7 @@
    "priceLabel": "$80–$90"
   },
   {
-   "id": "2bdf3adb9e0a2c8b",
+   "id": "f98bcc9e9fef34ee",
    "title": "Midnight in Eden - NYE 2027",
    "type": "concert",
    "date": "2026-12-31",
@@ -12182,7 +12380,7 @@
    "priceLabel": "$75–$1350"
   },
   {
-   "id": "5d0992d884a8de43",
+   "id": "f37f3b9356713204",
    "title": "New Year’s Eve Hotel Georgia Gala 2027",
    "type": "festival",
    "date": "2026-12-31",
@@ -12216,7 +12414,7 @@
    "priceLabel": "$108–$5000"
   },
   {
-   "id": "86171de371a164a9",
+   "id": "32dff8be70a46194",
    "title": "Vancouver New Year's Eve Boat Party Cruise 2027: On the Water",
    "type": "rave",
    "date": "2026-12-31",
@@ -12250,7 +12448,7 @@
    "priceLabel": "$80–$105"
   },
   {
-   "id": "90034914b939cf0d",
+   "id": "5dda465d9f130928",
    "title": "Cirque NYE 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -12284,7 +12482,7 @@
    "priceLabel": "$80–$95"
   },
   {
-   "id": "116f33da770f8a54",
+   "id": "35db044e6c111b39",
    "title": "Jaenga & Stylust - New Years Eve 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -12380,35 +12578,6 @@
    "priceLabel": null
   },
   {
-   "id": "0ccbef0dcaec7e1f",
-   "title": "Thievery Corporation @ Commodore Ballroom",
-   "type": "other",
-   "date": "2027-01-01",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Commodore Ballroom",
-   "address": "868 Granville Street, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Thievery Corporation at Commodore Ballroom at 2027-01-01T19:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43489827-thievery-corporation-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28065,
-   "lon": -123.12089,
-   "priceLabel": null
-  },
-  {
    "id": "cf08f3de233a23a2",
    "title": "Ams Ubc Friday Pass at Mansion Club, 1 Comp Drink & Free Entry All Night",
    "type": "rave",
@@ -12476,36 +12645,7 @@
    "priceLabel": null
   },
   {
-   "id": "c96f34b3570fa348",
-   "title": "Thievery Corporation @ Commodore Ballroom",
-   "type": "other",
-   "date": "2027-01-02",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Commodore Ballroom",
-   "address": "868 Granville Street, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Thievery Corporation at Commodore Ballroom at 2027-01-02T20:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43504215-thievery-corporation-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28065,
-   "lon": -123.12089,
-   "priceLabel": null
-  },
-  {
-   "id": "dcb75194ed544789",
+   "id": "ee5940524a2f9615",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2027-01-02",
@@ -12539,7 +12679,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "87f1d734eba689f4",
+   "id": "b2c8120c81ae143a",
    "title": "NYE Recovery showcase 2027",
    "type": "rave",
    "date": "2027-01-02",
@@ -12640,7 +12780,7 @@
    "priceLabel": null
   },
   {
-   "id": "2728aca25ccc1c0d",
+   "id": "cef4564eef81a985",
    "title": "FLAMES @ STEELERS",
    "type": "sports",
    "date": "2027-01-03",
@@ -12674,7 +12814,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "d90b83fdebefa395",
+   "id": "81b7305112cfa4c4",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-03",
@@ -12708,7 +12848,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "4d9f43818a8dcaef",
+   "id": "127f32907d6c41ea",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-05",
@@ -12771,7 +12911,36 @@
    "priceLabel": null
   },
   {
-   "id": "e091b8c247cdf84b",
+   "id": "c6197012508756f5",
+   "title": "Lord Huron @ Orpheum Theatre",
+   "type": "stage",
+   "date": "2027-01-05",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum Theatre",
+   "address": "601 Smithe St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Lord Huron at Orpheum Theatre at 2027-01-05T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43353394-lord-huron-at-orpheum-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2798,
+   "lon": -123.12042,
+   "priceLabel": null
+  },
+  {
+   "id": "7d1b72e00ec66d7c",
    "title": "Aeriosa Presents: ASL + Dance Workshop with Mx. Antoine Hunter",
    "type": "arts",
    "date": "2027-01-06",
@@ -12834,7 +13003,36 @@
    "priceLabel": null
   },
   {
-   "id": "2306af38b8f7ba91",
+   "id": "9862f1875af1322e",
+   "title": "Lord Huron @ Orpheum Theatre",
+   "type": "stage",
+   "date": "2027-01-06",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum Theatre",
+   "address": "601 Smithe St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Lord Huron at Orpheum Theatre at 2027-01-06T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43353395-lord-huron-at-orpheum-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2798,
+   "lon": -123.12042,
+   "priceLabel": null
+  },
+  {
+   "id": "1ee4fc20ec2be466",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-06",
@@ -12868,7 +13066,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "33336036f9c7db43",
+   "id": "a66a5ab6d137fe78",
    "title": "Goody Bag",
    "type": "stage",
    "date": "2027-01-07",
@@ -12902,7 +13100,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "b05c1b798eab52da",
+   "id": "858f689f701800b0",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-07",
@@ -12936,7 +13134,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "e59b6dc4193d4f8f",
+   "id": "0e20c20e276e44f4",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-07",
@@ -12970,7 +13168,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "27572017f417315b",
+   "id": "98cc255a5908859d",
    "title": "Vancouver Tattoo & Arts Festival 2027",
    "type": "festival",
    "date": "2027-01-08",
@@ -13004,7 +13202,7 @@
    "priceLabel": "$18.99–$60"
   },
   {
-   "id": "a26c5c280b007329",
+   "id": "c87d588aae78155f",
    "title": "Comedy Think Tank",
    "type": "stage",
    "date": "2027-01-08",
@@ -13038,7 +13236,7 @@
    "priceLabel": "$15–$18"
   },
   {
-   "id": "224d50d20814f8b8",
+   "id": "ac50569a1dcb9aa6",
    "title": "Character Sketch Lab: Sketch Comedy",
    "type": "stage",
    "date": "2027-01-08",
@@ -13174,7 +13372,7 @@
    "priceLabel": "$12.14"
   },
   {
-   "id": "ca69b164e516e5c5",
+   "id": "2a675d68e26497b4",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-09",
@@ -13208,7 +13406,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "90229bf1546a61b5",
+   "id": "02cb201374ac4c6a",
    "title": "Comedy Speed Date",
    "type": "stage",
    "date": "2027-01-09",
@@ -13276,7 +13474,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "c9238c2762a6c59d",
+   "id": "baf2916b29c0489c",
    "title": "Aeriosa Presents \"Deaf Ancestors: Fly Loud\" by Urban Jazz Dance Company",
    "type": "concert",
    "date": "2027-01-10",
@@ -13310,7 +13508,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "c427f1d245011e9a",
+   "id": "a90d8bd33aaa1903",
    "title": "home game #17...January 10, 27 vs Delta at 4pm",
    "type": "sports",
    "date": "2027-01-10",
@@ -13344,7 +13542,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "e4da27052e36c7cc",
+   "id": "82ca0f420194538f",
    "title": "TRAPPERS @ STEELERS",
    "type": "sports",
    "date": "2027-01-10",
@@ -13378,7 +13576,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "f0d7f008865b9af5",
+   "id": "29b3a36ee37f62dd",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-10",
@@ -13412,7 +13610,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "b6b03fcd19d17290",
+   "id": "60cbcbfbc4d83fbc",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-12",
@@ -13446,7 +13644,7 @@
    "priceLabel": "Free–$7"
   },
   {
-   "id": "11ba412a459313f6",
+   "id": "74739f62c8554821",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-13",
@@ -13480,7 +13678,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "261b5651dd2d20b0",
+   "id": "0e0ddc68240fc393",
    "title": "Biotechnology Networking Night 2027",
    "type": "other",
    "date": "2027-01-14",
@@ -13514,7 +13712,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "d8037520c7e37f49",
+   "id": "7ed8d586342698ee",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-14",
@@ -13548,7 +13746,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "7a1766a220e42cf2",
+   "id": "09c890be51a8637a",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-14",
@@ -13582,7 +13780,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "2422210c26be1c49",
+   "id": "a8ce31dcc3e4ce6c",
    "title": "home game #18...January 15, 2027, vs Coastal 7pm",
    "type": "sports",
    "date": "2027-01-15",
@@ -13616,7 +13814,36 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "55febe291dc15847",
+   "id": "ab5f8e168d4f7398",
+   "title": "Purity Ring @ Fortune Night Club",
+   "type": "other",
+   "date": "2027-01-15",
+   "start": "21:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fortune Night Club",
+   "address": "147 E Pender St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Purity Ring at Fortune Night Club at 2027-01-15T21:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43465161-purity-ring-at-fortune-night-club?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28052,
+   "lon": -123.10073,
+   "priceLabel": null
+  },
+  {
+   "id": "d08573855dd7332d",
    "title": "Punch Up! Comedy",
    "type": "stage",
    "date": "2027-01-15",
@@ -13684,7 +13911,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "76f68282e1cdc3c9",
+   "id": "194dd2a68d204728",
    "title": "The Am I The Asshole Game",
    "type": "stage",
    "date": "2027-01-16",
@@ -13718,7 +13945,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "a5fbd854fd975103",
+   "id": "02945cb8473e6725",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-16",
@@ -13752,7 +13979,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "75fded585b1805ac",
+   "id": "68382c679a18ec10",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2027-01-16",
@@ -13820,6 +14047,64 @@
    "priceLabel": "Free"
   },
   {
+   "id": "ad385e50e1185bf2",
+   "title": "Black Flag @ The WISE Hall",
+   "type": "other",
+   "date": "2027-01-17",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The WISE Hall",
+   "address": "1882 Adanac St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Black Flag at The WISE Hall at 2027-01-17",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43532132-black-flag-at-wise-hall?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2773,
+   "lon": -123.06607,
+   "priceLabel": null
+  },
+  {
+   "id": "9c8a730bfcb3151d",
+   "title": "Grouper @ The Chan Centre",
+   "type": "other",
+   "date": "2027-01-17",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Chan Centre",
+   "address": "Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Grouper at The Chan Centre at 2027-01-17",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43456760-grouper-at-chan-centre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "372da24c74ef24de",
    "title": "Life Drawing Series: Single Winter Sessions - 18+",
    "type": "arts",
@@ -13854,7 +14139,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "14637f36a0c810b6",
+   "id": "51d39f9f656284a5",
    "title": "All Dressed in White Bridal Show",
    "type": "market",
    "date": "2027-01-17",
@@ -13888,7 +14173,7 @@
    "priceLabel": "Free–$40"
   },
   {
-   "id": "0e1c7ed5d07dfee6",
+   "id": "c9994d737f98ea31",
    "title": "Residency Reflections: Work-in-Progress Sharing with Alexandra Caprara",
    "type": "stage",
    "date": "2027-01-17",
@@ -13922,7 +14207,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "7a7021c51929f7a5",
+   "id": "a045c0cdcb9b0734",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-01-17",
@@ -13956,7 +14241,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "5080554fdcd7dea1",
+   "id": "12be6793a5e97212",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-17",
@@ -13990,7 +14275,65 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "99f40d6f708c0749",
+   "id": "10e022abd95377d4",
+   "title": "Bill Callahan @ The Pearl",
+   "type": "other",
+   "date": "2027-01-18",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Pearl",
+   "address": "881 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bill Callahan at The Pearl at 2027-01-18T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43522688-bill-callahan-at-pearl?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28071,
+   "lon": -123.12143,
+   "priceLabel": null
+  },
+  {
+   "id": "0a49c1c5e3035088",
+   "title": "Bill Callahan @ The Pearl",
+   "type": "other",
+   "date": "2027-01-19",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Pearl",
+   "address": "881 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bill Callahan at The Pearl at 2027-01-19T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43491569-bill-callahan-at-pearl?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28071,
+   "lon": -123.12143,
+   "priceLabel": null
+  },
+  {
+   "id": "34e0b0bf7c4991c0",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-19",
@@ -14024,6 +14367,35 @@
    "priceLabel": "Free–$7"
   },
   {
+   "id": "8992e0769effa95b",
+   "title": "Bill Callahan @ The Pearl",
+   "type": "other",
+   "date": "2027-01-20",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Pearl",
+   "address": "881 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bill Callahan at The Pearl at 2027-01-20",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43503210-bill-callahan-at-pearl?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28071,
+   "lon": -123.12143,
+   "priceLabel": null
+  },
+  {
    "id": "e3cb9e0375442015",
    "title": "KT Tunstall: 20th Anniversary \"Eye To the Telesope\" Tour",
    "type": "tours",
@@ -14053,7 +14425,7 @@
    "priceLabel": null
   },
   {
-   "id": "d7eb210a837dbd4d",
+   "id": "33d2f6b4a5b3d43d",
    "title": "Shaun Majumder - Vancouver",
    "type": "stage",
    "date": "2027-01-20",
@@ -14082,7 +14454,7 @@
    "priceLabel": null
   },
   {
-   "id": "414a80571fcfe938",
+   "id": "b3ce161da936ce6b",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-20",
@@ -14116,7 +14488,36 @@
    "priceLabel": "$10"
   },
   {
-   "id": "cf22e9ad00299a72",
+   "id": "f61ce5adbd6cbba6",
+   "title": "City of the Sun @ Fox Cabaret",
+   "type": "stage",
+   "date": "2027-01-21",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fox Cabaret",
+   "address": "2321 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "City of the Sun at Fox Cabaret at 2027-01-21T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43320791-city-of-the-sun-at-fox-cabaret?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26426,
+   "lon": -123.10118,
+   "priceLabel": null
+  },
+  {
+   "id": "89195baa1b3d5d85",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-21",
@@ -14150,7 +14551,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "4ce41911b8734209",
+   "id": "429e627d197b645f",
    "title": "Throne of Glass Series FINALE! Kingdom Of Ash",
    "type": "other",
    "date": "2027-01-21",
@@ -14184,7 +14585,7 @@
    "priceLabel": "$8"
   },
   {
-   "id": "ba0739895a47fc4e",
+   "id": "467058849bf663de",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-21",
@@ -14218,7 +14619,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "550e8c7ea8615bd9",
+   "id": "fa91e93c13a1cf06",
    "title": "home game #19...January 22, 2027, vs Chilliwack at 7pm",
    "type": "sports",
    "date": "2027-01-22",
@@ -14252,7 +14653,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "6e18a50f6e49a8ab",
+   "id": "06bbe10368a8b0b7",
    "title": "Smoothins & Dulcimer & Friends & Co.",
    "type": "stage",
    "date": "2027-01-22",
@@ -14284,6 +14685,35 @@
    "lat": 49.2837602,
    "lon": -123.1069523,
    "priceLabel": "$16"
+  },
+  {
+   "id": "526f6cf8ea12d6eb",
+   "title": "Jacques Greene @ Fortune Sound Club",
+   "type": "other",
+   "date": "2027-01-22",
+   "start": "21:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fortune Sound Club",
+   "address": "147 E Pender St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Jacques Greene at Fortune Sound Club at 2027-01-22T21:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43498169-jacques-greene-at-fortune-sound-club?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28053,
+   "lon": -123.10075,
+   "priceLabel": null
   },
   {
    "id": "e873b7c56ce47c98",
@@ -14320,7 +14750,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "472d4afc5679565a",
+   "id": "032d007310f0054a",
    "title": "Candlelight: Peaky Blinders",
    "type": "concert",
    "date": "2027-01-23",
@@ -14422,7 +14852,7 @@
    "priceLabel": "$12.14"
   },
   {
-   "id": "a027befc55b94d38",
+   "id": "93642baf7b77799d",
    "title": "Abbas Wahab Live in Vancouver",
    "type": "stage",
    "date": "2027-01-23",
@@ -14456,7 +14886,7 @@
    "priceLabel": "$30"
   },
   {
-   "id": "ecf6237e1aa31d2e",
+   "id": "63ab7ea1ae24b7f8",
    "title": "One-Page Score Project",
    "type": "concert",
    "date": "2027-01-23",
@@ -14490,7 +14920,7 @@
    "priceLabel": "$23–$47"
   },
   {
-   "id": "151fb0f496b6f70c",
+   "id": "a36438931d20564b",
    "title": "YUK YUK'S",
    "type": "stage",
    "date": "2027-01-23",
@@ -14524,7 +14954,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "1d71f0f6f04b66af",
+   "id": "9364e3a42b7bd310",
    "title": "Abbas Wahab Live in Vancouver",
    "type": "stage",
    "date": "2027-01-23",
@@ -14592,7 +15022,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "75fdb3947319feb1",
+   "id": "bf31701e337982fe",
    "title": "In Practice Workshop with PuSh Festival Artist Helen Simard (Tiohtià:ke/Montréal)",
    "type": "arts",
    "date": "2027-01-24",
@@ -14626,7 +15056,7 @@
    "priceLabel": "$10–$25"
   },
   {
-   "id": "83d2e13d3251b7a9",
+   "id": "940422488d80c31b",
    "title": "Songs of the Wasteland",
    "type": "stage",
    "date": "2027-01-24",
@@ -14660,7 +15090,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "46f4bd5adb1c8033",
+   "id": "e8c11ef76323450d",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-01-24",
@@ -14694,7 +15124,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "af2b7b360976422c",
+   "id": "2574c4bb54294923",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-24",
@@ -14728,7 +15158,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "6f570f349fbfff7d",
+   "id": "105f2e7f38b561c8",
    "title": "Sauder Capital Markets Challenge 2027",
    "type": "other",
    "date": "2027-01-25",
@@ -14762,7 +15192,7 @@
    "priceLabel": "$200"
   },
   {
-   "id": "bc4c38607704e65d",
+   "id": "069a58edadb68e46",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-26",
@@ -14796,35 +15226,6 @@
    "priceLabel": "Free–$7"
   },
   {
-   "id": "3e0652eb3dffcf92",
-   "title": "Klangkarussell @ Vogue Theatre",
-   "type": "stage",
-   "date": "2027-01-26",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vogue Theatre",
-   "address": "918 Granville Street, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Klangkarussell at Vogue Theatre at 2027-01-26T20:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43506494-klangkarussell-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.27981,
-   "lon": -123.12164,
-   "priceLabel": null
-  },
-  {
    "id": "29c234deea0d21a2",
    "title": "SIMPLE PLAN: BIGGER THAN YOU THINK! Canada Tour",
    "type": "tours",
@@ -14854,7 +15255,7 @@
    "priceLabel": null
   },
   {
-   "id": "ec98e8c66df0e5e7",
+   "id": "958aee50042de8a5",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-27",
@@ -14888,7 +15289,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "1e616d1a102c83d2",
+   "id": "9030e49af4104098",
    "title": "Date Night: Tattoo Your Own Clothes - 18+",
    "type": "stage",
    "date": "2027-01-28",
@@ -14922,7 +15323,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "90524259cf5dae35",
+   "id": "e500f55b37a65cbe",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-28",
@@ -14956,7 +15357,36 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "ae21f3cb421b5ba3",
+   "id": "58da8f2832113c93",
+   "title": "Bonnie 'Prince' Billy @ Hollywood Theatre",
+   "type": "stage",
+   "date": "2027-01-28",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bonnie 'Prince' Billy at Hollywood Theatre at 2027-01-28T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43161047-bonnie-prince-billy-at-hollywood-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26444,
+   "lon": -123.17453,
+   "priceLabel": null
+  },
+  {
+   "id": "8eefdfaa663a1b84",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-28",
@@ -14990,7 +15420,36 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "4ff5a41e0510ca6a",
+   "id": "c5a4ba7ef8c8e6ec",
+   "title": "Bad Suns @ Rickshaw Theatre",
+   "type": "stage",
+   "date": "2027-01-29",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bad Suns at Rickshaw Theatre at 2027-01-29T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43419622-bad-suns-at-rickshaw-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28102,
+   "lon": -123.09853,
+   "priceLabel": null
+  },
+  {
+   "id": "766a74aee164365b",
    "title": "Broden Kelly - Les Fleurs",
    "type": "stage",
    "date": "2027-01-29",
@@ -15024,7 +15483,7 @@
    "priceLabel": "$35.48"
   },
   {
-   "id": "6078ac4968d309d2",
+   "id": "d8db025cfb76c153",
    "title": "home game #20...Jan 29, 2027, vs Coastal at 7pm",
    "type": "sports",
    "date": "2027-01-29",
@@ -15058,7 +15517,36 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "27899baa4a914b0f",
+   "id": "bb0dd7c5d89f9f67",
+   "title": "The Sheepdogs @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-01-29",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "The Sheepdogs at Commodore Ballroom at 2027-01-29T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43474830-sheepdogs-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "priceLabel": null
+  },
+  {
+   "id": "f3605e6bc42cca96",
    "title": "Weird Owl Karaoke: Original Comedy Parody Songs",
    "type": "stage",
    "date": "2027-01-29",
@@ -15126,7 +15614,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "9b22d41e4e1c5484",
+   "id": "1583eceee11b07aa",
    "title": "Broden Kelly - Les Fleurs",
    "type": "stage",
    "date": "2027-01-30",
@@ -15160,7 +15648,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "530fd94dcb97fe30",
+   "id": "3dfbe678f1d6243a",
    "title": "THE COMIC STRIPPERS (19+ ONLY)",
    "type": "stage",
    "date": "2027-01-30",
@@ -15194,7 +15682,36 @@
    "priceLabel": "$43.50–$48.50"
   },
   {
-   "id": "438e5b8ad07e5053",
+   "id": "388ba1d25cea092f",
+   "title": "The Sheepdogs @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-01-30",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "The Sheepdogs at Commodore Ballroom at 2027-01-30T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43474806-sheepdogs-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "priceLabel": null
+  },
+  {
+   "id": "da7476f786489692",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-30",
@@ -15296,7 +15813,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "6f421599ceab3a6b",
+   "id": "3919a554f88f3188",
    "title": "JETS @ STEELERS",
    "type": "sports",
    "date": "2027-01-31",
@@ -15330,7 +15847,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "e326f83b3c65e36b",
+   "id": "0c86046673fdc887",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-31",
@@ -15364,7 +15881,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "56c618a4b3225c6d",
+   "id": "ed2927a5d0d3c4f7",
    "title": "Niki & Friends: A monthly stand-up show",
    "type": "stage",
    "date": "2027-01-31",
@@ -15398,7 +15915,7 @@
    "priceLabel": "$10–$17"
   },
   {
-   "id": "96d00323a104cb39",
+   "id": "7a80481e75142323",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-02-02",
@@ -15500,7 +16017,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "098411ed5e05d163",
+   "id": "9a535c238e71f0fb",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-02-03",
@@ -15534,7 +16051,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "18e3dcbc723f35dd",
+   "id": "cd421c8ada5ae667",
    "title": "Date Night: Festive Lunar Fans",
    "type": "stage",
    "date": "2027-02-04",
@@ -15568,7 +16085,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "c365354af89f0326",
+   "id": "387a3836d1ca6163",
    "title": "Goody Bag",
    "type": "stage",
    "date": "2027-02-04",
@@ -15670,7 +16187,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "395eeee70985322e",
+   "id": "efcb00d3e5aac392",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-02-04",
@@ -15704,7 +16221,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "59b699dfa27d3ac7",
+   "id": "880f3700b86797b5",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-02-04",
@@ -15738,7 +16255,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "9cdc5d8846c89cdc",
+   "id": "6d639101984a2b03",
    "title": "ACA@UBC Conference 2027",
    "type": "other",
    "date": "2027-02-05",
@@ -15772,7 +16289,7 @@
    "priceLabel": "Free–$55"
   },
   {
-   "id": "de76b8e5d5df3c0f",
+   "id": "816121aa4a9663e6",
    "title": "Vancouver Taboo Show - Adult Lifestyle & Wellness Expo 2027",
    "type": "market",
    "date": "2027-02-05",
@@ -15806,7 +16323,7 @@
    "priceLabel": "$24.99–$149.99"
   },
   {
-   "id": "6a457ab514cdf592",
+   "id": "69f35e059b25c6d9",
    "title": "home game #21...Feb 5, 2027, vs Burnaby at 7pm",
    "type": "sports",
    "date": "2027-02-05",
@@ -15840,7 +16357,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "f3b285dac341441d",
+   "id": "76a3f0209c409bc3",
    "title": "Spontaneous Shakespeare",
    "type": "stage",
    "date": "2027-02-05",
@@ -15908,7 +16425,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "6c7d9e1b575dc3ce",
+   "id": "12eee0e2b234cb14",
    "title": "Wyatt Feegrado",
    "type": "stage",
    "date": "2027-02-05",
@@ -15942,7 +16459,7 @@
    "priceLabel": "$30"
   },
   {
-   "id": "2fe1af0cb341beef",
+   "id": "25938fc05244bb0d",
    "title": "Character Sketch Lab: Sketch Comedy",
    "type": "stage",
    "date": "2027-02-05",
@@ -16010,7 +16527,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "2121ba5732b7a35f",
+   "id": "ba0243bdbf23772d",
    "title": "Wyatt Feegrado",
    "type": "stage",
    "date": "2027-02-06",
@@ -16078,7 +16595,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "0848969fd984221c",
+   "id": "3a6b1e4ce10e6040",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2027-02-06",
@@ -16146,7 +16663,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "81bb2851aff76162",
+   "id": "ada1ac026b0f9afd",
    "title": "TRAPPERS @ STEELERS",
    "type": "sports",
    "date": "2027-02-07",
@@ -16180,7 +16697,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "768607321b650f27",
+   "id": "ef6d9916802911b5",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-02-07",
@@ -16316,7 +16833,7 @@
    "priceLabel": "$24 - $34"
   },
   {
-   "id": "3018bce51f74cf6a",
+   "id": "42107628135c51a5",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-02-09",
@@ -16413,7 +16930,7 @@
    "priceLabel": null
   },
   {
-   "id": "e1730321271973b6",
+   "id": "7a6af23f741d62da",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-02-10",
@@ -16447,7 +16964,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "c40246babc569f67",
+   "id": "314332c29a93f1b8",
    "title": "André Bessette & Josh Cameron",
    "type": "stage",
    "date": "2027-02-11",
@@ -16578,7 +17095,7 @@
    "priceLabel": null
   },
   {
-   "id": "4bd0964a0ffa2097",
+   "id": "0d5954867b56fbb9",
    "title": "home game #22...Feb 12, 2027, vs Richmond at 7pm",
    "type": "sports",
    "date": "2027-02-12",
@@ -16612,7 +17129,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "05fd44099689ad43",
+   "id": "3e172f8b4d8d6b02",
    "title": "I'm A Soulman",
    "type": "concert",
    "date": "2027-02-12",
@@ -16646,7 +17163,7 @@
    "priceLabel": "$61.40–$67"
   },
   {
-   "id": "a4aa7fff0acfe125",
+   "id": "92b86ab5f5f53f05",
    "title": "Behind the Keys 2027",
    "type": "concert",
    "date": "2027-02-12",
@@ -16748,7 +17265,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "5afe89278d46e321",
+   "id": "975bb1ae995de2df",
    "title": "Punch Up! Comedy",
    "type": "stage",
    "date": "2027-02-12",
@@ -16816,7 +17333,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "f56300dc654c2811",
+   "id": "ea309dac3f6394ea",
    "title": "Sara Naeini, Reza Rohani and Orchestra - Vancouver",
    "type": "concert",
    "date": "2027-02-13",
@@ -16850,7 +17367,7 @@
    "priceLabel": "$69–$175"
   },
   {
-   "id": "4526b57c9f59ef22",
+   "id": "6a518b704b2b3a11",
    "title": "ARMIN YOSO - With Live Band - Vancouver",
    "type": "concert",
    "date": "2027-02-13",
@@ -16884,7 +17401,7 @@
    "priceLabel": "$40–$55"
   },
   {
-   "id": "9df22c5a274d20d1",
+   "id": "4cc2aaad03604f90",
    "title": "SOCKEYES @ STEELERS",
    "type": "sports",
    "date": "2027-02-13",
@@ -16986,7 +17503,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "ae9f1be9961c0de7",
+   "id": "4f4b2f6d441a38f9",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2027-02-13",
@@ -17088,7 +17605,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "a63b396aa1343cf4",
+   "id": "ccfdbdc29f3a3c24",
    "title": "Melodies in Motion - Symphonic Hollywood",
    "type": "concert",
    "date": "2027-02-14",
@@ -17122,7 +17639,7 @@
    "priceLabel": "$18–$282"
   },
   {
-   "id": "572e08e09f1e4582",
+   "id": "93bff0e56a9e141b",
    "title": "Comedy Speed Date: Valentine’s Day Edition",
    "type": "stage",
    "date": "2027-02-14",
@@ -17190,7 +17707,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "6d341869647d64fb",
+   "id": "83bc16b04076008c",
    "title": "Daal Band Live in Vancouver",
    "type": "concert",
    "date": "2027-02-14",
@@ -17224,7 +17741,7 @@
    "priceLabel": "$99.95–$149.95"
   },
   {
-   "id": "57fa58e1d233ebd4",
+   "id": "4b90b2846debce8c",
    "title": "home game #23...Feb 19, 2027, vs Burnaby at 7pm",
    "type": "sports",
    "date": "2027-02-19",
@@ -17290,6 +17807,35 @@
    "lat": 49.2805117,
    "lon": -123.1194312,
    "priceLabel": "$20–$48"
+  },
+  {
+   "id": "0b824e828c98aedc",
+   "title": "Deerhoof @ Rickshaw Theatre",
+   "type": "stage",
+   "date": "2027-02-19",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Deerhoof at Rickshaw Theatre at 2027-02-19T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43469850-deerhoof-at-rickshaw-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28102,
+   "lon": -123.09853,
+   "priceLabel": null
   },
   {
    "id": "04b6ba1592f7ae63",
@@ -17462,7 +18008,7 @@
    "priceLabel": "$20–$30"
   },
   {
-   "id": "a191f73f4648ca6e",
+   "id": "c1be49436fecdca4",
    "title": "Sugar Sammy in Vancouver - 2027",
    "type": "stage",
    "date": "2027-02-20",
@@ -17496,7 +18042,7 @@
    "priceLabel": "$49.99–$99.99"
   },
   {
-   "id": "6c983dfb0208e40f",
+   "id": "4d8425fd92645b7a",
    "title": "Charmaine Lee",
    "type": "concert",
    "date": "2027-02-20",
@@ -17530,7 +18076,36 @@
    "priceLabel": "$20–$41"
   },
   {
-   "id": "2a570e6668372d52",
+   "id": "67a9ba640bfd3269",
+   "title": "Sylvan Esso @ Vogue Theatre",
+   "type": "stage",
+   "date": "2027-02-20",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Sylvan Esso at Vogue Theatre at 2027-02-20T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43272793-sylvan-esso-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27981,
+   "lon": -123.12164,
+   "priceLabel": null
+  },
+  {
+   "id": "a540c2cd93dc50c2",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2027-02-20",
@@ -17598,7 +18173,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "93be7fde8d02271b",
+   "id": "8abd190393b10e02",
    "title": "SIPPY at SUBculture Saturdays [Vancouver]",
    "type": "rave",
    "date": "2027-02-20",
@@ -17632,7 +18207,7 @@
    "priceLabel": "$25–$150"
   },
   {
-   "id": "03e5f4004bec9704",
+   "id": "2e86523105fc8a9e",
    "title": "home game #24...Feb 21, 27, vs Ridge Meadows at 4pm Sunday",
    "type": "sports",
    "date": "2027-02-21",
@@ -17666,7 +18241,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "1620a36b9b6d1d46",
+   "id": "8a57bff56bd37e06",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-02-21",
@@ -17698,6 +18273,35 @@
    "lat": 49.2430781,
    "lon": -122.9690762,
    "priceLabel": "$10–$15"
+  },
+  {
+   "id": "1f5f51efe1c25d43",
+   "title": "Blue October @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-02-25",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Blue October at Commodore Ballroom at 2027-02-25T18:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43212643-blue-october-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "priceLabel": null
   },
   {
    "id": "11b4e15fa8aa6b75",

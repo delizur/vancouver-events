@@ -1,41 +1,12 @@
 {
  "id": "tavily",
  "name": "Web search",
- "lastAttempt": "2026-11-29T12:33:38.601Z",
- "lastSuccess": "2026-11-29T12:33:38.601Z",
+ "lastAttempt": "2026-11-29T18:43:45.426Z",
+ "lastSuccess": "2026-11-29T18:43:45.426Z",
  "status": "ok",
- "count": 104,
- "message": "15 searches (15 credits); 50 pages read, 2 not allowed by robots.txt, 0 on blocked sites, 8 failed",
+ "count": 142,
+ "message": "15 searches (15 credits); 42 pages read, 1 not allowed by robots.txt, 0 on blocked sites, 8 failed",
  "events": [
-  {
-   "id": "ff2b5d7e1a6cab4d",
-   "title": "BASS BREAKERS - 90s Rave",
-   "type": "rave",
-   "date": "2026-03-06",
-   "start": "20:00",
-   "end": "02:00",
-   "endDate": "2026-03-07",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Leo's Clothing Supply, Granville Street, Vancouver, BC, Canada",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": null,
-   "image": null,
-   "sources": [
-    {
-     "name": "bouncelife.com",
-     "url": "https://www.bouncelife.com/events/69a0dfaef508fbd20fc395a1"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": []
-  },
   {
    "id": "7c6efbee44037479",
    "title": "Yung Gravy @ Vogue Theatre",
@@ -1429,238 +1400,6 @@
    "_hints": []
   },
   {
-   "id": "0ccbef0dcaec7e1f",
-   "title": "Thievery Corporation @ Commodore Ballroom",
-   "type": "other",
-   "date": "2027-01-01",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Commodore Ballroom",
-   "address": "868 Granville Street, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Thievery Corporation at Commodore Ballroom at 2027-01-01T19:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43489827-thievery-corporation-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28065,
-   "lon": -123.12089,
-   "_hints": []
-  },
-  {
-   "id": "c96f34b3570fa348",
-   "title": "Thievery Corporation @ Commodore Ballroom",
-   "type": "other",
-   "date": "2027-01-02",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Commodore Ballroom",
-   "address": "868 Granville Street, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Thievery Corporation at Commodore Ballroom at 2027-01-02T20:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43504215-thievery-corporation-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28065,
-   "lon": -123.12089,
-   "_hints": []
-  },
-  {
-   "id": "3e0652eb3dffcf92",
-   "title": "Klangkarussell @ Vogue Theatre",
-   "type": "stage",
-   "date": "2027-01-26",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vogue Theatre",
-   "address": "918 Granville Street, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Klangkarussell at Vogue Theatre at 2027-01-26T20:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43506494-klangkarussell-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.27981,
-   "lon": -123.12164,
-   "_hints": []
-  },
-  {
-   "id": "dfb64e2f4ea3cde9",
-   "title": "Romare @ Fox Cabaret",
-   "type": "stage",
-   "date": "2027-02-10",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Fox Cabaret",
-   "address": "2321 Main St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Romare at Fox Cabaret at 2027-02-10T20:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43426439-romare-at-fox-cabaret?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.26426,
-   "lon": -123.10118,
-   "_hints": []
-  },
-  {
-   "id": "d6980c26c7be541c",
-   "title": "Angélique Kidjo @ Chan Centre for the Performing Arts",
-   "type": "arts",
-   "date": "2027-05-02",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Chan Centre for the Performing Arts",
-   "address": "6265 Crescent Road, UBC, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Angélique Kidjo at Chan Centre for the Performing Arts at 2027-05-02T19:30:00-0700",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43250690-angelique-kidjo-at-chan-centre-for-the-performing-arts?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.26831,
-   "lon": -123.25789,
-   "_hints": []
-  },
-  {
-   "id": "4ac09d87798621af",
-   "title": "Scott Bradlee's Postmodern Jukebox @ The Centre in Vancouver",
-   "type": "other",
-   "date": "2027-05-11",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Centre in Vancouver",
-   "address": "777 Homer St., Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Scott Bradlee's Postmodern Jukebox at The Centre in Vancouver at 2027-05-11T20:00:00-0700",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43487238-scott-bradlees-postmodern-jukebox-at-centre-in-vancouver?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28006,
-   "lon": -123.12446,
-   "_hints": []
-  },
-  {
-   "id": "3f5eb30c0d614571",
-   "title": "Too Many Zooz @ The Pearl",
-   "type": "other",
-   "date": "2027-05-15",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Pearl",
-   "address": "881 Granville St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Too Many Zooz at The Pearl at 2027-05-15T19:00:00-0700",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43428697-too-many-zooz-at-pearl?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28071,
-   "lon": -123.12143,
-   "_hints": []
-  },
-  {
-   "id": "a4fb605d20784159",
-   "title": "Leon Bridges @ Freedom Mobile Arch",
-   "type": "other",
-   "date": "2027-08-14",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Freedom Mobile Arch",
-   "address": "2901 E Hastings St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "description": "Leon Bridges and KOKOROKO at Freedom Mobile Arch at 2027-08-14T19:30:00-0700",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43457658-leon-bridges-at-freedom-mobile-arch?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28607,
-   "lon": -123.03697,
-   "_hints": []
-  },
-  {
    "id": "0e8a193e31a987e9",
    "title": "Olivia Rodrigo: The Unraveled Tour",
    "type": "tours",
@@ -2818,6 +2557,1369 @@
    ],
    "lat": 49.2644464,
    "lon": -123.1745456,
+   "_hints": []
+  },
+  {
+   "id": "8e539480e930defb",
+   "title": "Peach Pit @ Commodore Ballroom",
+   "type": "other",
+   "date": "2026-12-13",
+   "start": "17:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Peach Pit, Concrete Vehicles, and Kingfishr at Commodore Ballroom at 2026-12-13T17:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43527550-peach-pit-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "77702ce316581cdc",
+   "title": "Peach Pit @ Commodore Ballroom",
+   "type": "other",
+   "date": "2026-12-13",
+   "start": "12:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Peach Pit and Janky Bungag at Commodore Ballroom at 2026-12-13T12:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43527571-peach-pit-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "ea0243eec1de518f",
+   "title": "Rush @ Rogers Arena",
+   "type": "other",
+   "date": "2026-12-15",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rogers Arena",
+   "address": "800 Griffiths Way, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Rush at Rogers Arena at 2026-12-15",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/42990197-rush-at-rogers-arena?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27766,
+   "lon": -123.10811,
+   "_hints": []
+  },
+  {
+   "id": "084ef7ef4598a7c1",
+   "title": "Rush @ Rogers Arena",
+   "type": "other",
+   "date": "2026-12-17",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rogers Arena",
+   "address": "800 Griffiths Way, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Rush at Rogers Arena at 2026-12-17",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/42990201-rush-at-rogers-arena?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27766,
+   "lon": -123.10811,
+   "_hints": []
+  },
+  {
+   "id": "ef802bb1eaff9836",
+   "title": "Matthew Good @ Casino Vancouver",
+   "type": "other",
+   "date": "2026-12-18",
+   "start": "19:50",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Casino Vancouver",
+   "address": "Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Matthew Good at Casino Vancouver at 2026-12-18T19:50:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43407215-matthew-good-at-casino-vancouver?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.22768,
+   "lon": -122.83765,
+   "_hints": []
+  },
+  {
+   "id": "84b8ac4e128799c1",
+   "title": "Matthew Good @ Casino Vancouver",
+   "type": "other",
+   "date": "2026-12-19",
+   "start": "19:50",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Casino Vancouver",
+   "address": "Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Matthew Good at Casino Vancouver at 2026-12-19T19:50:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43407212-matthew-good-at-casino-vancouver?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.22768,
+   "lon": -122.83765,
+   "_hints": []
+  },
+  {
+   "id": "f503a625cdce5c5f",
+   "title": "Felix Cartal @ Commodore Ballroom",
+   "type": "other",
+   "date": "2026-12-26",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Felix Cartal at Commodore Ballroom at 2026-12-26T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43447123-felix-cartal-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "c6197012508756f5",
+   "title": "Lord Huron @ Orpheum Theatre",
+   "type": "stage",
+   "date": "2027-01-05",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum Theatre",
+   "address": "601 Smithe St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Lord Huron at Orpheum Theatre at 2027-01-05T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43353394-lord-huron-at-orpheum-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2798,
+   "lon": -123.12042,
+   "_hints": []
+  },
+  {
+   "id": "9862f1875af1322e",
+   "title": "Lord Huron @ Orpheum Theatre",
+   "type": "stage",
+   "date": "2027-01-06",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum Theatre",
+   "address": "601 Smithe St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Lord Huron at Orpheum Theatre at 2027-01-06T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43353395-lord-huron-at-orpheum-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2798,
+   "lon": -123.12042,
+   "_hints": []
+  },
+  {
+   "id": "ab5f8e168d4f7398",
+   "title": "Purity Ring @ Fortune Night Club",
+   "type": "other",
+   "date": "2027-01-15",
+   "start": "21:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fortune Night Club",
+   "address": "147 E Pender St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Purity Ring at Fortune Night Club at 2027-01-15T21:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43465161-purity-ring-at-fortune-night-club?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28052,
+   "lon": -123.10073,
+   "_hints": []
+  },
+  {
+   "id": "9c8a730bfcb3151d",
+   "title": "Grouper @ The Chan Centre",
+   "type": "other",
+   "date": "2027-01-17",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Chan Centre",
+   "address": "Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Grouper at The Chan Centre at 2027-01-17",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43456760-grouper-at-chan-centre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": []
+  },
+  {
+   "id": "ad385e50e1185bf2",
+   "title": "Black Flag @ The WISE Hall",
+   "type": "other",
+   "date": "2027-01-17",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The WISE Hall",
+   "address": "1882 Adanac St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Black Flag at The WISE Hall at 2027-01-17",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43532132-black-flag-at-wise-hall?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2773,
+   "lon": -123.06607,
+   "_hints": []
+  },
+  {
+   "id": "10e022abd95377d4",
+   "title": "Bill Callahan @ The Pearl",
+   "type": "other",
+   "date": "2027-01-18",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Pearl",
+   "address": "881 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bill Callahan at The Pearl at 2027-01-18T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43522688-bill-callahan-at-pearl?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28071,
+   "lon": -123.12143,
+   "_hints": []
+  },
+  {
+   "id": "0a49c1c5e3035088",
+   "title": "Bill Callahan @ The Pearl",
+   "type": "other",
+   "date": "2027-01-19",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Pearl",
+   "address": "881 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bill Callahan at The Pearl at 2027-01-19T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43491569-bill-callahan-at-pearl?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28071,
+   "lon": -123.12143,
+   "_hints": []
+  },
+  {
+   "id": "8992e0769effa95b",
+   "title": "Bill Callahan @ The Pearl",
+   "type": "other",
+   "date": "2027-01-20",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Pearl",
+   "address": "881 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bill Callahan at The Pearl at 2027-01-20",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43503210-bill-callahan-at-pearl?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28071,
+   "lon": -123.12143,
+   "_hints": []
+  },
+  {
+   "id": "f61ce5adbd6cbba6",
+   "title": "City of the Sun @ Fox Cabaret",
+   "type": "stage",
+   "date": "2027-01-21",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fox Cabaret",
+   "address": "2321 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "City of the Sun at Fox Cabaret at 2027-01-21T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43320791-city-of-the-sun-at-fox-cabaret?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26426,
+   "lon": -123.10118,
+   "_hints": []
+  },
+  {
+   "id": "526f6cf8ea12d6eb",
+   "title": "Jacques Greene @ Fortune Sound Club",
+   "type": "other",
+   "date": "2027-01-22",
+   "start": "21:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fortune Sound Club",
+   "address": "147 E Pender St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Jacques Greene at Fortune Sound Club at 2027-01-22T21:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43498169-jacques-greene-at-fortune-sound-club?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28053,
+   "lon": -123.10075,
+   "_hints": []
+  },
+  {
+   "id": "58da8f2832113c93",
+   "title": "Bonnie 'Prince' Billy @ Hollywood Theatre",
+   "type": "stage",
+   "date": "2027-01-28",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bonnie 'Prince' Billy at Hollywood Theatre at 2027-01-28T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43161047-bonnie-prince-billy-at-hollywood-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26444,
+   "lon": -123.17453,
+   "_hints": []
+  },
+  {
+   "id": "c5a4ba7ef8c8e6ec",
+   "title": "Bad Suns @ Rickshaw Theatre",
+   "type": "stage",
+   "date": "2027-01-29",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Bad Suns at Rickshaw Theatre at 2027-01-29T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43419622-bad-suns-at-rickshaw-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28102,
+   "lon": -123.09853,
+   "_hints": []
+  },
+  {
+   "id": "bb0dd7c5d89f9f67",
+   "title": "The Sheepdogs @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-01-29",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "The Sheepdogs at Commodore Ballroom at 2027-01-29T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43474830-sheepdogs-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "388ba1d25cea092f",
+   "title": "The Sheepdogs @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-01-30",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "The Sheepdogs at Commodore Ballroom at 2027-01-30T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43474806-sheepdogs-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "dfb64e2f4ea3cde9",
+   "title": "Romare @ Fox Cabaret",
+   "type": "stage",
+   "date": "2027-02-10",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fox Cabaret",
+   "address": "2321 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Romare at Fox Cabaret at 2027-02-10T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43426439-romare-at-fox-cabaret?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26426,
+   "lon": -123.10118,
+   "_hints": []
+  },
+  {
+   "id": "0b824e828c98aedc",
+   "title": "Deerhoof @ Rickshaw Theatre",
+   "type": "stage",
+   "date": "2027-02-19",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Deerhoof at Rickshaw Theatre at 2027-02-19T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43469850-deerhoof-at-rickshaw-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28102,
+   "lon": -123.09853,
+   "_hints": []
+  },
+  {
+   "id": "67a9ba640bfd3269",
+   "title": "Sylvan Esso @ Vogue Theatre",
+   "type": "stage",
+   "date": "2027-02-20",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Sylvan Esso at Vogue Theatre at 2027-02-20T20:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43272793-sylvan-esso-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27981,
+   "lon": -123.12164,
+   "_hints": []
+  },
+  {
+   "id": "1f5f51efe1c25d43",
+   "title": "Blue October @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-02-25",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Blue October at Commodore Ballroom at 2027-02-25T18:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43212643-blue-october-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "24c31086a49e420f",
+   "title": "Caroline Rose @ Biltmore Cabaret",
+   "type": "stage",
+   "date": "2027-03-04",
+   "start": "18:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Biltmore Cabaret",
+   "address": "2755 Prince Edward St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Caroline Rose at Biltmore Cabaret at 2027-03-04T18:30:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43505082-caroline-rose-at-biltmore-cabaret?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26041,
+   "lon": -123.09668,
+   "_hints": []
+  },
+  {
+   "id": "8afcd5aaaa704ebc",
+   "title": "CHVRCHES @ Vogue Theatre",
+   "type": "stage",
+   "date": "2027-03-05",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "CHVRCHES at Vogue Theatre at 2027-03-05T19:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43478986-chvrches-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27981,
+   "lon": -123.12164,
+   "_hints": []
+  },
+  {
+   "id": "4f1c0b545780e2f2",
+   "title": "Frank Turner @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-03-10",
+   "start": "18:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Frank Turner and Frank Turner & the Sleeping Souls at Commodore Ballroom at 2027-03-10T18:30:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43486459-frank-turner-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "9b724b594760fce9",
+   "title": "Clutch @ Queen Elizabeth Theatre",
+   "type": "stage",
+   "date": "2027-03-14",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Queen Elizabeth Theatre",
+   "address": "630 Hamilton St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Clutch, Corrosion of Conformity, Agnostic Front, and Chuck Ragan at Queen Elizabeth Theatre at 2027-03-14T19:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43510253-clutch-at-queen-elizabeth-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28039,
+   "lon": -123.11266,
+   "_hints": []
+  },
+  {
+   "id": "b404b09f6b5dc21e",
+   "title": "Teenage Fanclub @ Vogue Theatre",
+   "type": "stage",
+   "date": "2027-03-15",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Teenage Fanclub at Vogue Theatre at 2027-03-15T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43522449-teenage-fanclub-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27981,
+   "lon": -123.12164,
+   "_hints": []
+  },
+  {
+   "id": "2162deb881a5b03f",
+   "title": "Beach Bunny @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-03-18",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Beach Bunny and Daisy Grenade at Commodore Ballroom at 2027-03-18T19:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43510274-beach-bunny-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "e5f2442f9512c56a",
+   "title": "Melissa Etheridge @ River Rock Casino",
+   "type": "concert",
+   "date": "2027-03-23",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "River Rock Casino",
+   "address": "8811 River Rd, Richmond",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Melissa Etheridge at River Rock Casino at 2027-03-23T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43512041-melissa-etheridge-at-river-rock-casino?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.19627,
+   "lon": -123.12675,
+   "_hints": []
+  },
+  {
+   "id": "51cdf9e6ae7d23b6",
+   "title": "Melissa Etheridge - Rise Again 2027 @ River Rock Casino Resort",
+   "type": "concert",
+   "date": "2027-03-23",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "River Rock Casino Resort",
+   "address": "8811 River Rd, Richmond",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Melissa Etheridge - Rise Again 2027 at River Rock Casino Resort at 2027-03-23T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/festivals/3813266-melissa-etheridge-rise-again/id/43508050-melissa-etheridge--rise-again-2027?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.19625,
+   "lon": -123.12768,
+   "_hints": []
+  },
+  {
+   "id": "43867582b322b231",
+   "title": "Death from Above 1979 @ Vogue Theatre",
+   "type": "stage",
+   "date": "2027-03-26",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Death from Above 1979 at Vogue Theatre at 2027-03-26T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43231959-death-from-above-1979-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27981,
+   "lon": -123.12164,
+   "_hints": []
+  },
+  {
+   "id": "e648ef8cfd47e4ea",
+   "title": "Vacations @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-03-26",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Vacations at Commodore Ballroom at 2027-03-26T19:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43451266-vacations-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "0fbeb369fcd7c3da",
+   "title": "Staind @ Rogers Arena",
+   "type": "other",
+   "date": "2027-03-29",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rogers Arena",
+   "address": "800 Griffiths Way, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Staind, Seether, Hoobastank, and Hinder at Rogers Arena at 2027-03-29T18:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43452431-staind-at-rogers-arena?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27766,
+   "lon": -123.10811,
+   "_hints": []
+  },
+  {
+   "id": "fdaf7e9bec53be41",
+   "title": "Nothing But Thieves @ Queen Elizabeth Theatre",
+   "type": "stage",
+   "date": "2027-03-30",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Queen Elizabeth Theatre",
+   "address": "630 Hamilton St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Nothing But Thieves at Queen Elizabeth Theatre at 2027-03-30T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43237398-nothing-but-thieves-at-queen-elizabeth-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28039,
+   "lon": -123.11266,
+   "_hints": []
+  },
+  {
+   "id": "541666da4b9ef6fe",
+   "title": "Thao & The Get Down Stay Down @ Fox Cabaret",
+   "type": "stage",
+   "date": "2027-04-01",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fox Cabaret",
+   "address": "2321 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Thao & The Get Down Stay Down at Fox Cabaret at 2027-04-01T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43451343-thao-and-the-get-down-stay-down-at-fox-cabaret?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26426,
+   "lon": -123.10118,
+   "_hints": []
+  },
+  {
+   "id": "affc58314131a1a4",
+   "title": "The Damned @ Commodore Ballroom",
+   "type": "other",
+   "date": "2027-04-03",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Commodore Ballroom",
+   "address": "868 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "The Damned at Commodore Ballroom at 2027-04-03T19:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43473596-damned-at-commodore-ballroom?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28065,
+   "lon": -123.12089,
+   "_hints": []
+  },
+  {
+   "id": "9cca0cf0d71850cf",
+   "title": "Nickelback @ Rogers Arena",
+   "type": "other",
+   "date": "2027-04-09",
+   "start": "18:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rogers Arena",
+   "address": "800 Griffiths Way, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Nickelback at Rogers Arena at 2027-04-09T18:30:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43455971-nickelback-at-rogers-arena?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27766,
+   "lon": -123.10811,
+   "_hints": []
+  },
+  {
+   "id": "d6822567a27ae7e4",
+   "title": "Nick Cave @ Queen Elizabeth Theatre",
+   "type": "stage",
+   "date": "2027-04-09",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Queen Elizabeth Theatre",
+   "address": "630 Hamilton St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Nick Cave at Queen Elizabeth Theatre at 2027-04-09T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43505181-nick-cave-at-queen-elizabeth-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28039,
+   "lon": -123.11266,
+   "_hints": []
+  },
+  {
+   "id": "1d72b77b44b30b98",
+   "title": "Gus Dapperton @ Hollywood Theatre",
+   "type": "stage",
+   "date": "2027-04-09",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Gus Dapperton at Hollywood Theatre at 2027-04-09T19:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43484815-gus-dapperton-at-hollywood-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26444,
+   "lon": -123.17453,
+   "_hints": []
+  },
+  {
+   "id": "4f5d2bbdb00276b5",
+   "title": "Dan Mangan @ Orpheum Theatre",
+   "type": "stage",
+   "date": "2027-04-10",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum Theatre",
+   "address": "601 Smithe St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Dan Mangan at Orpheum Theatre at 2027-04-10T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43497618-dan-mangan-at-orpheum-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2798,
+   "lon": -123.12042,
+   "_hints": []
+  },
+  {
+   "id": "02b695b69d2d1c10",
+   "title": "Charlie Cunningham @ St. James Community Square",
+   "type": "festival",
+   "date": "2027-04-11",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "St. James Community Square",
+   "address": "3214 West 10th Avenue, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Charlie Cunningham at St. James Community Square at 2027-04-11T19:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43522735-charlie-cunningham-at-st-james-community-square?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26327,
+   "lon": -123.17624,
+   "_hints": []
+  },
+  {
+   "id": "3a9c5906d455edf0",
+   "title": "Tyler Hilton @ Biltmore Cabaret",
+   "type": "stage",
+   "date": "2027-04-12",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Biltmore Cabaret",
+   "address": "2755 Prince Edward St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Tyler Hilton at Biltmore Cabaret at 2027-04-12T20:00:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43376908-tyler-hilton-at-biltmore-cabaret?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26041,
+   "lon": -123.09668,
+   "_hints": []
+  },
+  {
+   "id": "1643701d4c59da17",
+   "title": "A Perfect Circle @ Doug Mitchell Thunderbird Sports Centre",
+   "type": "other",
+   "date": "2027-04-13",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Doug Mitchell Thunderbird Sports Centre",
+   "address": "6066 Thunderbird Blvd., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "A Perfect Circle and Puscifer at Doug Mitchell Thunderbird Sports Centre at 2027-04-13T19:30:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43441049-a-perfect-circle-at-doug-mitchell-thunderbird-sports-centre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26036,
+   "lon": -123.24196,
+   "_hints": []
+  },
+  {
+   "id": "eaecf138474c1fc5",
+   "title": "Carly Rae Jepsen @ Orpheum Theatre",
+   "type": "stage",
+   "date": "2027-04-18",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum Theatre",
+   "address": "601 Smithe St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "description": "Carly Rae Jepsen and Carol Ades at Orpheum Theatre at 2027-04-18T19:30:00-0700",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43445393-carly-rae-jepsen-at-orpheum-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2798,
+   "lon": -123.12042,
    "_hints": []
   },
   {
