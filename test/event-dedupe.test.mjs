@@ -39,6 +39,8 @@ test('title matching ignores case, punctuation, years and filler words', () => {
   assert.ok(titlesMatch('VANDUSEN FESTIVAL OF LIGHTS', 'VanDusen Festival of lights'));
   assert.ok(titlesMatch('Example Night Market 2026', 'Example Night Market'));
   assert.ok(!titlesMatch('Example Night Market', 'Example Night Run'));
+  // Real pair from Showpass (2026-11-29) that was wrongly merged.
+  assert.ok(!titlesMatch('UBC REC x GSS: Yoga Class Fall 2026', 'UBC REC x GSS: Pilates Class Fall 2026'));
 });
 
 test('the same event from two sources becomes one, keeping both links', () => {

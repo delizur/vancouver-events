@@ -12,9 +12,11 @@
 import { readFile, writeFile, mkdir, appendFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { makeEvent, priceLabel } from './lib/event.mjs';
+import { nonEventReason } from './lib/nonevent.mjs';
+import { timeText, sourceLinks, moreText } from './docs/js/format.js';
 import { classify, TYPES } from './lib/classify.mjs';
 import { dedupe } from './lib/dedupe.mjs';
 import { todayLocal, addDays, TZ } from './lib/time.mjs';
@@ -78,8 +80,28 @@ export async function runSource(src, ctx, previous) {
     } else {
       raw = await src.collect(ctx);
     }
-    const events = raw.map(makeEvent).filter(Boolean);
-    const dropped = raw.length - events.length;
+    // Not events at all: memberships, fees, passes... (counted by reason).
+    const skipped = { ...(raw.skipped || {}) };
+    const kept = raw.filter((r) => {
+      const why = nonEventReason(r.title);
+      if (why) skipped[why] = (skipped[why] || 0) + 1;
+      return !why;
+    });
+    // Sorted into a type here, while the full description is still at hand
+    // (the stored one is shortened).
+    const events = kept.map((r) => {
+      const ev = makeEvent(r);
+      if (ev && !ev.type) ev.type = classify({ ...ev, description: typeof r.description === 'string' ? r.description : ev.description });
+      return ev;
+    }).filter(Boolean);
+    const dropped = kept.length - events.length;
+    const notes = [];
+    if (dropped) notes.push(`${dropped} listing(s) skipped (no date or no link)`);
+    const nSkipped = Object.values(skipped).reduce((a, b) => a + b, 0);
+    if (nSkipped) {
+      notes.push(`${nSkipped} listing(s) left out (not events or no date): `
+        + Object.entries(skipped).sort((a, b) => b[1] - a[1]).map(([k, v]) => `${k} ${v}`).join(', '));
+    }
 
     // A source that suddenly returns nothing is more likely broken than empty.
     const prevCount = previous?.events?.length || 0;
@@ -96,7 +118,8 @@ export async function runSource(src, ctx, previous) {
         status: 'ok',
         lastSuccess: now,
         count: events.length,
-        message: dropped ? `${dropped} listing(s) skipped (no date or no link)` : null,
+        message: notes.length ? notes.join('; ') : null,
+        skipped: nSkipped ? skipped : undefined,
       },
       events,
     };
@@ -159,9 +182,9 @@ function summaryMarkdown(out) {
     + TYPES.filter((t) => byType[t.id]).map((t) => `${t.label} ${byType[t.id]}`).join(' · '));
   lines.push('', '| Date | Time | Type | Event | Venue | Sources |', '|---|---|---|---|---|---|');
   for (const e of out.events.slice(0, 25)) {
-    const time = e.start ? `${e.start}${e.end ? '–' + e.end : ''}` : 'Time not listed';
-    const date = e.endDate && e.multiDay ? `${e.date} → ${e.endDate}` : e.date;
-    lines.push(`| ${date} | ${time} | ${e.type} | ${e.title.replace(/\|/g, '/')} | ${(e.venue || '').replace(/\|/g, '/')} | ${e.sources.map((s) => `[${s.name}](${s.url})`).join(', ')} |`);
+    const date = e.endDate && (e.multiDay || e.multipleDates) ? `${e.date} → ${e.endDate}` : e.date;
+    const links = sourceLinks(e.sources).map((s) => `[${s.name}](${s.url})${s.more ? ' ' + moreText(s.more) : ''}`).join(', ');
+    lines.push(`| ${date} | ${timeText(e)} | ${e.type} | ${e.title.replace(/\|/g, '/')} | ${(e.venue || '').replace(/\|/g, '/')} | ${links} |`);
   }
   return lines.join('\n') + '\n';
 }
@@ -216,7 +239,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   return allFailed ? 1 : 0;
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) {
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   main().then((code) => process.exit(code), (err) => {
     console.error(err);
     process.exit(1);

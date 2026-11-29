@@ -32,7 +32,7 @@ test('Ticketmaster: times, overnight end, prices, skipped listings', () => {
 });
 
 test('Showpass: real sample converts to Vancouver time with prices and links', () => {
-  const evs = showpass.parse(JSON.parse(read('showpass-discovery.json')), ctx);
+  const evs = showpass.parse(JSON.parse(read('showpass.json')), ctx);
   const market = evs.find((e) => e.title.startsWith('Vancouver Christmas Market'));
   assert.deepEqual([market.date, market.start, market.endDate, market.end], ['2026-11-28', '11:30', '2026-12-24', '20:00']);
   assert.deepEqual(market.price, { min: 0, max: 22.99, currency: 'CAD' });

@@ -1,89 +1,1531 @@
 {
-  "_note": "SAMPLE DATA. The first two results were copied field-by-field from a real Showpass Discovery API response on 2026-11-28 (not every field was kept). The third result is invented test data, marked [TEST].",
-  "count": 3,
-  "next": null,
-  "previous": null,
-  "page_number": 1,
-  "num_pages": 1,
-  "results": [
+ "_note": "TEST DATA for automated tests. pages[0]: 2 events copied from a real Showpass Discovery response on 2026-11-28 plus 1 invented [TEST] event. pages[1] and details: real records copied from Showpass on 2026-11-29 (descriptions shortened). Not a live collection.",
+ "pages": [
+  {
+   "_note": "SAMPLE DATA. The first two results were copied field-by-field from a real Showpass Discovery API response on 2026-11-28 (not every field was kept). The third result is invented test data, marked [TEST].",
+   "count": 3,
+   "next": null,
+   "previous": null,
+   "page_number": 1,
+   "num_pages": 1,
+   "results": [
     {
-      "uuid": "6bf4ebda-49ec-483f-9139-3e08363cafad",
-      "item_id": 1566273,
-      "type": "event",
-      "name": "VANDUSEN FESTIVAL OF LIGHTS",
-      "slug": "vandusen-festival-of-lights-126",
-      "starts_on": "2026-11-28T23:00:00Z",
-      "ends_on": "2027-01-04T04:00:00Z",
-      "timezone": "America/Vancouver",
-      "is_recurring": false,
-      "external_link": null,
-      "frontend_details_url": "https://www.showpass.com/vandusen-festival-of-lights-126/",
-      "inventory": null,
-      "sold_out": false,
-      "status": "sp_event_active",
-      "venue": { "id": 11281, "name": "VanDusen Festival of Lights", "slug": "festival-of-lights", "currency": "CAD" },
-      "location": {
-        "city": "Vancouver",
-        "name": "VanDusen Botanical Garden",
-        "country": "Canada",
-        "province": "British Columbia",
-        "postal_code": "V6M 4H1",
-        "street_name": "5251 Oak St",
-        "position": "49.2385564,-123.1287215"
-      },
-      "categories": ["fairs_and_festivals", "family_friendly", "seasonal_and_holiday"],
-      "tags": ["vancouver", "vandusen", "festival of light"],
-      "sub_items": [{ "id": null, "name": null, "price": null }]
+     "uuid": "6bf4ebda-49ec-483f-9139-3e08363cafad",
+     "item_id": 1566273,
+     "type": "event",
+     "name": "VANDUSEN FESTIVAL OF LIGHTS",
+     "slug": "vandusen-festival-of-lights-126",
+     "starts_on": "2026-11-28T23:00:00Z",
+     "ends_on": "2027-01-04T04:00:00Z",
+     "timezone": "America/Vancouver",
+     "is_recurring": false,
+     "external_link": null,
+     "frontend_details_url": "https://www.showpass.com/vandusen-festival-of-lights-126/",
+     "inventory": null,
+     "sold_out": false,
+     "status": "sp_event_active",
+     "venue": {
+      "id": 11281,
+      "name": "VanDusen Festival of Lights",
+      "slug": "festival-of-lights",
+      "currency": "CAD"
+     },
+     "location": {
+      "city": "Vancouver",
+      "name": "VanDusen Botanical Garden",
+      "country": "Canada",
+      "province": "British Columbia",
+      "postal_code": "V6M 4H1",
+      "street_name": "5251 Oak St",
+      "position": "49.2385564,-123.1287215"
+     },
+     "categories": [
+      "fairs_and_festivals",
+      "family_friendly",
+      "seasonal_and_holiday"
+     ],
+     "tags": [
+      "vancouver",
+      "vandusen",
+      "festival of light"
+     ],
+     "sub_items": [
+      {
+       "id": null,
+       "name": null,
+       "price": null
+      }
+     ]
     },
     {
-      "uuid": "1d81bbbe-c521-4562-9f3b-2c938306e8db",
-      "item_id": 1513143,
-      "type": "event",
-      "name": "Vancouver Christmas Market 2026",
-      "slug": "vancouver-christmas-market-2026",
-      "starts_on": "2026-11-28T18:30:00Z",
-      "ends_on": "2026-12-25T03:00:00Z",
-      "timezone": "Canada/Pacific",
-      "is_recurring": false,
-      "external_link": "https://tickets.vancouverchristmasmarket.com/",
-      "frontend_details_url": "https://tickets.vancouverchristmasmarket.com/",
-      "inventory": 400,
-      "sold_out": false,
-      "status": "sp_event_active",
-      "venue": { "id": 10944, "name": "Vancouver Christmas Market", "slug": "vancouver-christmas-market", "currency": "CAD" },
-      "location": {
-        "city": "Vancouver",
-        "name": "Vancouver Christmas Market",
-        "country": "Canada",
-        "province": "British Columbia",
-        "postal_code": "V6C 3L5",
-        "street_name": "1055 Canada Pl",
-        "position": "49.2883921,-123.115542"
+     "uuid": "1d81bbbe-c521-4562-9f3b-2c938306e8db",
+     "item_id": 1513143,
+     "type": "event",
+     "name": "Vancouver Christmas Market 2026",
+     "slug": "vancouver-christmas-market-2026",
+     "starts_on": "2026-11-28T18:30:00Z",
+     "ends_on": "2026-12-25T03:00:00Z",
+     "timezone": "Canada/Pacific",
+     "is_recurring": false,
+     "external_link": "https://tickets.vancouverchristmasmarket.com/",
+     "frontend_details_url": "https://tickets.vancouverchristmasmarket.com/",
+     "inventory": 400,
+     "sold_out": false,
+     "status": "sp_event_active",
+     "venue": {
+      "id": 10944,
+      "name": "Vancouver Christmas Market",
+      "slug": "vancouver-christmas-market",
+      "currency": "CAD"
+     },
+     "location": {
+      "city": "Vancouver",
+      "name": "Vancouver Christmas Market",
+      "country": "Canada",
+      "province": "British Columbia",
+      "postal_code": "V6C 3L5",
+      "street_name": "1055 Canada Pl",
+      "position": "49.2883921,-123.115542"
+     },
+     "categories": [
+      "fairs_and_festivals",
+      "food_and_beverage",
+      "seasonal_and_holiday"
+     ],
+     "tags": [
+      "christmas",
+      "seasonal",
+      "timeslot"
+     ],
+     "sub_items": [
+      {
+       "name": "High Price",
+       "price": "22.99"
       },
-      "categories": ["fairs_and_festivals", "food_and_beverage", "seasonal_and_holiday"],
-      "tags": ["christmas", "seasonal", "timeslot"],
-      "sub_items": [
-        { "name": "High Price", "price": "22.99" },
-        { "name": "Low Price", "price": "0.00" }
-      ]
+      {
+       "name": "Low Price",
+       "price": "0.00"
+      }
+     ]
     },
     {
-      "uuid": "test-0000-0000-0000-000000000001",
-      "item_id": 900001,
-      "type": "event",
-      "name": "[TEST] Example Night Market 2026",
-      "slug": "test-example-night-market",
-      "starts_on": "2026-12-13T00:00:00Z",
-      "ends_on": "2026-12-13T05:00:00Z",
-      "timezone": "America/Vancouver",
-      "external_link": null,
-      "frontend_details_url": "https://example.com/showpass/test-example-night-market/",
-      "status": "sp_event_active",
-      "venue": { "name": "Example Hall", "currency": "CAD" },
-      "location": { "city": "Vancouver", "name": "Example Hall", "street_name": "1 Example St", "position": "49.2800,-123.1000" },
-      "categories": ["fairs_and_festivals", "food_and_beverage"],
-      "tags": [],
-      "sub_items": [{ "name": "General", "price": "5.00" }]
+     "uuid": "test-0000-0000-0000-000000000001",
+     "item_id": 900001,
+     "type": "event",
+     "name": "[TEST] Example Night Market 2026",
+     "slug": "test-example-night-market",
+     "starts_on": "2026-12-13T00:00:00Z",
+     "ends_on": "2026-12-13T05:00:00Z",
+     "timezone": "America/Vancouver",
+     "external_link": null,
+     "frontend_details_url": "https://example.com/showpass/test-example-night-market/",
+     "status": "sp_event_active",
+     "venue": {
+      "name": "Example Hall",
+      "currency": "CAD"
+     },
+     "location": {
+      "city": "Vancouver",
+      "name": "Example Hall",
+      "street_name": "1 Example St",
+      "position": "49.2800,-123.1000"
+     },
+     "categories": [
+      "fairs_and_festivals",
+      "food_and_beverage"
+     ],
+     "tags": [],
+     "sub_items": [
+      {
+       "name": "General",
+       "price": "5.00"
+      }
+     ]
     }
-  ]
+   ]
+  },
+  {
+   "_note": "Real records copied from Showpass Discovery on 2026-11-29 (trimmed).",
+   "count": 9,
+   "next": null,
+   "results": [
+    {
+     "uuid": "b9bffa02-6354-49fb-8536-6c37c6651598",
+     "item_id": 1530027,
+     "type": "event",
+     "venue": {
+      "id": 18026,
+      "name": "Deep Cove Stage Society",
+      "slug": "deep-cove-stage-society",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.60",
+      "low_inventory_threshold_high": "0.75",
+      "low_inventory_warning_enabled": true,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 18026,
+     "name": "A Christmas Story",
+     "description_without_html": "Adapted by Philip Grecian   \nDirected by Karen Hamm and Maryth Gilroy\nHumorist Jean Shepherd's memoir of growing up in the midwest in the 1940s follows 9-year-old Ralphie Parker in his quest to get a genuine Red Ryder BB gun under the tree ",
+     "starts_on": "2026-12-17T02:30:00Z",
+     "ends_on": "2027-01-01T04:30:00Z",
+     "date_time_to_be_determined": null,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "America/Vancouver",
+     "is_recurring": true,
+     "is_recurring_parent": true,
+     "child_count": 13,
+     "external_link": null,
+     "frontend_details_url": "https://www.showpass.com/a-christmas-story-13/",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/deep-cove-stage-society/images/7e02bf5f-080.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/events/deep-cove-stage-society/img-banner/18f98389-676.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/events/deep-cove-stage-society/images/7e02bf5f-080.png",
+     "inventory": null,
+     "inventory_sold_out": false,
+     "public_inventory_sold_out": false,
+     "low_ticket_inventory": 1,
+     "no_sub_items": false,
+     "opens_at": null,
+     "slug": "a-christmas-story-13",
+     "sold_out": false,
+     "status": "sp_event_active",
+     "virtual_type": null,
+     "categories": [
+      "community_and_culture"
+     ],
+     "tags": [
+      "fall",
+      "featured"
+     ],
+     "sub_items": [
+      {
+       "id": 4408217,
+       "name": "All",
+       "price": "22.00"
+      }
+     ],
+     "location": {
+      "city": "North Vancouver",
+      "name": "Deep Cove Stage Society",
+      "country": "CA",
+      "position": "49.3269928,-122.9501699",
+      "province": "British Columbia",
+      "postal_code": "V7G 1L2",
+      "street_name": "4360 Gallant Ave"
+     },
+     "point_location": "SRID=4326;POINT (-122.9501699 49.3269928)",
+     "is_sponsored": false,
+     "ranking_factor": "1.5851",
+     "artists": null,
+     "renewal_frequency": null,
+     "average_rating": null,
+     "total_ratings": null
+    },
+    {
+     "uuid": "860839ec-f63f-4dbb-b5c6-c47c4d2b3cf9",
+     "item_id": 1584259,
+     "type": "event",
+     "venue": {
+      "id": 15449,
+      "name": "Museum of Vancouver",
+      "slug": "museum-of-vancouver",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.75",
+      "low_inventory_threshold_high": "0.90",
+      "low_inventory_warning_enabled": true,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 15449,
+     "name": "The Groovy Love Raid",
+     "description_without_html": "The Groovy Love Raid: A Bohemian Romance Mystery \nVancouver, 1970: Savannah is a Kitsilano hippie on a mission to help people find love, including herself. After meeting her perfect match at Jericho Beach, a Vancouver Police Department raid",
+     "starts_on": "2027-02-20T23:00:00Z",
+     "ends_on": "2027-02-21T02:20:00Z",
+     "date_time_to_be_determined": null,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "America/Vancouver",
+     "is_recurring": true,
+     "is_recurring_parent": true,
+     "child_count": 10,
+     "external_link": null,
+     "frontend_details_url": "https://www.showpass.com/the-groovy-love-raid/",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/museum-of-vancouver/images/4d71c193-dc8.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/events/museum-of-vancouver/img-banner/4697fede-974.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/events/museum-of-vancouver/images/4d71c193-dc8.png",
+     "inventory": 15,
+     "inventory_sold_out": false,
+     "public_inventory_sold_out": false,
+     "low_ticket_inventory": 0,
+     "no_sub_items": false,
+     "opens_at": null,
+     "slug": "the-groovy-love-raid",
+     "sold_out": false,
+     "status": "sp_event_active",
+     "virtual_type": null,
+     "categories": [
+      "arts_and_theatres",
+      "community_and_culture"
+     ],
+     "tags": null,
+     "sub_items": [
+      {
+       "id": 4677108,
+       "name": "Early Bird",
+       "price": "20.00"
+      },
+      {
+       "id": 4677107,
+       "name": "General Admission",
+       "price": "30.00"
+      }
+     ],
+     "location": {
+      "city": "Vancouver",
+      "name": "Museum of Vancouver",
+      "country": "CA",
+      "position": "49.2763544,-123.1444052",
+      "province": "British Columbia",
+      "postal_code": "V6J 3J9",
+      "street_name": "1100 Chestnut St"
+     },
+     "point_location": "SRID=4326;POINT (-123.1444052 49.2763544)",
+     "is_sponsored": false,
+     "ranking_factor": "0.0025",
+     "artists": null,
+     "renewal_frequency": null,
+     "average_rating": null,
+     "total_ratings": null
+    },
+    {
+     "uuid": "82b4d473-2476-4cbe-8525-59688eac2344",
+     "item_id": 460566,
+     "type": "event",
+     "venue": {
+      "id": 14188,
+      "name": "Showpass Attractions",
+      "slug": "showpass-attractions",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.60",
+      "low_inventory_threshold_high": "0.75",
+      "low_inventory_warning_enabled": false,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 14188,
+     "name": "Gastown Historic Walking Food Tour",
+     "description_without_html": "Discover the Flavors and Stories of Vancouver’s Oldest Neighborhood\n◎ Highlights\n\nExplore Vancouver's historic Gastown with an expert guide.\nTaste a variety of local dishes, from Japanese karaage chicken to traditional Canadian poutine.\nLea",
+     "starts_on": "2025-11-25T22:00:00Z",
+     "ends_on": "2027-01-01T01:00:00Z",
+     "date_time_to_be_determined": null,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "Canada/Pacific",
+     "is_recurring": true,
+     "is_recurring_parent": true,
+     "child_count": 14,
+     "external_link": "https://www.viator.com/tours/Vancouver/Gastown-Walking-Food-Tour/d616-14772P1?pid=P00205580&mcid=42383&medium=link&medium_version=selector",
+     "frontend_details_url": "https://www.viator.com/tours/Vancouver/Gastown-Walking-Food-Tour/d616-14772P1?pid=P00205580&mcid=42383&medium=link&medium_version=selector",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-attractions/images/b7df95f6-952.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-attractions/img-banner/9cf73479-b8c.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-attractions/images/b7df95f6-952.png",
+     "inventory": null,
+     "inventory_sold_out": false,
+     "public_inventory_sold_out": false,
+     "low_ticket_inventory": 0,
+     "no_sub_items": false,
+     "opens_at": null,
+     "slug": "gastown-historic-walking-food-tour-affp3",
+     "sold_out": false,
+     "status": "sp_event_active",
+     "virtual_type": null,
+     "categories": [
+      "travel_and_outdoor",
+      "community_and_culture",
+      "family_friendly"
+     ],
+     "tags": [
+      "gastown food tour",
+      "outdoorfamily",
+      "gafamily",
+      "connectactivities",
+      "connectexperiences",
+      "gastown",
+      "small group experience",
+      "stanley park",
+      "connectvancouver",
+      "downtown intro walk tour",
+      "chinatown",
+      "historic walking tour",
+      "local cuisine sampling",
+      "vancouver culinary experience",
+      "cultural exploration",
+      "granville island public market",
+      "vancouver guided tour",
+      "yvrfamily"
+     ],
+     "sub_items": [
+      {
+       "id": 1597588,
+       "name": "Traveler",
+       "price": "101.73"
+      }
+     ],
+     "location": {
+      "city": "Vancouver",
+      "name": "Waterfront Station",
+      "country": "CA",
+      "position": "49.2854479,-123.1116658",
+      "province": "British Columbia",
+      "postal_code": "V6B 1G1",
+      "street_name": "601 W Cordova St"
+     },
+     "point_location": "SRID=4326;POINT (-123.1116658 49.2854479)",
+     "is_sponsored": false,
+     "ranking_factor": "0.0116",
+     "artists": null,
+     "renewal_frequency": null,
+     "average_rating": null,
+     "total_ratings": null
+    },
+    {
+     "uuid": "19bb8079-d3d3-404e-b883-b4c590a091a5",
+     "item_id": 1579721,
+     "type": "event",
+     "venue": {
+      "id": 14181,
+      "name": "Showpass Events CA",
+      "slug": "showpass-events",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.60",
+      "low_inventory_threshold_high": "0.75",
+      "low_inventory_warning_enabled": false,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 14181,
+     "name": "Candlelight: Peaky Blinders",
+     "description_without_html": "Experience the music of Peaky Blinders like never before as Candlelight transforms the Kerrisdale Presbyterian Church into an atmospheric setting inspired by the world of the Shelby family. Surrounded by the warm glow of thousands of candle",
+     "starts_on": "2027-01-24T01:30:00Z",
+     "ends_on": "2027-02-12T03:00:00Z",
+     "date_time_to_be_determined": null,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "America/Vancouver",
+     "is_recurring": null,
+     "is_recurring_parent": false,
+     "child_count": 0,
+     "external_link": "https://fever.pxf.io/VO9W2E",
+     "frontend_details_url": "https://fever.pxf.io/VO9W2E",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/images/cb856ee2-40a.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/img-banner/295e4281-26c.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/images/cb856ee2-40a.png",
+     "inventory": null,
+     "inventory_sold_out": false,
+     "public_inventory_sold_out": false,
+     "low_ticket_inventory": 0,
+     "no_sub_items": false,
+     "opens_at": null,
+     "slug": "candlelight-peaky-blinders-affp3",
+     "sold_out": false,
+     "status": "sp_event_active",
+     "virtual_type": null,
+     "categories": [
+      "film_media_and_entertainment",
+      "hobbies_and_special_interests",
+      "music"
+     ],
+     "tags": [
+      "things to do in vancouver",
+      "vancouver events",
+      "vancouver activities",
+      "candlelight concert",
+      "peaky blinders",
+      "string quartet",
+      "live music",
+      "candlelit performance",
+      "soundtrack concert",
+      "classical crossover",
+      "music experience",
+      "birmingham atmosphere"
+     ],
+     "sub_items": [
+      {
+       "id": 4656283,
+       "name": "Zone A",
+       "price": "77.22"
+      },
+      {
+       "id": 4656284,
+       "name": "Zone D (Balcony)",
+       "price": "50.76"
+      }
+     ],
+     "location": {
+      "city": "Vancouver",
+      "name": "Kerrisdale Presbyterian Church",
+      "country": "CA",
+      "position": "49.2351373,-123.1667302",
+      "province": "British Columbia",
+      "postal_code": "V6N 3C5",
+      "street_name": "Kerrisdale/Shaughnessy, 2733 West 41st Avenue"
+     },
+     "point_location": "SRID=4326;POINT (-123.1667302 49.2351373)",
+     "is_sponsored": false,
+     "ranking_factor": "0.0016",
+     "artists": null,
+     "renewal_frequency": null,
+     "average_rating": null,
+     "total_ratings": null
+    },
+    {
+     "uuid": "4fe3a66b-b952-4dc3-a080-2886eda28400",
+     "item_id": 1552884,
+     "type": "event",
+     "venue": {
+      "id": 19468,
+      "name": "World Vision",
+      "slug": "world-vision-2",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.60",
+      "low_inventory_threshold_high": "0.75",
+      "low_inventory_warning_enabled": false,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 19468,
+     "name": "World Vision Membership",
+     "description_without_html": "",
+     "starts_on": "2026-08-22T04:00:00Z",
+     "ends_on": "2027-04-30T09:00:00Z",
+     "date_time_to_be_determined": null,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "America/Vancouver",
+     "is_recurring": null,
+     "is_recurring_parent": false,
+     "child_count": 0,
+     "external_link": null,
+     "frontend_details_url": "https://www.showpass.com/world-vision-membership/",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/world-vision-2/images/e233ba4d-cf9.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/events/world-vision-2/img-banner/e233ba4d-cf9.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/events/world-vision-2/images/e233ba4d-cf9.png",
+     "inventory": null,
+     "inventory_sold_out": false,
+     "public_inventory_sold_out": false,
+     "low_ticket_inventory": 0,
+     "no_sub_items": false,
+     "opens_at": null,
+     "slug": "world-vision-membership",
+     "sold_out": false,
+     "status": "sp_event_active",
+     "virtual_type": null,
+     "categories": [],
+     "tags": [
+      "ubc",
+      "studentclub",
+      "membership",
+      "worldvisionubc"
+     ],
+     "sub_items": [
+      {
+       "id": 4520377,
+       "name": "WV 2026–2027 Club Membership",
+       "price": "5.00"
+      }
+     ],
+     "location": {
+      "city": "Vancouver",
+      "name": "6133 University Boulevard",
+      "country": "CA",
+      "position": "49.26658639999999,-123.2498349",
+      "province": "British Columbia",
+      "postal_code": "V6T 0C7",
+      "street_name": "6133 University Blvd"
+     },
+     "point_location": "SRID=4326;POINT (-123.2498349 49.26658639999999)",
+     "is_sponsored": false,
+     "ranking_factor": "0.0163",
+     "artists": null,
+     "renewal_frequency": null,
+     "average_rating": null,
+     "total_ratings": null
+    },
+    {
+     "uuid": "eca44a7b-3144-458d-9c1d-a2ce6037f2c6",
+     "item_id": 1483686,
+     "type": "event",
+     "venue": {
+      "id": 7805,
+      "name": "VanDusen Botanical Garden",
+      "slug": "vandusen-botanical-garden",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.60",
+      "low_inventory_threshold_high": "0.75",
+      "low_inventory_warning_enabled": false,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 7805,
+     "name": "VanDusen Botanical Garden - December 2026",
+     "description_without_html": "VanDusen Botanical Garden is a 55-acre oasis in the heart of Vancouver with over 7,500 plant species and varieties from around the world! Spot and photograph local wildlife, find your way through an Elizabethan hedge maze, unwind in a seren",
+     "starts_on": "2026-12-01T17:00:00Z",
+     "ends_on": "2026-12-31T21:00:00Z",
+     "date_time_to_be_determined": null,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "Canada/Pacific",
+     "is_recurring": true,
+     "is_recurring_parent": true,
+     "child_count": 30,
+     "external_link": null,
+     "frontend_details_url": "https://www.showpass.com/vandusen-botanical-garden-december-2026/",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vandusen-botanical-garden/images/44246d31-2fe.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vandusen-botanical-garden/img-banner/1e797ad7-f4f.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/events/vandusen-botanical-garden/images/44246d31-2fe.png",
+     "inventory": null,
+     "inventory_sold_out": false,
+     "public_inventory_sold_out": false,
+     "low_ticket_inventory": 0,
+     "no_sub_items": false,
+     "opens_at": null,
+     "slug": "vandusen-botanical-garden-december-2026",
+     "sold_out": false,
+     "status": "sp_event_active",
+     "virtual_type": null,
+     "categories": [
+      "community_and_culture",
+      "family_friendly",
+      "travel_and_outdoor"
+     ],
+     "tags": [
+      "vancouver",
+      "garden",
+      "botanical",
+      "vandusen"
+     ],
+     "sub_items": [
+      {
+       "id": 4124372,
+       "name": "Senior (65+ years)",
+       "price": "7.31"
+      },
+      {
+       "id": 4124371,
+       "name": "Adult (19-64 years)",
+       "price": "9.13"
+      },
+      {
+       "id": 4124374,
+       "name": "Child (5-12 years)",
+       "price": "4.57"
+      },
+      {
+       "id": 4124373,
+       "name": "Youth (13-18 years)",
+       "price": "6.39"
+      },
+      {
+       "id": 4124375,
+       "name": "Preschooler (4 and under)",
+       "price": "0.00"
+      }
+     ],
+     "location": {
+      "city": "Vancouver",
+      "name": "VanDusen Botanical Garden",
+      "country": "Canada",
+      "position": "49.2385564,-123.1287215",
+      "province": "British Columbia",
+      "postal_code": "V6M 4H1",
+      "street_name": "5251 Oak St"
+     },
+     "point_location": "SRID=4326;POINT (-123.1287215 49.2385564)",
+     "is_sponsored": false,
+     "ranking_factor": "0.8372",
+     "artists": null,
+     "renewal_frequency": null,
+     "average_rating": null,
+     "total_ratings": null
+    },
+    {
+     "uuid": "c611c98e-7d02-4e07-a69f-0bd14031e981",
+     "item_id": 1508435,
+     "type": "event",
+     "venue": {
+      "id": 15449,
+      "name": "Museum of Vancouver",
+      "slug": "museum-of-vancouver",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.75",
+      "low_inventory_threshold_high": "0.90",
+      "low_inventory_warning_enabled": true,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 15449,
+     "name": "Yoga at the Museum of Vancouver",
+     "description_without_html": "Start your Sunday with an awe-inspiring view as the backdrop to a Hatha yoga session.  \nThis gentle, slower-paced style of yoga focuses on physical postures and breathing—which will be all the more restorative with a stunning view of Vanier",
+     "starts_on": "2026-08-16T17:15:00Z",
+     "ends_on": "2026-12-27T15:25:39Z",
+     "date_time_to_be_determined": false,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "America/Vancouver",
+     "is_recurring": true,
+     "is_recurring_parent": true,
+     "child_count": 24,
+     "external_link": null,
+     "frontend_details_url": "https://www.showpass.com/yoga-at-the-museum-of-vancouver/",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/museum-of-vancouver/images/5511d8a4-ca7.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/events/museum-of-vancouver/img-banner/47d4cb50-b29.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/events/museum-of-vancouver/images/5511d8a4-ca7.png",
+     "inventory": null,
+     "inventory_sold_out": false,
+     "public_inventory_sold_out": false,
+     "low_ticket_inventory": 1,
+     "no_sub_items": false,
+     "opens_at": null,
+     "slug": "yoga-at-the-museum-of-vancouver",
+     "sold_out": false,
+     "status": "sp_event_active",
+     "virtual_type": null,
+     "categories": [
+      "arts_and_theatres",
+      "health_and_wellness"
+     ],
+     "tags": [
+      "vancouver",
+      "community",
+      "museum",
+      "yoga"
+     ],
+     "sub_items": [
+      {
+       "id": null,
+       "name": null,
+       "price": null
+      }
+     ],
+     "location": {
+      "city": "Vancouver",
+      "name": "Museum of Vancouver",
+      "country": "CA",
+      "position": "49.2763544,-123.1444052",
+      "province": "British Columbia",
+      "postal_code": "V6J 3J9",
+      "street_name": "1100 Chestnut St"
+     },
+     "point_location": "SRID=4326;POINT (-123.1444052 49.2763544)",
+     "is_sponsored": false,
+     "ranking_factor": "0.1265",
+     "artists": null,
+     "renewal_frequency": null,
+     "average_rating": null,
+     "total_ratings": null
+    },
+    {
+     "uuid": "51a6498b-6b26-4ea1-b3c6-f75bec0254c4",
+     "item_id": 2909,
+     "type": "membership",
+     "venue": {
+      "id": 16164,
+      "name": "Delta Ice Hawks",
+      "slug": "delta-ice-hawks",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.60",
+      "low_inventory_threshold_high": "0.75",
+      "low_inventory_warning_enabled": true,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 16164,
+     "name": "DELTA ICE HAWKS SEASONS TICKETS - 2026-27",
+     "description_without_html": "Seasons tickets to all 25 Ice Hawk regular season home games in the 2026-2027 season! These tickets are only good for the regular season and NOT playoffs. GO HAWKS GO!",
+     "starts_on": "2026-11-29T10:10:00.038189Z",
+     "ends_on": "2027-03-01T08:00:00Z",
+     "date_time_to_be_determined": null,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "America/Vancouver",
+     "is_recurring": null,
+     "is_recurring_parent": null,
+     "child_count": null,
+     "external_link": null,
+     "frontend_details_url": "https://www.showpass.com/m/deltaicehawks-seasons-tickets-2026-27/",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/membership-groups/delta-ice-hawks/images/33f19792-525.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/membership-groups/delta-ice-hawks/images/33f19792-525.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/membership-groups/delta-ice-hawks/images/33f19792-525.png",
+     "inventory": null,
+     "inventory_sold_out": null,
+     "public_inventory_sold_out": null,
+     "low_ticket_inventory": null,
+     "no_sub_items": null,
+     "opens_at": null,
+     "slug": "deltaicehawks-seasons-tickets-2026-27",
+     "sold_out": null,
+     "status": "sp_membership_group_published",
+     "virtual_type": null,
+     "categories": [],
+     "tags": [],
+     "sub_items": [
+      {
+       "id": 4772,
+       "name": "CHILD (5-12)",
+       "price": "100.00"
+      },
+      {
+       "id": 4769,
+       "name": "ADULT (19-64)",
+       "price": "250.00"
+      },
+      {
+       "id": 4770,
+       "name": "SENIOR (65+)",
+       "price": "200.00"
+      },
+      {
+       "id": 4771,
+       "name": "STUDENT (13-18)",
+       "price": "180.00"
+      }
+     ],
+     "location": {
+      "city": "Delta",
+      "name": "Delta Ice Hawks",
+      "country": "CA",
+      "position": "49.14562309999999,-122.9126798",
+      "province": "British Columbia",
+      "postal_code": "V4C 4V9",
+      "street_name": "7815 112 St"
+     },
+     "point_location": "SRID=4326;POINT (-122.9126798 49.14562309999999)",
+     "is_sponsored": false,
+     "ranking_factor": "0.0000",
+     "artists": null,
+     "renewal_frequency": "one_time",
+     "average_rating": "0.0",
+     "total_ratings": 0
+    },
+    {
+     "uuid": "eac67a3b-3048-4a25-85e1-61d4ced677f4",
+     "item_id": 1563450,
+     "type": "event",
+     "venue": {
+      "id": 15435,
+      "name": "CASA",
+      "slug": "casa-yvr-2",
+      "currency": "CAD",
+      "low_inventory_threshold_low": "0.50",
+      "low_inventory_threshold_middle": "0.70",
+      "low_inventory_threshold_high": "0.90",
+      "low_inventory_warning_enabled": true,
+      "all_in_pricing_is_enabled": true
+     },
+     "venue_id": 15435,
+     "name": "CASA Halloween - Rescheduled",
+     "description_without_html": "🎃 YOU REALLY THOUGHT WE WERE GONNA LET HALLOWEEN SLIDE?\nA little hiccup at The Pit and you thought CASA was calling it quits? You must be new here. 💀\nNew venue. New date. Same CASA chaos.\nCASA × ALPHA DELTA PHI × KAPPA SIGMA PRESENT: HALL",
+     "starts_on": "2026-11-01T04:00:00Z",
+     "ends_on": "2026-12-31T04:00:00Z",
+     "date_time_to_be_determined": true,
+     "date_time_to_be_determined_message": null,
+     "time_to_be_determined_message": null,
+     "timezone": "America/Vancouver",
+     "is_recurring": null,
+     "is_recurring_parent": false,
+     "child_count": 0,
+     "external_link": null,
+     "frontend_details_url": "https://www.showpass.com/ubc-hallowee/",
+     "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/casa-yvr-2/images/aa3174d1-eba.png",
+     "image_banner": "https://doavub8d2uzrx.cloudfront.net/media/images/events/casa-yvr-2/img-banner/4db42996-cd8.png",
+     "thumbnail": "https://dcm1eeuyachdi.cloudfront.net/fit-in/300x300/filters:format(jpeg)/media/https://doavub8d2uzrx.cloudfront.net/media/images/events/casa-yvr-2/images/aa3174d1-eba.png",
+     "inventory": null,
+     "inventory_sold_out": false,
+     "public_inventory_sold_out": true,
+     "low_ticket_inventory": 0,
+     "no_sub_items": false,
+     "opens_at": null,
+     "slug": "ubc-hallowee",
+     "sold_out": false,
+     "status": "sp_event_postponed",
+     "virtual_type": null,
+     "categories": [
+      "fairs_and_festivals",
+      "music",
+      "seasonal_and_holiday"
+     ],
+     "tags": [
+      "halloween",
+      "ubc",
+      "college",
+      "party",
+      "night out",
+      "vancouver"
+     ],
+     "sub_items": [
+      {
+       "id": null,
+       "name": null,
+       "price": null
+      }
+     ],
+     "location": {
+      "city": "Vancouver",
+      "name": "Koerner's Pub",
+      "country": "CA",
+      "position": "49.2685792,-123.2578524",
+      "province": "British Columbia",
+      "postal_code": "V6T 1Z2",
+      "street_name": "1758 West Mall"
+     },
+     "point_location": "SRID=4326;POINT (-123.2578524 49.2685792)",
+     "is_sponsored": false,
+     "ranking_factor": "0.0812",
+     "artists": null,
+     "renewal_frequency": null,
+     "average_rating": null,
+     "total_ratings": null
+    }
+   ]
+  }
+ ],
+ "details": {
+  "460566": {
+   "child_events": [
+    {
+     "id": 460579,
+     "slug": "gastown-historic-walking-food-25-08-26-15-1604",
+     "starts_on": "2025-11-25T22:00:00Z",
+     "ends_on": "2027-01-01T01:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    }
+   ]
+  },
+  "1483686": {
+   "child_events": [
+    {
+     "id": 1483690,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362321",
+     "starts_on": "2026-12-01T17:00:00Z",
+     "ends_on": "2026-12-01T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483691,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362331",
+     "starts_on": "2026-12-02T17:00:00Z",
+     "ends_on": "2026-12-02T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483692,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362342",
+     "starts_on": "2026-12-03T17:00:00Z",
+     "ends_on": "2026-12-03T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483693,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362353",
+     "starts_on": "2026-12-04T17:00:00Z",
+     "ends_on": "2026-12-04T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483694,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362363",
+     "starts_on": "2026-12-05T17:00:00Z",
+     "ends_on": "2026-12-05T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483695,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362373",
+     "starts_on": "2026-12-06T17:00:00Z",
+     "ends_on": "2026-12-06T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483696,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362383",
+     "starts_on": "2026-12-07T17:00:00Z",
+     "ends_on": "2026-12-07T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483697,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362395",
+     "starts_on": "2026-12-08T17:00:00Z",
+     "ends_on": "2026-12-08T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483698,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362405",
+     "starts_on": "2026-12-09T17:00:00Z",
+     "ends_on": "2026-12-09T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483699,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362415",
+     "starts_on": "2026-12-10T17:00:00Z",
+     "ends_on": "2026-12-10T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483700,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362425",
+     "starts_on": "2026-12-11T17:00:00Z",
+     "ends_on": "2026-12-11T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483701,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362435",
+     "starts_on": "2026-12-12T17:00:00Z",
+     "ends_on": "2026-12-12T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483702,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362445",
+     "starts_on": "2026-12-13T17:00:00Z",
+     "ends_on": "2026-12-13T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483703,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362455",
+     "starts_on": "2026-12-14T17:00:00Z",
+     "ends_on": "2026-12-14T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483704,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362466",
+     "starts_on": "2026-12-15T17:00:00Z",
+     "ends_on": "2026-12-15T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483705,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362476",
+     "starts_on": "2026-12-16T17:00:00Z",
+     "ends_on": "2026-12-16T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483706,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362487",
+     "starts_on": "2026-12-17T17:00:00Z",
+     "ends_on": "2026-12-17T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483707,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362498",
+     "starts_on": "2026-12-18T17:00:00Z",
+     "ends_on": "2026-12-18T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483708,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362508",
+     "starts_on": "2026-12-19T17:00:00Z",
+     "ends_on": "2026-12-19T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483709,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362519",
+     "starts_on": "2026-12-20T17:00:00Z",
+     "ends_on": "2026-12-20T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483710,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362529",
+     "starts_on": "2026-12-21T17:00:00Z",
+     "ends_on": "2026-12-21T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483711,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362540",
+     "starts_on": "2026-12-22T17:00:00Z",
+     "ends_on": "2026-12-22T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483712,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362550",
+     "starts_on": "2026-12-23T17:00:00Z",
+     "ends_on": "2026-12-23T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483713,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362560",
+     "starts_on": "2026-12-24T17:00:00Z",
+     "ends_on": "2026-12-24T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483714,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362570",
+     "starts_on": "2026-12-26T17:00:00Z",
+     "ends_on": "2026-12-26T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483715,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362580",
+     "starts_on": "2026-12-27T17:00:00Z",
+     "ends_on": "2026-12-27T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483716,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362589",
+     "starts_on": "2026-12-28T17:00:00Z",
+     "ends_on": "2026-12-28T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483717,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362599",
+     "starts_on": "2026-12-29T17:00:00Z",
+     "ends_on": "2026-12-29T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483718,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362609",
+     "starts_on": "2026-12-30T17:00:00Z",
+     "ends_on": "2026-12-30T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1483719,
+     "slug": "vandusen-botanical-garden-admi-26dec01-1765991362619",
+     "starts_on": "2026-12-31T17:00:00Z",
+     "ends_on": "2026-12-31T21:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "Canada/Pacific",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    }
+   ]
+  },
+  "1508435": {
+   "child_events": [
+    {
+     "id": 1563686,
+     "slug": "yoga-at-the-museum-of-vancouve-26-12-06-10-2571",
+     "starts_on": "2026-12-06T17:15:00Z",
+     "ends_on": "2026-12-06T18:15:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": false,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1556959,
+     "slug": "yoga-at-the-museum-of-vancouve-26-12-13-10-8751",
+     "starts_on": "2026-12-13T17:15:00Z",
+     "ends_on": "2026-12-13T18:15:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": false,
+     "time_to_be_determined": false
+    }
+   ]
+  },
+  "1530027": {
+   "child_events": [
+    {
+     "id": 1530029,
+     "slug": "a-christmas-story-13-26-12-16-20-3321",
+     "starts_on": "2026-12-17T02:30:00Z",
+     "ends_on": "2026-12-17T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530030,
+     "slug": "a-christmas-story-13-26-12-17-20-7406",
+     "starts_on": "2026-12-18T02:30:00Z",
+     "ends_on": "2026-12-18T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530031,
+     "slug": "a-christmas-story-13-26-12-18-20-8782",
+     "starts_on": "2026-12-19T02:30:00Z",
+     "ends_on": "2026-12-19T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530032,
+     "slug": "a-christmas-story-13-26-12-19-15-5865",
+     "starts_on": "2026-12-19T21:00:00Z",
+     "ends_on": "2026-12-19T23:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530727,
+     "slug": "a-christmas-story-13-26-12-20-15-9154",
+     "starts_on": "2026-12-20T21:00:00Z",
+     "ends_on": "2026-12-20T23:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": true,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530033,
+     "slug": "a-christmas-story-13-26-12-22-20-9532",
+     "starts_on": "2026-12-23T02:30:00Z",
+     "ends_on": "2026-12-23T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": true,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530034,
+     "slug": "a-christmas-story-13-26-12-23-20-3910",
+     "starts_on": "2026-12-24T02:30:00Z",
+     "ends_on": "2026-12-24T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": true,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530035,
+     "slug": "a-christmas-story-13-26-12-26-15-3089",
+     "starts_on": "2026-12-26T21:00:00Z",
+     "ends_on": "2026-12-26T23:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530036,
+     "slug": "a-christmas-story-13-26-12-27-15-9339",
+     "starts_on": "2026-12-27T21:00:00Z",
+     "ends_on": "2026-12-27T23:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530037,
+     "slug": "a-christmas-story-13-26-12-27-20-6349",
+     "starts_on": "2026-12-28T02:30:00Z",
+     "ends_on": "2026-12-28T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530038,
+     "slug": "a-christmas-story-13-26-12-29-20-3622",
+     "starts_on": "2026-12-30T02:30:00Z",
+     "ends_on": "2026-12-30T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530039,
+     "slug": "a-christmas-story-13-26-12-30-20-8550",
+     "starts_on": "2026-12-31T02:30:00Z",
+     "ends_on": "2026-12-31T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1530040,
+     "slug": "a-christmas-story-13-26-12-31-20-6190",
+     "starts_on": "2027-01-01T02:30:00Z",
+     "ends_on": "2027-01-01T04:30:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    }
+   ]
+  },
+  "1584259": {
+   "child_events": [
+    {
+     "id": 1584260,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-16-2278",
+     "starts_on": "2027-02-20T23:00:00Z",
+     "ends_on": "2027-02-20T23:20:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584261,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-16-5895",
+     "starts_on": "2027-02-20T23:20:00Z",
+     "ends_on": "2027-02-20T23:40:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584262,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-16-9091",
+     "starts_on": "2027-02-20T23:40:00Z",
+     "ends_on": "2027-02-21T00:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584263,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-17-4061",
+     "starts_on": "2027-02-21T00:00:00Z",
+     "ends_on": "2027-02-21T00:20:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584264,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-17-5958",
+     "starts_on": "2027-02-21T00:20:00Z",
+     "ends_on": "2027-02-21T00:40:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584265,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-17-9985",
+     "starts_on": "2027-02-21T00:40:00Z",
+     "ends_on": "2027-02-21T01:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584266,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-18-9232",
+     "starts_on": "2027-02-21T01:00:00Z",
+     "ends_on": "2027-02-21T01:20:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584267,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-18-3794",
+     "starts_on": "2027-02-21T01:20:00Z",
+     "ends_on": "2027-02-21T01:40:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584268,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-18-3643",
+     "starts_on": "2027-02-21T01:40:00Z",
+     "ends_on": "2027-02-21T02:00:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    },
+    {
+     "id": 1584269,
+     "slug": "the-groovy-love-raid-a-bohemia-27-02-20-19-6369",
+     "starts_on": "2027-02-21T02:00:00Z",
+     "ends_on": "2027-02-21T02:20:00Z",
+     "sold_out": false,
+     "inventory_sold_out": false,
+     "timezone": "America/Vancouver",
+     "date_time_to_be_determined": null,
+     "time_to_be_determined": false
+    }
+   ]
+  }
+ }
 }
