@@ -87,3 +87,16 @@ test('series details: timeslot joining and long "children"', () => {
   assert.deepEqual(occ.map((o) => `${o.start}-${o.end}`), ['10:00-11:00', '13:00-14:00']);
   assert.equal(showpass.occurrences([{ id: 9, starts_on: '2025-11-25T22:00:00Z', ends_on: '2027-01-01T02:00:00Z' }]), null);
 });
+
+test('an event set up in another time zone gets a warning, not a guessed time', () => {
+  // Invented [TEST] record; real listings like this exist (Toronto time zone, Vancouver venue).
+  const [e] = showpass.parse({ results: [{
+    item_id: 2, type: 'event', name: '[TEST] Comedy in Vancouver', status: 'sp_event_active', timezone: 'America/Toronto',
+    starts_on: '2027-02-21T01:00:00Z', ends_on: '2027-02-21T03:00:00Z', slug: 'test-tz',
+  }] }, ctx);
+  assert.deepEqual([e.date, e.start], ['2027-02-20', '18:00'], 'the time Showpass gives, in Vancouver time');
+  assert.match(e.timeNote, /Toronto time, so the time may be off/);
+  assert.match(makeEvent(e).timeNote, /Toronto/);
+  const [v] = showpass.parse({ results: [{ item_id: 3, type: 'event', name: '[TEST] Local', status: 'sp_event_active', timezone: 'Canada/Pacific', starts_on: '2027-02-21T03:00:00Z', slug: 'x' }] }, ctx);
+  assert.equal(v.timeNote, null);
+});

@@ -182,7 +182,22 @@ export function parse(data, ctx = {}) {
       const fever = FEVER.test(host(url));
       const image = [e.image_banner, e.image, e.thumbnail].find((x) => typeof x === 'string' && x.startsWith('http')) || null;
 
+      // A Vancouver event set up in another time zone (e.g. Toronto) may show
+      // the wrong time: say so instead of guessing which one is right.
+      let timeNote = null;
+      if (timeKnown && e.timezone && !/^(?:America\/Vancouver|Canada\/Pacific|US\/Pacific|America\/Los_Angeles)$/i.test(e.timezone)) {
+        try {
+          const there = toLocal(e.starts_on, e.timezone);
+          if (there && there.time !== s.time) {
+            timeNote = `Showpass lists this in ${e.timezone.replace(/^.*\//, '').replace(/_/g, ' ')} time, so the time may be off. Check the link.`;
+          }
+        } catch {
+          // unknown zone name: no note
+        }
+      }
+
       const common = {
+        timeNote,
         title: e.name,
         venue: loc.name || e.venue?.name || null,
         address: [loc.street_name, loc.city].filter(Boolean).join(', ') || null,
