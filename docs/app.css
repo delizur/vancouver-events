@@ -355,3 +355,7 @@ html.gate .gate-msg { display: block; text-align: center; color: var(--muted); p
 .lock-card input { text-align: center; font-size: 17px; }
 .lock-card .primary { width: 100%; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* --- long descriptions: See more / See less --- */
+.desc-wrap { display: grid; gap: 4px; justify-items: start; }
+.see-more { font-weight: 600; font-size: 14px; text-decoration: none; padding: 6px 0; min-height: 32px; }

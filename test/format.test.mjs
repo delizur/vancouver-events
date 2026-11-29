@@ -56,3 +56,13 @@ test('"today" is worked out in Vancouver, not the device zone', () => {
   assert.deepEqual(vancouverNow(new Date('2026-11-30T05:30:00Z')), { date: '2026-11-29', time: '22:30' });
   assert.deepEqual(vancouverNow(new Date('2026-11-30T07:00:00Z')), { date: '2026-11-30', time: '00:00' });
 });
+
+test('long descriptions get a preview cut at a word; short ones are shown whole', async () => {
+  const { previewText } = await import('../docs/js/format.js');
+  assert.equal(previewText('A short description.'), null);
+  const long = `${'word '.repeat(100)}end`;
+  const p = previewText(long);
+  assert.ok(p.endsWith('…') && p.length <= 281);
+  assert.ok(!/wor…$/.test(p), 'not cut mid-word');
+  assert.equal(previewText('x'.repeat(330)), null, 'barely longer than the preview: show it all');
+});

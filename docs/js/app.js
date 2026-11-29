@@ -2,7 +2,7 @@
 // collect.mjs) and shows it as a month, week or day calendar, always in
 // Vancouver time.
 
-import { vancouverNow, fmtDate, fmtTime, timeText, whenText, sourceLinks, moreText, addDays } from './format.js';
+import { vancouverNow, fmtDate, fmtTime, timeText, whenText, sourceLinks, moreText, addDays, previewText } from './format.js';
 import * as cal from './calendar.js';
 import { icon } from './icons.js';
 import * as store from './store.js';
@@ -390,15 +390,35 @@ function openDetail(e) {
     ${fixedNote}${similar}
     ${actions}
     <div class="facts">${facts.join('')}</div>
-    ${e.description ? `<div class="desc">${esc(e.description)}</div>` : ''}
+    ${e.description ? descHtml(e.description) : ''}
     ${links ? `<div class="links"><div class="muted small">${e.mine ? 'Link' : 'Where it’s listed'}</div>${links}</div>` : ''}
     ${e.mine ? `<div class="row gap"><span class="spacer"></span><button class="text-btn" data-edit="${esc(e.id)}">${icon('edit', { size: 16 })} Edit</button></div>` : ''}
   </div>`;
   dlg.showModal();
 }
 
+// Long descriptions show a preview with "See more" (the full text is kept).
+function descHtml(text) {
+  const short = previewText(text);
+  if (!short) return `<div class="desc">${esc(text)}</div>`;
+  return `<div class="desc-wrap"><div class="desc" data-desc-short>${esc(short)}</div>`
+    + `<div class="desc" data-desc-full hidden>${esc(text)}</div>`
+    + '<button type="button" class="link see-more" data-see-more aria-expanded="false">See more</button></div>';
+}
+
 /** Like / hide / wrong-type buttons on the details sheet. Returns true if handled. */
 function curate(ev, dlg) {
+  const more = ev.target.closest('[data-see-more]');
+  if (more) {
+    const wrap = more.closest('.desc-wrap');
+    const open = more.getAttribute('aria-expanded') !== 'true';
+    $('[data-desc-short]', wrap).hidden = open;
+    $('[data-desc-full]', wrap).hidden = !open;
+    more.setAttribute('aria-expanded', String(open));
+    more.textContent = open ? 'See less' : 'See more';
+    if (!open) wrap.scrollIntoView({ block: 'nearest' });
+    return true;
+  }
   const key = dlg.dataset.ev;
   const e = state.byKey.get(key);
   if (!e) return false;

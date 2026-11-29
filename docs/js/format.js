@@ -106,6 +106,18 @@ export function sourceLinks(sources) {
   return [...byName.values()].map(({ name, url, more }) => ({ name, url, more }));
 }
 
+/**
+ * A preview of a long description, cut at a word and ending in "…", or null
+ * when the text is short enough to show whole ("See more" shows the rest).
+ */
+export function previewText(text, max = 280) {
+  const t = String(text || '');
+  if (t.length <= max + 60) return null;
+  const cut = t.slice(0, max);
+  const at = Math.max(cut.lastIndexOf(' '), cut.lastIndexOf('\n'));
+  return `${cut.slice(0, at > max * 0.6 ? at : max).trimEnd()}…`;
+}
+
 /** "+3 more dates/tickets" or ''. */
 export function moreText(n) {
   return n ? `+${n} more date${n === 1 ? '' : 's'}/tickets` : '';

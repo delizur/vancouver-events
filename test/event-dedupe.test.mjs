@@ -77,3 +77,12 @@ test('a long-running listing and nightly listings of the same thing are linked',
     assert.deepEqual(e.sources.map((s) => s.name), ['City of Vancouver', 'Showpass']);
   }
 });
+
+test('descriptions are kept whole (up to a safety cap), with their paragraphs', () => {
+  const html = '<p>First paragraph &amp; more.</p><p>Second   paragraph.</p>Line one<br>Line two\n\n\n\nEnd';
+  const e = makeEvent({ title: 'X', date: '2026-12-01', description: html + ' ' + 'long '.repeat(400), sources: src('A', 'https://a.test/1') });
+  assert.ok(e.description.startsWith('First paragraph & more.\nSecond paragraph.\nLine one\nLine two\n\nEnd'));
+  assert.ok(e.description.length > 2000, 'not cut at 300 characters any more');
+  const huge = makeEvent({ title: 'Y', date: '2026-12-01', description: 'z'.repeat(20000), sources: src('A', 'https://a.test/2') });
+  assert.equal(huge.description.length, 5000);
+});

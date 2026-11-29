@@ -43,15 +43,24 @@ export async function importKey(b64) {
 
 export const isEnvelope = (o) => !!o && o.encrypted === 'vancouver-events' && typeof o.data === 'string';
 
+// Encrypted data can't be compressed by the web server, so it is gzipped
+// before encrypting (about 4x smaller to download).
+async function gzip(bytes, mode) {
+  const stream = new Blob([bytes]).stream().pipeThrough(mode === 'in' ? new CompressionStream('gzip') : new DecompressionStream('gzip'));
+  return new Uint8Array(await new Response(stream).arrayBuffer());
+}
+
 export async function encryptJson(value, key) {
   const iv = globalThis.crypto.getRandomValues(new Uint8Array(12));
-  const data = await subtle.encrypt({ name: 'AES-GCM', iv }, key, enc.encode(JSON.stringify(value)));
-  return { encrypted: 'vancouver-events', v: 1, iv: toB64(iv), data: toB64(data) };
+  const packed = await gzip(enc.encode(JSON.stringify(value)), 'in');
+  const data = await subtle.encrypt({ name: 'AES-GCM', iv }, key, packed);
+  return { encrypted: 'vancouver-events', v: 1, z: 'gzip', iv: toB64(iv), data: toB64(data) };
 }
 
 /** Throws if the key (password) is wrong or the data was changed. */
 export async function decryptJson(envelope, key) {
   if (!isEnvelope(envelope)) throw new Error('Not an encrypted file');
-  const plain = await subtle.decrypt({ name: 'AES-GCM', iv: fromB64(envelope.iv) }, key, fromB64(envelope.data));
+  let plain = new Uint8Array(await subtle.decrypt({ name: 'AES-GCM', iv: fromB64(envelope.iv) }, key, fromB64(envelope.data)));
+  if (envelope.z === 'gzip') plain = await gzip(plain, 'out');
   return JSON.parse(dec.decode(plain));
 }
