@@ -29,7 +29,7 @@ const state = {
   view: 'month',
   date: vancouverNow().date,
   byKey: new Map(),
-  stripOpen: { ongoing: true, series: false },
+  stripOpen: { ongoing: true, series: false, posts: false },
   moreLists: [],
   prefs: store.getPrefs(), // likes, hidden events, type fixes (this device only)
   onlyLiked: false,
@@ -145,7 +145,8 @@ function chip(e, { time = true, range = false, sub = false } = {}) {
 function strips(evs, from, to, days = null) {
   const ongoing = cal.ongoingIn(evs, from, to);
   const series = cal.seriesIn(evs, from, to);
-  if (!ongoing.length && !series.length) return '';
+  const posts = state.onlyLiked ? [] : (state.data?.posts || []).filter((p) => safeUrl(p.url));
+  if (!ongoing.length && !series.length && !posts.length) return '';
   const t = today();
   const until = (e) => `until ${fmtDate(e.endDate, t, { weekday: false })}`;
   const bar = (e) => (days
@@ -159,6 +160,15 @@ function strips(evs, from, to, days = null) {
   if (series.length) {
     html += `<details class="strip" data-strip="series"${state.stripOpen.series ? ' open' : ''}><summary>Multiple dates – see link <span class="muted">· ${series.length}</span></summary><div class="strip-body">`
       + series.map((e) => chip(e, { range: until(e) })).join('') + '</div></details>';
+  }
+  if (posts.length) {
+    // Recent posts whose captions don't clearly give a date: never put on the calendar.
+    html += `<details class="strip" data-strip="posts"${state.stripOpen.posts ? ' open' : ''}><summary>Check post for details <span class="muted">· ${posts.length}</span></summary><div class="strip-body">`
+      + '<p class="small muted">Recent posts that may be events, but don’t clearly say when. Open the post to check.</p>'
+      + posts.map((p) => `<a class="post" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">`
+        + `<span class="post-head">${icon('link', { size: 14 })}<strong>@${esc(p.account)}</strong><span class="muted"> · posted ${esc(fmtDate(p.posted, t, { weekday: false }))}</span></span>`
+        + `<span class="post-text">${esc(p.text || '(no caption)')}</span></a>`).join('')
+      + '</div></details>';
   }
   return html + '</div>';
 }

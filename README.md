@@ -1,4 +1,4 @@
-# Vancouver Events — stage 3: the calendar app
+# Vancouver Events — stage 5: more sources
 
 A personal calendar of events around Vancouver. Events are collected from
 several sources once a day, sorted by type, merged when two sources list the
@@ -41,13 +41,75 @@ same thing, and shown in an installable web app:
   so.
 - **Works offline** with the last events it loaded. Light and dark mode follow
   your phone.
-- **Sources:** Showpass (repeating series split into their dates) and the City
-  of Vancouver calendar. Ticketmaster is built but switched off (it doesn't
-  accept personal Gmail developer accounts). Memberships, fees, passes and
-  other non-events are left out.
+- **Sources:**
+  - **Showpass** (repeating series split into their dates) and the **City of
+    Vancouver** calendar.
+  - **Web search** (Tavily): 15 searches a day, rotating through the list in
+    `config.json`. Only pages with proper event data and a real date are
+    used, only in Metro Vancouver, and never on sites whose terms forbid bots
+    (Resident Advisor, Bandsintown, Eventbrite, Instagram, Facebook...).
+  - **Instagram** (official API): recent posts of the accounts in
+    `config.json`. A post goes on the calendar only when its caption clearly
+    gives a date; other recent posts are listed under **Check post for
+    details**.
+  - **Venue calendars**: any iCal feeds you add to `config.json`, plus
+    Bandsintown events from your own calendar (see below).
+  - Ticketmaster is built but switched off (it doesn't accept personal Gmail
+    developer accounts). Memberships, fees, passes and other non-events are
+    left out.
 
-Not built yet: the Android app (stage 4), web search, Instagram and venue
-calendars (stage 5). The old plain list is still at `check.html`.
+Not built yet: the Android app (stage 4). The old plain list is still at
+`check.html`.
+
+## Instagram: keeping the token renewed
+
+The Instagram token lasts 60 days. A weekly job (**Actions → Renew Instagram
+token**) swaps it for a fresh one. It needs three more repository secrets
+(**Settings → Secrets and variables → Actions → New repository secret**):
+
+1. `META_APP_ID` and `META_APP_SECRET`: on developers.facebook.com open **My
+   Apps → your app → App settings → Basic**; copy the **App ID**, then click
+   **Show** next to **App secret** and copy it.
+2. `GH_SECRETS_TOKEN`: on GitHub, click your picture → **Settings →
+   Developer settings → Personal access tokens → Fine-grained tokens →
+   Generate new token**. Name it "Renew Instagram token", set the longest
+   expiry offered, choose **Only select repositories → vancouver-events**,
+   and under **Repository permissions** set **Secrets** to **Read and write**.
+   Generate it and copy it into the secret. Make a new one before it expires
+   (GitHub emails you a reminder).
+
+Then open **Actions → Renew Instagram token → Run workflow** once to check it
+works. If the token ever stops working (for example after you change your
+Facebook password), redo steps C-E of the Meta setup to make a new one.
+
+To read more accounts, add their usernames to `sources.instagram.accounts`
+in `config.json`. Only public Business or Creator accounts can be read.
+
+## Your own calendar (Bandsintown)
+
+If Bandsintown's **Calendar Sync** adds concerts to your Google Calendar,
+the collector can pick them up:
+
+1. In Google Calendar on a computer: **Settings → (your calendar) →
+   Integrate calendar → Secret address in iCal format** → copy it.
+2. Add it as the repository secret `PRIVATE_ICAL_URL`.
+
+Because the website is public, **only events from Bandsintown** are taken
+from that calendar (without their descriptions). Nothing else from your
+calendar is ever published.
+
+## Adding venue calendars
+
+Some venue and promoter websites offer an iCal feed (look for "Subscribe",
+"iCal" or "Add to calendar"; WordPress sites often have one at
+`/events/?ical=1`). Add it to `sources.ical.feeds` in `config.json`:
+
+```json
+{ "name": "Venue name", "url": "https://venue.example/events/?ical=1", "homepage": "https://venue.example/events/" }
+```
+
+Only add feeds the site offers for subscribing; the collector checks each
+site's robots.txt before reading it.
 
 ## Install it on your Android phone
 
