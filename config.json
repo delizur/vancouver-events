@@ -43,6 +43,43 @@
         "vancouverislame",
         "yvrunderground"
       ]
+    },
+    "tavily": {
+      "enabled": true,
+      "searchesPerDay": 15,
+      "blockedDomains": [],
+      "queries": [
+        "upcoming techno house club nights Vancouver BC",
+        "drum and bass jungle events Vancouver BC tickets",
+        "underground rave Vancouver BC upcoming",
+        "upcoming concerts Vancouver BC live music venue",
+        "jazz concerts Vancouver BC upcoming",
+        "indie rock shows Vancouver BC this month",
+        "classical choir concerts Vancouver BC upcoming",
+        "craft fair makers market Vancouver BC upcoming",
+        "night market flea market Vancouver BC dates",
+        "art gallery exhibition opening Vancouver BC upcoming",
+        "art workshop class Vancouver BC upcoming dates",
+        "pottery painting workshop Vancouver BC events",
+        "festival Vancouver BC upcoming dates tickets",
+        "community events Vancouver BC this weekend",
+        "cultural celebration Vancouver BC upcoming",
+        "comedy show stand-up Vancouver BC upcoming",
+        "theatre play musical Vancouver BC tickets upcoming",
+        "improv comedy Vancouver BC shows",
+        "sports games Vancouver BC upcoming schedule tickets",
+        "running race fun run Vancouver BC upcoming",
+        "food festival tasting event Vancouver BC upcoming",
+        "walking tour Vancouver BC dates",
+        "brewery winery tasting events Vancouver BC",
+        "North Vancouver events upcoming",
+        "Burnaby events upcoming",
+        "Richmond BC events upcoming",
+        "Surrey BC events upcoming",
+        "New Westminster events upcoming",
+        "Commercial Drive Vancouver events",
+        "Mount Pleasant Vancouver events"
+      ]
     }
   }
 }

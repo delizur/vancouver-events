@@ -28,8 +28,9 @@ import * as showpass from './sources/showpass.mjs';
 import * as cityofvancouver from './sources/cityofvancouver.mjs';
 import * as ical from './sources/ical.mjs';
 import * as instagram from './sources/instagram.mjs';
+import * as tavily from './sources/tavily.mjs';
 
-export const SOURCES = [ticketmaster, showpass, cityofvancouver, ical, instagram];
+export const SOURCES = [ticketmaster, showpass, cityofvancouver, ical, instagram, tavily];
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 
