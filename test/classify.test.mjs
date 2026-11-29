@@ -63,3 +63,14 @@ test('types reviewed against the first live run (real titles and Showpass catego
   assert.equal(t('Handel\'s Messiah', ['music', 'arts_and_theatres']), 'concert');
   assert.equal(t('Astra Lumina at Stanley Park', ['music', 'film_media_and_entertainment']), 'festival');
 });
+
+test('one stray word in a description does not decide the type', () => {
+  // Real listing (2026-11-29): a TA marking session, called a rave because its
+  // description says "breaks are mandatory".
+  assert.equal(t('GSSXCUPE2278: Marking Party', ['hobbies_and_special_interests'],
+    'Join your fellow graduate TAs for an afternoon of focused marking. Snacks and drinks. Marking is better together, and breaks are mandatory!'), 'other');
+});
+
+test('theatre credits in a description mark a stage show', () => {
+  assert.equal(t('A Christmas Story', ['community_and_culture'], "Adapted by Philip Grecian. Directed by Karen Hamm. Ralphie's quest for a Red Ryder BB gun."), 'stage');
+});
