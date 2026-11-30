@@ -85,3 +85,16 @@ test('a title that is just a name: the description decides (real web-search fixe
   // A source category still outweighs one description word.
   assert.equal(t('All of a Sudden', ['film'], 'A play on memory set in a theatre.'), 'film');
 });
+
+test('account types: Vantek always a rave; vanravecommunity usually; fun runs; case competitions', async () => {
+  const { accountType } = await import('../sources/instagram.mjs');
+  const ctx = { config: JSON.parse((await import('node:fs')).readFileSync(new URL('../config.json', import.meta.url), 'utf8')) };
+  assert.deepEqual(accountType(ctx, 'vantekgroup'), { type: 'rave', always: true });
+  assert.equal(accountType(ctx, 'VanRaveCommunity').type, 'rave');
+  assert.equal(accountType(ctx, 'thisweekinvan'), null);
+  assert.equal(t('VANTEK — 7 YEAR ANNIVERSARY', ['usually:rave']), 'rave');
+  assert.equal(t('[TEST] Late Night Theatre Workshop', ['usually:rave'], 'An improv comedy theatre workshop.'), 'stage', 'clearly something else still wins');
+  assert.equal(t('The Big Elf Run', [], 'A festive run with DJs and a dance party at the finish line.'), 'sports');
+  assert.notEqual(t('Run DMC Tribute'), 'sports');
+  assert.equal(t('Sauder Capital Markets Challenge 2027', [], 'Teams from across Canada compete.'), 'other');
+});

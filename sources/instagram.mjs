@@ -41,6 +41,16 @@ export function notConfigured(ctx) {
   return null;
 }
 
+/**
+ * config accountTypes: { handle: { type, always } }. always: every event from
+ * the account is that type; otherwise it counts strongly towards it.
+ */
+export function accountType(ctx, handle) {
+  const all = ctx.config.sources?.[id]?.accountTypes || {};
+  const key = Object.keys(all).find((k) => k.replace(/^@/, '').toLowerCase() === String(handle).toLowerCase());
+  return key ? all[key] : null;
+}
+
 const ocrAccountsOf = (ctx) => new Set((ctx.config.sources?.[id]?.ocrAccounts || []).map((a) => String(a).replace(/^@/, '').trim().toLowerCase()));
 
 const accountsOf = (ctx) => (ctx.config.sources?.[id]?.accounts || [])
@@ -203,6 +213,7 @@ export function parse(data, ctx = {}) {
         continue;
       }
       const info = readCaption(caption, posted.date);
+      const acct = accountType(ctx, handle); // e.g. Vantek: always a rave
       if (fromSlides.read && !info.date) info.reason = 'no clear date heading on the slides';
       if (info.date) {
         out.push({
@@ -214,7 +225,8 @@ export function parse(data, ctx = {}) {
           end: info.end,
           venue: info.venue,
           description: caption,
-          hints: [`instagram:${handle}`],
+          hints: [`instagram:${handle}`, ...(acct && !acct.always ? [`usually:${acct.type}`] : [])],
+          ...(acct?.always ? { type: acct.type, typeFixed: true } : {}),
           sources: [{ name: `Instagram @${handle}`, url: m.permalink }],
           test: ctx.test || undefined,
         });

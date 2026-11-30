@@ -151,7 +151,17 @@
       "ocrAccounts": [
         "thisweekinvan"
       ],
-      "_help": "ocrAccounts: accounts whose events are in the post images (read with OCR). Only the This Week in Van listing layout is understood so far."
+      "_help": "ocrAccounts: accounts whose events are in the post images (read with OCR). Only the This Week in Van listing layout is understood so far.",
+      "accountTypes": {
+        "vantekgroup": {
+          "type": "rave",
+          "always": true
+        },
+        "vanravecommunity": {
+          "type": "rave"
+        }
+      },
+      "_accountTypes_help": "accountTypes: { handle: { type, always } }. always: true = every event from the account is that type; otherwise it counts strongly towards it."
     },
     "tavily": {
       "enabled": true,

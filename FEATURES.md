@@ -21,6 +21,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Account types for Instagram.** Vantek events are always club nights. vanravecommunity's count strongly towards club night (`accountTypes` in config.json). Fun runs ("The Big Elf Run") are sports, and case competitions and hackathons are "Other". All 7 saved type fixes are now sorted right by the rules on their own. |
 | 2026-11-30 | **Better sorting when only the description says what it is** (from your first 5 type fixes, all web-search listings). When neither the title nor the source gives a type, description words count double ("improv comedians", "panto", "musical"). "Rave reviews" no longer means a rave, and the title exceptions ("capital markets", "world tour") apply to descriptions too. All 5 fixes are now sorted right by the rules on their own, and 188 events moved out of "Other" with no already-typed event changed. |
 | 2026-11-30 | **Outside ticket links named correctly.** A Showpass listing whose tickets are sold elsewhere is labelled with that site ("Eventbrite", "riotheatretickets.ca") instead of "Showpass". |
 | 2026-11-30 | **Generic names don't merge events.** "Term 1 Classes" (UBC Latin Dance) is no longer merged with "UBC Taekwondo Term 1 Classes": titles need a shared word that isn't generic. |
@@ -52,6 +53,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Motion between months, weeks and days.** Next and previous slide in from the side you're going to. A swipe drags the calendar with your finger, then the next one slides in, or springs back if the swipe was short. Switching Month / Week / Day zooms a little. Off when the phone asks for reduced motion. |
 | 2026-11-30 | **Several ticket listings for one event.** When more than one ticket page sells the same event (Showpass, a venue's own site, a ticket seller), it stays one event on the calendar. Its details have a swipeable "N ticket listings" section, each card with that page's name, time, price, a short description and its own tickets button. Mentions like Instagram posts or listing sites stay as plain "Also listed on" links. This also merges one outing sold under several names: five Showpass pages for the same 8 pm Christmas cruise on the Burrard Queen. |
 | 2026-11-30 | **"Arts workshop / art crawl" renamed "Art / workshops".** |
 | 2026-11-30 | **Type fixes explain themselves.** When you send "Wrong type", the reply on the GitHub issue says why the event was sorted that way (points per type and the words or categories behind them, and how far short the right type was). The event is saved as a test case, and the tests report how many past fixes the rules now get right on their own (`node scripts/check-fixes.mjs` lists the rest). |
