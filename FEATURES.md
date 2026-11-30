@@ -7,6 +7,7 @@ still to do (TODO, at the top). Newest first in each section. Updated with every
 
 Features still to add. In progress first, then saved for later.
 
+- [ ] **All-day events running into the morning in day view** *(waiting on a screenshot)*: couldn't reproduce on Nov 30 data; the all-day row already grows to fit.
 - [ ] **Film festivals in season:** VAFF, the Jewish, Latin American and Mountain film festivals sell through Elevent, whose data service blocks bots, so their own festival pages need a reader each when their programmes are out. DOXA and the Short Film Festival (Eventive) need an API key that isn't ours to use. The Queer Film Festival's robots.txt blocks us.
 - [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
 - [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
