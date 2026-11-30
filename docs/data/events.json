@@ -5815,7 +5815,7 @@
   {
    "id": "20798bb4403fc544",
    "title": "CLØCKED IN [LIVE]",
-   "type": "other",
+   "type": "rave",
    "date": "2026-12-05",
    "start": null,
    "end": null,
@@ -5840,7 +5840,8 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "7cc22f466054f8bc",
