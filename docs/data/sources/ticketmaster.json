@@ -1,10 +1,1 @@
-{
- "id": "ticketmaster",
- "name": "Ticketmaster",
- "lastAttempt": "2026-11-29T18:43:03.423Z",
- "lastSuccess": null,
- "status": "not_configured",
- "count": 0,
- "message": "Add the TICKETMASTER_API_KEY secret to turn this on",
- "events": []
-}
+{"encrypted":"vancouver-events","v":1,"z":"gzip","iv":"laKh7KPsQK4lrDHA","data":"hujjr6ywqufA8toTDyccmy3Vgd+15ZzneWaYqzq4UPOxKrxlqIpkJ3UgTNhR8ksrRRtzvi6Q+240E3WBbMCvK8Kr2VL2QN/019jAST/PmSie6d8N9wrWt9a+PZNBpN8WTXOk9+JQ7IbRc2JwNyaC25lCs4yWuvzj/xZhFKxGvfoCOTddlXssVIvbuQVxQCHO/1d5a9BP8XkKBZc5RNxKNdPyUOf5HGeLZF3Pe7BiyYM2PGR3aSG1A+jUvW3BIfYd3vKQs+Kfq8ZOPJguTWLJ7A=="}
