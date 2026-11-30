@@ -56,7 +56,9 @@ test('search queries come from the post\'s first line; vague posts are not searc
 test('web search: a matching event page becomes events with both links; results are cached', async () => {
   const p = post('P5', '[TEST] Our favourite holiday show is back: Theatre Replacement\'s East Van Panto: Hercules. Grab tickets!', '2026-11-25');
   const ig = { status: { id: 'instagram', name: 'Instagram' }, events: [], posts: [p] };
-  const ctx = { config, env: { TAVILY_API_KEY: 'test' }, from: '2026-11-29', ua: 'test' };
+  // Web search for posts is off by default; turned on here.
+  const on = { ...config, sources: { ...config.sources, tavily: { ...config.sources.tavily, postSearchesPerDay: 8 } } };
+  const ctx = { config: on, env: { TAVILY_API_KEY: 'test' }, from: '2026-11-29', ua: 'test' };
   let searches = 0;
   const fakeSearch = async () => { searches++; return [{ url: pantoUrl }, { url: 'https://ra.co/events/1' }]; };
   const fakeRead = async (urls) => ({ pages: Object.fromEntries(urls.filter((u) => u === pantoUrl).map((u) => [u, tav.pages[u]])) });

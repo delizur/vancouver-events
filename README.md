@@ -150,12 +150,11 @@ Each image is read once; results are kept in `cache/ocr.json` for 45 days.
 **Posts that don't say when:** after each collection, the app tries to find
 the event behind each "Check post for details" post. First it looks for an
 event already listed (from Showpass, the City, web search) whose name clearly
-appears in the post; the post's link is then added to that event. Then it
-runs up to `sources.tavily.postSearchesPerDay` web searches a day (8 = 8
-credits) for the rest, and uses an event page only if its name clearly
-matches the post and its date is within four months after the post. Those
-events show both links and say which site the date came from. Weaker matches
-stay on the list with a "Possible match" link for you to check. Each post is
+appears in the post; the post's link is then added to that event. Unsure
+matches are left alone. Optionally (off by default: set
+`sources.tavily.postSearchesPerDay` above 0, 1 credit each) it also searches
+the web for the rest, and uses an event page only if its name clearly matches
+the post and its date is within four months after the post. Each post is
 searched once (`cache/post-search.json`).
 
 ## Your own calendar (Bandsintown)

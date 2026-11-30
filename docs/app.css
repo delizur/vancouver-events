@@ -362,4 +362,3 @@ html.gate .gate-msg { display: block; text-align: center; color: var(--muted); p
 .row.wrap { flex-wrap: wrap; gap: 0 4px; }
 .import-box { display: grid; gap: 8px; background: var(--surface-2); border-radius: var(--radius); padding: 10px 12px; }
 .text-btn { display: inline-flex; align-items: center; gap: 6px; }
-.possible { font-size: 13px; padding: 2px 10px 8px; margin-top: -4px; display: block; }
