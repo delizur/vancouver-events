@@ -10231,7 +10231,7 @@
   {
    "id": "b4574a014c6d141d",
    "title": "Indie Sleaze Night",
-   "type": "concert",
+   "type": "rave",
    "date": "2026-12-11",
    "start": "19:00",
    "end": null,
@@ -10256,7 +10256,8 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "8a2c05f21590e987",

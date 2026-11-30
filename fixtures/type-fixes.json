@@ -75,6 +75,18 @@
    "url": "https://www.showpass.com/sauder-capital-markets-challenge-2026/",
    "expected": "other",
    "added": "2026-11-30"
+  },
+  {
+   "title": "Indie Sleaze Night",
+   "description": "Venue Co-Op YVR presents\n\nWith Doom Loops, Dreamhorse, Math Club, Jody G (DJ)\n\n$25 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nYour favourite music from the early 2000s/10s covered by your favourite local indie bands, starring Doom Loops, dreamhorse, MATH CLUB, and DJ Jody G. Don your graphic tees, your high tops, your ripped jeans, and your leather jackets and be transported back to the good old days with classic hits by LCD Soundsystem, Strokes, Metric, MGMT, Killers, and more. Presented by Venue Co-op YVR – artists, organizers, and music-lovers united for a strong DIY music scene (www.venue.coop).",
+   "hints": [
+    "live music"
+   ],
+   "venue": "Rickshaw Theatre",
+   "source": "venues",
+   "url": "https://rickshawtheatre.com/show_listings/indie-sleaze-night/",
+   "expected": "rave",
+   "added": "2026-11-30"
   }
  ]
 }
