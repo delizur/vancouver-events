@@ -15012,7 +15012,7 @@
   {
    "id": "1519d4d4bbdcbbfa",
    "title": "Jack and the Beanstalk",
-   "type": "other",
+   "type": "stage",
    "date": "2026-12-18",
    "start": "19:30",
    "end": "19:30",
@@ -15037,7 +15037,8 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "5e4153b59db30b96",
@@ -20335,7 +20336,7 @@
   {
    "id": "cfc4903980842b8a",
    "title": "Jack and the Beanstalk",
-   "type": "other",
+   "type": "stage",
    "date": "2026-12-31",
    "start": "19:30",
    "end": "19:30",
@@ -20360,7 +20361,8 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "641668d9857853f5",
