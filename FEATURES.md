@@ -21,6 +21,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-29 | **Stronger duplicate check, and the best listing leads.** Two listings on the same day at the same place and about the same time are merged when one's name is inside the other's, ignoring the venue's name and dates in titles ("Pyramido" and "PYRAMIDO AT AURA NIGHTCLUB (Dec 4)"). The merged event takes its title, type, time and first link from the best source: Showpass, then venue and ticket sites, then the City, calendars, web search, and Instagram last. |
 | 2026-11-29 | **The Cinematheque.** Every screening (about 80 through January) with director, year and running time. Rio and Hollywood screenings now come from the venues' own movie listings, and their other events are sorted as usual. Door times are written in lowercase everywhere ("8 pm · doors 7 pm"). |
 | 2026-11-29 | **VIFF.** Every showing at the VIFF Centre (about 115 over the next 10 weeks), with running times. It will also pick up the festival in the fall. |
 | 2026-11-29 | **Venue websites: Rickshaw Theatre, Rio Theatre, Vancouver Civic Theatres** (Orpheum, Queen Elizabeth Theatre, Playhouse, ANNEX). About 200 more events with start and door times. Broadway runs are split into each performance. |

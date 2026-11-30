@@ -104,6 +104,7 @@ export async function runSource(src, ctx, previous) {
     const events = kept.map((r) => {
       const ev = makeEvent(r);
       if (ev && !ev.type) ev.type = classify({ ...ev, description: typeof r.description === 'string' ? r.description : ev.description });
+      if (ev) ev._src = src.id; // which source, for precedence when duplicates merge
       return ev;
     }).filter(Boolean);
     const dropped = kept.length - events.length;
@@ -180,7 +181,7 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
   const merged = dedupe(all)
     .filter((e) => (e.endDate || e.date) >= ctx.from && e.date <= ctx.to)
     .map((e) => {
-      const { _hints, _typeFixed, ...rest } = e;
+      const { _hints, _typeFixed, _src, ...rest } = e;
       rest.priceLabel = priceLabel(rest.price);
       return rest;
     });
