@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T07:35:42.163Z",
+ "generatedAt": "2026-11-30T07:54:06.951Z",
  "timezone": "America/Vancouver",
  "window": {
   "from": "2026-11-30",
@@ -62,7 +62,7 @@
   {
    "id": "ticketmaster",
    "name": "Ticketmaster",
-   "lastAttempt": "2026-11-30T07:31:56.137Z",
+   "lastAttempt": "2026-11-30T07:51:16.955Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -71,8 +71,8 @@
   {
    "id": "showpass",
    "name": "Showpass",
-   "lastAttempt": "2026-11-30T07:31:56.147Z",
-   "lastSuccess": "2026-11-30T07:31:56.147Z",
+   "lastAttempt": "2026-11-30T07:51:16.961Z",
+   "lastSuccess": "2026-11-30T07:51:16.961Z",
    "status": "ok",
    "count": 429,
    "message": "143 listing(s) left out (not events or no date): membership 105, pass 15, admission 4, no date 4, package 3, program 2, registration 2, fee 2, merchandise 2, subscription 1, test listing 1, trial 1, rental 1",
@@ -95,8 +95,8 @@
   {
    "id": "cityofvancouver",
    "name": "City of Vancouver",
-   "lastAttempt": "2026-11-30T07:32:29.688Z",
-   "lastSuccess": "2026-11-30T07:32:29.688Z",
+   "lastAttempt": "2026-11-30T07:51:52.344Z",
+   "lastSuccess": "2026-11-30T07:51:52.344Z",
    "status": "ok",
    "count": 48,
    "message": null
@@ -104,8 +104,8 @@
   {
    "id": "venues",
    "name": "Venue websites",
-   "lastAttempt": "2026-11-30T07:32:29.955Z",
-   "lastSuccess": "2026-11-30T07:32:29.955Z",
+   "lastAttempt": "2026-11-30T07:51:52.746Z",
+   "lastSuccess": "2026-11-30T07:51:52.746Z",
    "status": "ok",
    "count": 567,
    "message": "Vogue Theatre 59, Biltmore Cabaret 26, Hollywood Theatre 45, Fox Cabaret 40, The Cobalt 1, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 60, Vancouver Civic Theatres 93, VIFF 116, The Cinematheque 82; 1 listing(s) left out (not events or no date): closure 1",
@@ -116,7 +116,7 @@
   {
    "id": "ical",
    "name": "Venue calendars",
-   "lastAttempt": "2026-11-30T07:33:38.713Z",
+   "lastAttempt": "2026-11-30T07:52:16.371Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -125,8 +125,8 @@
   {
    "id": "instagram",
    "name": "Instagram",
-   "lastAttempt": "2026-11-30T07:33:38.718Z",
-   "lastSuccess": "2026-11-30T07:33:38.718Z",
+   "lastAttempt": "2026-11-30T07:52:16.373Z",
+   "lastSuccess": "2026-11-30T07:52:16.373Z",
    "status": "ok",
    "count": 581,
    "message": "OCR: 34 recent slide(s); 0 read now, 34 from earlier runs; 20 recent post(s) without a clear date: listed under \"Check post for details\"; 1 unclear post(s) matched to events already listed"
@@ -134,16 +134,16 @@
   {
    "id": "tavily",
    "name": "Web search",
-   "lastAttempt": "2026-11-30T07:33:51.393Z",
-   "lastSuccess": "2026-11-30T07:33:51.393Z",
+   "lastAttempt": "2026-11-30T07:52:27.504Z",
+   "lastSuccess": "2026-11-30T07:52:27.504Z",
    "status": "ok",
-   "count": 21,
-   "message": "15 searches (15 credits); 48 pages read, 4 not allowed by robots.txt, 1 on blocked sites, 7 failed"
+   "count": 34,
+   "message": "15 searches (15 credits); 34 pages read, 3 not allowed by robots.txt, 1 on blocked sites, 8 failed"
   }
  ],
  "events": [
   {
-   "id": "18cb659586b6b816",
+   "id": "5ced289e03642724",
    "title": "Candlelight Valentine's Day: Classical Romance at Christ Church Cathedral",
    "type": "concert",
    "date": "2025-02-14",
@@ -178,7 +178,7 @@
    "priceLabel": "$40–$75"
   },
   {
-   "id": "1a8eefda163728a6",
+   "id": "8a030fb9f7056a73",
    "title": "Candlelight: Coldplay & Imagine Dragons at White Rock Baptist Church",
    "type": "concert",
    "date": "2025-05-24",
@@ -243,7 +243,7 @@
    "priceLabel": null
   },
   {
-   "id": "cf21e0241d427c6b",
+   "id": "616d50bde1c44304",
    "title": "Gastown Historic Walking Food Tour",
    "type": "tours",
    "date": "2025-11-25",
@@ -278,34 +278,34 @@
    "priceLabel": "$101.73"
   },
   {
-   "id": "2411de655a3d9c29",
-   "title": "Kwantlen Farmers Market",
-   "type": "market",
-   "date": "2026-07-14",
-   "start": "11:00",
-   "end": "16:00",
-   "endDate": "2026-12-22",
+   "id": "d84a33e147c37319",
+   "title": "Admiring the details of Vancouver! Come, walk with me!",
+   "type": "other",
+   "date": "2026-01-01",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-31",
    "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Richmond Brighouse Library & Cultural Centre",
-   "address": "7700 Minoru Gate, Richmond, BC",
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "Vancouver",
+   "address": "Vancouver",
    "price": {
     "min": 0,
     "max": 0,
-    "currency": "CAD",
+    "currency": "EUR",
     "text": null
    },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Come by every Tuesday to enjoy the best of a farmers market while supporting local agriculture and small businesses in your community. At the market, find fresh local produce, local gourmet foods, sweet treats, hand-made crafts and more. Bring your family or a friend and come explore! Your friendly pet on a leash is also welcome! There is plenty of free parking available and local amenities nearby for you to visit too. OUR VENDORS: The Kwantlen Farmers Market features KPU’s Sustainable Agriculture and Farm School programs along with a diverse selection of talented artisans and entrepreneurs to showcase the very best of what they make, bake, grow and harvest right here in beautiful BC. Every Tuesday, you'll discover the freshest locally harvested seasonal fruits and vegetables, along with artisanal baked goods, handcrafted gifts and jewelry, SPCA certified organically fed chicken and farm fresh eggs, local honey, flowers, plants, herbs and so much more! Hours of Operation Summer 2026: May 5, - December 22 (Tuesdays from 11:00 am - 4:00 pm)",
+   "description": "Discover Gastown with me and let yourself be amazed by the vintage soul of Vancouver! When I first arrived, I was captivated by its atmosphere: among historic buildings and the aroma of freshly bre...",
    "image": null,
    "sources": [
     {
-     "name": "visitrichmondbc.com",
-     "url": "https://www.visitrichmondbc.com/calendar-events/kwantlen-farmers-market/"
+     "name": "guruwalk.com",
+     "url": "https://www.guruwalk.com/walks/64197-admiring-the-details-of-vancouver-come-walk-with-me"
     }
    ],
    "lat": null,
@@ -313,38 +313,112 @@
    "priceLabel": "Free"
   },
   {
-   "id": "ce328751d2781dc9",
-   "title": "Theatresports™",
-   "type": "stage",
-   "date": "2026-09-04",
-   "start": "21:00",
-   "end": "22:30",
-   "endDate": "2026-12-19",
+   "id": "f359d76f23c30c22",
+   "title": "Discover Vancouver with Pedro! – Free Walking Tour through the Heart of the City",
+   "type": "tours",
+   "date": "2026-01-01",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-31",
    "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "The Improv Centre",
-   "address": "Canada, Vancouver",
-   "price": null,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "EUR",
+    "text": null
+   },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "<p>Two teams of highly skilled improv comedians vie for the laughs and support of audience judges. A high-energy, fast-paced and good-natured competition that will leave you wanting more. It’s Vancouver’s longest running show for over 45 years, so you can bet the comedy in this show is top notch!</p>\\n",
+   "description": "Welcome to Vancouver, a city where the mountains meet the ocean and where the rain is part of the adventure! 🌧️😎 Is it your first time in Vancouver? Do you want to discover its secrets, history, an...",
    "image": null,
    "sources": [
     {
-     "name": "granvilleisland.com",
-     "url": "https://granvilleisland.com/event/theatresports-3/"
+     "name": "guruwalk.com",
+     "url": "https://www.guruwalk.com/walks/74805-discover-vancouver-with-pedro-free-walking-tour-through-the-heart-of-the-city"
     }
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null,
-   "typeCorrected": true
+   "priceLabel": "Free"
   },
   {
-   "id": "fceaf064fed4435d",
+   "id": "2d536742b729c61b",
+   "title": "Free walking tour: Vancouver: Historical walking tour beyond postcard views",
+   "type": "tours",
+   "date": "2026-01-01",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-31",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "EUR",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Historical Tour of Vancouver: Early Years, Colonization, Indigenous Cultures, Legends, Nature & Photography TipsDiscover Vancouver beyond the postcard views. Join Ati and Orsi, husband-and-wife lic...",
+   "image": null,
+   "sources": [
+    {
+     "name": "guruwalk.com",
+     "url": "https://www.guruwalk.com/walks/72460-vancouver-historical-walking-tour-beyond-postcard-views-colonization-indigenous-cultures-early-years-legends-nature-and-photography-tips"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": "Free"
+  },
+  {
+   "id": "4efc97184240054e",
+   "title": "Vancouver: Downtown & Canada Place Free Walking Tour",
+   "type": "tours",
+   "date": "2026-01-01",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-31",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "EUR",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Get to know Vancouver on foot with a local guide, from the harbour at Canada Place to the cobblestone streets of Gastown. Meet at the Canada Place Welcome Centre and follow the Seawall to the Art D...",
+   "image": null,
+   "sources": [
+    {
+     "name": "guruwalk.com",
+     "url": "https://www.guruwalk.com/walks/30557-vancouver-city-highlights-free-walking-tour-3-hour"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": "Free"
+  },
+  {
+   "id": "47d428ad92894825",
    "title": "Ballet Vancouver’s 2026/27 Season",
    "type": "stage",
    "date": "2026-09-11",
@@ -379,46 +453,42 @@
    "priceLabel": "$59.50–$204"
   },
   {
-   "id": "c8fdbf730664a132",
-   "title": "Term 1 Classes",
-   "type": "arts",
+   "id": "48d806ed239de6ed",
+   "title": "UBC Taekwondo Term 1 Classes",
+   "type": "sports",
    "date": "2026-09-15",
    "start": null,
    "end": null,
-   "endDate": "2026-12-21",
+   "endDate": "2026-12-09",
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": true,
-   "venue": "UBC Latin Dance",
+   "venue": "Refer to our Instagram page for class location",
    "address": "6133 University Blvd, Vancouver",
    "price": {
-    "min": 5,
-    "max": 110,
+    "min": 0,
+    "max": 0,
     "currency": "CAD",
     "text": null
    },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Hello Dancers!\nWe will be offering dance course in a variety of styles and levels this term. A detailed account of all of our classes and our schedule can be found on our Instagram page at @ubcldc.\nIn brief, the classes we are offering this term are:\n-Tango (Beginner, Improver)\n-Kizomba (Beginner, Choreo/Technique)\n-Salsa (Beginner, Intermediate I, Intermediate II)\n-Bachata (Beginner, Intermediate)\nPlease note that your purchase of any classes with us REQUIRES the purchase of a membership as well. Your membership lasts one year, therefore only needs to be purchased once during Term 1.\n***Note: if you have attended a class as a 'drop-in' and would like to purchase that same course for the term, you MUST pay the remaining total in person (cash or card)",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-latin-dance/img-banner/0911c6eb-fea.png",
+   "description": null,
+   "image": null,
    "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/term-1-classes/"
-    },
     {
      "name": "Showpass",
      "url": "https://www.showpass.com/ubc-taekwondo-classes/"
     }
    ],
-   "lat": 49.2665793,
-   "lon": -123.2498089,
-   "priceLabel": "$5–$110"
+   "lat": 49.26658639999999,
+   "lon": -123.2498349,
+   "priceLabel": "Free"
   },
   {
-   "id": "a05903b21f5f155d",
+   "id": "7dc7f4cba5f5f446",
    "title": "UBC Muay Thai Class Drop-In (2026/27)",
    "type": "sports",
    "date": "2026-09-21",
@@ -453,7 +523,42 @@
    "priceLabel": "$7–$10"
   },
   {
-   "id": "93832c59e51e3ecc",
+   "id": "94c2469b31cc53fe",
+   "title": "Term 1 Classes",
+   "type": "arts",
+   "date": "2026-09-30",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-21",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "UBC Latin Dance",
+   "address": "6133 University Blvd, Vancouver",
+   "price": {
+    "min": 5,
+    "max": 110,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Hello Dancers!\nWe will be offering dance course in a variety of styles and levels this term. A detailed account of all of our classes and our schedule can be found on our Instagram page at @ubcldc.\nIn brief, the classes we are offering this term are:\n-Tango (Beginner, Improver)\n-Kizomba (Beginner, Choreo/Technique)\n-Salsa (Beginner, Intermediate I, Intermediate II)\n-Bachata (Beginner, Intermediate)\nPlease note that your purchase of any classes with us REQUIRES the purchase of a membership as well. Your membership lasts one year, therefore only needs to be purchased once during Term 1.\n***Note: if you have attended a class as a 'drop-in' and would like to purchase that same course for the term, you MUST pay the remaining total in person (cash or card)",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-latin-dance/img-banner/0911c6eb-fea.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/term-1-classes/"
+    }
+   ],
+   "lat": 49.2665793,
+   "lon": -123.2498089,
+   "priceLabel": "$5–$110"
+  },
+  {
+   "id": "9fc19647de69cb4f",
    "title": "UBC REC x GSS: Yoga Class Fall 2026",
    "type": "sports",
    "date": "2026-10-13",
@@ -483,7 +588,7 @@
    "priceLabel": null
   },
   {
-   "id": "a08d1f870f348169",
+   "id": "a2e8909f6cc24901",
    "title": "UBC REC x GSS: Pilates Class Fall 2026",
    "type": "sports",
    "date": "2026-10-14",
@@ -513,7 +618,7 @@
    "priceLabel": null
   },
   {
-   "id": "d88a17f26d94067d",
+   "id": "47bc5af5b433700a",
    "title": "UBC REC x GSS: Spin Class Fall 2026",
    "type": "sports",
    "date": "2026-10-15",
@@ -543,7 +648,7 @@
    "priceLabel": null
   },
   {
-   "id": "874c5d67ddc2c066",
+   "id": "e9c2336faa7eef30",
    "title": "Astra Lumina at Stanley Park",
    "type": "festival",
    "date": "2026-11-08",
@@ -578,7 +683,7 @@
    "priceLabel": "$31.40–$41.90"
   },
   {
-   "id": "d2cf8495d30069b5",
+   "id": "f827e5dbd33ff01b",
    "title": "SVPRO Tour and Walk-Through",
    "type": "tours",
    "date": "2026-11-10",
@@ -613,7 +718,40 @@
    "priceLabel": "Free"
   },
   {
-   "id": "8b2e046bcda75fcc",
+   "id": "27d5c75b9780f6e1",
+   "title": "Elf: The Musical",
+   "type": "stage",
+   "date": "2026-11-12",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2026-12-27",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Stanley BFL CANADA Stage",
+   "address": "2750 Granville Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Buddy doesn’t exactly fit in with the other elves at the North Pole—and no wonder, since it turns out he’s human! Now he’s on a mission to New York City, determined to win over his new family with Christmas cheer, syrupy spaghetti, and heartfelt songs. But what’s an elf to do when his dad’s on the naughty list and his little sister doesn’t even believe in Santa? Frolic in this holiday romp full of heart and humour as it returns for another “Sparklejollytwinklejingley” time.",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/ElfThe-Musical-4408285"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "coveredDates": [
+    "2026-12-16"
+   ],
+   "priceLabel": null
+  },
+  {
+   "id": "f2f970a072233ea2",
    "title": "Mixed Media Sketchbook: A Process-Led Practice Fall 2026",
    "type": "arts",
    "date": "2026-11-15",
@@ -646,6 +784,96 @@
    "lat": 49.3082743,
    "lon": -123.0186354,
    "priceLabel": "$150"
+  },
+  {
+   "id": "6717e0ec346b87ac",
+   "title": "COCK by Mike Bartlett",
+   "type": "stage",
+   "date": "2026-11-26",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2026-12-13",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Revue Stage and Studio Theatre",
+   "address": "1601 Johnston St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Just B Productions is proud to present the Broadway and West End hit, COCK, written by Mike Bartlett and directed by Thrasso Petras. Cock, follows John, a gay man who has been in a relationship with his partner, M, for seven years. But when he meets and falls in love with a woman one day, he is forced to contemplate the boundaries of his identity and decide what he really wants for his future. Culminating in one hell of a dinner party, the play is a hilarious and touching look at the...",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/COCK-by-Mike-Bartlett-4418635"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "da50240b29e4c9a1",
+   "title": "The Elvis Christmas Comeback Special",
+   "type": "other",
+   "date": "2026-11-26",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2026-12-27",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Olympic Village Stage at the BMO Theatre Centre",
+   "address": "162 W 1st Ave #203, Vancouver, BC V5Y 0H6, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "On December 3, 1968, Elvis rocked the world—again! After a seven-year absence from the music business, the former king of rock ‘n’ roll launched a comeback on the biggest stage of his career, with the hope of saving his musical soul. From the creative mind behind Chelsea Hotel and House of Folk , this dynamic theatrical concert invites audiences to take a peek inside a legendary performance and offers unique insight into the night that Elvis rediscovered himself.",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/The-Elvis-Christmas-Comeback-Special-4413861"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "cf920f0e8dbb03a8",
+   "title": "A Small Miracle",
+   "type": "stage",
+   "date": "2026-11-27",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2026-12-20",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Jericho Arts Centre",
+   "address": "1675 Discovery St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "United Players presents A Small Miracle by Peter Collington Friday, November 27th, 2026 at 7:30pm Adapted and directed by Lois Anderson with Stephanie Elgersma Musical direction and arrangement by Kelsi James Jericho Arts Centre, November 27 - Dec 20 A lonely old woman struggles to find warmth and sustenance at Christmas. Robbed and abandoned, she falls into the snow – hungry, cold and exhausted. It seems that she is certain to perish, but here is where the small miracle begins as the wooden...",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/A-Small-Miracle-4422049"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "394ef343c7a19f59",
@@ -918,7 +1146,7 @@
    "priceLabel": null
   },
   {
-   "id": "cca9b5d8607f0d4e",
+   "id": "a468f9ee69997cb9",
    "title": "Sabr by Mastané",
    "type": "concert",
    "date": "2026-11-29",
@@ -953,7 +1181,7 @@
    "priceLabel": "$75"
   },
   {
-   "id": "38759fa7d4876304",
+   "id": "ba9a1bd0c5978a2d",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-11-29",
@@ -1108,7 +1336,7 @@
    "priceLabel": null
   },
   {
-   "id": "fe637dac8601724b",
+   "id": "4a961e418695bedf",
    "title": "Monday Morning Practice",
    "type": "sports",
    "date": "2026-11-30",
@@ -1173,7 +1401,7 @@
    "priceLabel": null
   },
   {
-   "id": "6d49bdcc6f35dc12",
+   "id": "0d5680312992a6a6",
    "title": "Enactus UBC Samosa Sale",
    "type": "tours",
    "date": "2026-11-30",
@@ -1208,7 +1436,7 @@
    "priceLabel": "$7–$9"
   },
   {
-   "id": "59dd3627294dd9ae",
+   "id": "63d5afe321b142e0",
    "title": "Vancouver Christmas Market 2026",
    "type": "market",
    "date": "2026-11-30",
@@ -1243,7 +1471,7 @@
    "priceLabel": "Free–$22.99"
   },
   {
-   "id": "9cd099e22f1282ab",
+   "id": "26352a324c5e4972",
    "title": "RAPS Group Volunteering",
    "type": "other",
    "date": "2026-11-30",
@@ -1437,7 +1665,7 @@
    "priceLabel": null
   },
   {
-   "id": "04533d275e4637b2",
+   "id": "6461b67c361564a4",
    "title": "VANDUSEN FESTIVAL OF LIGHTS",
    "type": "festival",
    "date": "2026-11-30",
@@ -1534,7 +1762,7 @@
    "priceLabel": null
   },
   {
-   "id": "38a7266774709ef0",
+   "id": "c1dd945859707b0f",
    "title": "GSSXSHEEP: Sleep Health 101",
    "type": "other",
    "date": "2026-11-30",
@@ -1569,7 +1797,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "8cbef0c818f402de",
+   "id": "4c69e1d190bd1ee2",
    "title": "Gingerbread Battles",
    "type": "other",
    "date": "2026-11-30",
@@ -1604,7 +1832,7 @@
    "priceLabel": "$6"
   },
   {
-   "id": "a3944c2eaa1ab6ba",
+   "id": "8ee132dbd7b1f04a",
    "title": "TACS Meets Tax",
    "type": "other",
    "date": "2026-11-30",
@@ -1639,7 +1867,7 @@
    "priceLabel": "Free–$10"
   },
   {
-   "id": "7dadc63b5f77dc9f",
+   "id": "eb659950b490bbf5",
    "title": "Cookies and Christmas Classics",
    "type": "other",
    "date": "2026-11-30",
@@ -1674,7 +1902,7 @@
    "priceLabel": "$5"
   },
   {
-   "id": "7893ce6c66e9c0ac",
+   "id": "cd5d6bed3f361db2",
    "title": "Cozy Connections: Interwoven",
    "type": "other",
    "date": "2026-11-30",
@@ -1799,7 +2027,7 @@
    "priceLabel": null
   },
   {
-   "id": "245dca55e0fb4ad2",
+   "id": "e29b1939891c301c",
    "title": "Program One: Figure and Ground",
    "type": "film",
    "date": "2026-11-30",
@@ -1821,7 +2049,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/gunvor-nelson-program-one"
+     "url": "https://thecinematheque.ca/films/2026/gunvor-nelson-program-one"
     }
    ],
    "lat": null,
@@ -1919,7 +2147,7 @@
    "priceLabel": null
   },
   {
-   "id": "84cc31f5e734dc0b",
+   "id": "245d8e573949fa6e",
    "title": "The Host",
    "type": "film",
    "date": "2026-11-30",
@@ -1941,7 +2169,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/host"
+     "url": "https://thecinematheque.ca/films/2026/host"
     }
    ],
    "lat": null,
@@ -2014,7 +2242,7 @@
    "priceLabel": "$7"
   },
   {
-   "id": "4d43a1bd308688d8",
+   "id": "c04cc37574693e0f",
    "title": "Noel Surrey with the Magic of Bright Nights",
    "type": "other",
    "date": "2026-12-01",
@@ -2078,7 +2306,7 @@
    "priceLabel": null
   },
   {
-   "id": "ab978208988960b6",
+   "id": "fc40097568a242b5",
    "title": "Early Curfew",
    "type": "concert",
    "date": "2026-12-01",
@@ -2113,7 +2341,7 @@
    "priceLabel": "$10–$12"
   },
   {
-   "id": "a63983f8b6def0c9",
+   "id": "1204118fcfb0fb71",
    "title": "Olivia Rodrigo - Rogers Arena",
    "type": "concert",
    "date": "2026-12-01",
@@ -2208,7 +2436,7 @@
    "priceLabel": null
   },
   {
-   "id": "dea60ac39825ee5e",
+   "id": "5357ce2580e97b9b",
    "title": "I Love the Moon, the Grass, and the Stars - Multidisciplinary Event & Workshop",
    "type": "arts",
    "date": "2026-12-01",
@@ -2243,7 +2471,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "f416e2a5ceff2f92",
+   "id": "32bfe160e2c98032",
    "title": "An ABBA Christmas",
    "type": "stage",
    "date": "2026-12-01",
@@ -2273,7 +2501,7 @@
    "priceLabel": null
   },
   {
-   "id": "99151a80ba29ddc2",
+   "id": "abf148af30941955",
    "title": "BOOK LAUNCH - ROBERT SILVERMAN/ Schumann, Vienna and the Cat",
    "type": "arts",
    "date": "2026-12-01",
@@ -2308,7 +2536,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "64f489c2c3eef6be",
+   "id": "f801dc1d165c61d7",
    "title": "Roz Kennery - Assigned Funny at Birth",
    "type": "stage",
    "date": "2026-12-01",
@@ -2377,7 +2605,7 @@
    "priceLabel": null
   },
   {
-   "id": "4ea1963305ef4992",
+   "id": "01f3a2516c6eabe9",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-01",
@@ -2506,7 +2734,7 @@
    "priceLabel": null
   },
   {
-   "id": "266ffedc405bb7be",
+   "id": "2aa7f8f9c69f6aa2",
    "title": "MAN U VIEWING PARTY RSVP - Wednesday, December 2nd",
    "type": "sports",
    "date": "2026-12-02",
@@ -2675,7 +2903,7 @@
    "priceLabel": "$7"
   },
   {
-   "id": "2731341badc4ee80",
+   "id": "c681de94dde9c4bc",
    "title": "Archery Drop-In | Wed, Dec. 2, 2026",
    "type": "sports",
    "date": "2026-12-02",
@@ -2740,7 +2968,7 @@
    "priceLabel": null
   },
   {
-   "id": "f6239543ea4f08d2",
+   "id": "88e52eaddbae6334",
    "title": "🔎FYC Murder Mystery Night",
    "type": "other",
    "date": "2026-12-02",
@@ -2775,7 +3003,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "e5b103285906c7cc",
+   "id": "99b6cfa5baceaaaa",
    "title": "Olivia Rodrigo - Rogers Arena",
    "type": "concert",
    "date": "2026-12-02",
@@ -2810,7 +3038,7 @@
    "priceLabel": "$333"
   },
   {
-   "id": "771c8b960f4bc8b9",
+   "id": "011dc998b1dd771b",
    "title": "The Out Conference",
    "type": "other",
    "date": "2026-12-02",
@@ -2905,7 +3133,7 @@
    "priceLabel": null
   },
   {
-   "id": "2c0779be36486a24",
+   "id": "aea48c4eaaccd0c4",
    "title": "A Holly Jolly Christmas",
    "type": "stage",
    "date": "2026-12-02",
@@ -2940,7 +3168,7 @@
    "priceLabel": "$28.50–$59"
   },
   {
-   "id": "a759b2a54e402c30",
+   "id": "cfb88bba58b9f6a3",
    "title": "The Land",
    "type": "film",
    "date": "2026-12-02",
@@ -2962,7 +3190,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/land"
+     "url": "https://thecinematheque.ca/films/2026/land"
     }
    ],
    "lat": null,
@@ -2970,7 +3198,7 @@
    "priceLabel": null
   },
   {
-   "id": "4d77d0efd870f984",
+   "id": "eeb6ce134df365da",
    "title": "Fool Disclosure",
    "type": "stage",
    "date": "2026-12-02",
@@ -3129,7 +3357,7 @@
    "priceLabel": null
   },
   {
-   "id": "8100e518f692b2cc",
+   "id": "aab869a85e29ef5c",
    "title": "NEON SOCIETY /SHIELD",
    "type": "concert",
    "date": "2026-12-02",
@@ -3164,7 +3392,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "ff42d0c80e160525",
+   "id": "891e0d9f3e63399c",
    "title": "Student Showcase- Long Form Improv Night!",
    "type": "stage",
    "date": "2026-12-02",
@@ -3203,7 +3431,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "b926b75259a95a74",
+   "id": "122411d2a2bfa487",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-02",
@@ -3401,7 +3629,7 @@
    "priceLabel": null
   },
   {
-   "id": "698f8884ab939f59",
+   "id": "c51d09d63b01fa46",
    "title": "Connect Trek",
    "type": "other",
    "date": "2026-12-03",
@@ -3436,7 +3664,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "8dafd30fac98e52d",
+   "id": "b11b135ffd22d298",
    "title": "Keralam Winter Exchange",
    "type": "other",
    "date": "2026-12-03",
@@ -3471,7 +3699,7 @@
    "priceLabel": "$3–$6"
   },
   {
-   "id": "90248aba42dc96b5",
+   "id": "202a3fa2322f98d1",
    "title": "Opening Reception - December Exhibition",
    "type": "arts",
    "date": "2026-12-03",
@@ -3596,7 +3824,7 @@
    "priceLabel": null
   },
   {
-   "id": "83bccede44694d64",
+   "id": "ca5ee1c48c9bcb66",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-03",
@@ -3618,7 +3846,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -3656,7 +3884,7 @@
    "priceLabel": null
   },
   {
-   "id": "04b545cd638c26d0",
+   "id": "1c2f5394cc96a867",
    "title": "Tolu Amore: Himself",
    "type": "stage",
    "date": "2026-12-03",
@@ -3695,7 +3923,7 @@
    "priceLabel": "$12–$15"
   },
   {
-   "id": "4e77012dc1d9b837",
+   "id": "615df50ee6e2bfdf",
    "title": "SISU x UBC Cooking Club: Cookie Workshop",
    "type": "arts",
    "date": "2026-12-03",
@@ -3730,7 +3958,7 @@
    "priceLabel": "$3"
   },
   {
-   "id": "2bdfcbbd68b6a15a",
+   "id": "b2a096177e4dad60",
    "title": "TG Poker Night",
    "type": "other",
    "date": "2026-12-03",
@@ -3765,7 +3993,7 @@
    "priceLabel": "$10–$30"
   },
   {
-   "id": "588f89137f4cb7e7",
+   "id": "a1134f311f4e6aeb",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-03",
@@ -3830,7 +4058,7 @@
    "priceLabel": null
   },
   {
-   "id": "86f025f882675c80",
+   "id": "4183c719ac9ab37c",
    "title": "CFE Marks Night!",
    "type": "concert",
    "date": "2026-12-03",
@@ -3865,7 +4093,7 @@
    "priceLabel": "$20"
   },
   {
-   "id": "eb636fdcee820cd0",
+   "id": "659201912c82dc9b",
    "title": "Don't Tell Vancouver, BC: West End",
    "type": "stage",
    "date": "2026-12-03",
@@ -3990,7 +4218,7 @@
    "priceLabel": null
   },
   {
-   "id": "0050c77fe4932248",
+   "id": "409182af57c0c121",
    "title": "Jingle Mingle",
    "type": "sports",
    "date": "2026-12-03",
@@ -4025,7 +4253,7 @@
    "priceLabel": "$5"
   },
   {
-   "id": "a72a890d61c9031c",
+   "id": "8785ff0528031371",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-03",
@@ -4255,7 +4483,7 @@
    "priceLabel": "$7"
   },
   {
-   "id": "2ccf0231aa2f0216",
+   "id": "4ef149363fb04b15",
    "title": "Yoga in your Christmas Sweaters!",
    "type": "sports",
    "date": "2026-12-04",
@@ -4354,7 +4582,7 @@
    "priceLabel": null
   },
   {
-   "id": "d6a445dd3cc1feeb",
+   "id": "2bc040e46bbc9f3c",
    "title": "Dodgeball Faculty Face-Off",
    "type": "sports",
    "date": "2026-12-04",
@@ -4389,7 +4617,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "63e77a5f3d18981d",
+   "id": "e68f18b9d5458d13",
    "title": "MMC x WiS: Calm Before the Storm 🌿",
    "type": "other",
    "date": "2026-12-04",
@@ -4424,7 +4652,7 @@
    "priceLabel": "Free–$5"
   },
   {
-   "id": "884af83168aaca51",
+   "id": "e819e6babb686b75",
    "title": "JA UNDOUKAI",
    "type": "other",
    "date": "2026-12-04",
@@ -4459,7 +4687,7 @@
    "priceLabel": "$7–$10"
   },
   {
-   "id": "0db673d2e42fec9d",
+   "id": "67a9f93839e690fd",
    "title": "COG-sino: 2027 CSS Winter Formal",
    "type": "tours",
    "date": "2026-12-04",
@@ -4494,7 +4722,7 @@
    "priceLabel": "$8–$15"
   },
   {
-   "id": "0d3243c69c63457f",
+   "id": "66992704e2b0edc0",
    "title": "Dawn of a New Day",
    "type": "film",
    "date": "2026-12-04",
@@ -4516,7 +4744,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/dawn-new-day"
+     "url": "https://thecinematheque.ca/films/2026/dawn-new-day"
     }
    ],
    "lat": null,
@@ -4644,7 +4872,7 @@
    "priceLabel": null
   },
   {
-   "id": "54234d1ec06edfc4",
+   "id": "38d43af3ba4faa94",
    "title": "CCR TRIBUTE LIVE @ WINGS PORT MOODY!",
    "type": "concert",
    "date": "2026-12-04",
@@ -4709,7 +4937,7 @@
    "priceLabel": null
   },
   {
-   "id": "681e19d075708634",
+   "id": "175925a1f370c30f",
    "title": "home game #15 ... December 4, 26 vs Ridge Meadows at 7pm",
    "type": "sports",
    "date": "2026-12-04",
@@ -4744,7 +4972,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "785ed15e0c4d8a0e",
+   "id": "4ad7343694e07d94",
    "title": "Spontaneous Shakespeare",
    "type": "stage",
    "date": "2026-12-04",
@@ -4809,7 +5037,7 @@
    "priceLabel": null
   },
   {
-   "id": "6db542e9e9869b8e",
+   "id": "890162530d62f620",
    "title": "BCMFF World Tour",
    "type": "concert",
    "date": "2026-12-04",
@@ -4844,7 +5072,7 @@
    "priceLabel": "$20–$30"
   },
   {
-   "id": "eb550954fc6ebbb8",
+   "id": "fce448b1db982398",
    "title": "GSA x Baking Club: Yule Log Event",
    "type": "stage",
    "date": "2026-12-04",
@@ -4914,7 +5142,7 @@
    "priceLabel": "$29–$38"
   },
   {
-   "id": "da818ab9dccf2489",
+   "id": "96bfb2a882d7c20c",
    "title": "Santa’s Little Helpers",
    "type": "stage",
    "date": "2026-12-04",
@@ -4944,7 +5172,7 @@
    "priceLabel": null
   },
   {
-   "id": "37a2d67b52ba069f",
+   "id": "60c68a75533e1aef",
    "title": "Seasoned (Improv Comedy)",
    "type": "stage",
    "date": "2026-12-04",
@@ -4979,7 +5207,7 @@
    "priceLabel": "$20"
   },
   {
-   "id": "ecb976042d1f249d",
+   "id": "f4f290b061daf92f",
    "title": "Shik Shak Shawarma",
    "type": "festival",
    "date": "2026-12-04",
@@ -5014,7 +5242,37 @@
    "priceLabel": "$8–$10"
   },
   {
-   "id": "c6b87f00e82f4c9c",
+   "id": "8d48fd81dc926367",
+   "title": "STUART LITTLE",
+   "type": "other",
+   "date": "2026-12-04",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2026-12-20",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Waterfront Theatre",
+   "address": "1412 Cartwright Street (Granville Island), Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "After rave reviews in 2025 and two Jessie Richardson Award Nominations, this bold, musically charged reimagining of EB White’s beloved classic returns for the holidays. As Stuart, the endearing little mouse with a great big heart, navigates a world built for humans, the play unfolds with a perfect blend of whimsy and touching moments, highlighting Stuart's courage and resilience in the face of a world not built for such a little mouse. With a delightful mix of humour, adventure, and poignant...",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/STUART-LITTLE-4418405"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "e63720e177728057",
    "title": "The Big Christmas Roast",
    "type": "stage",
    "date": "2026-12-04",
@@ -5109,7 +5367,7 @@
    "priceLabel": null
   },
   {
-   "id": "114564fa01adb7c9",
+   "id": "68df3b4fc7a2faec",
    "title": "The Host",
    "type": "film",
    "date": "2026-12-04",
@@ -5131,7 +5389,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/host"
+     "url": "https://thecinematheque.ca/films/2026/host"
     }
    ],
    "lat": null,
@@ -5139,7 +5397,7 @@
    "priceLabel": null
   },
   {
-   "id": "5bf3663cc10a4e1c",
+   "id": "a98437c89ed55a4b",
    "title": "Dance or Get Lost Vol. 6",
    "type": "rave",
    "date": "2026-12-04",
@@ -5174,7 +5432,7 @@
    "priceLabel": "$15–$20"
   },
   {
-   "id": "b371d50c8c65ef48",
+   "id": "9845bd81237b7728",
    "title": "FEAST II",
    "type": "stage",
    "date": "2026-12-04",
@@ -5209,7 +5467,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "2e32c44ac228dd20",
+   "id": "4daaa22dd59acc47",
    "title": "TRAGICALLY HIP TRIBUTE LIVE! @ WINGS PORT MOODY!",
    "type": "concert",
    "date": "2026-12-04",
@@ -5244,7 +5502,7 @@
    "priceLabel": "$20–$30"
   },
   {
-   "id": "39b864cfd832c41b",
+   "id": "db57e21932ba22d7",
    "title": "GIFT SHOP ( TRIBUTE TO THE TRAGICALLY HIP )",
    "type": "concert",
    "date": "2026-12-04",
@@ -5279,7 +5537,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "4a51900e4d98256c",
+   "id": "def7e943f6ebf446",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-04",
@@ -5314,7 +5572,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "b0070fddc53c2cb1",
+   "id": "1bd245d861d86d86",
    "title": "Holiday Spiritss",
    "type": "stage",
    "date": "2026-12-04",
@@ -5349,7 +5607,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "5cbc6a4b43e1a0a4",
+   "id": "c61a12791437c55a",
    "title": "SIAAH",
    "type": "rave",
    "date": "2026-12-04",
@@ -5419,7 +5677,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "3374783acd1e0abb",
+   "id": "02f9f522122e2d1e",
    "title": "PYRAMIDO AT AURA NIGHTCLUB (Dec 4)",
    "type": "rave",
    "date": "2026-12-04",
@@ -5578,7 +5836,7 @@
    "priceLabel": null
   },
   {
-   "id": "853343e6cab7a509",
+   "id": "b67a035c2340d0fe",
    "title": "BIG 3 SEMINAR 2026 + FOOD DRIVE",
    "type": "other",
    "date": "2026-12-05",
@@ -5613,7 +5871,7 @@
    "priceLabel": "Free–$5"
   },
   {
-   "id": "dbbec2bec30cfa4a",
+   "id": "2819490cc91a18d7",
    "title": "Vancity Reds Holiday Party",
    "type": "festival",
    "date": "2026-12-05",
@@ -5683,7 +5941,7 @@
    "priceLabel": "$66.70"
   },
   {
-   "id": "429265a655a20b52",
+   "id": "b5a86c2afd3f23c4",
    "title": "Steamworks Mount Pleasant Christmas Brunch",
    "type": "tours",
    "date": "2026-12-05",
@@ -5813,7 +6071,7 @@
    "priceLabel": null
   },
   {
-   "id": "a21e7c5171597ce1",
+   "id": "e91d67b3db825269",
    "title": "SISU x YYOGA",
    "type": "sports",
    "date": "2026-12-05",
@@ -5878,7 +6136,7 @@
    "priceLabel": null
   },
   {
-   "id": "f40c28c4ad323899",
+   "id": "b54228faabf41aff",
    "title": "Vancouver Youth Choir presents All is Bright - 2:30pm show",
    "type": "concert",
    "date": "2026-12-05",
@@ -6132,7 +6390,7 @@
    "priceLabel": "$37–$45"
   },
   {
-   "id": "e7d8ae2e299e393b",
+   "id": "52679d0c35b3c7b6",
    "title": "The Calm",
    "type": "film",
    "date": "2026-12-05",
@@ -6154,7 +6412,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/calm"
+     "url": "https://thecinematheque.ca/films/2026/calm"
     }
    ],
    "lat": null,
@@ -6162,7 +6420,7 @@
    "priceLabel": null
   },
   {
-   "id": "64ddfc047495cdd7",
+   "id": "9a7e71aeb467045d",
    "title": "Fistful of Crime: An Improvised Hong Kong Gangster Film",
    "type": "stage",
    "date": "2026-12-05",
@@ -6257,7 +6515,7 @@
    "priceLabel": null
   },
   {
-   "id": "06ae3ec0cdf2f5a4",
+   "id": "27e54bf13a01ee7f",
    "title": "Winter Fiesta",
    "type": "other",
    "date": "2026-12-05",
@@ -6322,7 +6580,7 @@
    "priceLabel": null
   },
   {
-   "id": "6147884b31f7cca6",
+   "id": "f25ad38d6befc584",
    "title": "Jacob Samuel and Friends",
    "type": "stage",
    "date": "2026-12-05",
@@ -6355,6 +6613,36 @@
    "lat": 49.2837602,
    "lon": -123.1069523,
    "priceLabel": "$15"
+  },
+  {
+   "id": "13fd70e55d2dead0",
+   "title": "Our Favourite Things - A Pivot Theatre Cabaret Fundraiser",
+   "type": "stage",
+   "date": "2026-12-05",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2026-12-06",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Pivot Theatre",
+   "address": "1422 William Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Join Pivot Theatre on December 5th for an evening of songs, sketches, monologues, and more as our friends and alumni perform the things that they love. There will also be a silent auction, with items donated by local businesses, so bring your bank card!",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/Our-Favourite-Things-A-Pivot-Theatre-Cabaret-Fundraiser-4419585"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "c8ae9ba115f246b3",
@@ -6427,13 +6715,13 @@
    "priceLabel": "$20–$48"
   },
   {
-   "id": "d80d345a7130409e",
+   "id": "673815ee9ee6a9e0",
    "title": "Vancouver Youth Choir presents All is Bright - 7:30pm show",
    "type": "concert",
    "date": "2026-12-05",
    "start": "19:30",
    "end": "22:30",
-   "endDate": null,
+   "endDate": "2026-12-06",
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
@@ -6459,10 +6747,36 @@
     {
      "name": "Vancouver Civic Theatres",
      "url": "https://vancouvercivictheatres.com/events/vancouver-youth-choir-all-is-bright-dec-5-2026/"
+    },
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/Vancouver-Youth-Choir-presents-All-is-Brighton-stage-at-the-Queen-Elizabeth-TheatreDecember-52026-4418298"
     }
    ],
    "lat": 49.2808948,
    "lon": -123.1131426,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/vyc-aib-730-show/",
+     "title": "Vancouver Youth Choir presents All is Bright - 7:30pm show",
+     "start": "19:30",
+     "end": "22:30",
+     "doors": null,
+     "description": "Break through the short days of winter with luminous, joyful song.\nThe Vancouver Youth Choir’s annual holiday tradition comes to the Queen Elizabeth Theatre, filling the hall with music that lifts spirits, sparks wonder, and brightens the dark days of winter. All is Bright brings together hundreds of voices from across the VYC family in a program that spans cultures and generations, capturing the spirit of the season in all its light and colour.\n\nChoose your performance: The matinee and evening performances feature different VYC ensembles. Please check the choir listings below before purchasing tickets.Matinee\nFeaturing VYC's youngest singers, from Kindergarten to Grade 8, together with the ",
+     "priceLabel": "$25–$52"
+    },
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/vancouver-youth-choir-all-is-bright-dec-5-2026/",
+     "title": "All is Bright",
+     "start": null,
+     "end": null,
+     "doors": null,
+     "description": "The Vancouver Youth Choir’s annual holiday tradition comes to the Queen Elizabeth Theatre, filling the hall with music that lifts spirits, sparks wonder, and brightens the dark days of winter.",
+     "priceLabel": null
+    }
+   ],
    "priceLabel": "$25–$52"
   },
   {
@@ -6496,7 +6810,7 @@
    "priceLabel": null
   },
   {
-   "id": "e72e92f5eccc8c00",
+   "id": "bae73597f46b4a3a",
    "title": "Sweater Seazzzon",
    "type": "rave",
    "date": "2026-12-05",
@@ -6561,7 +6875,7 @@
    "priceLabel": null
   },
   {
-   "id": "f3bce1ca6633ec43",
+   "id": "6bc9c8416052c2ac",
    "title": "The Sounds of Christmas (Saturday)",
    "type": "concert",
    "date": "2026-12-05",
@@ -6596,7 +6910,7 @@
    "priceLabel": "$20–$26"
   },
   {
-   "id": "b370a716622775e1",
+   "id": "c5c9fb7b0e65a157",
    "title": "UMI Unplugged x Baldylox Vintage",
    "type": "concert",
    "date": "2026-12-05",
@@ -6631,7 +6945,7 @@
    "priceLabel": "$16"
   },
   {
-   "id": "0b39b3bb20b50c83",
+   "id": "1b157f958dcf72f2",
    "title": "The Scar",
    "type": "film",
    "date": "2026-12-05",
@@ -6653,7 +6967,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/scar"
+     "url": "https://thecinematheque.ca/films/2026/scar"
     }
    ],
    "lat": null,
@@ -6661,7 +6975,7 @@
    "priceLabel": null
   },
   {
-   "id": "6d73a2f45c97c730",
+   "id": "4879275da5bfd75b",
    "title": "People You May Know: an improv comedy show",
    "type": "stage",
    "date": "2026-12-05",
@@ -6696,7 +7010,7 @@
    "priceLabel": "$12.12"
   },
   {
-   "id": "0722375391ab6565",
+   "id": "d10efe9ab680caac",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2026-12-05",
@@ -6731,7 +7045,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "9b3c3706c5436438",
+   "id": "8d47ba62648976a1",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-05",
@@ -6861,7 +7175,7 @@
    "priceLabel": null
   },
   {
-   "id": "ea7ce12e9e78caef",
+   "id": "7b2186761204c843",
    "title": "Neon Steve with Burchill at SUBculture Saturdays",
    "type": "rave",
    "date": "2026-12-05",
@@ -6956,7 +7270,7 @@
    "priceLabel": null
   },
   {
-   "id": "f2c58343e9869c04",
+   "id": "af45f3369c7c2ce2",
    "title": "JCC CHANUKAH PAJAMAKA PARTY 2026",
    "type": "festival",
    "date": "2026-12-06",
@@ -7146,7 +7460,7 @@
    "priceLabel": null
   },
   {
-   "id": "ee147f79ab0b1ea8",
+   "id": "7060d462defc8956",
    "title": "Christmas with the Bach Choir 2026",
    "type": "concert",
    "date": "2026-12-06",
@@ -7182,10 +7496,32 @@
    ],
    "lat": 49.280238,
    "lon": -123.1201035,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/christmas-with-the-bach-choir-2026/",
+     "title": "Christmas with the Bach Choir 2026",
+     "start": "14:00",
+     "end": "16:00",
+     "doors": null,
+     "description": "Celebrate the holiday season and join the whole family of choirs for a festive choral event featuring performances from all nine of the Vancouver Bach Family of Choirs. On December 6 at 2pm, we’ll be welcoming back many of our dearest musical friends to amplify the holiday magic at the Orpheum!\nA diverse choral program along with an audience singalong promises a wonderful winter afternoon of music and merriment. Whatever your holiday traditions are, CWBC is a welcoming event sure to warm hearts and spirits in the grand Orpheum Theatre.\nCome early for a special pre-concert performance in the West Coast Energy Hall lobby by our youngest singers, the Piccolini choir at 1:20pm.\n\nFEATURING\nThe Va",
+     "priceLabel": "Free–$65"
+    },
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/vancouver-bach-family-of-choirs-christmas-with-the-bach-choir-dec-6-2026/",
+     "title": "Christmas with the Bach Choir",
+     "start": "14:00",
+     "end": null,
+     "doors": "13:00",
+     "description": "A festive choral programme along with an audience singalong promises a wonderful winter afternoon of music and merriment. Whatever your holiday traditions are, this is a welcoming event sure to warm hearts and spirits.",
+     "priceLabel": null
+    }
+   ],
    "priceLabel": "Free–$65"
   },
   {
-   "id": "39f6fa29ee7bba8f",
+   "id": "6357fcd6175cf310",
    "title": "The Sounds of Christmas (Sunday)",
    "type": "concert",
    "date": "2026-12-06",
@@ -7250,7 +7586,7 @@
    "priceLabel": null
   },
   {
-   "id": "e264cdca2e4f2f28",
+   "id": "82bedc440cb16892",
    "title": "(Matinee) UBC A Cappella PRESENTS Acavengers: Tunesday",
    "type": "concert",
    "date": "2026-12-06",
@@ -7389,7 +7725,7 @@
    "priceLabel": null
   },
   {
-   "id": "01b37799204ec127",
+   "id": "a32182681e00bebd",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2026-12-06",
@@ -7454,7 +7790,7 @@
    "priceLabel": null
   },
   {
-   "id": "d0770444cdd8c5cf",
+   "id": "899af9715bf87ace",
    "title": "Cairo Station",
    "type": "film",
    "date": "2026-12-06",
@@ -7476,7 +7812,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cairo-station"
+     "url": "https://thecinematheque.ca/films/2026/cairo-station"
     }
    ],
    "lat": null,
@@ -7484,7 +7820,7 @@
    "priceLabel": null
   },
   {
-   "id": "5d14b0dde14bd0d3",
+   "id": "5af1cbc2303e0f0c",
    "title": "(Evening) UBC A Cappella PRESENTS Acavengers: Tunesday",
    "type": "concert",
    "date": "2026-12-06",
@@ -7554,7 +7890,7 @@
    "priceLabel": "$37–$45"
   },
   {
-   "id": "24045b6e47af6dae",
+   "id": "66833af791e9646b",
    "title": "The 2026 Audit",
    "type": "stage",
    "date": "2026-12-06",
@@ -7619,7 +7955,7 @@
    "priceLabel": null
   },
   {
-   "id": "bb42f0bc60acf7ea",
+   "id": "950eaef137288d66",
    "title": "Chris Robinson Live in Vancouver!",
    "type": "stage",
    "date": "2026-12-06",
@@ -7684,37 +8020,7 @@
    "priceLabel": null
   },
   {
-   "id": "5e939d4aea27c2e1",
-   "title": "The Bad Plus",
-   "type": "concert",
-   "date": "2026-12-06",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:30",
-   "description": "Coastal Jazz Presents\nThe Bad Plus\nFarewell Tour\nAfter 27 years of reshaping what a jazz group could be, The Bad Plus says goodbye. Catch one of the final shows on their international farewell tour before the band closes its story for good this December.\nKnown for pulling rock’s energy, improvisational freedom, and an irreverent, genre-blind sense of humour into one sound, The Bad Plus built a reputation as one of the most distinctive acts in modern jazz, equally at home covering Nirvana as reinventing Stravinsky. The current lineup, founding members Reid Anderson bass and Dave King drums with Ben Monder guitar and Chris Speed saxophone, has spent the past two years touring farewell dates across North America, Europe, Japan, and Australia. Vancouver is one of their last stops before the band closes things out in Minneapolis, where it all began.\nThis is your last chance to hear them live.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Hollywood Theatre",
-     "url": "https://www.hollywoodtheatre.ca/events/the-bad-plus"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "3fedcb490e12a1a3",
+   "id": "724e65040de3cbf0",
    "title": "The Bad Plus - Farewell Tour",
    "type": "concert",
    "date": "2026-12-06",
@@ -7735,21 +8041,47 @@
    },
    "status": null,
    "timeNote": null,
-   "doors": null,
+   "doors": "19:30",
    "description": "After 27 years of reshaping what a jazz group could be, The Bad Plus says goodbye. Catch one of the final shows on their international farewell tour before the band closes its story for good this December.\nKnown for pulling rock's energy, improvisational freedom, and an irreverent, genre-blind sense of humour into one sound, The Bad Plus built a reputation as one of the most distinctive acts in modern jazz, equally at home covering Nirvana as reinventing Stravinsky. The current lineup featuring founding members Reid Anderson (bass) and Dave King (drums) with Ben Monder (guitar) and Chris Speed (saxophone) has spent the past two years touring farewell dates across North America, Europe, Japan, and Australia. Vancouver is one of their last stops before the band closes things out in Minneapolis, where it all began. This is your last chance to hear them live.\nAccessibility: Tickets are general admission with a combination of standing room, theatre soft seats, and bar stools. Seating is limited, and available only on a first-come, first-serve basis. We encourage you to get on the dance floor!\nThis is a 19+ event, minors will be denied entry at the door.\nTickets are NON REFUNDABLE, but they are transferable. Send them to a friend if you're unable to attend.",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/coastal-jazz-blues-society/img-banner/23dd5321-22c.png",
    "sources": [
     {
      "name": "Showpass",
      "url": "https://www.showpass.com/the-bad-plus-farewell-tour/"
+    },
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/the-bad-plus"
     }
    ],
    "lat": 49.2644463,
    "lon": -123.174546,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/the-bad-plus-farewell-tour/",
+     "title": "The Bad Plus - Farewell Tour",
+     "start": "20:00",
+     "end": "22:30",
+     "doors": null,
+     "description": "After 27 years of reshaping what a jazz group could be, The Bad Plus says goodbye. Catch one of the final shows on their international farewell tour before the band closes its story for good this December.\nKnown for pulling rock's energy, improvisational freedom, and an irreverent, genre-blind sense of humour into one sound, The Bad Plus built a reputation as one of the most distinctive acts in modern jazz, equally at home covering Nirvana as reinventing Stravinsky. The current lineup featuring founding members Reid Anderson (bass) and Dave King (drums) with Ben Monder (guitar) and Chris Speed (saxophone) has spent the past two years touring farewell dates across North America, Europe, Japan",
+     "priceLabel": "$45"
+    },
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/the-bad-plus",
+     "title": "The Bad Plus",
+     "start": "20:00",
+     "end": null,
+     "doors": "19:30",
+     "description": "Coastal Jazz Presents\nThe Bad Plus\nFarewell Tour\nAfter 27 years of reshaping what a jazz group could be, The Bad Plus says goodbye. Catch one of the final shows on their international farewell tour before the band closes its story for good this December.\nKnown for pulling rock’s energy, improvisational freedom, and an irreverent, genre-blind sense of humour into one sound, The Bad Plus built a reputation as one of the most distinctive acts in modern jazz, equally at home covering Nirvana as reinventing Stravinsky. The current lineup, founding members Reid Anderson bass and Dave King drums with Ben Monder guitar and Chris Speed saxophone, has spent the past two years touring farewell dates ac",
+     "priceLabel": null
+    }
+   ],
    "priceLabel": "$45"
   },
   {
-   "id": "ecd2fc683035308a",
+   "id": "c9434e6112e7eaf2",
    "title": "The Land",
    "type": "film",
    "date": "2026-12-06",
@@ -7771,7 +8103,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/land"
+     "url": "https://thecinematheque.ca/films/2026/land"
     }
    ],
    "lat": null,
@@ -7809,7 +8141,7 @@
    "priceLabel": null
   },
   {
-   "id": "c0db9eda6a4656c2",
+   "id": "f62b2a4aa12607d3",
    "title": "Club Suits",
    "type": "sports",
    "date": "2026-12-06",
@@ -7968,7 +8300,7 @@
    "priceLabel": null
   },
   {
-   "id": "e949906be6bff14b",
+   "id": "5f6046bce0a42fb2",
    "title": "Gangsterism",
    "type": "film",
    "date": "2026-12-07",
@@ -7990,7 +8322,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/gangsterism"
+     "url": "https://thecinematheque.ca/films/2026/gangsterism"
     }
    ],
    "lat": null,
@@ -8028,7 +8360,7 @@
    "priceLabel": null
   },
   {
-   "id": "21a2595dc0d8c0cb",
+   "id": "e6fba32fd3b7b437",
    "title": "NUS Winter Soiree",
    "type": "other",
    "date": "2026-12-07",
@@ -8162,7 +8494,7 @@
    "priceLabel": null
   },
   {
-   "id": "197091f9f4cbb6d7",
+   "id": "feb3bbcea5d45505",
    "title": "MAN U VIEWING PARTY - Tuesday, December 8th",
    "type": "sports",
    "date": "2026-12-08",
@@ -8291,7 +8623,7 @@
    "priceLabel": null
   },
   {
-   "id": "07b86e694f161e35",
+   "id": "4cfa8c7fe6dcd778",
    "title": "Fifty-Third Annual General Meeting: Dec 8, 2026 | 6 PM",
    "type": "other",
    "date": "2026-12-08",
@@ -8356,7 +8688,7 @@
    "priceLabel": null
   },
   {
-   "id": "e6a10f4057576641",
+   "id": "4b12fd540b446a1a",
    "title": "Another Round",
    "type": "film",
    "date": "2026-12-08",
@@ -8378,7 +8710,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/another-round"
+     "url": "https://thecinematheque.ca/films/2026/another-round"
     }
    ],
    "lat": null,
@@ -8386,7 +8718,7 @@
    "priceLabel": null
   },
   {
-   "id": "99d0951a35c6c8e9",
+   "id": "afb0eb6fbb98945f",
    "title": "open mic(helle)",
    "type": "stage",
    "date": "2026-12-08",
@@ -8451,7 +8783,7 @@
    "priceLabel": null
   },
   {
-   "id": "e0ebf9f96126eb3d",
+   "id": "011f02c1fa5e7566",
    "title": "GLASS CITY / PANGEA / FLY CASUAL",
    "type": "concert",
    "date": "2026-12-08",
@@ -8486,7 +8818,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "7d973f5d0fbac8a0",
+   "id": "c3645ba791025744",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-08",
@@ -8696,7 +9028,7 @@
    "priceLabel": "$86"
   },
   {
-   "id": "352ffe7bcc87a3f8",
+   "id": "afdf9b59be88eb2f",
    "title": "Isaiah Jones and the Seekers of The Lost Christmas Treasure",
    "type": "stage",
    "date": "2026-12-09",
@@ -8731,7 +9063,7 @@
    "priceLabel": "$5–$10"
   },
   {
-   "id": "1203b10208cda61b",
+   "id": "10d4a576b2a830d3",
    "title": "Cagematch Improv Throwdown",
    "type": "stage",
    "date": "2026-12-09",
@@ -8766,7 +9098,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "09904ba3008606dd",
+   "id": "1a045a473e118212",
    "title": "Incite: Tales of Christmas",
    "type": "stage",
    "date": "2026-12-09",
@@ -8801,7 +9133,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "1c090463cf5f07fb",
+   "id": "8301e41e3a2101c9",
    "title": "Light from the Darkness",
    "type": "film",
    "date": "2026-12-09",
@@ -8823,7 +9155,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/christmas-moose-factory-remaining-native"
+     "url": "https://thecinematheque.ca/films/2026/christmas-moose-factory-remaining-native"
     }
    ],
    "lat": null,
@@ -8926,7 +9258,7 @@
    "priceLabel": "$25–$54"
   },
   {
-   "id": "526e0190e407f64a",
+   "id": "832058212f90a0e1",
    "title": "LIGHTNING TEMPLE WIZARDS /CHRISTOPHER HERNANDEZ",
    "type": "concert",
    "date": "2026-12-09",
@@ -8961,7 +9293,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "83e198b022d81e27",
+   "id": "8d177548e1dea88c",
    "title": "Scrappy Twenties: A Comedy Show",
    "type": "stage",
    "date": "2026-12-09",
@@ -8996,7 +9328,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "8cba598945045363",
+   "id": "5f7fdc02acf1b8f1",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-09",
@@ -9100,7 +9432,7 @@
    "priceLabel": null
   },
   {
-   "id": "97968b8c532b4ea9",
+   "id": "2557e4938fc607a3",
    "title": "5PM | Le Nutcracker Showgirl Spectacular",
    "type": "stage",
    "date": "2026-12-10",
@@ -9234,7 +9566,7 @@
    "priceLabel": "$86"
   },
   {
-   "id": "b686afb553de8c05",
+   "id": "35f0380005ef0e6f",
    "title": "Date Night: Parol Lantern Making - 16+",
    "type": "festival",
    "date": "2026-12-10",
@@ -9269,7 +9601,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "1d0e94f8aed85292",
+   "id": "37c428697c0c74b6",
    "title": "Put Your Soul on Your Hand and Walk",
    "type": "film",
    "date": "2026-12-10",
@@ -9291,7 +9623,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/put-your-soul-hand-walk"
+     "url": "https://thecinematheque.ca/films/2026/put-your-soul-hand-walk"
     }
    ],
    "lat": null,
@@ -9299,7 +9631,7 @@
    "priceLabel": null
   },
   {
-   "id": "3f2a2f68ff48767e",
+   "id": "74c64ac0cb157c29",
    "title": "Student Showcase- Duoprov Night!",
    "type": "stage",
    "date": "2026-12-10",
@@ -9332,6 +9664,36 @@
    "lat": 49.2837602,
    "lon": -123.1069523,
    "priceLabel": "$15"
+  },
+  {
+   "id": "47191dc7ee34c0d7",
+   "title": "42nd Street",
+   "type": "other",
+   "date": "2026-12-10",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2027-01-02",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Gateway Theatre",
+   "address": "6500 Gilbert Road, Richmond",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A Tony Award-Winning, tap-dancing musical spectacular! Peggy Sawyer is a small-town girl with big Broadway dreams. When she arrives in New York City, she lands her first role in a glitzy new musical on Broadway. When the show’s leading lady breaks her ankle just before opening night, Peggy gets her chance in the spotlight and shines. 42nd Street is full of Broadway toe-tapping songs, including “Forty-Second Street,” “We’re In the Money,” “Lullaby of Broadway,” and “Shuffle Off To Buffalo”. With...",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/42nd-Street--4397062"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "97891072d2ca8f71",
@@ -9369,7 +9731,7 @@
    "priceLabel": "$25–$54"
   },
   {
-   "id": "5c2c6b60b1b85818",
+   "id": "399645336c20c3ec",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-10",
@@ -9404,7 +9766,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "33abe6a3982210c3",
+   "id": "634ca6182db7a549",
    "title": "8pm | Le Nutcracker Showgirl Spectacular",
    "type": "stage",
    "date": "2026-12-10",
@@ -9440,10 +9802,32 @@
    ],
    "lat": 49.2805006,
    "lon": -123.119437,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/le-nutcracker-8pm/",
+     "title": "8pm | Le Nutcracker Showgirl Spectacular",
+     "start": "20:00",
+     "end": "22:00",
+     "doors": null,
+     "description": "Missed out on tickets? Head to THELOLAS.CA to join the waitlist and receive updates about new dates and showtimes.\nThis holiday season, step back in time to the grand revue stages of Paris and Las Vegas, where a dazzling chorus of showgirls takes the stage, dripping in feathers, diamonds, and not much more.\nThe Lolas present the world premiere of Le Nutcracker Showgirl Spectacular, a lavish and delightfully irreverent reimagining of the classical Nutcracker ballet. In this mischievous retelling, Clara's elegant Christmas party becomes a raucous gathering of swingers, until the Rats slink onto the stage in patent leather and eight-inch boots. Clara's journey continues into the dazzling Land o",
+     "priceLabel": "$50–$82"
+    },
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/le-nutcracker-showgirl-spectacular-dec-10-2026/",
+     "title": "Le Nutcracker Showgirl Spectacular",
+     "start": "20:00",
+     "end": null,
+     "doors": "19:00",
+     "description": "This holiday season, step back in time to the grand revue stages of Paris and Las Vegas, where a dazzling chorus of showgirls takes the stage, dripping in feathers, diamonds, and not much more.",
+     "priceLabel": null
+    }
+   ],
    "priceLabel": "$50–$82"
   },
   {
-   "id": "4b9ecebfb87c2a9e",
+   "id": "2446c6adc2a07d5a",
    "title": "Danielle Ryan with Jac Matthew",
    "type": "concert",
    "date": "2026-12-10",
@@ -9478,7 +9862,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "20a337289fc37926",
+   "id": "99d59ee68addd537",
    "title": "Scandalgate",
    "type": "concert",
    "date": "2026-12-10",
@@ -9513,7 +9897,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "37c0758024daa6cf",
+   "id": "4e1f122ea80e54f3",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-10",
@@ -9702,7 +10086,7 @@
    "priceLabel": null
   },
   {
-   "id": "0d86755cb546f4cb",
+   "id": "ac07b5822db2f696",
    "title": "Adieu Bonaparte",
    "type": "film",
    "date": "2026-12-11",
@@ -9724,7 +10108,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/adieu-bonaparte"
+     "url": "https://thecinematheque.ca/films/2026/adieu-bonaparte"
     }
    ],
    "lat": null,
@@ -9771,7 +10155,7 @@
    "priceLabel": "$86"
   },
   {
-   "id": "744430b849147ec1",
+   "id": "bb83ac006483dd2e",
    "title": "home game #16... December 11, 2026 vs Langley at 7pm",
    "type": "sports",
    "date": "2026-12-11",
@@ -9866,7 +10250,7 @@
    "priceLabel": null
   },
   {
-   "id": "924258583caa3272",
+   "id": "11254da621baa085",
    "title": "The Blind Tiger Comedy Show! - Stand Up Night",
    "type": "stage",
    "date": "2026-12-11",
@@ -9996,7 +10380,7 @@
    "priceLabel": null
   },
   {
-   "id": "3b49ee882ad96948",
+   "id": "87bb2d57a754f8e3",
    "title": "Musical Murder Mystery Dinner Theatre",
    "type": "stage",
    "date": "2026-12-11",
@@ -10091,7 +10475,7 @@
    "priceLabel": null
   },
   {
-   "id": "ab3b892d33200cd1",
+   "id": "dda8f0180dee9875",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-11",
@@ -10113,7 +10497,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -10121,7 +10505,7 @@
    "priceLabel": null
   },
   {
-   "id": "020d95711abbdba2",
+   "id": "26c13322d628da25",
    "title": "Hell Night with Gorbman & Aaron",
    "type": "stage",
    "date": "2026-12-11",
@@ -10156,7 +10540,7 @@
    "priceLabel": "$12.06–$18"
   },
   {
-   "id": "924afc28e45ec893",
+   "id": "a60c76c52d7d1387",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-11",
@@ -10191,7 +10575,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "a7ec310058d4b10c",
+   "id": "f6ed53ba432716ce",
    "title": "NICKELCHICK ( NICKELBACK TRIBUTE )",
    "type": "concert",
    "date": "2026-12-11",
@@ -10226,7 +10610,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "acbfc4baaa0b3827",
+   "id": "d694a13be9bafd81",
    "title": "Test Drive with Bria Hiebert",
    "type": "stage",
    "date": "2026-12-11",
@@ -10296,7 +10680,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "37f72424818a32a0",
+   "id": "69b2d1d5e99f6134",
    "title": "SABO AT MONARCA SUPPERCLUB",
    "type": "rave",
    "date": "2026-12-11",
@@ -10391,7 +10775,7 @@
    "priceLabel": null
   },
   {
-   "id": "ebd1133eaf657bee",
+   "id": "2b0461d2d97a97f0",
    "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
    "type": "stage",
    "date": "2026-12-12",
@@ -10665,7 +11049,7 @@
    "priceLabel": "$86"
   },
   {
-   "id": "36e92602c295f61e",
+   "id": "fecf3e5a6358e26e",
    "title": "A Holiday Wish",
    "type": "stage",
    "date": "2026-12-12",
@@ -10695,7 +11079,7 @@
    "priceLabel": null
   },
   {
-   "id": "60b98c2f9286185f",
+   "id": "d669dd3f4743986c",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-12",
@@ -10717,7 +11101,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -10759,7 +11143,7 @@
    "priceLabel": null
   },
   {
-   "id": "2068c1f876086f1d",
+   "id": "dd772b615131eb2d",
    "title": "Kieślowski Documentaries × 6",
    "type": "film",
    "date": "2026-12-12",
@@ -10781,7 +11165,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/kieslowski-documentaries"
+     "url": "https://thecinematheque.ca/films/2026/kieslowski-documentaries"
     }
    ],
    "lat": null,
@@ -10819,7 +11203,7 @@
    "priceLabel": null
   },
   {
-   "id": "cf147e31a18dd4f7",
+   "id": "21ddfe49c7f7469a",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-12",
@@ -10841,7 +11225,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -10888,7 +11272,7 @@
    "priceLabel": "$86"
   },
   {
-   "id": "b3a4b96e3465f5d7",
+   "id": "b276825373c09a73",
    "title": "Bloodfeud: Stand-up vs Improv",
    "type": "stage",
    "date": "2026-12-12",
@@ -10983,7 +11367,7 @@
    "priceLabel": null
   },
   {
-   "id": "e2270e93522d3094",
+   "id": "7008382a9f7c9e64",
    "title": "Surrey Youth Orchestra 'Sounds of the Season' Concert",
    "type": "concert",
    "date": "2026-12-12",
@@ -11018,7 +11402,37 @@
    "priceLabel": "$25–$30"
   },
   {
-   "id": "e36df74a136c3384",
+   "id": "7306d118636f4f20",
+   "title": "An EnChor Christmas",
+   "type": "other",
+   "date": "2026-12-12",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2026-12-13",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "EnChor",
+   "address": "2195 West 45th Ave (at Yew), Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "EnChor presents a relaxed, family-friendly afternoon of seasonal music joined by special guests Sweet Scarlet, a Vancouver-based a cappella ensemble. The program features familiar carols, new arrangements, smaller vocal and instrumental groups drawn from within EnChor, and audience sing-along opportunities. Admission is free, with a suggested donation to the Greater Vancouver Food Bank, and the concert is followed by a reception.",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/An-EnChor-Christmas"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "d9b5e81e11dc8652",
    "title": "Handel's Messiah",
    "type": "concert",
    "date": "2026-12-12",
@@ -11054,10 +11468,32 @@
    ],
    "lat": 49.280238,
    "lon": -123.1201035,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/handels-messiah-3/",
+     "title": "Handel's Messiah",
+     "start": "19:30",
+     "end": "21:30",
+     "doors": null,
+     "description": "Celebrate the holiday season with Handel's Messiah, performed by the Vancouver Bach Choir. This timeless holiday tradition brings together choir, orchestra, and a star lineup of soloists for a stirring performance of one of the most beloved works in the choral repertoire.\n\nFEATURING\nLeslie Dala | Conductor\nSara Schabas | Soprano\nHillary Tufford | Mezzo-Soprano\nScott Rumble | Tenor\nJustin Welsh | Baritone\nThe Vancouver Bach Choir\nThe VBFC Chamber Ensemble\n\nEVENT DETAILS\nDate: Saturday December 12, 2026\nTime: 7:30 PM PST\nLocation: Orpheum Theatre (601 Smithe St)\n\nABOUT THE VBFC\nCelebrating its 96th season, the Vancouver Bach Family of Choirs (VBFC) offers exceptional choral education to indivi",
+     "priceLabel": "$20–$65"
+    },
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/vancouver-bach-family-of-choirs-handels-messiah-dec-12-2026/",
+     "title": "Handel's Messiah",
+     "start": "19:30",
+     "end": null,
+     "doors": null,
+     "description": "Celebrate the holiday season with a stirring performance of Handel's Messiah, by the Vancouver Bach Choir. This timeless holiday tradition is one of the most beloved works in the choral repertoire.",
+     "priceLabel": null
+    }
+   ],
    "priceLabel": "$20–$65"
   },
   {
-   "id": "45e10c339a69ff19",
+   "id": "b722d996def4f927",
    "title": "VANCOUVER NOISE FEST XII",
    "type": "festival",
    "date": "2026-12-12",
@@ -11092,7 +11528,7 @@
    "priceLabel": "$25"
   },
   {
-   "id": "b808b83e3abb6dd1",
+   "id": "b182b96ba67dd24d",
    "title": "Camera Buff",
    "type": "film",
    "date": "2026-12-12",
@@ -11114,7 +11550,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/camera-buff"
+     "url": "https://thecinematheque.ca/films/2026/camera-buff"
     }
    ],
    "lat": null,
@@ -11122,7 +11558,7 @@
    "priceLabel": null
   },
   {
-   "id": "28c03d17bd5c96c9",
+   "id": "f07850b99140d9d2",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2026-12-12",
@@ -11157,7 +11593,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "011514a0bd5f5cb7",
+   "id": "d6a3f22218a1f2f7",
    "title": "Sin City 🎅 XXX-Mas Fetish Ball 🤶 Get Tickets!",
    "type": "rave",
    "date": "2026-12-12",
@@ -11222,7 +11658,7 @@
    "priceLabel": null
   },
   {
-   "id": "ca7d1ebf7cc1b051",
+   "id": "1dd8808a86dec848",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-12",
@@ -11287,7 +11723,7 @@
    "priceLabel": null
   },
   {
-   "id": "25e2f6a0c17662e8",
+   "id": "707fef334b36c5f1",
    "title": "What Else?",
    "type": "stage",
    "date": "2026-12-12",
@@ -11417,7 +11853,7 @@
    "priceLabel": null
   },
   {
-   "id": "0ba92da2fd35599f",
+   "id": "d5937a342e7cdeba",
    "title": "JUNGLE CAKES feat DEEKLINE // ED SOLO // BENNY PAGE [Vancouver]",
    "type": "rave",
    "date": "2026-12-12",
@@ -11452,7 +11888,7 @@
    "priceLabel": "$25–$150"
   },
   {
-   "id": "71e6504d977f5524",
+   "id": "7bbc6c285c96ffd9",
    "title": "ZAP #29 *Special Edition #2*",
    "type": "rave",
    "date": "2026-12-12",
@@ -11517,7 +11953,7 @@
    "priceLabel": null
   },
   {
-   "id": "0caca59283cff277",
+   "id": "b9d0578c0b55ee1a",
    "title": "Bossa Burnaby Card Show - Sun, Dec 13, 2026",
    "type": "market",
    "date": "2026-12-13",
@@ -11617,7 +12053,7 @@
    "priceLabel": null
   },
   {
-   "id": "87484c0f7a410b83",
+   "id": "027e9f8ebf5b6370",
    "title": "Holiday Spectacular 2026",
    "type": "stage",
    "date": "2026-12-13",
@@ -11652,7 +12088,7 @@
    "priceLabel": "$30–$39.70"
   },
   {
-   "id": "7b1221320ce42d59",
+   "id": "0aae04e7d213a22f",
    "title": "MAN U VIEWING PARTY - Sunday, December 13th",
    "type": "sports",
    "date": "2026-12-13",
@@ -11756,7 +12192,7 @@
    "priceLabel": null
   },
   {
-   "id": "0c9f2bd36df038c4",
+   "id": "5e91d12ac3430030",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -11778,7 +12214,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -11880,7 +12316,7 @@
    "priceLabel": null
   },
   {
-   "id": "829452cd2ccc62ec",
+   "id": "5985d28ed6283ab9",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -11902,7 +12338,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -11910,7 +12346,7 @@
    "priceLabel": null
   },
   {
-   "id": "edce2742233cdc2c",
+   "id": "513b696344229667",
    "title": "ICE HAWKS @ STEELERS",
    "type": "sports",
    "date": "2026-12-13",
@@ -12005,7 +12441,7 @@
    "priceLabel": null
   },
   {
-   "id": "0526af448b5cad17",
+   "id": "437a4a5b3c9169fb",
    "title": "Bekhand (بخند): YALDA in English",
    "type": "stage",
    "date": "2026-12-13",
@@ -12040,7 +12476,7 @@
    "priceLabel": "$18–$25"
   },
   {
-   "id": "5f1cb269979f8776",
+   "id": "20aad8b283c9f4ce",
    "title": "Adieu Bonaparte",
    "type": "film",
    "date": "2026-12-13",
@@ -12062,7 +12498,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/adieu-bonaparte"
+     "url": "https://thecinematheque.ca/films/2026/adieu-bonaparte"
     }
    ],
    "lat": null,
@@ -12169,7 +12605,7 @@
    "priceLabel": null
   },
   {
-   "id": "5caecc65e5c9be72",
+   "id": "c4a37fb9fbc7da59",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-13",
@@ -12264,7 +12700,7 @@
    "priceLabel": null
   },
   {
-   "id": "c09fd08726f534a3",
+   "id": "f1ffda3816a32830",
    "title": "Franc(open) Mic",
    "type": "stage",
    "date": "2026-12-13",
@@ -12359,7 +12795,7 @@
    "priceLabel": null
   },
   {
-   "id": "b84d5c2f6ddfe1bb",
+   "id": "50dbeca2545aae8c",
    "title": "Bekhand (بخند): YALDA in Farsi",
    "type": "stage",
    "date": "2026-12-13",
@@ -12394,7 +12830,7 @@
    "priceLabel": "$18–$25"
   },
   {
-   "id": "560a5dbb186e03c9",
+   "id": "0509e2a6d84a5953",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -12416,7 +12852,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -12454,7 +12890,7 @@
    "priceLabel": null
   },
   {
-   "id": "bc9e84f9da79f776",
+   "id": "cb95e8d7de5557f2",
    "title": "GSSXCUPE2278: Marking Party",
    "type": "other",
    "date": "2026-12-14",
@@ -12583,7 +13019,7 @@
    "priceLabel": null
   },
   {
-   "id": "d890ac6997274a5a",
+   "id": "3cceb3d8f9129c81",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-14",
@@ -12605,7 +13041,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -12673,7 +13109,7 @@
    "priceLabel": null
   },
   {
-   "id": "42438d16290480e5",
+   "id": "06614bf2776158c6",
    "title": "Program Two: Mother and Daughter",
    "type": "film",
    "date": "2026-12-14",
@@ -12695,7 +13131,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/gunvor-nelson-program-two"
+     "url": "https://thecinematheque.ca/films/2026/gunvor-nelson-program-two"
     }
    ],
    "lat": null,
@@ -12827,7 +13263,7 @@
    "priceLabel": null
   },
   {
-   "id": "beb6ee5a630c5802",
+   "id": "7df9c36daf8d282d",
    "title": "Info Session: New Works Call for Applications 2027",
    "type": "other",
    "date": "2026-12-15",
@@ -12892,7 +13328,7 @@
    "priceLabel": null
   },
   {
-   "id": "cf39753b3d94bc2d",
+   "id": "557b11cb8f2204b5",
    "title": "Cringemas!",
    "type": "stage",
    "date": "2026-12-15",
@@ -12957,7 +13393,7 @@
    "priceLabel": null
   },
   {
-   "id": "872758f29d88f041",
+   "id": "264c03aecf38a706",
    "title": "False Creek Fools Improv",
    "type": "stage",
    "date": "2026-12-15",
@@ -12992,7 +13428,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "dcb4cc762c7e5c1a",
+   "id": "4b09b1fcea0f684a",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-15",
@@ -13057,7 +13493,7 @@
    "priceLabel": null
   },
   {
-   "id": "5dc3f751af6e77cd",
+   "id": "43c24d99d15de1f0",
    "title": "TWNTY20 / JILLIAN MARKS / TUESDAY GROOVE / ORFAE",
    "type": "concert",
    "date": "2026-12-15",
@@ -13150,6 +13586,10 @@
     {
      "name": "vancouver-theatre.com",
      "url": "https://www.vancouver-theatre.com/shows/stanley-industrial-alliance-stage/elf-the-musical"
+    },
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/ElfThe-Musical-4408285"
     }
    ],
    "lat": null,
@@ -13157,7 +13597,7 @@
    "priceLabel": "$47"
   },
   {
-   "id": "a92c1cbd6e4bef10",
+   "id": "4ef1bf43e4da9a03",
    "title": "2026 Digital Festival",
    "type": "festival",
    "date": "2026-12-16",
@@ -13256,7 +13696,7 @@
    "priceLabel": null
   },
   {
-   "id": "da38483b4b61c3f5",
+   "id": "6666bdb1ba92050d",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-16",
@@ -13278,7 +13718,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -13346,7 +13786,7 @@
    "priceLabel": null
   },
   {
-   "id": "5fec1e0400590a50",
+   "id": "1279e39763d0cd25",
    "title": "I Swear",
    "type": "film",
    "date": "2026-12-16",
@@ -13368,7 +13808,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/i-swear"
+     "url": "https://thecinematheque.ca/films/2026/i-swear"
     }
    ],
    "lat": null,
@@ -13441,7 +13881,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "26288d35508f9d64",
+   "id": "94333d76dc588433",
    "title": "Happy Hour Comedy",
    "type": "stage",
    "date": "2026-12-16",
@@ -13506,7 +13946,7 @@
    "priceLabel": null
   },
   {
-   "id": "08d5c43e133e6eed",
+   "id": "ae2b885ee9accdce",
    "title": "Student Showcase - Stand Up 3 Showcase",
    "type": "stage",
    "date": "2026-12-16",
@@ -13571,7 +14011,7 @@
    "priceLabel": null
   },
   {
-   "id": "3896dca1215a7303",
+   "id": "c4983115ad279d3b",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-16",
@@ -13765,7 +14205,7 @@
    "priceLabel": null
   },
   {
-   "id": "d9346191c19addab",
+   "id": "0d4b14f4f2e3fd08",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-17",
@@ -13787,7 +14227,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -13795,7 +14235,7 @@
    "priceLabel": null
   },
   {
-   "id": "4e6424d95e4b89cd",
+   "id": "02ad6040b4df16a8",
    "title": "(Please don’t sue us) Unaffiliated Task-Based Show",
    "type": "stage",
    "date": "2026-12-17",
@@ -13860,7 +14300,7 @@
    "priceLabel": null
   },
   {
-   "id": "06c3f46ac1b4c72c",
+   "id": "3ed7f36fc375d3d8",
    "title": "Evicshen + guests at the ANNEX",
    "type": "concert",
    "date": "2026-12-17",
@@ -13925,7 +14365,7 @@
    "priceLabel": null
   },
   {
-   "id": "02a4001fddd5b48b",
+   "id": "a1c108ad0dba534b",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2026-12-17",
@@ -13947,7 +14387,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
+     "url": "https://thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -14020,7 +14460,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "f40a3336e92b0a08",
+   "id": "37d8bfb0abb44fdd",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-17",
@@ -14085,7 +14525,7 @@
    "priceLabel": null
   },
   {
-   "id": "1891223c88668aaf",
+   "id": "9d7441ce2e3492c4",
    "title": "Throne of Glass Trivia Series: Night 5- Tower of Dawn",
    "type": "other",
    "date": "2026-12-17",
@@ -14120,7 +14560,7 @@
    "priceLabel": "$8"
   },
   {
-   "id": "2f08a8bfd5c1d7f0",
+   "id": "374de858cb444298",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-17",
@@ -14155,7 +14595,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "9c9ace40939f2d96",
+   "id": "ae6ba6093f44a805",
    "title": "Workshop Comedy",
    "type": "stage",
    "date": "2026-12-17",
@@ -14374,7 +14814,7 @@
    "priceLabel": null
   },
   {
-   "id": "0081ee460afb6f0f",
+   "id": "b4ed31e944ee4e6d",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-18",
@@ -14396,7 +14836,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -14404,7 +14844,7 @@
    "priceLabel": null
   },
   {
-   "id": "282ea74a2ed7b088",
+   "id": "6c0141dfc1f4669b",
    "title": "Christmas At Fezziwig's",
    "type": "festival",
    "date": "2026-12-18",
@@ -14469,7 +14909,7 @@
    "priceLabel": null
   },
   {
-   "id": "44900b218e37051c",
+   "id": "628707abc642356c",
    "title": "home game #9... Dec 18, 2026 vs Richmond (rescheduled to this date)",
    "type": "sports",
    "date": "2026-12-18",
@@ -14569,7 +15009,37 @@
    "priceLabel": "$22"
   },
   {
-   "id": "f8e8fa9f2375a30a",
+   "id": "1519d4d4bbdcbbfa",
+   "title": "Jack and the Beanstalk",
+   "type": "other",
+   "date": "2026-12-18",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2026-12-27",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Surrey Arts Centre",
+   "address": "13750 88 Ave, Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Written by Crystal Weltzin Traditional British Panto at it’s rambunctious best! Sparkling, magical, family fun awaits when you join our wacky cast! Come and sing along with toe-tapping music, groan at corny jokes, cheer the good guys and boo the bad in another hilariously funny show with sparkling sets and colourful costumes. A perfect holiday treat for the whole family! Follow Jack Trott and his family as they battle the evil forces in Witt’s End. Can they find enough funds to buy back their...",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/Jack-and-the-Beanstalk-4391753"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "5e4153b59db30b96",
    "title": "The Vancouver Rock Choir",
    "type": "concert",
    "date": "2026-12-18",
@@ -14694,7 +15164,7 @@
    "priceLabel": null
   },
   {
-   "id": "2b644312c21688aa",
+   "id": "205094149805d57a",
    "title": "The Misfits",
    "type": "film",
    "date": "2026-12-18",
@@ -14716,7 +15186,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/misfits"
+     "url": "https://thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
@@ -14724,7 +15194,7 @@
    "priceLabel": null
   },
   {
-   "id": "afdc979af0c46b2d",
+   "id": "d48e8855652186f8",
    "title": "That's Gay! Comedy",
    "type": "stage",
    "date": "2026-12-18",
@@ -14759,7 +15229,7 @@
    "priceLabel": "$25"
   },
   {
-   "id": "1913b92e29fddd0d",
+   "id": "587a2d6b39e5b7cc",
    "title": "BADASS BITCHES ( 80'S TRIBUTE )",
    "type": "concert",
    "date": "2026-12-18",
@@ -14794,7 +15264,7 @@
    "priceLabel": "$12"
   },
   {
-   "id": "9b4450bbaca26ee9",
+   "id": "6e5d37135c3451f3",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-18",
@@ -14859,7 +15329,7 @@
    "priceLabel": null
   },
   {
-   "id": "fe2cb0432dc03d89",
+   "id": "8a7028a608aad298",
    "title": "The Next Top Comedy Line Up",
    "type": "stage",
    "date": "2026-12-18",
@@ -15114,7 +15584,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "a524b7f30621aad7",
+   "id": "e538f4c2e58cb144",
    "title": "A Very Merry Heistmas",
    "type": "stage",
    "date": "2026-12-19",
@@ -15209,7 +15679,7 @@
    "priceLabel": null
   },
   {
-   "id": "7be6fa9daed94581",
+   "id": "a9ededb28291d797",
    "title": "Blind Chance",
    "type": "film",
    "date": "2026-12-19",
@@ -15231,7 +15701,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/blind-chance"
+     "url": "https://thecinematheque.ca/films/2026/blind-chance"
     }
    ],
    "lat": null,
@@ -15303,7 +15773,7 @@
    "priceLabel": null
   },
   {
-   "id": "71ff3ff6b376536a",
+   "id": "5ed309b2f96158bf",
    "title": "4th Annual C3 Jingle Mingle",
    "type": "festival",
    "date": "2026-12-19",
@@ -15368,7 +15838,7 @@
    "priceLabel": null
   },
   {
-   "id": "5ffd681888183999",
+   "id": "5051fb39e84ab77d",
    "title": "Three Colours: Blue",
    "type": "film",
    "date": "2026-12-19",
@@ -15390,7 +15860,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/three-colours-blue"
+     "url": "https://thecinematheque.ca/films/2026/three-colours-blue"
     }
    ],
    "lat": null,
@@ -15428,7 +15898,7 @@
    "priceLabel": null
   },
   {
-   "id": "90a4382083d5f32f",
+   "id": "157a3f22d24aa9ea",
    "title": "Christmas on the Waves | Annual Xmas Boat Cruise Vancouver 2026",
    "type": "tours",
    "date": "2026-12-19",
@@ -15463,7 +15933,7 @@
    "priceLabel": "$40–$65"
   },
   {
-   "id": "4dbc9d3416cb311c",
+   "id": "2d5a1ca83f290b8f",
    "title": "Gay AF Christmas Spectacular!",
    "type": "stage",
    "date": "2026-12-19",
@@ -15498,7 +15968,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "bf396450374236aa",
+   "id": "69beed2f02ed939a",
    "title": "Holiday Concert: Four Seasons with Mark Fewer",
    "type": "concert",
    "date": "2026-12-19",
@@ -15563,7 +16033,7 @@
    "priceLabel": null
   },
   {
-   "id": "5efa8b1b626c650e",
+   "id": "e564cf1e3a5a391f",
    "title": "Coast Improv's Holiday Improv Extravaganza",
    "type": "stage",
    "date": "2026-12-19",
@@ -15628,7 +16098,7 @@
    "priceLabel": null
   },
   {
-   "id": "87c34714db244244",
+   "id": "6a661cf85ffcb1f5",
    "title": "Messiah",
    "type": "concert",
    "date": "2026-12-19",
@@ -15663,7 +16133,7 @@
    "priceLabel": "Free–$35"
   },
   {
-   "id": "983ba20edc6d1d6d",
+   "id": "6a97a9c918f8ef48",
    "title": "The Next Top Comedy Line Up",
    "type": "stage",
    "date": "2026-12-19",
@@ -15698,41 +16168,6 @@
    "priceLabel": "$18"
   },
   {
-   "id": "4d3161aca9b2fb5b",
-   "title": "Corporate Christmas Party Vancouver | Holiday Boat Party 2026",
-   "type": "rave",
-   "date": "2026-12-19",
-   "start": "20:00",
-   "end": "00:00",
-   "endDate": "2026-12-20",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Burrard Queen",
-   "address": "760 Pacific Blvd, Vancouver",
-   "price": {
-    "min": 40,
-    "max": 65,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "🎄 Vancouver's Ultimate Corporate Christmas & Holiday Boat Party 2026!\nLooking for something different for your office Christmas party this year?\nSkip the traditional restaurant dinner and celebrate the holiday season with your coworkers aboard Vancouver's Christmas Boat Party!\nJoin us on Saturday, December 19, 2026, for an unforgettable evening of music, dancing, holiday cheer, and spectacular waterfront views aboard the Burrard Queen.\nWhether you're organizing a Christmas outing for your small business, celebrating another successful year with your colleagues, or simply looking for a fun holiday experience with friends, this festive cruise offers a unique way to celebrate.\nImagine dancing under Vancouver's sparkling skyline, enjoying your favourite drinks, and making holiday memories with your team—all while cruising through the city's beautiful waterfront.\nIt's a Christmas party with a twist!\n🚢 What's Included in Your Holiday Boat Party Experience?\n🎧 Live DJ Entertainment\nDance the night away with DJ EM1 spinning party favourites and crowd-pleasing hits.\n🌆 Spectacular Vancouver Skyline Views\nEnjoy beautiful waterfront scenery, city lights, and photo-worthy views as we cruise through Vancouver.\n💃 Rooftop Dance Floor\nCelebrate with your coworkers on the open-air rooftop dance floor while enjoying the festive atmosphere.\n🔥 Heated Indoor Party Deck\nStay comfortable and warm inside the enclosed, heated deck while enjoying music and holiday celebrations.\n🍹 Licensed Bar Onboard\nEnjoy your favourite alcoholic and non-alcoholic beverages, available for purchase throughout the cruise.\n📸 Professional Event Photographer\nCapture unforgettable moments with your colleagues and friends throughout the evening.\n🎄 Festive Christmas Atmosphere\nDress up, celebrate, dance, and enjoy an exciting Christmas party experience surrounded by holiday cheer.\n🎶 Music & Entertainment\nGet ready for a lively evening featuring DJ EM1, bringing nightclub energy to Vancouver's waters.\nExpect a fun party atmosphere with popular hits, including Hip-Hop, R&B, Top 40, and throwback favourites.\nWhether you're dancing with your coworkers or enjoying the festive atmosphere, there's something for everyone.\n👗 Dress Code: Christmas Vibes!\nIt's the holiday season, so dress to celebrate!\nThink festive outfits, Christmas colours, stylish party attire, holiday sparkle, or your favourite Christmas-inspired look.\nDress to impress, bring your Christmas spirit, and get ready for an unforgettable evening!\n📍 Event Location & Schedule\nVenue: Burrard Queen\nAddress: 760 Pacific Boulevard, Dock A, Vancouver, BC\nDate: Saturday, December 19, 2026\n\n8:00 PM: Boarding begins\n8:30 PM: Boat departs (sharp)\n8:30 PM – 11:30 PM: Christmas party cruise\n11:30 PM: Boat returns to dock\n12:00 AM: Event concludes\n\nPlease arrive early to allow sufficient time for check-in and boarding.\nImportant: The boat departs promptly at 8:30 PM. Late arrivals may be unable to board, and missed departures are non-refundable.\n🎟️ Tickets & Corporate Group Outings\nPlanning a Christmas celebration with your coworkers?\nGather your colleagues, organize your office group, and secure your tickets in advance.\nThis event is ideal for small corporate teams looking to celebrate together without having to organize an entire private event.\nTickets are limited due to vessel capacity. Early booking is strongly recommended.\n❄️ Important Event Information\nAge requirement: 19+ only\n\nIdentification: Valid government-issued photo identification is required for entry and must match the ticket holder's information\nTickets: All ticket sales are final. No refunds, exchanges, or transfers\nBoarding: Guests must arrive on time for check-in\nSeating: Limited seating is available on a first-come, first-served basis\nWeather: Rooftop access is subject to weather and safety conditions\nDrinks: Available for purchase at the licensed onboard bar\nFood: Not included\nEvent type: Shared public holiday celebration, not a private company booking\n\n🎅 Make This Year's Office Christmas Party Unforgettable!\nWhy settle for another ordinary holiday outing when you can celebrate Christmas on Vancouver's waters?\nEnjoy live DJ entertainment, beautiful skyline views, drinks, dancing, festive outfits, and holiday memories with your coworkers.\nWhether you're attending with five colleagues or celebrating with a larger office group, make your 2026 Christmas celebration one to remember.\n🎟️ Secure your tickets today and celebrate the holidays on the water!\nThings to Know\nMust be 19+ to Participate: This is a cruise with alcohol available for purchase. We strictly adhere to the age restrictions set forth by British Columbia.\nBoarding/Dock Location: Plaza of Nations | 760 Pacific Blvd, Vancouver, BC V6B 5E7- DOCK APlease arrive on time—boarding starts at 8:00 PM sharp, and the boat departs at 8:30PM promptly.\nDress Code: Festive outfits are strongly encouraged — Dress to impress and stand out on the dance floor.\nLost Items: Vancouver Boat P…",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-boat-parties/img-banner/16a569b1-328.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/corporate-christmas-party-vancouver-holiday-boat-party-2026/"
-    }
-   ],
-   "lat": 49.27463909999999,
-   "lon": -123.1090131,
-   "priceLabel": "$40–$65"
-  },
-  {
    "id": "be2dbd3a31774c72",
    "title": "Sounds of the City: Live at the ANNEX",
    "type": "concert",
@@ -15763,112 +16198,7 @@
    "priceLabel": null
   },
   {
-   "id": "4ccc959b85b6020c",
-   "title": "Things to Do in Vancouver This Christmas | Xmas Boat Party 2026",
-   "type": "rave",
-   "date": "2026-12-19",
-   "start": "20:00",
-   "end": "00:00",
-   "endDate": "2026-12-20",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Burrard Queen",
-   "address": "760 Pacific Blvd, Vancouver",
-   "price": {
-    "min": 40,
-    "max": 65,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "🎄Vancouver comes alive during the holiday season. The Christmas lights turn on, the city gets festive, and everyone starts making plans for December.\nBut what if your Christmas plans took you somewhere a little unexpected?\nOut onto the water, with the Vancouver skyline glowing around you.\nIf you're searching for things to do in Vancouver this Christmas, join us on Saturday, December 19, 2026, for an unforgettable evening of festive music, drinks, dancing, and waterfront sightseeing.\nIt's a Christmas celebration, a nighttime cruise, and a social holiday experience all rolled into one.\n✨ Discover Vancouver's Christmas Magic from the Water\nSome of Vancouver's most memorable holiday experiences aren't found in shopping centres or crowded restaurants.\nImagine cruising past illuminated buildings, watching the city lights reflect across the harbour, and enjoying a Christmas party atmosphere with your friends.\nAs we sail through False Creek, English Bay, and the Inner Harbour, you'll discover a different side of Vancouver during the festive season.\nWhether you're a local planning a December night out or visiting the city for Christmas, this is one holiday experience worth adding to your calendar.\nFive Reasons to Make This Your December 19 Plan\n1 — See Vancouver After Dark\nExperience the winter skyline from the water while the city's lights create a beautiful nighttime backdrop.\n2 — Enjoy a Festive Boat Cruise\nA three-hour sailing experience gives you time to explore the decks, socialize, take photos, and enjoy the atmosphere.\n3 — Dance to Live DJ Entertainment\nFeaturing DJ EM1 and DJ BrownSugar with Christmas music, Top 40, Hip Hop, R&B, EDM, Dancehall, and favourite throwbacks.\n4 — Celebrate Indoors or Outdoors\nEnjoy the heated enclosed deck for music and dancing, or step onto the open rooftop for fresh air and panoramic harbour views.\n5 — Create Holiday Memories\nBring your friends, coworkers, or someone special. A professional photographer will also be onboard capturing moments throughout the evening.\n🕗 Your Christmas Evening, Planned\n8:00 PM — Boarding Begins\nArrive at the dock, check in, meet your friends, and get settled onboard.\n8:30 PM — Christmas Cruise Departure\nWe leave the dock and begin our festive three-hour waterfront journey.\n8:30–11:30 PM — Enjoy the Experience\nDance to live DJs, purchase drinks from the licensed bar, admire the skyline, and take in the Christmas atmosphere.\n11:30 PM — Return to Dock\nThe cruise returns to Vancouver.\n12:00 AM — Event Concludes\nFinish the evening with memories of a unique Christmas night out.\n🎁 Who Should Attend?\nThis Christmas activity is a great choice for:\n\nFriends planning their annual Christmas gathering\nCouples looking for a festive evening date\nLocals exploring new Vancouver holiday activities\nVisitors searching for Christmas events in Vancouver\nCoworkers organizing a casual holiday celebration\nAdults who enjoy music, nightlife, and waterfront experiences\n\nPlease note: This is a 19+ evening party cruise, not a family or children's Christmas activity.\n📍 Where It All Happens\nSaturday, December 19, 2026\nLocation: Burrard Queen\nDeparture Address: 760 Pacific Boulevard, Dock A, Vancouver, BC V6B 5E7\nBoarding: 8:00 PM | Sailing: 8:30–11:30 PM\nEvent End: 12:00 AM\nA Few Things to Know Before You Go\nThe vessel has a heated indoor deck and an open-air rooftop, so bring a warm layer if you plan to enjoy the outdoor views.\nThe licensed bar offers drinks for purchase. Food is not included with admission.\nSeating is limited and available on a first-come, first-served basis. Government-issued photo ID matching your ticket is required for entry. All sales are final, with no refunds, exchanges, or ticket transfers.\n🎟️ Put Something Different on Your Christmas Calendar\nThere are plenty of Christmas events in Vancouver every December.\nBut how often do you get to celebrate the holiday season while cruising through the city's beautiful waterfront with music, dancing, and festive lights?\nThis Christmas, make the experience part of the celebration.\nSecure your tickets for the Vancouver Xmas Boat Party 2026 and enjoy a night you won't forget.\nThings to Know\nMust be 19+ to Participate: This is a cruise with alcohol available for purchase. We strictly adhere to the age restrictions set forth by British Columbia.\nBoarding/Dock Location: Plaza of Nations | 760 Pacific Blvd, Vancouver, BC V6B 5E7- DOCK APlease arrive on time—boarding starts at 8:00 PM sharp, and the boat departs at 8:30PM promptly.\nDress Code: Festive outfits are strongly encouraged — Dress to impress and stand out on the dance floor.\nLost Items: Vancouver Boat Parties a nd the Burrard Queen are not responsible for personal items left unattended or forgotten on the vessel.\nParking: Paid parking is available nearby, with the closest option at the Plaza of Nations Marina. Be sure to give yourself plenty of time to find parking. More information can be found here.\nContact Us: If you have any questions, feel free to visi…",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-boat-parties/img-banner/6be0a0c0-10c.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/things-to-do-in-vancouver-this-christmas-xmas-boat-party-2026/"
-    }
-   ],
-   "lat": 49.27463909999999,
-   "lon": -123.1090131,
-   "priceLabel": "$40–$65"
-  },
-  {
-   "id": "f2538afc7ff2f706",
-   "title": "Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise",
-   "type": "tours",
-   "date": "2026-12-19",
-   "start": "20:00",
-   "end": "00:00",
-   "endDate": "2026-12-20",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Burrard Queen",
-   "address": "760 Pacific Blvd, Vancouver",
-   "price": {
-    "min": 40,
-    "max": 65,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "🎅 UGLY SWEATERS. CHRISTMAS MUSIC. BOAT PARTY!\nVancouver, It's Time to Get Festive!\nDust off that ridiculous Christmas sweater.\nFind your Santa hat.\nGather the friends who are always ready for a holiday party.\nBecause this December, we're taking the festive fun onto the water!\nJoin the Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise on Saturday, December 19, for a Christmas celebration packed with holiday outfits, music, dancing, and Vancouver skyline views.\nWhether your sweater has flashing lights, reindeer, snowmen, Christmas trees, or questionable fashion choices, this is the perfect excuse to wear it!\nAnd if ugly sweaters aren't your style? No problem. Festive dresses, sparkles, holiday colours, and regular party outfits are welcome too.\n🎄 YOUR CHRISTMAS PARTY CHECKLIST\n\nGet your holiday outfit ready\nRound up your favourite party crew\nCharge your phone for Christmas photos\nPrepare your holiday playlist requests\nBring a government-issued photo ID\nGet ready to dance the night away\n\nYour destination: a festive Christmas boat party cruising through Vancouver after dark!\n🎁 What's Under the Christmas Tree?\nWe're trading the usual Christmas party venue for a waterfront celebration with:\n🚢 A Three-Hour Xmas Cruise\nEnjoy the nighttime scenery around False Creek, English Bay, and Vancouver's Inner Harbour.\n🔥 A Heated Indoor Party Deck\nStay warm while Christmas songs and party favourites fill the dancefloor.\n🌃 An Open Rooftop Deck\nTake in sparkling skyline views and enjoy festive group photos.\n🎧 Live DJ Entertainment\nDJ EM1 and DJ BrownSugar mixing Christmas favourites with Top 40, Hip Hop, R&B, EDM, Dancehall, and throwback hits.\n🍹 A Licensed Bar\nYour favourite drinks will be available for purchase onboard.\n📸 A Professional Photographer\nCapture those Christmas outfits and group moments throughout the party.\n🎶 NAUGHTY OR NICE? EVERYONE GETS A DANCEFLOOR!\nChristmas songs to get you in the spirit.\nThrowbacks to bring back memories.\nHip Hop and R&B for your crew.\nTop 40 and EDM when it's time to turn things up.\nThis is more than a sweater night — it's a full Vancouver Christmas dance party on the water!\nExpect a festive crowd, cheerful holiday looks, and a soundtrack that goes far beyond traditional Christmas songs.\n✨ Get Your Group Together\nThe best Christmas parties are the ones you remember with your favourite people.\nCome with your friends, coworkers, partner, or holiday squad and make this year's Christmas gathering something different.\nThere's no formal ugly-sweater competition or mandatory costume requirement. Just come ready for festive photos, dancing, and a great night out.\n🗓️ SAVE THE CHRISTMAS PARTY DATE\nSaturday, December 19, 2026\nLocation: Burrard Queen\nAddress: 760 Pacific Boulevard, Dock A, Vancouver, BC V6B 5E7\nBoarding: 8:00 PM\nDeparture: 8:30 PM\nReturn to Dock: 11:30 PM\nParty Ends: 12:00 AM\nThe boat leaves promptly at 8:30 PM, so please arrive before departure.\n🎟️ A FEW IMPORTANT CHRISTMAS REMINDERS\n\nThis party is strictly for guests aged 19 and older.\nBring valid government-issued photo ID matching your ticket.\nDrinks are purchased separately; food is not included.\nIndoor seating is limited and first-come, first-served.\nThe outdoor deck can be cold, so dress accordingly.\nTicket sales are final. No refunds, transfers, or exchanges.\n\n🎅 Dear Santa, We Want a Christmas Boat Party!\nForget another ordinary December night.\nPut on your favourite festive outfit, bring your crew, and celebrate Christmas with music, dancing, and incredible Vancouver views.\n🎄 Book your tickets for the Ugly Sweater Xmas Boat Cruise and make this Christmas party one to remember!\nThings to Know\nMust be 19+ to Participate: This is a cruise with alcohol available for purchase. We strictly adhere to the age restrictions set forth by British Columbia.\nBoarding/Dock Location: Plaza of Nations | 760 Pacific Blvd, Vancouver, BC V6B 5E7- DOCK APlease arrive on time—boarding starts at 8:00 PM sharp, and the boat departs at 8:30PM promptly.\nDress Code: Festive outfits are strongly encouraged — Dress to impress and stand out on the dance floor.\nLost Items: Vancouver Boat Parties a nd the Burrard Queen are not responsible for personal items left unattended or forgotten on the vessel.\nParking: Paid parking is available nearby, with the closest option at the Plaza of Nations Marina. Be sure to give yourself plenty of time to find parking. More information can be found here.\nContact Us: If you have any questions, feel free to visit www.vancouverboatparties.com or email us at info@oceanicentertainment.com.\nTerms and Conditions\n\nParticipation Agreement\nBy purchasing a ticket, you voluntarily agree to participate in the event and assume all risks associated with your participation. You acknowledge that attendance is entirely at your own risk and agree to follow all terms and conditions outlined below.\nEntry Requirements and Policy\nThe ticket purchaser must be present at the time of boarding and must present a valid ti…",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-boat-parties/img-banner/0fbcc9d1-034.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/"
-    }
-   ],
-   "lat": 49.27463909999999,
-   "lon": -123.1090131,
-   "priceLabel": "$40–$65"
-  },
-  {
-   "id": "2535bc9ac8dc1fab",
-   "title": "Vancouver Christmas Boat Party 2026 | Xmas After Dark",
-   "type": "rave",
-   "date": "2026-12-19",
-   "start": "20:00",
-   "end": "00:00",
-   "endDate": "2026-12-20",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Burrard Queen",
-   "address": "760 Pacific Blvd, Vancouver",
-   "price": {
-    "min": 40,
-    "max": 65,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "🎄 XMAS AFTER DARK — VANCOUVER CHRISTMAS BOAT PARTY 2026\nChristmas lights. City nights. Music on the water.\nThis December, Vancouver's holiday nightlife is heading offshore!\nGet ready for Vancouver Christmas Boat Party 2026 | Xmas After Dark, a festive night of music, dancing, drinks, and unforgettable waterfront views on Saturday, December 19.\nForget the same crowded bars and ordinary Christmas nights out. Step aboard a floating party venue, surrounded by Vancouver's sparkling skyline, and celebrate the holiday season with people who came to have a great time.\nFrom festive outfits and Christmas favourites to dancefloor anthems and rooftop views, this is your chance to experience an entirely different kind of Xmas party in Vancouver.\n🔥 THE CHRISTMAS PARTY EXPERIENCE\nPicture this:\n🎄 Your favourite people dressed for the holidays.\n🎧 DJs turning up the Christmas party energy.\n🥂 Drinks in hand as Vancouver's waterfront lights sparkle around you.\n🌃 A rooftop deck with incredible city views.\n💃 A heated indoor party space filled with music, dancing, and festive excitement.\nAll while cruising through False Creek, English Bay, and Vancouver's Inner Harbour.\nThis isn't a typical Christmas gathering. It's a holiday night out on the water!\n🎧 MUSIC THAT KEEPS THE PARTY MOVING\nFeaturing DJ EM1 and DJ BrownSugar, bringing the energy with a festive mix of:\n\nChristmas favourites and holiday remixes\nHip Hop and R&B\nTop 40 party hits\nThrowback anthems\nEDM and Dancehall\n\nWhether you're singing along to a Christmas classic or dancing to your favourite weekend tracks, expect plenty of reasons to stay on the dancefloor.\n🚢 WHAT'S WAITING ONBOARD?\n3-Hour Christmas Cruise: Enjoy a festive sailing experience around Vancouver's beautiful waterfront.\nHeated Indoor Deck: Stay comfortable while enjoying the holiday party atmosphere.\nOpen Rooftop Deck: Head outside for panoramic skyline views, fresh winter air, and memorable photos.\nFully Licensed Bar: Purchase your favourite alcoholic and non-alcoholic drinks throughout the event.\nLive DJs: A party soundtrack from boarding until the end of the night.\nProfessional Photographer: Capture your Christmas night out with friends and fellow partygoers.\n🎅 COME DRESSED FOR CHRISTMAS\nUgly Christmas sweaters, Santa hats, sparkly outfits, red-and-green looks, and festive accessories are all encouraged.\nDress for the season, bring your friends, and get ready for a Christmas celebration with a difference.\n📍 EVENT LOCATION & SCHEDULE\nDate: Saturday, December 19, 2026\nVenue: Burrard Queen\nAddress: 760 Pacific Boulevard, Dock A, Vancouver, BC V6B 5E7\nBoarding: 8:00 PM\nDeparture: 8:30 PM sharp\nRe-Dock: 11:30 PM\nEvent Ends: 12:00 AM\nPlease arrive on time. The cruise departs on schedule.\n🎟️ MAKE THIS YOUR CHRISTMAS NIGHT OUT\nPlanning a night with friends, a Christmas date, or a festive group outing?\nThis Vancouver Christmas boat party brings together everything you want from a holiday celebration: music, dancing, city lights, seasonal excitement, and a setting that's anything but ordinary.\nImportant Information\n\nThis is a 19+ event.\nGovernment-issued photo ID is required and must match your ticket.\nDrinks are available for purchase; food is not included.\nSeating is limited and first-come, first-served.\nDress warmly when using the outdoor rooftop deck.\nAll ticket sales are final. No refunds, transfers, or exchanges.\n\nDon't spend another Christmas doing the same old thing.\n🎄 XMAS AFTER DARK IS CALLING. GET YOUR TICKETS AND CELEBRATE CHRISTMAS ON THE WATER!\nThings to Know\nMust be 19+ to Participate: This is a cruise with alcohol available for purchase. We strictly adhere to the age restrictions set forth by British Columbia.\nBoarding/Dock Location: Plaza of Nations | 760 Pacific Blvd, Vancouver, BC V6B 5E7- DOCK APlease arrive on time—boarding starts at 8:00 PM sharp, and the boat departs at 8:30PM promptly.\nDress Code: Festive outfits are strongly encouraged — Dress to impress and stand out on the dance floor.\nLost Items: Vancouver Boat Parties a nd the Burrard Queen are not responsible for personal items left unattended or forgotten on the vessel.\nParking: Paid parking is available nearby, with the closest option at the Plaza of Nations Marina. Be sure to give yourself plenty of time to find parking. More information can be found here.\nContact Us: If you have any questions, feel free to visit www.vancouverboatparties.com or email us at info@oceanicentertainment.com.\nTerms and Conditions\n\nParticipation Agreement\nBy purchasing a ticket, you voluntarily agree to participate in the event and assume all risks associated with your participation. You acknowledge that attendance is entirely at your own risk and agree to follow all terms and conditions outlined below.\nEntry Requirements and Policy\nThe ticket purchaser must be present at the time of boarding and must present a valid ticket for entry. Guests accompanying the ticket purchaser must arrive together to gain admission.\nEntry will be denied to in…",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-boat-parties/img-banner/245672f4-79c.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/vancouver-christmas-boat-party-2026-xmas-after-dark/"
-    }
-   ],
-   "lat": 49.27463909999999,
-   "lon": -123.1090131,
-   "priceLabel": "$40–$65"
-  },
-  {
-   "id": "e138065e3aa7c0b8",
+   "id": "c5d1d72be03905ff",
    "title": "Vancouver Christmas Nightlife Party 2026 | Xmas Boat Cruise",
    "type": "rave",
    "date": "2026-12-19",
@@ -15896,10 +16226,78 @@
     {
      "name": "Showpass",
      "url": "https://www.showpass.com/vancouver-christmas-nightlife-party-2026-xmas-boat-cruise/"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/vancouver-christmas-boat-party-2026-xmas-after-dark/"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/corporate-christmas-party-vancouver-holiday-boat-party-2026/"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/things-to-do-in-vancouver-this-christmas-xmas-boat-party-2026/"
     }
    ],
    "lat": 49.27463909999999,
    "lon": -123.1090131,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/vancouver-christmas-nightlife-party-2026-xmas-boat-cruise/",
+     "title": "Vancouver Christmas Nightlife Party 2026 | Xmas Boat Cruise",
+     "start": "20:00",
+     "end": "00:00",
+     "doors": null,
+     "description": "🔥 VANCOUVER CHRISTMAS NIGHTLIFE 2026\nVancouver, your Christmas weekend plans just got an upgrade.\nOn Saturday, December 19, 2026, we're bringing the holiday party atmosphere to the water for a night filled with live DJs, dancefloor anthems, drinks, and incredible Vancouver skyline views.\nWelcome to the Vancouver Christmas Nightlife Party 2026 | Xmas Boat Cruise.\nA festive nighttime celebration where the city is your backdrop and the music keeps the party moving.\nIf your idea of a perfect Christmas night includes great music, dancing with friends, and a lively atmosphere, this is the event for you.\nForget the ordinary nightclub. Make your Christmas party a waterfront experience.\n🎧 THE SOUND",
+     "priceLabel": "$40–$65"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/vancouver-christmas-boat-party-2026-xmas-after-dark/",
+     "title": "Vancouver Christmas Boat Party 2026 | Xmas After Dark",
+     "start": "20:00",
+     "end": "00:00",
+     "doors": null,
+     "description": "🎄 XMAS AFTER DARK — VANCOUVER CHRISTMAS BOAT PARTY 2026\nChristmas lights. City nights. Music on the water.\nThis December, Vancouver's holiday nightlife is heading offshore!\nGet ready for Vancouver Christmas Boat Party 2026 | Xmas After Dark, a festive night of music, dancing, drinks, and unforgettable waterfront views on Saturday, December 19.\nForget the same crowded bars and ordinary Christmas nights out. Step aboard a floating party venue, surrounded by Vancouver's sparkling skyline, and celebrate the holiday season with people who came to have a great time.\nFrom festive outfits and Christmas favourites to dancefloor anthems and rooftop views, this is your chance to experience an entirely",
+     "priceLabel": "$40–$65"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/corporate-christmas-party-vancouver-holiday-boat-party-2026/",
+     "title": "Corporate Christmas Party Vancouver | Holiday Boat Party 2026",
+     "start": "20:00",
+     "end": "00:00",
+     "doors": null,
+     "description": "🎄 Vancouver's Ultimate Corporate Christmas & Holiday Boat Party 2026!\nLooking for something different for your office Christmas party this year?\nSkip the traditional restaurant dinner and celebrate the holiday season with your coworkers aboard Vancouver's Christmas Boat Party!\nJoin us on Saturday, December 19, 2026, for an unforgettable evening of music, dancing, holiday cheer, and spectacular waterfront views aboard the Burrard Queen.\nWhether you're organizing a Christmas outing for your small business, celebrating another successful year with your colleagues, or simply looking for a fun holiday experience with friends, this festive cruise offers a unique way to celebrate.\nImagine dancing ",
+     "priceLabel": "$40–$65"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/",
+     "title": "Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise",
+     "start": "20:00",
+     "end": "00:00",
+     "doors": null,
+     "description": "🎅 UGLY SWEATERS. CHRISTMAS MUSIC. BOAT PARTY!\nVancouver, It's Time to Get Festive!\nDust off that ridiculous Christmas sweater.\nFind your Santa hat.\nGather the friends who are always ready for a holiday party.\nBecause this December, we're taking the festive fun onto the water!\nJoin the Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise on Saturday, December 19, for a Christmas celebration packed with holiday outfits, music, dancing, and Vancouver skyline views.\nWhether your sweater has flashing lights, reindeer, snowmen, Christmas trees, or questionable fashion choices, this is the perfect excuse to wear it!\nAnd if ugly sweaters aren't your style? No problem. Festive dresses, spa",
+     "priceLabel": "$40–$65"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/things-to-do-in-vancouver-this-christmas-xmas-boat-party-2026/",
+     "title": "Things to Do in Vancouver This Christmas | Xmas Boat Party 2026",
+     "start": "20:00",
+     "end": "00:00",
+     "doors": null,
+     "description": "🎄Vancouver comes alive during the holiday season. The Christmas lights turn on, the city gets festive, and everyone starts making plans for December.\nBut what if your Christmas plans took you somewhere a little unexpected?\nOut onto the water, with the Vancouver skyline glowing around you.\nIf you're searching for things to do in Vancouver this Christmas, join us on Saturday, December 19, 2026, for an unforgettable evening of festive music, drinks, dancing, and waterfront sightseeing.\nIt's a Christmas celebration, a nighttime cruise, and a social holiday experience all rolled into one.\n✨ Discover Vancouver's Christmas Magic from the Water\nSome of Vancouver's most memorable holiday experiences",
+     "priceLabel": "$40–$65"
+    }
+   ],
    "priceLabel": "$40–$65"
   },
   {
@@ -15933,7 +16331,7 @@
    "priceLabel": null
   },
   {
-   "id": "c1b4147e63e157b4",
+   "id": "e92cad9ef50d58e7",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2026-12-19",
@@ -15955,7 +16353,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -15963,7 +16361,7 @@
    "priceLabel": null
   },
   {
-   "id": "7924732bb26dd9b6",
+   "id": "af1d6cef48c01150",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2026-12-19",
@@ -15998,7 +16396,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "d26ff470b2f056a4",
+   "id": "c23f3b18601d188d",
    "title": "Candy - A Red & White affair",
    "type": "concert",
    "date": "2026-12-19",
@@ -16063,7 +16461,7 @@
    "priceLabel": null
   },
   {
-   "id": "ca7bf5053778f2fb",
+   "id": "a6fa071d14afb442",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2026-12-19",
@@ -16098,7 +16496,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "e7d7ba915dd879fe",
+   "id": "d8de153485f254d0",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-19",
@@ -16133,7 +16531,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "8982ed4154c947c8",
+   "id": "a0b4857bff6b8834",
    "title": "Opiuo at SUBculture Saturdays",
    "type": "rave",
    "date": "2026-12-19",
@@ -16233,7 +16631,7 @@
    "priceLabel": null
   },
   {
-   "id": "17ccac9cd317ec7c",
+   "id": "c1c7fc9866ecb443",
    "title": "MAN U VIEWING PARTY - Sunday, December 20th – 9:30 AM",
    "type": "sports",
    "date": "2026-12-20",
@@ -16268,7 +16666,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "1e6e495d0afd47d9",
+   "id": "919231a306bab4ae",
    "title": "Rex: A Dinosaur’s Story",
    "type": "film",
    "date": "2026-12-20",
@@ -16290,7 +16688,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/rex-dinosaurs-story"
+     "url": "https://thecinematheque.ca/films/2026/rex-dinosaurs-story"
     }
    ],
    "lat": null,
@@ -16388,7 +16786,7 @@
    "priceLabel": null
   },
   {
-   "id": "5533d5e5aeb1ab5d",
+   "id": "f0582634fd5706ef",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2026-12-20",
@@ -16410,7 +16808,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
+     "url": "https://thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -16547,7 +16945,7 @@
    "priceLabel": null
   },
   {
-   "id": "675b2517c4bb6ee0",
+   "id": "9f7775f67c5a8f27",
    "title": "SOCKEYES @ STEELERS",
    "type": "sports",
    "date": "2026-12-20",
@@ -16582,7 +16980,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "1bfd0a1fc311a830",
+   "id": "272988943941d70b",
    "title": "Camera Buff",
    "type": "film",
    "date": "2026-12-20",
@@ -16604,7 +17002,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/camera-buff"
+     "url": "https://thecinematheque.ca/films/2026/camera-buff"
     }
    ],
    "lat": null,
@@ -16672,7 +17070,7 @@
    "priceLabel": null
   },
   {
-   "id": "7a31681eb2de29be",
+   "id": "aa77c7a7a599deb2",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-20",
@@ -16767,7 +17165,7 @@
    "priceLabel": null
   },
   {
-   "id": "0703187f36df7974",
+   "id": "ed08d22f1c7d1ae8",
    "title": "BRAIN BLEED COMEDY With Amar & Sean",
    "type": "stage",
    "date": "2026-12-20",
@@ -16802,7 +17200,7 @@
    "priceLabel": "$15–$20"
   },
   {
-   "id": "9932d7af97473dc0",
+   "id": "86111e84001fdc12",
    "title": "The City of Music",
    "type": "stage",
    "date": "2026-12-20",
@@ -16867,7 +17265,7 @@
    "priceLabel": null
   },
   {
-   "id": "cfcae61c8b2e7cf2",
+   "id": "a8174dd36c2cfb8e",
    "title": "No End",
    "type": "film",
    "date": "2026-12-20",
@@ -16889,7 +17287,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/no-end"
+     "url": "https://thecinematheque.ca/films/2026/no-end"
     }
    ],
    "lat": null,
@@ -16897,7 +17295,7 @@
    "priceLabel": null
   },
   {
-   "id": "ece7373d337fa55d",
+   "id": "e651b22751972c17",
    "title": "U7,U9,U11 WINTER CAMP",
    "type": "sports",
    "date": "2026-12-21",
@@ -17056,7 +17454,7 @@
    "priceLabel": null
   },
   {
-   "id": "2c5cec7a10b5028e",
+   "id": "197c1ebf63eb16ed",
    "title": "Three Colours: White",
    "type": "film",
    "date": "2026-12-21",
@@ -17078,7 +17476,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/three-colours-white"
+     "url": "https://thecinematheque.ca/films/2026/three-colours-white"
     }
    ],
    "lat": null,
@@ -17116,7 +17514,7 @@
    "priceLabel": null
   },
   {
-   "id": "cc4daa46b46f17e8",
+   "id": "0d4f7d91af498bd7",
    "title": "The Piano",
    "type": "film",
    "date": "2026-12-21",
@@ -17138,7 +17536,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/piano"
+     "url": "https://thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -17270,7 +17668,7 @@
    "priceLabel": null
   },
   {
-   "id": "3f288a3608cff70b",
+   "id": "dd45384d3959584b",
    "title": "A Short Film About Love",
    "type": "film",
    "date": "2026-12-22",
@@ -17292,7 +17690,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-love"
+     "url": "https://thecinematheque.ca/films/2026/short-film-about-love"
     }
    ],
    "lat": null,
@@ -17365,7 +17763,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "7ed9ecf8600901a1",
+   "id": "2cc77a234e240d21",
    "title": "A Short Film About Killing",
    "type": "film",
    "date": "2026-12-22",
@@ -17387,7 +17785,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-killing"
+     "url": "https://thecinematheque.ca/films/2026/short-film-about-killing"
     }
    ],
    "lat": null,
@@ -17395,7 +17793,7 @@
    "priceLabel": null
   },
   {
-   "id": "dd56063d69729eb9",
+   "id": "446fda86d7ac677c",
    "title": "WINTER GOALIE SESSION",
    "type": "sports",
    "date": "2026-12-23",
@@ -17494,7 +17892,7 @@
    "priceLabel": null
   },
   {
-   "id": "a73d8294b571a9ac",
+   "id": "0c4f3ba64607b002",
    "title": "Three Colours: Red",
    "type": "film",
    "date": "2026-12-23",
@@ -17516,7 +17914,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/three-colours-red"
+     "url": "https://thecinematheque.ca/films/2026/three-colours-red"
     }
    ],
    "lat": null,
@@ -17559,7 +17957,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "18f7263572ba5db3",
+   "id": "80294caac8ff9d92",
    "title": "Morvern Callar",
    "type": "film",
    "date": "2026-12-23",
@@ -17581,7 +17979,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/morvern-callar"
+     "url": "https://thecinematheque.ca/films/2026/morvern-callar"
     }
    ],
    "lat": null,
@@ -17657,7 +18055,7 @@
    "priceLabel": null
   },
   {
-   "id": "a72acf6d64381614",
+   "id": "655a81f72c63d232",
    "title": "BACKDOOR: XMAS EVE LOVE-IN",
    "type": "other",
    "date": "2026-12-24",
@@ -17726,7 +18124,7 @@
    "priceLabel": null
   },
   {
-   "id": "4c3a94f7ac1d65eb",
+   "id": "549610eb6c986e7a",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-25",
@@ -17955,7 +18353,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "d34cb2bc502bbe3b",
+   "id": "45f65ac2fe1500a1",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2026-12-26",
@@ -17977,7 +18375,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -18049,7 +18447,7 @@
    "priceLabel": null
   },
   {
-   "id": "2f747d258bfc0632",
+   "id": "d27f171408904ce0",
    "title": "The Piano",
    "type": "film",
    "date": "2026-12-26",
@@ -18071,7 +18469,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/piano"
+     "url": "https://thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -18109,7 +18507,7 @@
    "priceLabel": null
   },
   {
-   "id": "a9c92103e8e7eddf",
+   "id": "da1bcaaea2867b18",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-26",
@@ -18131,7 +18529,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
+     "url": "https://thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18139,7 +18537,7 @@
    "priceLabel": null
   },
   {
-   "id": "93e51e264218f1eb",
+   "id": "18433d3713972534",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-26",
@@ -18174,7 +18572,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "ef03b103f8d4e128",
+   "id": "f57ca855aece2d5b",
    "title": "FUNHOUSE - Kinky Circus End Of Year Party - TICKETS",
    "type": "rave",
    "date": "2026-12-26",
@@ -18274,7 +18672,7 @@
    "priceLabel": null
   },
   {
-   "id": "516bd6c431b2ef06",
+   "id": "9faac046c0723163",
    "title": "Wraz x Hypho - Global Tour ~ Boxing Day Showdown",
    "type": "concert",
    "date": "2026-12-26",
@@ -18309,7 +18707,7 @@
    "priceLabel": "$25–$150"
   },
   {
-   "id": "a2ad1bf536122cce",
+   "id": "1c2b73efcea13cf9",
    "title": "MAN U VIEWING PARTY - Sunday, December 27th – 9:30 AM",
    "type": "sports",
    "date": "2026-12-27",
@@ -18344,7 +18742,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "0e99a37b3a489ba9",
+   "id": "8a7e87b48102d9b7",
    "title": "Bossa Casino Card Show - Delta Marriott Grand Villa Casino - Sun, Dec 27, 2026",
    "type": "market",
    "date": "2026-12-27",
@@ -18504,7 +18902,7 @@
    "priceLabel": null
   },
   {
-   "id": "1042081224521c20",
+   "id": "d44347620964fc0a",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-27",
@@ -18526,7 +18924,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
+     "url": "https://thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18598,7 +18996,7 @@
    "priceLabel": null
   },
   {
-   "id": "069b57c92476eed0",
+   "id": "2c9f5d18b01f3ab2",
    "title": "Morvern Callar",
    "type": "film",
    "date": "2026-12-27",
@@ -18620,7 +19018,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/morvern-callar"
+     "url": "https://thecinematheque.ca/films/2026/morvern-callar"
     }
    ],
    "lat": null,
@@ -18628,7 +19026,7 @@
    "priceLabel": null
   },
   {
-   "id": "fe256fa1407ad271",
+   "id": "91a5cd77174e4a6d",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-27",
@@ -18788,7 +19186,7 @@
    "priceLabel": null
   },
   {
-   "id": "5d0807ebba4424e5",
+   "id": "e3324de03694dcb2",
    "title": "Three Colours: Blue",
    "type": "film",
    "date": "2026-12-27",
@@ -18810,7 +19208,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/three-colours-blue"
+     "url": "https://thecinematheque.ca/films/2026/three-colours-blue"
     }
    ],
    "lat": null,
@@ -18818,7 +19216,7 @@
    "priceLabel": null
   },
   {
-   "id": "a60b3a6816694d59",
+   "id": "91f6bd80a48d2241",
    "title": "Vancouver Head to Head Swim Clinic Series",
    "type": "sports",
    "date": "2026-12-28",
@@ -18853,7 +19251,7 @@
    "priceLabel": "$199.99–$449.99"
   },
   {
-   "id": "90ade0523efdd5fb",
+   "id": "86d3adef43fa95db",
    "title": "Bossa Casino Card Show - Delta Marriott Grand Villa Casino - Mon, Dec 28, 2026",
    "type": "market",
    "date": "2026-12-28",
@@ -18918,7 +19316,7 @@
    "priceLabel": null
   },
   {
-   "id": "4dc95f12656c4cdc",
+   "id": "7f23d2f2772fb2f7",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2026-12-28",
@@ -18940,7 +19338,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -19012,7 +19410,7 @@
    "priceLabel": null
   },
   {
-   "id": "67d1369596778098",
+   "id": "40b1d7ddd72b8b1d",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-28",
@@ -19034,7 +19432,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
+     "url": "https://thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -19072,7 +19470,7 @@
    "priceLabel": null
   },
   {
-   "id": "8a5356134aa53987",
+   "id": "b5529c4196cf9156",
    "title": "Blind Chance",
    "type": "film",
    "date": "2026-12-28",
@@ -19094,7 +19492,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/blind-chance"
+     "url": "https://thecinematheque.ca/films/2026/blind-chance"
     }
    ],
    "lat": null,
@@ -19162,7 +19560,7 @@
    "priceLabel": null
   },
   {
-   "id": "e6b992fddb244111",
+   "id": "334fcfd9999c2a8f",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2026-12-29",
@@ -19184,7 +19582,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -19256,7 +19654,7 @@
    "priceLabel": null
   },
   {
-   "id": "069a45337dc3b621",
+   "id": "9163f10fd35f28b2",
    "title": "Three Colours: White",
    "type": "film",
    "date": "2026-12-29",
@@ -19278,7 +19676,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/three-colours-white"
+     "url": "https://thecinematheque.ca/films/2026/three-colours-white"
     }
    ],
    "lat": null,
@@ -19321,7 +19719,7 @@
    "priceLabel": "$22"
   },
   {
-   "id": "84f4afec95f66460",
+   "id": "d76c2587332b27be",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-29",
@@ -19356,7 +19754,7 @@
    "priceLabel": "Free–$7"
   },
   {
-   "id": "642ba2377bb9a7d3",
+   "id": "f71060bcbf3d2d33",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-29",
@@ -19378,7 +19776,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
+     "url": "https://thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -19386,7 +19784,7 @@
    "priceLabel": null
   },
   {
-   "id": "bf296ba68f90d654",
+   "id": "102736081734dfb2",
    "title": "MAN U VIEWING PARTY - Wednesday, December 30th – 12:30 PM",
    "type": "sports",
    "date": "2026-12-30",
@@ -19421,7 +19819,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "c171d2a880e26bd8",
+   "id": "5e264c50284e89b6",
    "title": "A Short Film About Love",
    "type": "film",
    "date": "2026-12-30",
@@ -19443,7 +19841,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-love"
+     "url": "https://thecinematheque.ca/films/2026/short-film-about-love"
     }
    ],
    "lat": null,
@@ -19515,7 +19913,7 @@
    "priceLabel": null
   },
   {
-   "id": "25c642ccf5ab70ba",
+   "id": "2f31863d7884d22c",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-30",
@@ -19537,7 +19935,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
+     "url": "https://thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -19610,7 +20008,7 @@
    "priceLabel": null
   },
   {
-   "id": "581106f7fc800f4d",
+   "id": "04b21a1532de944c",
    "title": "JM6",
    "type": "concert",
    "date": "2026-12-30",
@@ -19675,7 +20073,7 @@
    "priceLabel": null
   },
   {
-   "id": "d1b3dee41a2202dd",
+   "id": "bbebce1adaf6e5ed",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-30",
@@ -19697,7 +20095,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -19705,7 +20103,7 @@
    "priceLabel": null
   },
   {
-   "id": "76fc3852b8191ac2",
+   "id": "11e535d1f3ace53a",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-30",
@@ -19804,7 +20202,7 @@
    "priceLabel": null
   },
   {
-   "id": "0ca6f4e41229d9d3",
+   "id": "f5815d270d407ec4",
    "title": "MASQUERADE: NYE @ GRETA VANCOUVER",
    "type": "concert",
    "date": "2026-12-31",
@@ -19934,13 +20332,43 @@
    "priceLabel": "$22"
   },
   {
+   "id": "cfc4903980842b8a",
+   "title": "Jack and the Beanstalk",
+   "type": "other",
+   "date": "2026-12-31",
+   "start": "19:30",
+   "end": "19:30",
+   "endDate": "2027-01-03",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Massey Theatre",
+   "address": "735 8th Ave, New Westminster",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Written by Crystal Weltzin Traditional British Panto at it’s rambunctious best! Sparkling, magical, family fun awaits when you join our wacky cast! Come and sing along with toe-tapping music, groan at corny jokes, cheer the good guys and boo the bad in another hilariously funny show with sparkling sets and colourful costumes. A perfect holiday treat for the whole family! Follow Jack Trott and his family as they battle the evil forces in Witt’s End. Can they find enough funds to buy back their...",
+   "image": null,
+   "sources": [
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/Jack-and-the-Beanstalk-4391950"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "641668d9857853f5",
    "title": "New Year's Eve Variety Show",
    "type": "festival",
    "date": "2026-12-31",
    "start": "19:30",
-   "end": null,
-   "endDate": null,
+   "end": "19:30",
+   "endDate": "2027-01-01",
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
@@ -19957,6 +20385,10 @@
     {
      "name": "Vancouver Civic Theatres",
      "url": "https://vancouvercivictheatres.com/events/new-years-eve-variety-show-dec-31-2026/"
+    },
+    {
+     "name": "broadwayworld.com",
+     "url": "https://www.broadwayworld.com/vancouver/regional/Family-Friendly-New-Year-s-Eve-Variety-Show-4421013"
     }
    ],
    "lat": null,
@@ -19964,7 +20396,7 @@
    "priceLabel": null
   },
   {
-   "id": "6e65f3ff8cff4b9c",
+   "id": "0d2b0891ea3c43a5",
    "title": "DRUM N BASS NYE 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -19999,7 +20431,7 @@
    "priceLabel": "$25"
   },
   {
-   "id": "a4b0aa3b743805e2",
+   "id": "ec36065847d84478",
    "title": "Chinatown After Dark · New Year's Eve 2026 at Meo",
    "type": "festival",
    "date": "2026-12-31",
@@ -20064,7 +20496,7 @@
    "priceLabel": null
   },
   {
-   "id": "8d8999638a2570d8",
+   "id": "16d4f34d81f6a8ba",
    "title": "KISS ME AT MIDNIGHT NYE 2027",
    "type": "concert",
    "date": "2026-12-31",
@@ -20099,7 +20531,7 @@
    "priceLabel": "$80–$90"
   },
   {
-   "id": "ee3bd52fbc145d27",
+   "id": "6b8304a1b074fa9e",
    "title": "Midnight in Eden - NYE 2027",
    "type": "concert",
    "date": "2026-12-31",
@@ -20134,7 +20566,7 @@
    "priceLabel": "$75–$1350"
   },
   {
-   "id": "4138b2f66ccecb4f",
+   "id": "faa82fb044d744a5",
    "title": "New Year’s Eve Hotel Georgia Gala 2027",
    "type": "festival",
    "date": "2026-12-31",
@@ -20169,7 +20601,7 @@
    "priceLabel": "$108–$5000"
   },
   {
-   "id": "dc8957481419d2cd",
+   "id": "e8f9f4672cc68707",
    "title": "Vancouver New Year's Eve Boat Party Cruise 2027: On the Water",
    "type": "rave",
    "date": "2026-12-31",
@@ -20204,7 +20636,7 @@
    "priceLabel": "$80–$105"
   },
   {
-   "id": "6abf77e3759dff24",
+   "id": "4d06f4e82daa2210",
    "title": "Cirque NYE 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -20269,7 +20701,7 @@
    "priceLabel": null
   },
   {
-   "id": "714b964015996ca9",
+   "id": "f5a55d62ed666a80",
    "title": "Jaenga & Stylust - New Years Eve 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -20493,7 +20925,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "8a099b9aafb0c765",
+   "id": "9721ba8511deb8b1",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2027-01-02",
@@ -20515,7 +20947,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
+     "url": "https://thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -20557,7 +20989,7 @@
    "priceLabel": null
   },
   {
-   "id": "a4c9034703c6afd6",
+   "id": "8bf6ed8a0f5838b7",
    "title": "The Misfits",
    "type": "film",
    "date": "2027-01-02",
@@ -20579,7 +21011,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/misfits"
+     "url": "https://thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
@@ -20617,7 +21049,7 @@
    "priceLabel": null
   },
   {
-   "id": "2681b13cb0c65cd1",
+   "id": "19f679d6986357f7",
    "title": "Three Colours: Red",
    "type": "film",
    "date": "2027-01-02",
@@ -20639,7 +21071,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/three-colours-red"
+     "url": "https://thecinematheque.ca/films/2026/three-colours-red"
     }
    ],
    "lat": null,
@@ -20677,7 +21109,7 @@
    "priceLabel": null
   },
   {
-   "id": "c367e571de1b801a",
+   "id": "a36280323a5e0b80",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2027-01-02",
@@ -20712,7 +21144,7 @@
    "priceLabel": "$15"
   },
   {
-   "id": "df9b118050b34ca3",
+   "id": "f43126dc0da5c06f",
    "title": "NYE Recovery showcase 2027",
    "type": "rave",
    "date": "2027-01-02",
@@ -20812,7 +21244,7 @@
    "priceLabel": null
   },
   {
-   "id": "5a8c62b78dbb58a8",
+   "id": "a9455eb9d90f229f",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2027-01-03",
@@ -20834,7 +21266,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -20906,7 +21338,7 @@
    "priceLabel": null
   },
   {
-   "id": "9a6c909e16a0c109",
+   "id": "f2ccabd0391c307a",
    "title": "FLAMES @ STEELERS",
    "type": "sports",
    "date": "2027-01-03",
@@ -20971,7 +21403,7 @@
    "priceLabel": null
   },
   {
-   "id": "677204707401009b",
+   "id": "38cfd34dcf156ce5",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2027-01-03",
@@ -20993,7 +21425,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -21001,7 +21433,7 @@
    "priceLabel": null
   },
   {
-   "id": "e3846affae79b7d5",
+   "id": "6669ace5c9518362",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-03",
@@ -21036,7 +21468,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "8c976753af8ec40d",
+   "id": "3de2f62c5249198f",
    "title": "The Piano",
    "type": "film",
    "date": "2027-01-03",
@@ -21058,7 +21490,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/piano"
+     "url": "https://thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -21096,7 +21528,7 @@
    "priceLabel": null
   },
   {
-   "id": "ddb43329ea1cc550",
+   "id": "40ae400267942bbd",
    "title": "A Short Film About Killing",
    "type": "film",
    "date": "2027-01-04",
@@ -21118,7 +21550,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-killing"
+     "url": "https://thecinematheque.ca/films/2026/short-film-about-killing"
     }
    ],
    "lat": null,
@@ -21156,7 +21588,7 @@
    "priceLabel": null
   },
   {
-   "id": "caffbdc513025e2b",
+   "id": "fca7ce74b2494e0d",
    "title": "The Misfits",
    "type": "film",
    "date": "2027-01-04",
@@ -21178,7 +21610,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://www.thecinematheque.ca/films/2026/misfits"
+     "url": "https://thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
@@ -21246,7 +21678,7 @@
    "priceLabel": null
   },
   {
-   "id": "59dc51f017a1bfc2",
+   "id": "73b830d28ea7c79b",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-05",
@@ -21281,7 +21713,7 @@
    "priceLabel": "Free–$7"
   },
   {
-   "id": "a2284ec64952fd91",
+   "id": "7c626754dcafd636",
    "title": "Aeriosa Presents: ASL + Dance Workshop with Mx. Antoine Hunter",
    "type": "arts",
    "date": "2027-01-06",
@@ -21316,7 +21748,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "41b79c9d6d6b3374",
+   "id": "6a3e744af088ef15",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-06",
@@ -21411,7 +21843,7 @@
    "priceLabel": null
   },
   {
-   "id": "6aa7685c9c4386ba",
+   "id": "be4d69adb0ec50ea",
    "title": "Goody Bag",
    "type": "stage",
    "date": "2027-01-07",
@@ -21476,7 +21908,7 @@
    "priceLabel": null
   },
   {
-   "id": "f846d423e9bd361b",
+   "id": "66b084d3d6ca1440",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-07",
@@ -21511,7 +21943,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "350a347e83e4ea3a",
+   "id": "f5546495bce8e4f1",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-07",
@@ -21546,7 +21978,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "a898f6ed214bc1d2",
+   "id": "420a71332303c88a",
    "title": "Vancouver Tattoo & Arts Festival 2027",
    "type": "festival",
    "date": "2027-01-08",
@@ -21581,7 +22013,7 @@
    "priceLabel": "$18.99–$60"
   },
   {
-   "id": "0f56bb7b0cd2c9b7",
+   "id": "c2b408fa750d25b6",
    "title": "Comedy Think Tank",
    "type": "stage",
    "date": "2027-01-08",
@@ -21706,7 +22138,7 @@
    "priceLabel": null
   },
   {
-   "id": "88a2992c7a469e0e",
+   "id": "645758e97079599b",
    "title": "Character Sketch Lab: Sketch Comedy",
    "type": "stage",
    "date": "2027-01-08",
@@ -22004,7 +22436,7 @@
    "priceLabel": null
   },
   {
-   "id": "afffc9cee38dbe3c",
+   "id": "ad82179ad46468b8",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-09",
@@ -22039,7 +22471,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "a11cf51957e883ed",
+   "id": "2f7eee06fe07226d",
    "title": "Comedy Speed Date",
    "type": "stage",
    "date": "2027-01-09",
@@ -22109,7 +22541,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "4d300f5d36dbdbd2",
+   "id": "984f39ef21080920",
    "title": "Aeriosa Presents \"Deaf Ancestors: Fly Loud\" by Urban Jazz Dance Company",
    "type": "concert",
    "date": "2027-01-10",
@@ -22144,7 +22576,7 @@
    "priceLabel": "$15–$25"
   },
   {
-   "id": "d9302cccbb65f352",
+   "id": "1d66bd3c2f4dfe09",
    "title": "home game #17...January 10, 27 vs Delta at 4pm",
    "type": "sports",
    "date": "2027-01-10",
@@ -22179,7 +22611,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "5af73c4b5447856e",
+   "id": "db50503fc1a8dd2a",
    "title": "TRAPPERS @ STEELERS",
    "type": "sports",
    "date": "2027-01-10",
@@ -22214,7 +22646,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "20686a3bb746f237",
+   "id": "ec3289deeea5c75f",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-10",
@@ -22339,7 +22771,7 @@
    "priceLabel": null
   },
   {
-   "id": "677b34e3494fc78f",
+   "id": "317eb879c1c9172c",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-12",
@@ -22374,7 +22806,7 @@
    "priceLabel": "Free–$7"
   },
   {
-   "id": "164f3b2e05f8a833",
+   "id": "2cdacb868c85cb43",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-13",
@@ -22439,7 +22871,7 @@
    "priceLabel": null
   },
   {
-   "id": "ffb677bac53ec13f",
+   "id": "c0ce2bebb0b34833",
    "title": "Biotechnology Networking Night 2027",
    "type": "other",
    "date": "2027-01-14",
@@ -22504,7 +22936,7 @@
    "priceLabel": null
   },
   {
-   "id": "bfb73366ded50817",
+   "id": "0f39559b5d54d098",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-14",
@@ -22539,7 +22971,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "c9cbbd64dbf506c1",
+   "id": "69fc78561c13902c",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-14",
@@ -22604,7 +23036,7 @@
    "priceLabel": null
   },
   {
-   "id": "4ed4254c67092f71",
+   "id": "87117cd1c9236fe0",
    "title": "home game #18...January 15, 2027, vs Coastal 7pm",
    "type": "sports",
    "date": "2027-01-15",
@@ -22699,7 +23131,7 @@
    "priceLabel": null
   },
   {
-   "id": "946bb3c15ee12945",
+   "id": "a8c29f88a5dea17e",
    "title": "Punch Up! Comedy",
    "type": "stage",
    "date": "2027-01-15",
@@ -22829,7 +23261,7 @@
    "priceLabel": null
   },
   {
-   "id": "4bd4aa7d2089920f",
+   "id": "941f109b9933f636",
    "title": "The Am I The Asshole Game",
    "type": "stage",
    "date": "2027-01-16",
@@ -22894,7 +23326,7 @@
    "priceLabel": null
   },
   {
-   "id": "95ededbcb5b42704",
+   "id": "8738d64e019564cc",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-16",
@@ -22959,7 +23391,7 @@
    "priceLabel": null
   },
   {
-   "id": "0b14405b4233e973",
+   "id": "6e9b7ed790ddb14c",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2027-01-16",
@@ -23124,7 +23556,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "a7252d5e989cd05b",
+   "id": "5f90c952fa3ae0c9",
    "title": "All Dressed in White Bridal Show",
    "type": "market",
    "date": "2027-01-17",
@@ -23159,7 +23591,7 @@
    "priceLabel": "Free–$40"
   },
   {
-   "id": "8db25737d67f1fa5",
+   "id": "797ae9793b72d7cc",
    "title": "Residency Reflections: Work-in-Progress Sharing with Alexandra Caprara",
    "type": "stage",
    "date": "2027-01-17",
@@ -23254,7 +23686,7 @@
    "priceLabel": null
   },
   {
-   "id": "cec8eced641ab234",
+   "id": "abc5d94691bacf46",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-01-17",
@@ -23319,7 +23751,7 @@
    "priceLabel": null
   },
   {
-   "id": "b5f1d05d74264372",
+   "id": "6e45e9452667cbb5",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-17",
@@ -23496,7 +23928,7 @@
    "priceLabel": "$91"
   },
   {
-   "id": "6d3adf1a4c94470c",
+   "id": "7050f42f6cd9d831",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-19",
@@ -23600,7 +24032,7 @@
    "priceLabel": "$91"
   },
   {
-   "id": "7166762056dcc210",
+   "id": "9e3d688659bd3977",
    "title": "Shaun Majumder - Vancouver",
    "type": "stage",
    "date": "2027-01-20",
@@ -23631,10 +24063,32 @@
    ],
    "lat": 49.26202749999999,
    "lon": -123.070483,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://riotheatretickets.ca/events/45289-shaun-majumder-born-again-new-canadian",
+     "title": "Shaun Majumder - Vancouver",
+     "start": "19:30",
+     "end": "22:30",
+     "doors": null,
+     "description": "Gateway Events Presents\nShaun Majumder: Born Again New Canadian\nat the Rio Theatre - Vancouver BC\n\n-----------------------------------------------------------\nQuestions? Please email promotions@gatewayyyc.com",
+     "priceLabel": null
+    },
+    {
+     "name": "Rio Theatre",
+     "url": "https://riotheatre.ca/event/shaun-majumder-2/",
+     "title": "Shaun Majumder: Born Again New Canadian",
+     "start": "19:30",
+     "end": null,
+     "doors": "18:30",
+     "description": "The Rio Theatre is pleased to welcome Canadian comedy legend Shaun Majumder to the stage with his new show, \"Born Again New Canadian,\" on Wednesday, January 20. An award-winning actor, comedian, writer, producer, and director, Shaun's prolific career has spanned more than two decades across television, film, and live performance.\n\nWednesday, January 20\n\nDoors 6:30 pm | Show 7:30 pm *Start time subject to change. Please arrive on time.\n\nTickets $50+ fees HERE\n\nArtist Pre-Sale September 16 10 am\n\nGeneral On-Sale September 18 10 am\n\nANNOUNCE: Tuesday, September 15 @ 10AM ET\n\nPROMOTOR PRESALE: Wednesday, September 16 @ 10AM – Thursday, September 17 @ 10PM local\n\nON SALE: Friday, September 18 @ 1",
+     "priceLabel": null
+    }
+   ],
    "priceLabel": null
   },
   {
-   "id": "206fb5dabae5dae7",
+   "id": "ca4f7f271365130b",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-20",
@@ -23768,7 +24222,7 @@
    "priceLabel": "$91"
   },
   {
-   "id": "d34c8feae3efc404",
+   "id": "03f88cf19e6205f3",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-21",
@@ -23803,7 +24257,7 @@
    "priceLabel": "$7.26–$12.12"
   },
   {
-   "id": "3a7b8310beedb316",
+   "id": "9bae33ef06747c04",
    "title": "Throne of Glass Series FINALE! Kingdom Of Ash",
    "type": "other",
    "date": "2027-01-21",
@@ -23838,7 +24292,7 @@
    "priceLabel": "$8"
   },
   {
-   "id": "26d14899a109384a",
+   "id": "a0f3168039b14a78",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-21",
@@ -23933,7 +24387,7 @@
    "priceLabel": null
   },
   {
-   "id": "8fc3eaf3a5018434",
+   "id": "43d98b9d4a6a277f",
    "title": "home game #19...January 22, 2027, vs Chilliwack at 7pm",
    "type": "sports",
    "date": "2027-01-22",
@@ -24037,7 +24491,7 @@
    "priceLabel": null
   },
   {
-   "id": "dc023dbb07017963",
+   "id": "5f680b4351adf7f9",
    "title": "Smoothins & Dulcimer & Friends & Co.",
    "type": "stage",
    "date": "2027-01-22",
@@ -24167,7 +24621,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "30bb1bc422138a6f",
+   "id": "7fbde1b4dbd30813",
    "title": "Candlelight: Peaky Blinders",
    "type": "concert",
    "date": "2027-01-23",
@@ -24319,7 +24773,7 @@
    "priceLabel": "$91"
   },
   {
-   "id": "466134e55c212cc0",
+   "id": "bea27caed50fc032",
    "title": "Abbas Wahab Live in Vancouver",
    "type": "stage",
    "date": "2027-01-23",
@@ -24453,7 +24907,7 @@
    "priceLabel": null
   },
   {
-   "id": "a6a5dfb0d82cd868",
+   "id": "8d0d209a756710e1",
    "title": "One-Page Score Project",
    "type": "concert",
    "date": "2027-01-23",
@@ -24488,7 +24942,7 @@
    "priceLabel": "$23–$47"
   },
   {
-   "id": "fdb209da8a521e32",
+   "id": "843ed916fe0718d7",
    "title": "YUK YUK'S",
    "type": "stage",
    "date": "2027-01-23",
@@ -24523,7 +24977,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "b34400f15b52dd0c",
+   "id": "06b378fc2b1d5bfd",
    "title": "Abbas Wahab Live in Vancouver",
    "type": "stage",
    "date": "2027-01-23",
@@ -24632,7 +25086,7 @@
    "priceLabel": "$91"
   },
   {
-   "id": "0d1580f20465b44f",
+   "id": "00d72e5b2fcdd0f7",
    "title": "In Practice Workshop with PuSh Festival Artist Helen Simard (Tiohtià:ke/Montréal)",
    "type": "arts",
    "date": "2027-01-24",
@@ -24667,7 +25121,7 @@
    "priceLabel": "$10–$25"
   },
   {
-   "id": "9e28f54dcb47d85d",
+   "id": "9a309a2f67b68c5d",
    "title": "Songs of the Wasteland",
    "type": "stage",
    "date": "2027-01-24",
@@ -24732,7 +25186,7 @@
    "priceLabel": null
   },
   {
-   "id": "8c2fb257d3397394",
+   "id": "8dea737ede566ff9",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-01-24",
@@ -24797,7 +25251,7 @@
    "priceLabel": null
   },
   {
-   "id": "93d7325e216c09ef",
+   "id": "503eac2f5dc128b0",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-24",
@@ -24961,7 +25415,7 @@
    "priceLabel": null
   },
   {
-   "id": "187410b3c5d6fd9e",
+   "id": "25be1bfe611b8000",
    "title": "Sauder Capital Markets Challenge 2027",
    "type": "other",
    "date": "2027-01-25",
@@ -24996,7 +25450,7 @@
    "priceLabel": "$200"
   },
   {
-   "id": "ec01d962f8b96663",
+   "id": "ffe3849ae144831c",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-26",
@@ -25121,7 +25575,7 @@
    "priceLabel": null
   },
   {
-   "id": "ca14b4adc1a14680",
+   "id": "67c3e7d6b4b64e3c",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-27",
@@ -25156,7 +25610,7 @@
    "priceLabel": "$10"
   },
   {
-   "id": "947c61e666c0f99f",
+   "id": "7ef784fc7b02bd6b",
    "title": "Date Night: Tattoo Your Own Clothes - 18+",
    "type": "stage",
    "date": "2027-01-28",
@@ -25251,7 +25705,7 @@
    "priceLabel": null
   },
   {
-   "id": "e064ab32d5bb56ab",
+   "id": "ec1b98c1864f3d13",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-28",
@@ -25316,7 +25770,7 @@
    "priceLabel": null
   },
   {
-   "id": "37128f3be9836474",
+   "id": "917e906f06eb730d",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-28",
@@ -25411,7 +25865,7 @@
    "priceLabel": null
   },
   {
-   "id": "b8680e3bab28e183",
+   "id": "b53a4efa878adf4a",
    "title": "Broden Kelly - Les Fleurs",
    "type": "stage",
    "date": "2027-01-29",
@@ -25446,7 +25900,7 @@
    "priceLabel": "$35.48"
   },
   {
-   "id": "078e8a04fdf25abd",
+   "id": "344b718acf7670c0",
    "title": "home game #20...Jan 29, 2027, vs Coastal at 7pm",
    "type": "sports",
    "date": "2027-01-29",
@@ -25511,7 +25965,7 @@
    "priceLabel": null
   },
   {
-   "id": "39a065e334331aa4",
+   "id": "26d25fb0c43a1194",
    "title": "Weird Owl Karaoke: Original Comedy Parody Songs",
    "type": "stage",
    "date": "2027-01-29",
@@ -25641,7 +26095,7 @@
    "priceLabel": null
   },
   {
-   "id": "d93aa76cb74092ad",
+   "id": "7c8dd55610720099",
    "title": "Broden Kelly - Les Fleurs",
    "type": "stage",
    "date": "2027-01-30",
@@ -25676,7 +26130,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "94fd6103c91178a3",
+   "id": "c2dcc0a76e517476",
    "title": "THE COMIC STRIPPERS (19+ ONLY)",
    "type": "stage",
    "date": "2027-01-30",
@@ -25741,7 +26195,7 @@
    "priceLabel": null
   },
   {
-   "id": "4a6d15f026832365",
+   "id": "8c1b9da3cc5ee332",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-30",
@@ -25876,7 +26330,7 @@
    "priceLabel": null
   },
   {
-   "id": "4c5c477131de695f",
+   "id": "b088770e743a4f87",
    "title": "JETS @ STEELERS",
    "type": "sports",
    "date": "2027-01-31",
@@ -25911,7 +26365,7 @@
    "priceLabel": "$10–$15"
   },
   {
-   "id": "a1ca492c998d7ca1",
+   "id": "28d000e908a65438",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-31",
@@ -25946,7 +26400,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "8cf97dbef8607df3",
+   "id": "aade88facdeb272b",
    "title": "Niki & Friends: A monthly stand-up show",
    "type": "stage",
    "date": "2027-01-31",
@@ -26041,7 +26495,7 @@
    "priceLabel": null
   },
   {
-   "id": "ff863cf26f2c9eb0",
+   "id": "68f3601849ca79d0",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-02-02",
@@ -26146,7 +26600,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "abb9bfcdcb899cec",
+   "id": "f6576f2620534789",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-02-03",
@@ -26211,7 +26665,7 @@
    "priceLabel": null
   },
   {
-   "id": "a019e69466395f64",
+   "id": "21d6645b9d6ee3cc",
    "title": "Date Night: Festive Lunar Fans",
    "type": "stage",
    "date": "2027-02-04",
@@ -26246,7 +26700,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "97d9b00299195880",
+   "id": "415abe0e4258b338",
    "title": "Goody Bag",
    "type": "stage",
    "date": "2027-02-04",
@@ -26351,7 +26805,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "aec4308710b69b94",
+   "id": "bbeb4e4d23bbf69a",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-02-04",
@@ -26416,7 +26870,7 @@
    "priceLabel": null
   },
   {
-   "id": "4c8b1cb41b7b8d3a",
+   "id": "e9cca9af51a1061c",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-02-04",
@@ -26451,7 +26905,7 @@
    "priceLabel": "$13–$20"
   },
   {
-   "id": "c33e31b121c09a11",
+   "id": "cedb2cc802c03115",
    "title": "ACA@UBC Conference 2027",
    "type": "other",
    "date": "2027-02-05",
@@ -26486,7 +26940,7 @@
    "priceLabel": "Free–$55"
   },
   {
-   "id": "bc701c847a22c2fd",
+   "id": "c992fc6805fd438a",
    "title": "Vancouver Taboo Show - Adult Lifestyle & Wellness Expo 2027",
    "type": "market",
    "date": "2027-02-05",
@@ -26551,7 +27005,7 @@
    "priceLabel": null
   },
   {
-   "id": "6b95aaeb238e1d13",
+   "id": "ae5d9bc6a44d54a4",
    "title": "home game #21...Feb 5, 2027, vs Burnaby at 7pm",
    "type": "sports",
    "date": "2027-02-05",
@@ -26586,7 +27040,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "178507a572d9a53e",
+   "id": "7805619b5488dfde",
    "title": "Spontaneous Shakespeare",
    "type": "stage",
    "date": "2027-02-05",
@@ -26686,7 +27140,7 @@
    "priceLabel": null
   },
   {
-   "id": "bcf373917510b153",
+   "id": "8da849faefa8a9eb",
    "title": "Wyatt Feegrado",
    "type": "stage",
    "date": "2027-02-05",
@@ -26721,7 +27175,7 @@
    "priceLabel": "$30"
   },
   {
-   "id": "bb74fa1514589203",
+   "id": "2cd57c68f724ddec",
    "title": "Character Sketch Lab: Sketch Comedy",
    "type": "stage",
    "date": "2027-02-05",
@@ -26821,7 +27275,7 @@
    "priceLabel": null
   },
   {
-   "id": "e8f62bcb7dca24f1",
+   "id": "99fcdf99c7c9d6cd",
    "title": "Wyatt Feegrado",
    "type": "stage",
    "date": "2027-02-06",
@@ -26921,7 +27375,7 @@
    "priceLabel": null
   },
   {
-   "id": "f6c9454e82b3a97d",
+   "id": "e818042c108a6c9e",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2027-02-06",
@@ -27051,7 +27505,7 @@
    "priceLabel": null
   },
   {
-   "id": "ae8aab34bd5d61e1",
+   "id": "f6ff165324ee160c",
    "title": "TRAPPERS @ STEELERS",
    "type": "sports",
    "date": "2027-02-07",
@@ -27116,7 +27570,7 @@
    "priceLabel": null
   },
   {
-   "id": "95e0a81f2cac1f3f",
+   "id": "f49995fb0723e89a",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-02-07",
@@ -27320,7 +27774,7 @@
    "priceLabel": null
   },
   {
-   "id": "276b657c0c87b644",
+   "id": "b92f9f234ead88f7",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-02-09",
@@ -27450,7 +27904,7 @@
    "priceLabel": null
   },
   {
-   "id": "2047a86fa8076f5a",
+   "id": "939c8fabe1e2adff",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-02-10",
@@ -27515,7 +27969,7 @@
    "priceLabel": null
   },
   {
-   "id": "9d0cd508ff25c37d",
+   "id": "8444a9b7750b071c",
    "title": "André Bessette & Josh Cameron",
    "type": "stage",
    "date": "2027-02-11",
@@ -27620,7 +28074,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "0ac40d5aa9627cbb",
+   "id": "61bad2eab46573bd",
    "title": "home game #22...Feb 12, 2027, vs Richmond at 7pm",
    "type": "sports",
    "date": "2027-02-12",
@@ -27655,7 +28109,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "e0734a7393bf3277",
+   "id": "6fd939697f8f339d",
    "title": "I'm A Soulman",
    "type": "concert",
    "date": "2027-02-12",
@@ -27720,7 +28174,7 @@
    "priceLabel": null
   },
   {
-   "id": "2156d42611117486",
+   "id": "6eb6017dbca8ec35",
    "title": "Behind the Keys 2027",
    "type": "concert",
    "date": "2027-02-12",
@@ -27825,7 +28279,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "e00603769be351b1",
+   "id": "581e8944f86cee42",
    "title": "Punch Up! Comedy",
    "type": "stage",
    "date": "2027-02-12",
@@ -27925,7 +28379,7 @@
    "priceLabel": null
   },
   {
-   "id": "de7ccbb303c07da9",
+   "id": "48556af0c60944fa",
    "title": "Sara Naeini, Reza Rohani and Orchestra - Vancouver",
    "type": "concert",
    "date": "2027-02-13",
@@ -27960,7 +28414,7 @@
    "priceLabel": "$69–$175"
   },
   {
-   "id": "73e3029b53e1222e",
+   "id": "789a5bc0b1139876",
    "title": "ARMIN YOSO - With Live Band - Vancouver",
    "type": "concert",
    "date": "2027-02-13",
@@ -28025,7 +28479,7 @@
    "priceLabel": null
   },
   {
-   "id": "aa8f311db8cdb019",
+   "id": "799301d61cee0287",
    "title": "SOCKEYES @ STEELERS",
    "type": "sports",
    "date": "2027-02-13",
@@ -28130,7 +28584,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "5e2558469fe223c9",
+   "id": "a93d560a91896cb6",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2027-02-13",
@@ -28235,7 +28689,7 @@
    "priceLabel": "$40"
   },
   {
-   "id": "9851fefcd5f1df38",
+   "id": "5b464d65d73743bf",
    "title": "Melodies in Motion - Symphonic Hollywood",
    "type": "concert",
    "date": "2027-02-14",
@@ -28300,7 +28754,7 @@
    "priceLabel": null
   },
   {
-   "id": "f79e289ec42a8b63",
+   "id": "48b29660251b6697",
    "title": "Comedy Speed Date: Valentine’s Day Edition",
    "type": "stage",
    "date": "2027-02-14",
@@ -28370,7 +28824,7 @@
    "priceLabel": "$50"
   },
   {
-   "id": "c1e723a7dac42175",
+   "id": "726473df1f5c4bfa",
    "title": "Daal Band Live in Vancouver",
    "type": "concert",
    "date": "2027-02-14",
@@ -28829,7 +29283,7 @@
    "priceLabel": null
   },
   {
-   "id": "e3c93f00193ec465",
+   "id": "b4f591c90e9a801c",
    "title": "home game #23...Feb 19, 2027, vs Burnaby at 7pm",
    "type": "sports",
    "date": "2027-02-19",
@@ -29148,41 +29602,6 @@
    "priceLabel": "Free"
   },
   {
-   "id": "a072dce051ec2b5a",
-   "title": "Something Blue Wedding Show",
-   "type": "other",
-   "date": "2027-02-20",
-   "start": "10:30",
-   "end": "15:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hilton Vancouver Airport",
-   "address": "5911 Minoru Blvd, Richmond, BC V6X 4C7",
-   "price": {
-    "min": 8.11,
-    "max": 8.11,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dreaming of the perfect wedding day? The Something Blue Wedding Show at the Hilton Vancouver Airport will bring together a vibrant community of experts on Saturday, February 20th, 2027. From florists and photographers to venues and wellness, couples can explore the latest trends, tips, and everything needed to make their day unforgettable. For more information, visit: YourVancouverWedding.ca/Show",
-   "image": null,
-   "sources": [
-    {
-     "name": "visitrichmondbc.com",
-     "url": "https://www.visitrichmondbc.com/calendar-events/something-blue-wedding-show/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": "$8.11"
-  },
-  {
    "id": "7a4b8c9a063879d9",
    "title": "Orpheum Tours: 100th Anniversary Edition",
    "type": "tours",
@@ -29335,41 +29754,6 @@
    "priceLabel": "$20–$30"
   },
   {
-   "id": "5acccdb73d31b2cf",
-   "title": "Sugar Sammy in Vancouver - 2027",
-   "type": "stage",
-   "date": "2027-02-20",
-   "start": "18:00",
-   "end": "19:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Orpheum",
-   "address": "601 Smithe St, Vancouver",
-   "price": {
-    "min": 49.99,
-    "max": 99.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": "Showpass lists this in Toronto time, so the time may be off. Check the link.",
-   "doors": null,
-   "description": "Sugar Sammy is back with his 100% English show!\n\n*No refunds or exchanges\nIMPORTANT INFORMATION:\n- Ticket prices include taxes and fees\nIf you require wheelchair accessible seating, please contact us at tickets@sugarsammy.com",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/sugarnation/img-banner/dc64c6b3-ba6.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/sugar-sammy-in-vancouver-2027/"
-    }
-   ],
-   "lat": 49.280238,
-   "lon": -123.1201035,
-   "priceLabel": "$49.99–$99.99"
-  },
-  {
    "id": "dd9243568bfcfadd",
    "title": "@",
    "type": "concert",
@@ -29520,7 +29904,7 @@
    "priceLabel": null
   },
   {
-   "id": "6b94338d42cd3b5b",
+   "id": "5188b93584041c3a",
    "title": "Charmaine Lee",
    "type": "concert",
    "date": "2027-02-20",
@@ -29555,8 +29939,8 @@
    "priceLabel": "$20–$41"
   },
   {
-   "id": "4bb4a5257486ecd9",
-   "title": "Sugar Sammy",
+   "id": "f1c8e19d7997b663",
+   "title": "Sugar Sammy in Vancouver - 2027",
    "type": "stage",
    "date": "2027-02-20",
    "start": "20:00",
@@ -29568,21 +29952,52 @@
    "multipleDates": false,
    "venue": "Orpheum",
    "address": "601 Smithe St, Vancouver",
-   "price": null,
+   "price": {
+    "min": 49.99,
+    "max": 99.99,
+    "currency": "CAD",
+    "text": null
+   },
    "status": null,
-   "timeNote": null,
+   "timeNote": "Time from Vancouver Civic Theatres. Showpass shows 6 pm, set in another time zone.",
    "doors": "19:00",
-   "description": "Sugar Sammy is one of the hottest comedians on the international circuit.",
-   "image": null,
+   "description": "Sugar Sammy is back with his 100% English show!\n\n*No refunds or exchanges\nIMPORTANT INFORMATION:\n- Ticket prices include taxes and fees\nIf you require wheelchair accessible seating, please contact us at tickets@sugarsammy.com",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/sugarnation/img-banner/dc64c6b3-ba6.png",
    "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/sugar-sammy-in-vancouver-2027/"
+    },
     {
      "name": "Vancouver Civic Theatres",
      "url": "https://vancouvercivictheatres.com/events/sugar-sammy-2027-feb-20-2027/"
     }
    ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
+   "lat": 49.280238,
+   "lon": -123.1201035,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/sugar-sammy-in-vancouver-2027/",
+     "title": "Sugar Sammy in Vancouver - 2027",
+     "start": "18:00",
+     "end": "19:30",
+     "doors": null,
+     "description": "Sugar Sammy is back with his 100% English show!\n\n*No refunds or exchanges\nIMPORTANT INFORMATION:\n- Ticket prices include taxes and fees\nIf you require wheelchair accessible seating, please contact us at tickets@sugarsammy.com",
+     "priceLabel": "$49.99–$99.99"
+    },
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/sugar-sammy-2027-feb-20-2027/",
+     "title": "Sugar Sammy",
+     "start": "20:00",
+     "end": null,
+     "doors": "19:00",
+     "description": "Sugar Sammy is one of the hottest comedians on the international circuit.",
+     "priceLabel": null
+    }
+   ],
+   "priceLabel": "$49.99–$99.99"
   },
   {
    "id": "191141f9c96cbf2d",
@@ -29645,7 +30060,7 @@
    "priceLabel": null
   },
   {
-   "id": "04c24e6b54ab5caf",
+   "id": "f5998a41c9e8f076",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2027-02-20",
@@ -29715,7 +30130,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "f20cbb8c86663ff5",
+   "id": "ed38caee249a7aaa",
    "title": "SIPPY at SUBculture Saturdays [Vancouver]",
    "type": "rave",
    "date": "2027-02-20",
@@ -29810,7 +30225,7 @@
    "priceLabel": null
   },
   {
-   "id": "77f60db2043bb511",
+   "id": "9d121532e510be36",
    "title": "home game #24...Feb 21, 27, vs Ridge Meadows at 4pm Sunday",
    "type": "sports",
    "date": "2027-02-21",
@@ -29845,7 +30260,7 @@
    "priceLabel": "$2.50–$12.50"
   },
   {
-   "id": "6f423c86091c62ba",
+   "id": "11e0e02816bd1696",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-02-21",
@@ -30390,7 +30805,7 @@
    "priceLabel": null
   },
   {
-   "id": "7fe90c5b33200cee",
+   "id": "8a29af7565d1c3c1",
    "title": "ELUVEITIE with NiNi & Illumishade",
    "type": "concert",
    "date": "2027-02-26",
@@ -30426,6 +30841,28 @@
    ],
    "lat": 49.28102459999999,
    "lon": -123.0983981,
+   "listings": [
+    {
+     "name": "Showpass",
+     "url": "https://eluveitie-rickshaw-2026.eventbrite.ca",
+     "title": "ELUVEITIE with NiNi & Illumishade",
+     "start": "19:00",
+     "end": "23:00",
+     "doors": "19:00",
+     "description": "Modified Ghost & The Rickshaw Present...ELUVEITIE - North American Anniversary Tourw/ NiNi & IllumishadeRickshaw Theatre254 East Hastings Street**Doors at 7:00pm** – Ages 19+ELUVEITIEwww.eluveitie.chhttps://linktr.ee/eluveitiewww.instagram.com/eluveitie_officialwww.facebook.com/eluveitie\nwith\nNINIwww.ninimusic.mewww.instagram.com/ninimusicofficialwww.facebook.com/NiniMusicofficial\nILLUMISHADEwww.illumishade.chwww.youtube.com/channel/UC_pdnxknLVc9IeJlIl6y26g/featuredwww.instagram.com/illumishade_officialwww.facebook.com/illumishade\n\nwww.modifiedghost.comwww.instagram.com/modifiedghostwww.facebook.com/modifiedghost",
+     "priceLabel": "$40"
+    },
+    {
+     "name": "Rickshaw Theatre",
+     "url": "https://rickshawtheatre.com/show_listings/eluveitie/",
+     "title": "Eluveitie",
+     "start": null,
+     "end": null,
+     "doors": null,
+     "description": "The Rickshaw and Modified Ghost presents\n\nWith NiNi, Illumishade\n\n$40 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nDoors 7:00\n\nOriginating from the Swiss Alps and blending Modern Metal with Celtic musical tradition – Eluveitie returns to the Rickshaw Theatre on February 26th with support from NiNi and Illumishade!",
+     "priceLabel": null
+    }
+   ],
    "priceLabel": "$40"
   },
   {
@@ -30459,7 +30896,7 @@
    "priceLabel": null
   },
   {
-   "id": "85726aa035523138",
+   "id": "666c44a195fcfb3c",
    "title": "home game #25...Feb 26, 2027, vs Burnaby at 7pm.",
    "type": "sports",
    "date": "2027-02-26",
@@ -30584,7 +31021,7 @@
    "priceLabel": null
   },
   {
-   "id": "3e700f2e9c089942",
+   "id": "d7cec8c98f6119b3",
    "title": "Weird Owl Karaoke: Original Comedy Parody Songs",
    "type": "stage",
    "date": "2027-02-26",
@@ -30654,7 +31091,7 @@
    "priceLabel": "Free"
   },
   {
-   "id": "64a1ed6e0c5b4ccb",
+   "id": "d6e75e1a8ed119ee",
    "title": "Undergraduate Cancer Research Conference",
    "type": "other",
    "date": "2027-02-27",
