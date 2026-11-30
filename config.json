@@ -7,6 +7,7 @@
   },
   "radiusKm": 35,
   "daysAhead": 90,
+  "daysBehind": 30,
   "sources": {
     "ticketmaster": {
       "enabled": true
@@ -42,7 +43,10 @@
         "vantekgroup",
         "vancouverislame",
         "yvrunderground",
-        "thisweekinvan"
+        "thisweekinvan",
+        "the.pearl.vancouver",
+        "redgateartssociety",
+        "greenautomusic"
       ],
       "ocrAccounts": [
         "thisweekinvan"

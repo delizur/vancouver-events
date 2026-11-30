@@ -230,6 +230,7 @@ browser too.
 |---|---|
 | `center`, `radiusKm` | The search area: 35 km around downtown, which covers Metro Vancouver. |
 | `daysAhead` | How far ahead to collect (90 days). |
+| `daysBehind` | How long events stay on the calendar after they happen (30 days). They are kept from the previous day's data, so the past fills in day by day. |
 | `contact` | Optional email, sent to sources so they can reach you if there's a problem. |
 | `sources.*.enabled` | Set to `false` to turn a source off. |
 | `cityofvancouver.exclude` | City listings containing these words are skipped (council meetings, public hearings, etc.). |

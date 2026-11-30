@@ -153,7 +153,21 @@ export async function runSource(src, ctx, previous) {
   }
 }
 
-export function buildOutput(perSource, ctx) {
+/**
+ * Events that already happened, kept from the previous output so the
+ * calendar still shows the last `daysBehind` days (sources only list
+ * upcoming events). Not added again if a source still lists them.
+ */
+export function pastEvents(previous, current, ctx) {
+  if (!ctx.keepFrom || !previous?.length) return [];
+  const ids = new Set(current.map((e) => e.id));
+  return previous.filter((e) => {
+    const end = e.endDate || e.date;
+    return end < ctx.from && end >= ctx.keepFrom && !ids.has(e.id);
+  });
+}
+
+export function buildOutput(perSource, ctx, previousEvents = []) {
   const all = [];
   for (const { events } of perSource) {
     for (const e of events) {
@@ -168,21 +182,22 @@ export function buildOutput(perSource, ctx) {
       const { _hints, _typeFixed, ...rest } = e;
       rest.priceLabel = priceLabel(rest.price);
       return rest;
-    })
+    });
+  const events = [...merged, ...pastEvents(previousEvents, merged, ctx)]
     .sort((a, b) => a.date.localeCompare(b.date)
       || (a.start || '').localeCompare(b.start || '')
       || a.title.localeCompare(b.title));
   // Your "wrong type" fixes from the app (corrections.json) have the last word.
-  applyCorrections(merged, ctx.corrections);
+  applyCorrections(events, ctx.corrections);
 
   return {
     generatedAt: new Date().toISOString(),
     timezone: TZ,
-    window: { from: ctx.from, to: ctx.to },
+    window: { from: ctx.from, to: ctx.to, pastFrom: ctx.keepFrom },
     testData: ctx.offline || undefined,
     types: TYPES,
     sources: perSource.map((p) => p.status),
-    events: merged,
+    events,
     // Recent posts with no clear date ("Check post for details").
     posts: perSource.flatMap((p) => (p.posts || []).map((post) => ({ ...post, source: p.status.name }))),
   };
@@ -226,6 +241,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
     offline: a.offline,
     from: today,
     to: addDays(today, config.daysAhead || 90),
+    keepFrom: addDays(today, -(config.daysBehind ?? 30)),
     ua: userAgent(config),
     corrections: await readJson(path.join(ROOT, 'corrections.json'), { corrections: [] }),
   };
@@ -281,7 +297,9 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
     }
   }
 
-  const out = buildOutput(perSource, ctx);
+  // The last output, for the events that have already happened.
+  const previousOut = (await load(path.join(outDir, 'events.enc.json'))) || (await load(path.join(outDir, 'events.json')));
+  const out = buildOutput(perSource, ctx, previousOut?.events || []);
   // events.enc.json when protected, events.json otherwise (never both).
   const [name, other] = key ? ['events.enc.json', 'events.json'] : ['events.json', 'events.enc.json'];
   await save(path.join(outDir, name), out);
