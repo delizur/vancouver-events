@@ -21,6 +21,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Better sorting when only the description says what it is** (from your first 5 type fixes, all web-search listings). When neither the title nor the source gives a type, description words count double ("improv comedians", "panto", "musical"). "Rave reviews" no longer means a rave, and the title exceptions ("capital markets", "world tour") apply to descriptions too. All 5 fixes are now sorted right by the rules on their own, and 188 events moved out of "Other" with no already-typed event changed. |
 | 2026-11-30 | **Outside ticket links named correctly.** A Showpass listing whose tickets are sold elsewhere is labelled with that site ("Eventbrite", "riotheatretickets.ca") instead of "Showpass". |
 | 2026-11-30 | **Generic names don't merge events.** "Term 1 Classes" (UBC Latin Dance) is no longer merged with "UBC Taekwondo Term 1 Classes": titles need a shared word that isn't generic. |
 | 2026-11-30 | **Duplicates: addresses and conflicting times.** A street address counts as the venue (Showpass listed The Bad Plus at "3123 West Broadway", the Hollywood). When two sources each list a show once that day at the same venue under the same name, it's one show even if their times disagree, and the event notes the other time. If Showpass flags its time as set in another time zone, the venue's own time is used (Sugar Sammy: 8 pm, not 6 pm). Times in titles ("5PM |") are ignored, so a 5 pm and an 8 pm show stay separate. |

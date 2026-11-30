@@ -74,3 +74,14 @@ test('one stray word in a description does not decide the type', () => {
 test('theatre credits in a description mark a stage show', () => {
   assert.equal(t('A Christmas Story', ['community_and_culture'], "Adapted by Philip Grecian. Directed by Karen Hamm. Ralphie's quest for a Red Ryder BB gun."), 'stage');
 });
+
+test('a title that is just a name: the description decides (real web-search fixes, Nov 30)', () => {
+  assert.equal(t('Theatresports™', [], 'Two teams of highly skilled improv comedians vie for the laughs and support of audience judges.'), 'stage');
+  assert.equal(t('42nd Street', [], 'The song-and-dance musical returns for the holidays.'), 'stage');
+  assert.equal(t('Jack and the Beanstalk', [], 'Traditional British Panto at its rambunctious best!'), 'stage');
+  // "rave reviews" is praise; "capital markets" is finance.
+  assert.notEqual(t('STUART LITTLE', [], 'After rave reviews in 2025, this musically charged reimagining of the play returns.'), 'rave');
+  assert.notEqual(t('Sauder Capital Markets Challenge 2027', [], 'Teams compete in a capital markets case.'), 'market');
+  // A source category still outweighs one description word.
+  assert.equal(t('All of a Sudden', ['film'], 'A play on memory set in a theatre.'), 'film');
+});
