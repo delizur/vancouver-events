@@ -10,6 +10,16 @@
    "url": "https://granvilleisland.com/event/theatresports-3/",
    "expected": "stage",
    "added": "2026-11-30"
+  },
+  {
+   "title": "STUART LITTLE",
+   "description": "After rave reviews in 2025 and two Jessie Richardson Award Nominations, this bold, musically charged reimagining of EB White’s beloved classic returns for the holidays. As Stuart, the endearing little mouse with a great big heart, navigates a world built for humans, the play unfolds with a perfect blend of whimsy and touching moments, highlighting Stuart's courage and resilience in the face of a world not built for such a little mouse. With a delightful mix of humour, adventure, and poignant...",
+   "hints": [],
+   "venue": "Waterfront Theatre",
+   "source": "tavily",
+   "url": "https://www.broadwayworld.com/vancouver/regional/STUART-LITTLE-4418405",
+   "expected": "stage",
+   "added": "2026-11-30"
   }
  ]
 }

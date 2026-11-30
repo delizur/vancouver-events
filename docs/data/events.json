@@ -5244,7 +5244,7 @@
   {
    "id": "8d48fd81dc926367",
    "title": "STUART LITTLE",
-   "type": "other",
+   "type": "stage",
    "date": "2026-12-04",
    "start": "19:30",
    "end": "19:30",
@@ -5269,7 +5269,8 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "e63720e177728057",
