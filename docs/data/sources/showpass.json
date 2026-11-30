@@ -1,8 +1,8 @@
 {
  "id": "showpass",
  "name": "Showpass",
- "lastAttempt": "2026-11-30T07:51:16.961Z",
- "lastSuccess": "2026-11-30T07:51:16.961Z",
+ "lastAttempt": "2026-11-30T08:02:52.553Z",
+ "lastSuccess": "2026-11-30T08:02:52.553Z",
  "status": "ok",
  "count": 429,
  "message": "143 listing(s) left out (not events or no date): membership 105, pass 15, admission 4, no date 4, package 3, program 2, registration 2, fee 2, merchandise 2, subscription 1, test listing 1, trial 1, rental 1",
@@ -23,7 +23,7 @@
  },
  "events": [
   {
-   "id": "c04cc37574693e0f",
+   "id": "09d89ef1661b55d1",
    "title": "Noel Surrey with the Magic of Bright Nights",
    "type": "other",
    "date": "2026-12-01",
@@ -57,7 +57,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6461b67c361564a4",
+   "id": "5d7897a742fe80f4",
    "title": "VANDUSEN FESTIVAL OF LIGHTS",
    "type": "festival",
    "date": "2026-11-30",
@@ -96,7 +96,7 @@
    "_src": "showpass"
   },
   {
-   "id": "63d5afe321b142e0",
+   "id": "172eef21039d1459",
    "title": "Vancouver Christmas Market 2026",
    "type": "market",
    "date": "2026-11-30",
@@ -122,7 +122,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/28753897-19f.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "tickets.vancouverchristmasmarket.com",
      "url": "https://tickets.vancouverchristmasmarket.com/"
     }
    ],
@@ -140,7 +140,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f1c8e19d7997b663",
+   "id": "48ad986ea7799456",
    "title": "Sugar Sammy in Vancouver - 2027",
    "type": "stage",
    "date": "2027-02-20",
@@ -183,7 +183,7 @@
    "_src": "showpass"
   },
   {
-   "id": "420a71332303c88a",
+   "id": "6228be32b39b458d",
    "title": "Vancouver Tattoo & Arts Festival 2027",
    "type": "festival",
    "date": "2027-01-08",
@@ -233,7 +233,7 @@
    "_src": "showpass"
   },
   {
-   "id": "02f9f522122e2d1e",
+   "id": "eed916e6939f35cb",
    "title": "PYRAMIDO AT AURA NIGHTCLUB (Dec 4)",
    "type": "rave",
    "date": "2026-12-04",
@@ -284,7 +284,7 @@
    "_src": "showpass"
   },
   {
-   "id": "bae73597f46b4a3a",
+   "id": "1a3cd60249635e0e",
    "title": "Sweater Seazzzon",
    "type": "rave",
    "date": "2026-12-05",
@@ -326,7 +326,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d9b5e81e11dc8652",
+   "id": "336e1f80748d9f48",
    "title": "Handel's Messiah",
    "type": "concert",
    "date": "2026-12-12",
@@ -540,7 +540,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7060d462defc8956",
+   "id": "a2ea7999c4a7f3ff",
    "title": "Christmas with the Bach Choir 2026",
    "type": "concert",
    "date": "2026-12-06",
@@ -595,7 +595,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5af1cbc2303e0f0c",
+   "id": "f7e49576902ea2a6",
    "title": "(Evening) UBC A Cappella PRESENTS Acavengers: Tunesday",
    "type": "concert",
    "date": "2026-12-06",
@@ -636,7 +636,7 @@
    "_src": "showpass"
   },
   {
-   "id": "16d4f34d81f6a8ba",
+   "id": "588f242c8eb41160",
    "title": "KISS ME AT MIDNIGHT NYE 2027",
    "type": "concert",
    "date": "2026-12-31",
@@ -675,7 +675,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c61a12791437c55a",
+   "id": "f61d6c7be940811e",
    "title": "SIAAH",
    "type": "rave",
    "date": "2026-12-04",
@@ -714,7 +714,7 @@
    "_src": "showpass"
   },
   {
-   "id": "890162530d62f620",
+   "id": "a87ed66ce4419700",
    "title": "BCMFF World Tour",
    "type": "concert",
    "date": "2026-12-04",
@@ -1370,7 +1370,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c23f3b18601d188d",
+   "id": "8e8b9399cf548d18",
    "title": "Candy - A Red & White affair",
    "type": "concert",
    "date": "2026-12-19",
@@ -1411,7 +1411,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a468f9ee69997cb9",
+   "id": "45e228938d5147c7",
    "title": "Sabr by Mastané",
    "type": "concert",
    "date": "2026-11-29",
@@ -1450,7 +1450,7 @@
    "_src": "showpass"
   },
   {
-   "id": "82bedc440cb16892",
+   "id": "193e9788abf401dd",
    "title": "(Matinee) UBC A Cappella PRESENTS Acavengers: Tunesday",
    "type": "concert",
    "date": "2026-12-06",
@@ -1491,7 +1491,7 @@
    "_src": "showpass"
   },
   {
-   "id": "673815ee9ee6a9e0",
+   "id": "23671fbc4f696d0d",
    "title": "Vancouver Youth Choir presents All is Bright - 7:30pm show",
    "type": "concert",
    "date": "2026-12-05",
@@ -1532,7 +1532,7 @@
    "_src": "showpass"
   },
   {
-   "id": "48556af0c60944fa",
+   "id": "63bb09a25c7c099d",
    "title": "Sara Naeini, Reza Rohani and Orchestra - Vancouver",
    "type": "concert",
    "date": "2027-02-13",
@@ -1582,7 +1582,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7008382a9f7c9e64",
+   "id": "f7562df8ab057a9c",
    "title": "Surrey Youth Orchestra 'Sounds of the Season' Concert",
    "type": "concert",
    "date": "2026-12-12",
@@ -1621,7 +1621,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4d06f4e82daa2210",
+   "id": "984745c7509f7794",
    "title": "Cirque NYE 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -1676,7 +1676,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b54228faabf41aff",
+   "id": "8cfd1bbc517aa650",
    "title": "Vancouver Youth Choir presents All is Bright - 2:30pm show",
    "type": "concert",
    "date": "2026-12-05",
@@ -1717,7 +1717,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f25ad38d6befc584",
+   "id": "5690366a9763195c",
    "title": "Jacob Samuel and Friends",
    "type": "stage",
    "date": "2026-12-05",
@@ -1757,7 +1757,7 @@
    "_src": "showpass"
   },
   {
-   "id": "32bfe160e2c98032",
+   "id": "bb692b1cc17c7b97",
    "title": "An ABBA Christmas",
    "type": "stage",
    "date": "2026-12-01",
@@ -1792,7 +1792,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7b2186761204c843",
+   "id": "5eaced22df653233",
    "title": "Neon Steve with Burchill at SUBculture Saturdays",
    "type": "rave",
    "date": "2026-12-05",
@@ -1836,7 +1836,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d6a3f22218a1f2f7",
+   "id": "cda47e0cd4c04695",
    "title": "Sin City 🎅 XXX-Mas Fetish Ball 🤶 Get Tickets!",
    "type": "rave",
    "date": "2026-12-12",
@@ -1896,7 +1896,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d5937a342e7cdeba",
+   "id": "8ae9a778ca20ea17",
    "title": "JUNGLE CAKES feat DEEKLINE // ED SOLO // BENNY PAGE [Vancouver]",
    "type": "rave",
    "date": "2026-12-12",
@@ -2080,7 +2080,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5e4153b59db30b96",
+   "id": "c55e422e42d57258",
    "title": "The Vancouver Rock Choir",
    "type": "concert",
    "date": "2026-12-18",
@@ -2121,7 +2121,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a0b4857bff6b8834",
+   "id": "8e62c4bfbf4bc67b",
    "title": "Opiuo at SUBculture Saturdays",
    "type": "rave",
    "date": "2026-12-19",
@@ -2299,7 +2299,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2557e4938fc607a3",
+   "id": "ec998daa9fd7afb5",
    "title": "5PM | Le Nutcracker Showgirl Spectacular",
    "type": "stage",
    "date": "2026-12-10",
@@ -2348,7 +2348,7 @@
    "_src": "showpass"
   },
   {
-   "id": "aea48c4eaaccd0c4",
+   "id": "a193ca0086257c76",
    "title": "A Holly Jolly Christmas",
    "type": "stage",
    "date": "2026-12-02",
@@ -2388,7 +2388,7 @@
    "_src": "showpass"
   },
   {
-   "id": "faa82fb044d744a5",
+   "id": "d0e6c62a8bb8284d",
    "title": "New Year’s Eve Hotel Georgia Gala 2027",
    "type": "festival",
    "date": "2026-12-31",
@@ -2434,7 +2434,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e63720e177728057",
+   "id": "d6351b1c465034cd",
    "title": "The Big Christmas Roast",
    "type": "stage",
    "date": "2026-12-04",
@@ -2473,7 +2473,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c992fc6805fd438a",
+   "id": "0ae8b9ebe301a78f",
    "title": "Vancouver Taboo Show - Adult Lifestyle & Wellness Expo 2027",
    "type": "market",
    "date": "2027-02-05",
@@ -2516,7 +2516,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7bbc6c285c96ffd9",
+   "id": "e0b56e0b13999ad0",
    "title": "ZAP #29 *Special Edition #2*",
    "type": "rave",
    "date": "2026-12-12",
@@ -2555,7 +2555,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e819e6babb686b75",
+   "id": "004489507abce033",
    "title": "JA UNDOUKAI",
    "type": "other",
    "date": "2026-12-04",
@@ -2594,7 +2594,7 @@
    "_src": "showpass"
   },
   {
-   "id": "50dbeca2545aae8c",
+   "id": "7308453b552ccc0f",
    "title": "Bekhand (بخند): YALDA in Farsi",
    "type": "stage",
    "date": "2026-12-13",
@@ -2649,7 +2649,7 @@
    "_src": "showpass"
   },
   {
-   "id": "409182af57c0c121",
+   "id": "112e2e44eca04c56",
    "title": "Jingle Mingle",
    "type": "sports",
    "date": "2026-12-03",
@@ -2688,7 +2688,7 @@
    "_src": "showpass"
   },
   {
-   "id": "027e9f8ebf5b6370",
+   "id": "afef4d50fc8d9bd6",
    "title": "Holiday Spectacular 2026",
    "type": "stage",
    "date": "2026-12-13",
@@ -2728,7 +2728,7 @@
    "_src": "showpass"
   },
   {
-   "id": "fecf3e5a6358e26e",
+   "id": "3e484af86270c2c2",
    "title": "A Holiday Wish",
    "type": "stage",
    "date": "2026-12-12",
@@ -2764,7 +2764,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6fd939697f8f339d",
+   "id": "49052a47d990cb46",
    "title": "I'm A Soulman",
    "type": "concert",
    "date": "2027-02-12",
@@ -2805,7 +2805,7 @@
    "_src": "showpass"
   },
   {
-   "id": "afdf9b59be88eb2f",
+   "id": "51b67b17fca9c2e0",
    "title": "Isaiah Jones and the Seekers of The Lost Christmas Treasure",
    "type": "stage",
    "date": "2026-12-09",
@@ -2846,7 +2846,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f57ca855aece2d5b",
+   "id": "43aa522bc269e5d3",
    "title": "FUNHOUSE - Kinky Circus End Of Year Party - TICKETS",
    "type": "rave",
    "date": "2026-12-26",
@@ -2909,7 +2909,7 @@
    "_src": "showpass"
   },
   {
-   "id": "843ed916fe0718d7",
+   "id": "4e6e1e0b14819438",
    "title": "YUK YUK'S",
    "type": "stage",
    "date": "2027-01-23",
@@ -2950,7 +2950,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6357fcd6175cf310",
+   "id": "90d62247a477466c",
    "title": "The Sounds of Christmas (Sunday)",
    "type": "concert",
    "date": "2026-12-06",
@@ -2991,7 +2991,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f5a55d62ed666a80",
+   "id": "6f59a5cde85cdfbc",
    "title": "Jaenga & Stylust - New Years Eve 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -3034,7 +3034,7 @@
    "_src": "showpass"
   },
   {
-   "id": "99b6cfa5baceaaaa",
+   "id": "b4a735888598e316",
    "title": "Olivia Rodrigo - Rogers Arena",
    "type": "concert",
    "date": "2026-12-02",
@@ -3060,7 +3060,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/img-banner/5b093805-1dd.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "vivid-seats.pxf.io",
      "url": "https://vivid-seats.pxf.io/aNDj9Z"
     }
    ],
@@ -3086,7 +3086,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4ef1bf43e4da9a03",
+   "id": "8a4a291b09c2a442",
    "title": "2026 Digital Festival",
    "type": "festival",
    "date": "2026-12-16",
@@ -3127,7 +3127,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6a661cf85ffcb1f5",
+   "id": "c798f982d31b3df8",
    "title": "Messiah",
    "type": "concert",
    "date": "2026-12-19",
@@ -3170,7 +3170,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6b8304a1b074fa9e",
+   "id": "e7301ed17154a654",
    "title": "Midnight in Eden - NYE 2027",
    "type": "concert",
    "date": "2026-12-31",
@@ -3209,7 +3209,7 @@
    "_src": "showpass"
   },
   {
-   "id": "eeb6ce134df365da",
+   "id": "86a9087d4118bdd5",
    "title": "Fool Disclosure",
    "type": "stage",
    "date": "2026-12-02",
@@ -3249,7 +3249,7 @@
    "_src": "showpass"
   },
   {
-   "id": "69b2d1d5e99f6134",
+   "id": "292dfd36959b141a",
    "title": "SABO AT MONARCA SUPPERCLUB",
    "type": "rave",
    "date": "2026-12-11",
@@ -3288,7 +3288,7 @@
    "_src": "showpass"
   },
   {
-   "id": "724e65040de3cbf0",
+   "id": "56c6a2b61ca2a427",
    "title": "The Bad Plus - Farewell Tour",
    "type": "concert",
    "date": "2026-12-06",
@@ -3327,7 +3327,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b2a096177e4dad60",
+   "id": "1ca7f9ff0e113e0f",
    "title": "TG Poker Night",
    "type": "other",
    "date": "2026-12-03",
@@ -3366,7 +3366,7 @@
    "_src": "showpass"
   },
   {
-   "id": "db57e21932ba22d7",
+   "id": "c912b9e6533bf1ab",
    "title": "GIFT SHOP ( TRIBUTE TO THE TRAGICALLY HIP )",
    "type": "concert",
    "date": "2026-12-04",
@@ -3405,7 +3405,7 @@
    "_src": "showpass"
   },
   {
-   "id": "25be1bfe611b8000",
+   "id": "f5d5802447010174",
    "title": "Sauder Capital Markets Challenge 2027",
    "type": "other",
    "date": "2027-01-25",
@@ -3445,7 +3445,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c5c9fb7b0e65a157",
+   "id": "b5048b941f3efc64",
    "title": "UMI Unplugged x Baldylox Vintage",
    "type": "concert",
    "date": "2026-12-05",
@@ -3485,7 +3485,7 @@
    "_src": "showpass"
   },
   {
-   "id": "69beed2f02ed939a",
+   "id": "3f0e1daa5d12e5be",
    "title": "Holiday Concert: Four Seasons with Mark Fewer",
    "type": "concert",
    "date": "2026-12-19",
@@ -3526,7 +3526,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e564cf1e3a5a391f",
+   "id": "ed0e843ed7b7b192",
    "title": "Coast Improv's Holiday Improv Extravaganza",
    "type": "stage",
    "date": "2026-12-19",
@@ -3574,7 +3574,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ba9a1bd0c5978a2d",
+   "id": "8f28ad683ea56c7e",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-11-29",
@@ -3615,7 +3615,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a98437c89ed55a4b",
+   "id": "8eec6f6194eec5e7",
    "title": "Dance or Get Lost Vol. 6",
    "type": "rave",
    "date": "2026-12-04",
@@ -3654,7 +3654,7 @@
    "_src": "showpass"
   },
   {
-   "id": "726473df1f5c4bfa",
+   "id": "ae17f64fbeb23287",
    "title": "Daal Band Live in Vancouver",
    "type": "concert",
    "date": "2027-02-14",
@@ -3695,7 +3695,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f801dc1d165c61d7",
+   "id": "045007882570477b",
    "title": "Roz Kennery - Assigned Funny at Birth",
    "type": "stage",
    "date": "2026-12-01",
@@ -3735,7 +3735,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9faac046c0723163",
+   "id": "6b3b75dbc48a3623",
    "title": "Wraz x Hypho - Global Tour ~ Boxing Day Showdown",
    "type": "concert",
    "date": "2026-12-26",
@@ -3778,7 +3778,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4ef149363fb04b15",
+   "id": "b983edcab3b55ef7",
    "title": "Yoga in your Christmas Sweaters!",
    "type": "sports",
    "date": "2026-12-04",
@@ -3826,7 +3826,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8ee132dbd7b1f04a",
+   "id": "70c26fe28d32e73e",
    "title": "TACS Meets Tax",
    "type": "other",
    "date": "2026-11-30",
@@ -3865,7 +3865,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e6fba32fd3b7b437",
+   "id": "f7b5a8c23e3dd7a2",
    "title": "NUS Winter Soiree",
    "type": "other",
    "date": "2026-12-07",
@@ -3904,7 +3904,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9a7e71aeb467045d",
+   "id": "040c9feac2b713af",
    "title": "Fistful of Crime: An Improvised Hong Kong Gangster Film",
    "type": "stage",
    "date": "2026-12-05",
@@ -3944,7 +3944,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ed38caee249a7aaa",
+   "id": "087098f7962be323",
    "title": "SIPPY at SUBculture Saturdays [Vancouver]",
    "type": "rave",
    "date": "2027-02-20",
@@ -3987,7 +3987,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6bc9c8416052c2ac",
+   "id": "4f3dce76fd8aa136",
    "title": "The Sounds of Christmas (Saturday)",
    "type": "concert",
    "date": "2026-12-05",
@@ -4028,7 +4028,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e538f4c2e58cb144",
+   "id": "dec5f960a49a3102",
    "title": "A Very Merry Heistmas",
    "type": "stage",
    "date": "2026-12-19",
@@ -4069,7 +4069,7 @@
    "_src": "showpass"
   },
   {
-   "id": "437a4a5b3c9169fb",
+   "id": "232481781343caeb",
    "title": "Bekhand (بخند): YALDA in English",
    "type": "stage",
    "date": "2026-12-13",
@@ -4514,7 +4514,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6c0141dfc1f4669b",
+   "id": "bf54030c0303b2c9",
    "title": "Christmas At Fezziwig's",
    "type": "festival",
    "date": "2026-12-18",
@@ -4560,7 +4560,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b9d0578c0b55ee1a",
+   "id": "2afa4ed8118acf5f",
    "title": "Bossa Burnaby Card Show - Sun, Dec 13, 2026",
    "type": "market",
    "date": "2026-12-13",
@@ -4605,7 +4605,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8d177548e1dea88c",
+   "id": "19d21f68aae5a990",
    "title": "Scrappy Twenties: A Comedy Show",
    "type": "stage",
    "date": "2026-12-09",
@@ -4645,7 +4645,7 @@
    "_src": "showpass"
   },
   {
-   "id": "88e52eaddbae6334",
+   "id": "99f8598462647614",
    "title": "🔎FYC Murder Mystery Night",
    "type": "other",
    "date": "2026-12-02",
@@ -4700,7 +4700,7 @@
    "_src": "showpass"
   },
   {
-   "id": "99d59ee68addd537",
+   "id": "632d972c5eeba895",
    "title": "Scandalgate",
    "type": "concert",
    "date": "2026-12-10",
@@ -4739,7 +4739,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4daaa22dd59acc47",
+   "id": "d304a8fa180743d6",
    "title": "TRAGICALLY HIP TRIBUTE LIVE! @ WINGS PORT MOODY!",
    "type": "concert",
    "date": "2026-12-04",
@@ -4778,7 +4778,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9845bd81237b7728",
+   "id": "00013abd31eb1a31",
    "title": "FEAST II",
    "type": "stage",
    "date": "2026-12-04",
@@ -4818,7 +4818,7 @@
    "_src": "showpass"
   },
   {
-   "id": "91a5cd77174e4a6d",
+   "id": "3f95f6aafcdec7a0",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-27",
@@ -4858,7 +4858,7 @@
    "_src": "showpass"
   },
   {
-   "id": "634ca6182db7a549",
+   "id": "b80ac7d2c035dfbc",
    "title": "8pm | Le Nutcracker Showgirl Spectacular",
    "type": "stage",
    "date": "2026-12-10",
@@ -4907,7 +4907,7 @@
    "_src": "showpass"
   },
   {
-   "id": "3ed7f36fc375d3d8",
+   "id": "98250d2545c0b959",
    "title": "Evicshen + guests at the ANNEX",
    "type": "concert",
    "date": "2026-12-17",
@@ -4948,7 +4948,7 @@
    "_src": "showpass"
   },
   {
-   "id": "af45f3369c7c2ce2",
+   "id": "66a9c127463455a8",
    "title": "JCC CHANUKAH PAJAMAKA PARTY 2026",
    "type": "festival",
    "date": "2026-12-06",
@@ -4987,7 +4987,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4a961e418695bedf",
+   "id": "c230c79d2c3236af",
    "title": "Monday Morning Practice",
    "type": "sports",
    "date": "2026-11-30",
@@ -5106,7 +5106,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b722d996def4f927",
+   "id": "ea2c25b0b65a0e8c",
    "title": "VANCOUVER NOISE FEST XII",
    "type": "festival",
    "date": "2026-12-12",
@@ -5145,7 +5145,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f62b2a4aa12607d3",
+   "id": "087a328bd245d3d2",
    "title": "Club Suits",
    "type": "sports",
    "date": "2026-12-06",
@@ -5184,7 +5184,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5f90c952fa3ae0c9",
+   "id": "5810d219737d1ca1",
    "title": "All Dressed in White Bridal Show",
    "type": "market",
    "date": "2027-01-17",
@@ -5241,7 +5241,7 @@
    "_src": "showpass"
   },
   {
-   "id": "66833af791e9646b",
+   "id": "a66af98fceeee2ea",
    "title": "The 2026 Audit",
    "type": "stage",
    "date": "2026-12-06",
@@ -5281,7 +5281,7 @@
    "_src": "showpass"
   },
   {
-   "id": "cedb2cc802c03115",
+   "id": "b7ad55912bc3c890",
    "title": "ACA@UBC Conference 2027",
    "type": "other",
    "date": "2027-02-05",
@@ -5320,7 +5320,7 @@
    "_src": "showpass"
   },
   {
-   "id": "1a045a473e118212",
+   "id": "f6e2a4fee62d7342",
    "title": "Incite: Tales of Christmas",
    "type": "stage",
    "date": "2026-12-09",
@@ -5359,7 +5359,7 @@
    "_src": "showpass"
   },
   {
-   "id": "fc40097568a242b5",
+   "id": "25f816d0a4ac7b41",
    "title": "Early Curfew",
    "type": "concert",
    "date": "2026-12-01",
@@ -5400,7 +5400,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f1ffda3816a32830",
+   "id": "3bf84e8b3e8b90df",
    "title": "Franc(open) Mic",
    "type": "stage",
    "date": "2026-12-13",
@@ -5440,7 +5440,7 @@
    "_src": "showpass"
   },
   {
-   "id": "011f02c1fa5e7566",
+   "id": "9f4dca3d07334fcf",
    "title": "GLASS CITY / PANGEA / FLY CASUAL",
    "type": "concert",
    "date": "2026-12-08",
@@ -5479,7 +5479,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c2dcc0a76e517476",
+   "id": "455e9e64a5e4f504",
    "title": "THE COMIC STRIPPERS (19+ ONLY)",
    "type": "stage",
    "date": "2027-01-30",
@@ -5520,7 +5520,7 @@
    "_src": "showpass"
   },
   {
-   "id": "cd5d6bed3f361db2",
+   "id": "45e2c74da4f0a39d",
    "title": "Cozy Connections: Interwoven",
    "type": "other",
    "date": "2026-11-30",
@@ -5559,7 +5559,7 @@
    "_src": "showpass"
   },
   {
-   "id": "38d43af3ba4faa94",
+   "id": "a399e5bae7666b57",
    "title": "CCR TRIBUTE LIVE @ WINGS PORT MOODY!",
    "type": "concert",
    "date": "2026-12-04",
@@ -5598,7 +5598,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ed08d22f1c7d1ae8",
+   "id": "e7644b96e38bddc5",
    "title": "BRAIN BLEED COMEDY With Amar & Sean",
    "type": "stage",
    "date": "2026-12-20",
@@ -5638,7 +5638,7 @@
    "_src": "showpass"
   },
   {
-   "id": "0d5680312992a6a6",
+   "id": "246f5d3b68ea2dbf",
    "title": "Enactus UBC Samosa Sale",
    "type": "tours",
    "date": "2026-11-30",
@@ -5677,7 +5677,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4879275da5bfd75b",
+   "id": "f07da70c9b7bef8f",
    "title": "People You May Know: an improv comedy show",
    "type": "stage",
    "date": "2026-12-05",
@@ -5717,7 +5717,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ec36065847d84478",
+   "id": "38fd52ecc67272c4",
    "title": "Chinatown After Dark · New Year's Eve 2026 at Meo",
    "type": "festival",
    "date": "2026-12-31",
@@ -5757,7 +5757,7 @@
    "_src": "showpass"
   },
   {
-   "id": "950eaef137288d66",
+   "id": "3f1c0a0894561b04",
    "title": "Chris Robinson Live in Vancouver!",
    "type": "stage",
    "date": "2026-12-06",
@@ -5797,7 +5797,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e68f18b9d5458d13",
+   "id": "7434f1264eae3b87",
    "title": "MMC x WiS: Calm Before the Storm 🌿",
    "type": "other",
    "date": "2026-12-04",
@@ -5918,7 +5918,7 @@
    "_src": "showpass"
   },
   {
-   "id": "96bfb2a882d7c20c",
+   "id": "760b8c42133d867a",
    "title": "Santa’s Little Helpers",
    "type": "stage",
    "date": "2026-12-04",
@@ -5952,7 +5952,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f5815d270d407ec4",
+   "id": "f73eab3441e5dbe7",
    "title": "MASQUERADE: NYE @ GRETA VANCOUVER",
    "type": "concert",
    "date": "2026-12-31",
@@ -5993,7 +5993,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2d5a1ca83f290b8f",
+   "id": "a29ad74c18d3e225",
    "title": "Gay AF Christmas Spectacular!",
    "type": "stage",
    "date": "2026-12-19",
@@ -6033,7 +6033,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e8f9f4672cc68707",
+   "id": "892ccbf9ca5223b9",
    "title": "Vancouver New Year's Eve Boat Party Cruise 2027: On the Water",
    "type": "rave",
    "date": "2026-12-31",
@@ -6088,7 +6088,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b67a035c2340d0fe",
+   "id": "7d0ad0edb8590f40",
    "title": "BIG 3 SEMINAR 2026 + FOOD DRIVE",
    "type": "other",
    "date": "2026-12-05",
@@ -6127,7 +6127,7 @@
    "_src": "showpass"
   },
   {
-   "id": "615df50ee6e2bfdf",
+   "id": "63427e6d6a2f54cb",
    "title": "SISU x UBC Cooking Club: Cookie Workshop",
    "type": "arts",
    "date": "2026-12-03",
@@ -6168,7 +6168,7 @@
    "_src": "showpass"
   },
   {
-   "id": "01f3a2516c6eabe9",
+   "id": "87bbe15632e6e624",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-01",
@@ -6209,7 +6209,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2bc040e46bbc9f3c",
+   "id": "db528d8921884c78",
    "title": "Dodgeball Faculty Face-Off",
    "type": "sports",
    "date": "2026-12-04",
@@ -6248,7 +6248,7 @@
    "_src": "showpass"
   },
   {
-   "id": "43c24d99d15de1f0",
+   "id": "dc2466b1a7cb85da",
    "title": "TWNTY20 / JILLIAN MARKS / TUESDAY GROOVE / ORFAE",
    "type": "concert",
    "date": "2026-12-15",
@@ -6287,7 +6287,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4183c719ac9ab37c",
+   "id": "514c97362e7c9805",
    "title": "CFE Marks Night!",
    "type": "concert",
    "date": "2026-12-03",
@@ -6326,7 +6326,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e651b22751972c17",
+   "id": "a592674969d14160",
    "title": "U7,U9,U11 WINTER CAMP",
    "type": "sports",
    "date": "2026-12-21",
@@ -6367,7 +6367,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b53a4efa878adf4a",
+   "id": "0dcd52dd0f435add",
    "title": "Broden Kelly - Les Fleurs",
    "type": "stage",
    "date": "2027-01-29",
@@ -6407,7 +6407,7 @@
    "_src": "showpass"
   },
   {
-   "id": "67a9f93839e690fd",
+   "id": "ed014268e1cafde1",
    "title": "COG-sino: 2027 CSS Winter Formal",
    "type": "tours",
    "date": "2026-12-04",
@@ -6448,7 +6448,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c51d09d63b01fa46",
+   "id": "5bd347e79267acec",
    "title": "Connect Trek",
    "type": "other",
    "date": "2026-12-03",
@@ -6494,7 +6494,7 @@
    "_src": "showpass"
   },
   {
-   "id": "91f6bd80a48d2241",
+   "id": "6fba38ee54a33b93",
    "title": "Vancouver Head to Head Swim Clinic Series",
    "type": "sports",
    "date": "2026-12-28",
@@ -6533,7 +6533,7 @@
    "_src": "showpass"
   },
   {
-   "id": "175925a1f370c30f",
+   "id": "a6cdc4dd2b4857c2",
    "title": "home game #15 ... December 4, 26 vs Ridge Meadows at 7pm",
    "type": "sports",
    "date": "2026-12-04",
@@ -6573,7 +6573,7 @@
    "_src": "showpass"
   },
   {
-   "id": "abf148af30941955",
+   "id": "74a74eef76e00d1a",
    "title": "BOOK LAUNCH - ROBERT SILVERMAN/ Schumann, Vienna and the Cat",
    "type": "arts",
    "date": "2026-12-01",
@@ -6612,7 +6612,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5ed309b2f96158bf",
+   "id": "20260839e9e6747f",
    "title": "4th Annual C3 Jingle Mingle",
    "type": "festival",
    "date": "2026-12-19",
@@ -6654,7 +6654,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c0ce2bebb0b34833",
+   "id": "477eff25f1de79bf",
    "title": "Biotechnology Networking Night 2027",
    "type": "other",
    "date": "2027-01-14",
@@ -6700,7 +6700,7 @@
    "_src": "showpass"
   },
   {
-   "id": "60c68a75533e1aef",
+   "id": "4af738e16afc37ba",
    "title": "Seasoned (Improv Comedy)",
    "type": "stage",
    "date": "2026-12-04",
@@ -6739,7 +6739,7 @@
    "_src": "showpass"
   },
   {
-   "id": "10d4a576b2a830d3",
+   "id": "d40cd37045de5168",
    "title": "Cagematch Improv Throwdown",
    "type": "stage",
    "date": "2026-12-09",
@@ -6779,7 +6779,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c1dd945859707b0f",
+   "id": "6d7099adf122adf2",
    "title": "GSSXSHEEP: Sleep Health 101",
    "type": "other",
    "date": "2026-11-30",
@@ -6818,7 +6818,7 @@
    "_src": "showpass"
   },
   {
-   "id": "35f0380005ef0e6f",
+   "id": "c0bb01bf301bc2ae",
    "title": "Date Night: Parol Lantern Making - 16+",
    "type": "festival",
    "date": "2026-12-10",
@@ -6865,7 +6865,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f4f290b061daf92f",
+   "id": "d8b7bd5920f6cdaf",
    "title": "Shik Shak Shawarma",
    "type": "festival",
    "date": "2026-12-04",
@@ -6904,7 +6904,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f43126dc0da5c06f",
+   "id": "966b9e7bff295f70",
    "title": "NYE Recovery showcase 2027",
    "type": "rave",
    "date": "2027-01-02",
@@ -6948,7 +6948,7 @@
    "_src": "showpass"
   },
   {
-   "id": "011dc998b1dd771b",
+   "id": "56aff947e4909f52",
    "title": "The Out Conference",
    "type": "other",
    "date": "2026-12-02",
@@ -6988,7 +6988,7 @@
    "_src": "showpass"
   },
   {
-   "id": "26352a324c5e4972",
+   "id": "b225a6b34664a32e",
    "title": "RAPS Group Volunteering",
    "type": "other",
    "date": "2026-11-30",
@@ -7027,7 +7027,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2446c6adc2a07d5a",
+   "id": "b2104ca3707930da",
    "title": "Danielle Ryan with Jac Matthew",
    "type": "concert",
    "date": "2026-12-10",
@@ -7069,7 +7069,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b5a86c2afd3f23c4",
+   "id": "02de01a34338f521",
    "title": "Steamworks Mount Pleasant Christmas Brunch",
    "type": "tours",
    "date": "2026-12-05",
@@ -7108,7 +7108,7 @@
    "_src": "showpass"
   },
   {
-   "id": "789a5bc0b1139876",
+   "id": "01a88521a85661e1",
    "title": "ARMIN YOSO - With Live Band - Vancouver",
    "type": "concert",
    "date": "2027-02-13",
@@ -7154,7 +7154,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8a7e87b48102d9b7",
+   "id": "d30bac65e193b592",
    "title": "Bossa Casino Card Show - Delta Marriott Grand Villa Casino - Sun, Dec 27, 2026",
    "type": "market",
    "date": "2026-12-27",
@@ -7198,7 +7198,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4cfa8c7fe6dcd778",
+   "id": "eb316428bfefb9f9",
    "title": "Fifty-Third Annual General Meeting: Dec 8, 2026 | 6 PM",
    "type": "other",
    "date": "2026-12-08",
@@ -7239,7 +7239,7 @@
    "_src": "showpass"
   },
   {
-   "id": "645758e97079599b",
+   "id": "f14f7f7d47377bc5",
    "title": "Character Sketch Lab: Sketch Comedy",
    "type": "stage",
    "date": "2027-01-08",
@@ -7278,7 +7278,7 @@
    "_src": "showpass"
   },
   {
-   "id": "157a3f22d24aa9ea",
+   "id": "1cb2379437743e0d",
    "title": "Christmas on the Waves | Annual Xmas Boat Cruise Vancouver 2026",
    "type": "tours",
    "date": "2026-12-19",
@@ -7331,7 +7331,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e91d67b3db825269",
+   "id": "d85673948dd97e10",
    "title": "SISU x YYOGA",
    "type": "sports",
    "date": "2026-12-05",
@@ -7371,7 +7371,7 @@
    "_src": "showpass"
   },
   {
-   "id": "1204118fcfb0fb71",
+   "id": "9ef5d28f7d02476f",
    "title": "Olivia Rodrigo - Rogers Arena",
    "type": "concert",
    "date": "2026-12-01",
@@ -7397,7 +7397,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/img-banner/5b093805-1dd.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "vivid-seats.pxf.io",
      "url": "https://vivid-seats.pxf.io/zzOP5M"
     }
    ],
@@ -7423,7 +7423,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4c69e1d190bd1ee2",
+   "id": "143110a6f1edb589",
    "title": "Gingerbread Battles",
    "type": "other",
    "date": "2026-11-30",
@@ -7463,7 +7463,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6eb6017dbca8ec35",
+   "id": "c00db861bb1e3f29",
    "title": "Behind the Keys 2027",
    "type": "concert",
    "date": "2027-02-12",
@@ -9294,7 +9294,7 @@
    "_src": "showpass"
   },
   {
-   "id": "557b11cb8f2204b5",
+   "id": "933af1e352b417f5",
    "title": "Cringemas!",
    "type": "stage",
    "date": "2026-12-15",
@@ -9343,7 +9343,7 @@
    "_src": "showpass"
   },
   {
-   "id": "202a3fa2322f98d1",
+   "id": "e222d20f327fee5a",
    "title": "Opening Reception - December Exhibition",
    "type": "arts",
    "date": "2026-12-03",
@@ -9385,7 +9385,7 @@
    "_src": "showpass"
   },
   {
-   "id": "26c13322d628da25",
+   "id": "a36f46f7b7440cc6",
    "title": "Hell Night with Gorbman & Aaron",
    "type": "stage",
    "date": "2026-12-11",
@@ -9425,7 +9425,7 @@
    "_src": "showpass"
   },
   {
-   "id": "122411d2a2bfa487",
+   "id": "1bbf036b9e9022e5",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-02",
@@ -9466,7 +9466,7 @@
    "_src": "showpass"
   },
   {
-   "id": "02ad6040b4df16a8",
+   "id": "3c0167ad22b2fbfb",
    "title": "(Please don’t sue us) Unaffiliated Task-Based Show",
    "type": "stage",
    "date": "2026-12-17",
@@ -9506,7 +9506,7 @@
    "_src": "showpass"
   },
   {
-   "id": "87bb2d57a754f8e3",
+   "id": "448aef4c77571ffc",
    "title": "Musical Murder Mystery Dinner Theatre",
    "type": "stage",
    "date": "2026-12-11",
@@ -9553,7 +9553,7 @@
    "_src": "showpass"
   },
   {
-   "id": "94333d76dc588433",
+   "id": "a04efefbcc3de1ba",
    "title": "Happy Hour Comedy",
    "type": "stage",
    "date": "2026-12-16",
@@ -9593,7 +9593,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5b464d65d73743bf",
+   "id": "996be9b60f4e381e",
    "title": "Melodies in Motion - Symphonic Hollywood",
    "type": "concert",
    "date": "2027-02-14",
@@ -9633,7 +9633,7 @@
    "_src": "showpass"
   },
   {
-   "id": "1c2f5394cc96a867",
+   "id": "80459ef96eedb444",
    "title": "Tolu Amore: Himself",
    "type": "stage",
    "date": "2026-12-03",
@@ -9673,7 +9673,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c5d1d72be03905ff",
+   "id": "e30134711f737cad",
    "title": "Vancouver Christmas Nightlife Party 2026 | Xmas Boat Cruise",
    "type": "rave",
    "date": "2026-12-19",
@@ -9811,7 +9811,7 @@
    "_src": "showpass"
   },
   {
-   "id": "af1d6cef48c01150",
+   "id": "31cc5881c74d125d",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2026-12-19",
@@ -9852,7 +9852,7 @@
    "_src": "showpass"
   },
   {
-   "id": "86111e84001fdc12",
+   "id": "eaa4d55a0f9daefb",
    "title": "The City of Music",
    "type": "stage",
    "date": "2026-12-20",
@@ -9892,7 +9892,7 @@
    "_src": "showpass"
   },
   {
-   "id": "1bd245d861d86d86",
+   "id": "84e21b41873b3302",
    "title": "Holiday Spiritss",
    "type": "stage",
    "date": "2026-12-04",
@@ -9932,7 +9932,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8785ff0528031371",
+   "id": "ea7ff891f53c4b5e",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-03",
@@ -9973,7 +9973,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d694a13be9bafd81",
+   "id": "6b547e2ff6b7cb65",
    "title": "Test Drive with Bria Hiebert",
    "type": "stage",
    "date": "2026-12-11",
@@ -10013,7 +10013,7 @@
    "_src": "showpass"
   },
   {
-   "id": "eb659950b490bbf5",
+   "id": "ff8d7c21d6ff45cc",
    "title": "Cookies and Christmas Classics",
    "type": "other",
    "date": "2026-11-30",
@@ -10052,7 +10052,7 @@
    "_src": "showpass"
   },
   {
-   "id": "891e0d9f3e63399c",
+   "id": "48082e78c5799499",
    "title": "Student Showcase- Long Form Improv Night!",
    "type": "stage",
    "date": "2026-12-02",
@@ -10092,7 +10092,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7c8dd55610720099",
+   "id": "81291ead4a18005a",
    "title": "Broden Kelly - Les Fleurs",
    "type": "stage",
    "date": "2027-01-30",
@@ -10132,7 +10132,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8d0d209a756710e1",
+   "id": "25ea6bacff8916f8",
    "title": "One-Page Score Project",
    "type": "concert",
    "date": "2027-01-23",
@@ -10204,7 +10204,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a1134f311f4e6aeb",
+   "id": "26f349a165fedc4a",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-03",
@@ -10244,7 +10244,7 @@
    "_src": "showpass"
   },
   {
-   "id": "0d2b0891ea3c43a5",
+   "id": "1d793364660b7dc9",
    "title": "DRUM N BASS NYE 2027",
    "type": "rave",
    "date": "2026-12-31",
@@ -10283,7 +10283,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7f41a55c36f1d6fe",
+   "id": "d2da92a73a963e97",
    "title": "Vancouver Christmas Boat Party 2026 | Xmas After Dark",
    "type": "rave",
    "date": "2026-12-19",
@@ -10338,7 +10338,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6a97a9c918f8ef48",
+   "id": "baa5bab371ec14f4",
    "title": "The Next Top Comedy Line Up",
    "type": "stage",
    "date": "2026-12-19",
@@ -10377,7 +10377,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9d7441ce2e3492c4",
+   "id": "7cad48e0d712e9a0",
    "title": "Throne of Glass Trivia Series: Night 5- Tower of Dawn",
    "type": "other",
    "date": "2026-12-17",
@@ -10420,7 +10420,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d75619e0ce18a808",
+   "id": "6e79121096a59400",
    "title": "Corporate Christmas Party Vancouver | Holiday Boat Party 2026",
    "type": "rave",
    "date": "2026-12-19",
@@ -10478,7 +10478,7 @@
    "_src": "showpass"
   },
   {
-   "id": "27e54bf13a01ee7f",
+   "id": "6fff56502ab3a71e",
    "title": "Winter Fiesta",
    "type": "other",
    "date": "2026-12-05",
@@ -10517,7 +10517,7 @@
    "_src": "showpass"
   },
   {
-   "id": "aab869a85e29ef5c",
+   "id": "66b9673bccfb058b",
    "title": "NEON SOCIETY /SHIELD",
    "type": "concert",
    "date": "2026-12-02",
@@ -10556,7 +10556,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d6e75e1a8ed119ee",
+   "id": "038e2b272e4fc69a",
    "title": "Undergraduate Cancer Research Conference",
    "type": "other",
    "date": "2027-02-27",
@@ -10605,7 +10605,7 @@
    "_src": "showpass"
   },
   {
-   "id": "99fcdf99c7c9d6cd",
+   "id": "8904573a3e206de5",
    "title": "Wyatt Feegrado",
    "type": "stage",
    "date": "2027-02-06",
@@ -10645,7 +10645,7 @@
    "_src": "showpass"
   },
   {
-   "id": "655a81f72c63d232",
+   "id": "b3f240272f9fdc4a",
    "title": "BACKDOOR: XMAS EVE LOVE-IN",
    "type": "other",
    "date": "2026-12-24",
@@ -10684,7 +10684,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4ad7343694e07d94",
+   "id": "26ae8be1527dcc1b",
    "title": "Spontaneous Shakespeare",
    "type": "stage",
    "date": "2026-12-04",
@@ -10724,7 +10724,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9a309a2f67b68c5d",
+   "id": "dc73731180370afa",
    "title": "Songs of the Wasteland",
    "type": "stage",
    "date": "2027-01-24",
@@ -10769,7 +10769,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5357ce2580e97b9b",
+   "id": "f9dcc174b0bcb266",
    "title": "I Love the Moon, the Grass, and the Stars - Multidisciplinary Event & Workshop",
    "type": "arts",
    "date": "2026-12-01",
@@ -10812,7 +10812,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d10efe9ab680caac",
+   "id": "352f9d671b52a19d",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2026-12-05",
@@ -10851,7 +10851,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f6ed53ba432716ce",
+   "id": "f3fbf41d1eaa21a5",
    "title": "NICKELCHICK ( NICKELBACK TRIBUTE )",
    "type": "concert",
    "date": "2026-12-11",
@@ -10893,7 +10893,7 @@
    "_src": "showpass"
   },
   {
-   "id": "446fda86d7ac677c",
+   "id": "2d9c1428fe3c40ca",
    "title": "WINTER GOALIE SESSION",
    "type": "sports",
    "date": "2026-12-23",
@@ -10934,7 +10934,7 @@
    "_src": "showpass"
   },
   {
-   "id": "cb95e8d7de5557f2",
+   "id": "63bb7950acbcf630",
    "title": "GSSXCUPE2278: Marking Party",
    "type": "other",
    "date": "2026-12-14",
@@ -10976,7 +10976,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c2b408fa750d25b6",
+   "id": "dbb83f0e07c4e418",
    "title": "Comedy Think Tank",
    "type": "stage",
    "date": "2027-01-08",
@@ -11016,7 +11016,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7ef784fc7b02bd6b",
+   "id": "8ac7179ff9138f5c",
    "title": "Date Night: Tattoo Your Own Clothes - 18+",
    "type": "stage",
    "date": "2027-01-28",
@@ -11063,7 +11063,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8da849faefa8a9eb",
+   "id": "9cf238f5142aeb6e",
    "title": "Wyatt Feegrado",
    "type": "stage",
    "date": "2027-02-05",
@@ -11103,7 +11103,7 @@
    "_src": "showpass"
   },
   {
-   "id": "37d8bfb0abb44fdd",
+   "id": "c34e822562870b63",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-17",
@@ -11143,7 +11143,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c681de94dde9c4bc",
+   "id": "7c273ab8b63775a0",
    "title": "Archery Drop-In | Wed, Dec. 2, 2026",
    "type": "sports",
    "date": "2026-12-02",
@@ -11184,7 +11184,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f07850b99140d9d2",
+   "id": "a08642fdea5ba846",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2026-12-12",
@@ -11225,7 +11225,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c01d8c1cca2980de",
+   "id": "602b655962de1b1b",
    "title": "Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise",
    "type": "tours",
    "date": "2026-12-19",
@@ -11279,7 +11279,7 @@
    "_src": "showpass"
   },
   {
-   "id": "bb83ac006483dd2e",
+   "id": "5f1acdfec8f93c01",
    "title": "home game #16... December 11, 2026 vs Langley at 7pm",
    "type": "sports",
    "date": "2026-12-11",
@@ -11425,7 +11425,7 @@
    "_src": "showpass"
   },
   {
-   "id": "afb0eb6fbb98945f",
+   "id": "e838a94e1f53d1c5",
    "title": "open mic(helle)",
    "type": "stage",
    "date": "2026-12-08",
@@ -11465,7 +11465,7 @@
    "_src": "showpass"
   },
   {
-   "id": "86d3adef43fa95db",
+   "id": "788defebd417d079",
    "title": "Bossa Casino Card Show - Delta Marriott Grand Villa Casino - Mon, Dec 28, 2026",
    "type": "market",
    "date": "2026-12-28",
@@ -11510,7 +11510,7 @@
    "_src": "showpass"
   },
   {
-   "id": "04b21a1532de944c",
+   "id": "ba3af62705785afe",
    "title": "JM6",
    "type": "concert",
    "date": "2026-12-30",
@@ -11549,7 +11549,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2b0461d2d97a97f0",
+   "id": "e59b7ec2226c9ef0",
    "title": "Ballet of Lights: Sleeping Beauty in a Sparkling Show",
    "type": "stage",
    "date": "2026-12-12",
@@ -11575,7 +11575,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/img-banner/172bb0e9-19c.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "fever.pxf.io",
      "url": "https://fever.pxf.io/1GB3Zm"
     }
    ],
@@ -11602,7 +11602,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a6fa071d14afb442",
+   "id": "bc8c64a557553af6",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2026-12-19",
@@ -11690,7 +11690,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a32182681e00bebd",
+   "id": "b4b008b582d05579",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2026-12-06",
@@ -11734,7 +11734,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2aa7f8f9c69f6aa2",
+   "id": "cb7525c2c863e30c",
    "title": "MAN U VIEWING PARTY RSVP - Wednesday, December 2nd",
    "type": "sports",
    "date": "2026-12-02",
@@ -11773,7 +11773,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ae6ba6093f44a805",
+   "id": "0c1a6c76cda77c39",
    "title": "Workshop Comedy",
    "type": "stage",
    "date": "2026-12-17",
@@ -11867,7 +11867,7 @@
    "_src": "showpass"
   },
   {
-   "id": "587a2d6b39e5b7cc",
+   "id": "a6baa99ea857d6c6",
    "title": "BADASS BITCHES ( 80'S TRIBUTE )",
    "type": "concert",
    "date": "2026-12-18",
@@ -11909,7 +11909,7 @@
    "_src": "showpass"
   },
   {
-   "id": "264c03aecf38a706",
+   "id": "ecb820d35bdf586f",
    "title": "False Creek Fools Improv",
    "type": "stage",
    "date": "2026-12-15",
@@ -11949,7 +11949,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a36280323a5e0b80",
+   "id": "dda8ff7cf14c9fb4",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2027-01-02",
@@ -12041,7 +12041,7 @@
    "_src": "showpass"
   },
   {
-   "id": "def7e943f6ebf446",
+   "id": "0cae2f3a9b679e76",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-04",
@@ -12099,7 +12099,7 @@
    "_src": "showpass"
   },
   {
-   "id": "1dd8808a86dec848",
+   "id": "333123d184dd07b1",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-12",
@@ -12209,7 +12209,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7df9c36daf8d282d",
+   "id": "8250f0cc9ce64e02",
    "title": "Info Session: New Works Call for Applications 2027",
    "type": "other",
    "date": "2026-12-15",
@@ -12251,7 +12251,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4e1f122ea80e54f3",
+   "id": "73ed77a627b6d786",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-10",
@@ -12292,7 +12292,7 @@
    "_src": "showpass"
   },
   {
-   "id": "aade88facdeb272b",
+   "id": "55f50318ae3e39af",
    "title": "Niki & Friends: A monthly stand-up show",
    "type": "stage",
    "date": "2027-01-31",
@@ -12332,7 +12332,7 @@
    "_src": "showpass"
   },
   {
-   "id": "797ae9793b72d7cc",
+   "id": "78559aac44d27a9d",
    "title": "Residency Reflections: Work-in-Progress Sharing with Alexandra Caprara",
    "type": "stage",
    "date": "2027-01-17",
@@ -12380,7 +12380,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5188b93584041c3a",
+   "id": "3f60237e4fc9025e",
    "title": "Charmaine Lee",
    "type": "concert",
    "date": "2027-02-20",
@@ -12476,7 +12476,7 @@
    "_src": "showpass"
   },
   {
-   "id": "11254da621baa085",
+   "id": "948e171cec6cd003",
    "title": "The Blind Tiger Comedy Show! - Stand Up Night",
    "type": "stage",
    "date": "2026-12-11",
@@ -12516,7 +12516,7 @@
    "_src": "showpass"
   },
   {
-   "id": "21d6645b9d6ee3cc",
+   "id": "1a10d2c37a070ac1",
    "title": "Date Night: Festive Lunar Fans",
    "type": "stage",
    "date": "2027-02-04",
@@ -12563,7 +12563,7 @@
    "_src": "showpass"
   },
   {
-   "id": "55fa74e32778239e",
+   "id": "d3a3e56fa2bb02bf",
    "title": "Things to Do in Vancouver This Christmas | Xmas Boat Party 2026",
    "type": "rave",
    "date": "2026-12-19",
@@ -12616,7 +12616,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d48e8855652186f8",
+   "id": "032894ae573e2e3b",
    "title": "That's Gay! Comedy",
    "type": "stage",
    "date": "2026-12-18",
@@ -12656,7 +12656,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d8de153485f254d0",
+   "id": "a907d0963bb554ed",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-19",
@@ -12753,7 +12753,7 @@
    "_src": "showpass"
   },
   {
-   "id": "941f109b9933f636",
+   "id": "40e3f4bfcd079a29",
    "title": "The Am I The Asshole Game",
    "type": "stage",
    "date": "2027-01-16",
@@ -12793,7 +12793,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b276825373c09a73",
+   "id": "daabf5b68e88d66c",
    "title": "Bloodfeud: Stand-up vs Improv",
    "type": "stage",
    "date": "2026-12-12",
@@ -12833,7 +12833,7 @@
    "_src": "showpass"
   },
   {
-   "id": "659201912c82dc9b",
+   "id": "f6a4e50618fd128d",
    "title": "Don't Tell Vancouver, BC: West End",
    "type": "stage",
    "date": "2026-12-03",
@@ -12890,7 +12890,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9bae33ef06747c04",
+   "id": "76935ab280f71b45",
    "title": "Throne of Glass Series FINALE! Kingdom Of Ash",
    "type": "other",
    "date": "2027-01-21",
@@ -12934,7 +12934,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9f7775f67c5a8f27",
+   "id": "8b1d574dab155dc6",
    "title": "SOCKEYES @ STEELERS",
    "type": "sports",
    "date": "2026-12-20",
@@ -12978,7 +12978,7 @@
    "_src": "showpass"
   },
   {
-   "id": "11e535d1f3ace53a",
+   "id": "dea69a6f1fc697fb",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-30",
@@ -13018,7 +13018,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8a7028a608aad298",
+   "id": "90bfdac8441707e4",
    "title": "The Next Top Comedy Line Up",
    "type": "stage",
    "date": "2026-12-18",
@@ -13057,7 +13057,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ec1b98c1864f3d13",
+   "id": "0a6648e92fdc7a03",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-28",
@@ -13097,7 +13097,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8dea737ede566ff9",
+   "id": "ea757b9025b01888",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-01-24",
@@ -13141,7 +13141,7 @@
    "_src": "showpass"
   },
   {
-   "id": "00d72e5b2fcdd0f7",
+   "id": "4302f9ed156757c6",
    "title": "In Practice Workshop with PuSh Festival Artist Helen Simard (Tiohtià:ke/Montréal)",
    "type": "arts",
    "date": "2027-01-24",
@@ -13185,7 +13185,7 @@
    "_src": "showpass"
   },
   {
-   "id": "832058212f90a0e1",
+   "id": "df1d9e5837378655",
    "title": "LIGHTNING TEMPLE WIZARDS /CHRISTOPHER HERNANDEZ",
    "type": "concert",
    "date": "2026-12-09",
@@ -13224,7 +13224,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c3645ba791025744",
+   "id": "bd0ac4347f844d5c",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-08",
@@ -13318,7 +13318,7 @@
    "_src": "showpass"
   },
   {
-   "id": "aa77c7a7a599deb2",
+   "id": "1dd19506aa71eeb5",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-20",
@@ -13358,7 +13358,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8d47ba62648976a1",
+   "id": "04ffce60dfebfeb0",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-05",
@@ -13415,7 +13415,7 @@
    "_src": "showpass"
   },
   {
-   "id": "74c64ac0cb157c29",
+   "id": "5b78991eb6ec79f9",
    "title": "Student Showcase- Duoprov Night!",
    "type": "stage",
    "date": "2026-12-10",
@@ -13455,7 +13455,7 @@
    "_src": "showpass"
   },
   {
-   "id": "399645336c20c3ec",
+   "id": "6abdea69c222902d",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2026-12-10",
@@ -13495,7 +13495,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e818042c108a6c9e",
+   "id": "4ae67b91e14bd0de",
    "title": "Crowd Source Comedy",
    "type": "stage",
    "date": "2027-02-06",
@@ -13587,7 +13587,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c4983115ad279d3b",
+   "id": "c66a82a2cbdf1c31",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-16",
@@ -13628,7 +13628,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8444a9b7750b071c",
+   "id": "6d0475546d31bd48",
    "title": "André Bessette & Josh Cameron",
    "type": "stage",
    "date": "2027-02-11",
@@ -13669,7 +13669,7 @@
    "_src": "showpass"
   },
   {
-   "id": "707fef334b36c5f1",
+   "id": "8e7fed703b0c6803",
    "title": "What Else?",
    "type": "stage",
    "date": "2026-12-12",
@@ -13709,7 +13709,7 @@
    "_src": "showpass"
   },
   {
-   "id": "4b09b1fcea0f684a",
+   "id": "7cf9b91fd40d8291",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-15",
@@ -13750,7 +13750,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2819490cc91a18d7",
+   "id": "cd45dce24a9f9c66",
    "title": "Vancity Reds Holiday Party",
    "type": "festival",
    "date": "2026-12-05",
@@ -13790,7 +13790,7 @@
    "_src": "showpass"
   },
   {
-   "id": "374de858cb444298",
+   "id": "667bb7bdbc42d307",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-17",
@@ -13831,7 +13831,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f2ccabd0391c307a",
+   "id": "c341d1196c7b5d16",
    "title": "FLAMES @ STEELERS",
    "type": "sports",
    "date": "2027-01-03",
@@ -13875,7 +13875,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b11b135ffd22d298",
+   "id": "1c715baaf834eefa",
    "title": "Keralam Winter Exchange",
    "type": "other",
    "date": "2026-12-03",
@@ -13914,7 +13914,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c1c7fc9866ecb443",
+   "id": "3c557b0eb2775c35",
    "title": "MAN U VIEWING PARTY - Sunday, December 20th – 9:30 AM",
    "type": "sports",
    "date": "2026-12-20",
@@ -13953,7 +13953,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8c1b9da3cc5ee332",
+   "id": "7434f4b3db674750",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-30",
@@ -13993,7 +13993,7 @@
    "_src": "showpass"
   },
   {
-   "id": "06b378fc2b1d5bfd",
+   "id": "7a15d78f4b2f4eba",
    "title": "Abbas Wahab Live in Vancouver",
    "type": "stage",
    "date": "2027-01-23",
@@ -14033,7 +14033,7 @@
    "_src": "showpass"
   },
   {
-   "id": "feb3bbcea5d45505",
+   "id": "c8a857babe87b2f2",
    "title": "MAN U VIEWING PARTY - Tuesday, December 8th",
    "type": "sports",
    "date": "2026-12-08",
@@ -14072,7 +14072,7 @@
    "_src": "showpass"
   },
   {
-   "id": "bea27caed50fc032",
+   "id": "91438228a270d0e4",
    "title": "Abbas Wahab Live in Vancouver",
    "type": "stage",
    "date": "2027-01-23",
@@ -14112,7 +14112,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5f7fdc02acf1b8f1",
+   "id": "bcb8f250a35efaa4",
    "title": "Open Mic",
    "type": "stage",
    "date": "2026-12-09",
@@ -14153,7 +14153,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2f7eee06fe07226d",
+   "id": "9a4a07620694d3e4",
    "title": "Comedy Speed Date",
    "type": "stage",
    "date": "2027-01-09",
@@ -14192,7 +14192,7 @@
    "_src": "showpass"
   },
   {
-   "id": "0aae04e7d213a22f",
+   "id": "3bdae61b96ce98cd",
    "title": "MAN U VIEWING PARTY - Sunday, December 13th",
    "type": "sports",
    "date": "2026-12-13",
@@ -14231,7 +14231,7 @@
    "_src": "showpass"
   },
   {
-   "id": "1c2b73efcea13cf9",
+   "id": "3a3370eb1ab2d49d",
    "title": "MAN U VIEWING PARTY - Sunday, December 27th – 9:30 AM",
    "type": "sports",
    "date": "2026-12-27",
@@ -14270,7 +14270,7 @@
    "_src": "showpass"
   },
   {
-   "id": "bbeb4e4d23bbf69a",
+   "id": "71f66bba3d6ee715",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-02-04",
@@ -14310,7 +14310,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ae2b885ee9accdce",
+   "id": "0747292d895771f1",
    "title": "Student Showcase - Stand Up 3 Showcase",
    "type": "stage",
    "date": "2026-12-16",
@@ -14350,7 +14350,7 @@
    "_src": "showpass"
   },
   {
-   "id": "102736081734dfb2",
+   "id": "486ca88961440c26",
    "title": "MAN U VIEWING PARTY - Wednesday, December 30th – 12:30 PM",
    "type": "sports",
    "date": "2026-12-30",
@@ -14781,7 +14781,7 @@
    "_src": "showpass"
   },
   {
-   "id": "db50503fc1a8dd2a",
+   "id": "ce88ee73f33a23cd",
    "title": "TRAPPERS @ STEELERS",
    "type": "sports",
    "date": "2027-01-10",
@@ -14825,7 +14825,7 @@
    "_src": "showpass"
   },
   {
-   "id": "87117cd1c9236fe0",
+   "id": "046b3e8d682772f8",
    "title": "home game #18...January 15, 2027, vs Coastal 7pm",
    "type": "sports",
    "date": "2027-01-15",
@@ -14865,7 +14865,7 @@
    "_src": "showpass"
   },
   {
-   "id": "513b696344229667",
+   "id": "0c0169fada1f803e",
    "title": "ICE HAWKS @ STEELERS",
    "type": "sports",
    "date": "2026-12-13",
@@ -14909,7 +14909,7 @@
    "_src": "showpass"
   },
   {
-   "id": "984f39ef21080920",
+   "id": "4a22a4c020be8fcb",
    "title": "Aeriosa Presents \"Deaf Ancestors: Fly Loud\" by Urban Jazz Dance Company",
    "type": "concert",
    "date": "2027-01-10",
@@ -14951,7 +14951,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ae5d9bc6a44d54a4",
+   "id": "8bf07af49e164418",
    "title": "home game #21...Feb 5, 2027, vs Burnaby at 7pm",
    "type": "sports",
    "date": "2027-02-05",
@@ -14990,7 +14990,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8738d64e019564cc",
+   "id": "dac50fcf790444a2",
    "title": "20/20/20 Vancouver Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-16",
@@ -15030,7 +15030,7 @@
    "_src": "showpass"
   },
   {
-   "id": "1d66bd3c2f4dfe09",
+   "id": "7ed79914b21c15eb",
    "title": "home game #17...January 10, 27 vs Delta at 4pm",
    "type": "sports",
    "date": "2027-01-10",
@@ -15070,7 +15070,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d76c2587332b27be",
+   "id": "e9aa26dfc1cfd615",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2026-12-29",
@@ -15110,7 +15110,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a8c29f88a5dea17e",
+   "id": "2e3f38a3c3564d93",
    "title": "Punch Up! Comedy",
    "type": "stage",
    "date": "2027-01-15",
@@ -15150,7 +15150,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b088770e743a4f87",
+   "id": "99b278573119ef0c",
    "title": "JETS @ STEELERS",
    "type": "sports",
    "date": "2027-01-31",
@@ -15194,7 +15194,7 @@
    "_src": "showpass"
   },
   {
-   "id": "344b718acf7670c0",
+   "id": "fcd014546e6349e9",
    "title": "home game #20...Jan 29, 2027, vs Coastal at 7pm",
    "type": "sports",
    "date": "2027-01-29",
@@ -15234,7 +15234,7 @@
    "_src": "showpass"
   },
   {
-   "id": "abc5d94691bacf46",
+   "id": "62f5d77b0a7022e9",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-01-17",
@@ -15278,7 +15278,7 @@
    "_src": "showpass"
   },
   {
-   "id": "549610eb6c986e7a",
+   "id": "585fbb842bb4bca1",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-25",
@@ -15336,7 +15336,7 @@
    "_src": "showpass"
   },
   {
-   "id": "0f39559b5d54d098",
+   "id": "8069bf37c6183e1a",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-14",
@@ -15376,7 +15376,7 @@
    "_src": "showpass"
   },
   {
-   "id": "628707abc642356c",
+   "id": "3d3ffcec1b51c774",
    "title": "home game #9... Dec 18, 2026 vs Richmond (rescheduled to this date)",
    "type": "sports",
    "date": "2026-12-18",
@@ -15416,7 +15416,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6e5d37135c3451f3",
+   "id": "28b41b1cdda20490",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-18",
@@ -15474,7 +15474,7 @@
    "_src": "showpass"
   },
   {
-   "id": "43d98b9d4a6a277f",
+   "id": "34544eb34afec4aa",
    "title": "home game #19...January 22, 2027, vs Chilliwack at 7pm",
    "type": "sports",
    "date": "2027-01-22",
@@ -15514,7 +15514,7 @@
    "_src": "showpass"
   },
   {
-   "id": "66b084d3d6ca1440",
+   "id": "b956ffb316913137",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-07",
@@ -15554,7 +15554,7 @@
    "_src": "showpass"
   },
   {
-   "id": "666c44a195fcfb3c",
+   "id": "d57dc754e584cea3",
    "title": "home game #25...Feb 26, 2027, vs Burnaby at 7pm.",
    "type": "sports",
    "date": "2027-02-26",
@@ -15594,7 +15594,7 @@
    "_src": "showpass"
   },
   {
-   "id": "61bad2eab46573bd",
+   "id": "5b8e22b4cddd6e44",
    "title": "home game #22...Feb 12, 2027, vs Richmond at 7pm",
    "type": "sports",
    "date": "2027-02-12",
@@ -15634,7 +15634,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f6ff165324ee160c",
+   "id": "fb1aba5172139088",
    "title": "TRAPPERS @ STEELERS",
    "type": "sports",
    "date": "2027-02-07",
@@ -15678,7 +15678,7 @@
    "_src": "showpass"
   },
   {
-   "id": "18433d3713972534",
+   "id": "ff81a5398df1bd4b",
    "title": "Free Cover at Mansion Nightclub! CityVibez Saturday Party!",
    "type": "rave",
    "date": "2026-12-26",
@@ -15735,7 +15735,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7fbde1b4dbd30813",
+   "id": "ff1fbd6dc149bfb1",
    "title": "Candlelight: Peaky Blinders",
    "type": "concert",
    "date": "2027-01-23",
@@ -15761,7 +15761,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/img-banner/295e4281-26c.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "fever.pxf.io",
      "url": "https://fever.pxf.io/VO9W2E"
     }
    ],
@@ -15788,7 +15788,7 @@
    "_src": "showpass"
   },
   {
-   "id": "317eb879c1c9172c",
+   "id": "1e8c172e5c6c9d89",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-12",
@@ -15828,7 +15828,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6e9b7ed790ddb14c",
+   "id": "d6ae6810f56ff1b2",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2027-01-16",
@@ -15867,7 +15867,7 @@
    "_src": "showpass"
   },
   {
-   "id": "26d25fb0c43a1194",
+   "id": "bb01ff3f613e3bfa",
    "title": "Weird Owl Karaoke: Original Comedy Parody Songs",
    "type": "stage",
    "date": "2027-01-29",
@@ -15906,7 +15906,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9d121532e510be36",
+   "id": "66e242fd3f8b9165",
    "title": "home game #24...Feb 21, 27, vs Ridge Meadows at 4pm Sunday",
    "type": "sports",
    "date": "2027-02-21",
@@ -15946,7 +15946,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7c626754dcafd636",
+   "id": "0cc8b84bd6a39652",
    "title": "Aeriosa Presents: ASL + Dance Workshop with Mx. Antoine Hunter",
    "type": "arts",
    "date": "2027-01-06",
@@ -15988,7 +15988,7 @@
    "_src": "showpass"
   },
   {
-   "id": "67c3e7d6b4b64e3c",
+   "id": "0d4a833d1f535a64",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-27",
@@ -16028,7 +16028,7 @@
    "_src": "showpass"
   },
   {
-   "id": "799301d61cee0287",
+   "id": "3c956c957e6e19ae",
    "title": "SOCKEYES @ STEELERS",
    "type": "sports",
    "date": "2027-02-13",
@@ -16072,7 +16072,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a60c76c52d7d1387",
+   "id": "0d5784415c1c3d62",
    "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
    "type": "rave",
    "date": "2026-12-11",
@@ -16130,7 +16130,7 @@
    "_src": "showpass"
   },
   {
-   "id": "69fc78561c13902c",
+   "id": "2f6eb81d2899d21c",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-14",
@@ -16170,7 +16170,7 @@
    "_src": "showpass"
   },
   {
-   "id": "03f88cf19e6205f3",
+   "id": "25a508538a0c62b1",
    "title": "The Laugh Gallery with Graham Clark",
    "type": "stage",
    "date": "2027-01-21",
@@ -16210,7 +16210,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b4f591c90e9a801c",
+   "id": "ecabd0adc62b5a09",
    "title": "home game #23...Feb 19, 2027, vs Burnaby at 7pm",
    "type": "sports",
    "date": "2027-02-19",
@@ -16250,7 +16250,7 @@
    "_src": "showpass"
   },
   {
-   "id": "fce448b1db982398",
+   "id": "6a9ee42edce1484c",
    "title": "GSA x Baking Club: Yule Log Event",
    "type": "stage",
    "date": "2026-12-04",
@@ -16289,7 +16289,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ca4f7f271365130b",
+   "id": "951768a12ed05e68",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-20",
@@ -16329,7 +16329,7 @@
    "_src": "showpass"
   },
   {
-   "id": "b92f9f234ead88f7",
+   "id": "5944284a36b58ce3",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-02-09",
@@ -16369,7 +16369,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f5546495bce8e4f1",
+   "id": "ebe00e0533ec471f",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-07",
@@ -16410,7 +16410,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6e45e9452667cbb5",
+   "id": "27d400798786e0b8",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-17",
@@ -16450,7 +16450,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5f680b4351adf7f9",
+   "id": "0b8adf2801016298",
    "title": "Smoothins & Dulcimer & Friends & Co.",
    "type": "stage",
    "date": "2027-01-22",
@@ -16490,7 +16490,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7050f42f6cd9d831",
+   "id": "e88c75aca40c072a",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-19",
@@ -16530,7 +16530,7 @@
    "_src": "showpass"
   },
   {
-   "id": "939c8fabe1e2adff",
+   "id": "bd0787e128357621",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-02-10",
@@ -16570,7 +16570,7 @@
    "_src": "showpass"
   },
   {
-   "id": "503eac2f5dc128b0",
+   "id": "d0d8770104edc421",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-24",
@@ -16610,7 +16610,7 @@
    "_src": "showpass"
   },
   {
-   "id": "11e0e02816bd1696",
+   "id": "986786cbaf1533ca",
    "title": "TSUNAMI @ STEELERS",
    "type": "sports",
    "date": "2027-02-21",
@@ -16654,7 +16654,7 @@
    "_src": "showpass"
   },
   {
-   "id": "68f3601849ca79d0",
+   "id": "fd3c03b9f7474a84",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-02-02",
@@ -16694,7 +16694,7 @@
    "_src": "showpass"
   },
   {
-   "id": "73b830d28ea7c79b",
+   "id": "208f580c8d562e27",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-05",
@@ -16734,7 +16734,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f5998a41c9e8f076",
+   "id": "af4b90309317c61e",
    "title": "Comedy Bingo!",
    "type": "stage",
    "date": "2027-02-20",
@@ -16773,7 +16773,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ffe3849ae144831c",
+   "id": "c4049e2c871a957e",
    "title": "Improv Jam Show",
    "type": "stage",
    "date": "2027-01-26",
@@ -16813,7 +16813,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2cdacb868c85cb43",
+   "id": "2b39e2f99379b662",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-13",
@@ -16853,7 +16853,7 @@
    "_src": "showpass"
   },
   {
-   "id": "c4a37fb9fbc7da59",
+   "id": "c397a7a40620549e",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2026-12-13",
@@ -16893,7 +16893,7 @@
    "_src": "showpass"
   },
   {
-   "id": "48b29660251b6697",
+   "id": "b136ba005331bcbf",
    "title": "Comedy Speed Date: Valentine’s Day Edition",
    "type": "stage",
    "date": "2027-02-14",
@@ -16932,7 +16932,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6669ace5c9518362",
+   "id": "17e8d4da255d58dd",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-03",
@@ -16972,7 +16972,7 @@
    "_src": "showpass"
   },
   {
-   "id": "6a3e744af088ef15",
+   "id": "d1dbc30d21f34874",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-01-06",
@@ -17012,7 +17012,7 @@
    "_src": "showpass"
   },
   {
-   "id": "be4d69adb0ec50ea",
+   "id": "418fdeda2b05cff8",
    "title": "Goody Bag",
    "type": "stage",
    "date": "2027-01-07",
@@ -17052,7 +17052,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f6576f2620534789",
+   "id": "730d43687998c2f6",
    "title": "Open Mic",
    "type": "stage",
    "date": "2027-02-03",
@@ -17092,7 +17092,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e9cca9af51a1061c",
+   "id": "22626c2320ca9d54",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-02-04",
@@ -17132,7 +17132,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7805619b5488dfde",
+   "id": "b256cb3fc3db9c98",
    "title": "Spontaneous Shakespeare",
    "type": "stage",
    "date": "2027-02-05",
@@ -17172,7 +17172,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a0f3168039b14a78",
+   "id": "9e58d1068b9c5326",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-21",
@@ -17212,7 +17212,7 @@
    "_src": "showpass"
   },
   {
-   "id": "917e906f06eb730d",
+   "id": "63d018ff518a8332",
    "title": "Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-28",
@@ -17252,7 +17252,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ad82179ad46468b8",
+   "id": "cc5f91da9e66c7dc",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2027-01-09",
@@ -17292,7 +17292,7 @@
    "_src": "showpass"
   },
   {
-   "id": "28d000e908a65438",
+   "id": "c5a726521bef2668",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-31",
@@ -17332,7 +17332,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f49995fb0723e89a",
+   "id": "92a8ba9c3f903645",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-02-07",
@@ -17372,7 +17372,7 @@
    "_src": "showpass"
   },
   {
-   "id": "415abe0e4258b338",
+   "id": "5a4d602053e20859",
    "title": "Goody Bag",
    "type": "stage",
    "date": "2027-02-04",
@@ -17412,7 +17412,7 @@
    "_src": "showpass"
   },
   {
-   "id": "2cd57c68f724ddec",
+   "id": "ad97572a758d96b4",
    "title": "Character Sketch Lab: Sketch Comedy",
    "type": "stage",
    "date": "2027-02-05",
@@ -17451,7 +17451,7 @@
    "_src": "showpass"
   },
   {
-   "id": "ec3289deeea5c75f",
+   "id": "2f7eff6cc6c3f837",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
    "date": "2027-01-10",
@@ -17491,7 +17491,7 @@
    "_src": "showpass"
   },
   {
-   "id": "d7cec8c98f6119b3",
+   "id": "f88ae9d11ec40cef",
    "title": "Weird Owl Karaoke: Original Comedy Parody Songs",
    "type": "stage",
    "date": "2027-02-26",
@@ -17530,7 +17530,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9e3d688659bd3977",
+   "id": "86e907f7dae1f523",
    "title": "Shaun Majumder - Vancouver",
    "type": "stage",
    "date": "2027-01-20",
@@ -17551,7 +17551,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/gatewayevents/img-banner/35a6007b-55c.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "riotheatretickets.ca",
      "url": "https://riotheatretickets.ca/events/45289-shaun-majumder-born-again-new-canadian"
     }
    ],
@@ -17566,7 +17566,7 @@
    "_src": "showpass"
   },
   {
-   "id": "581e8944f86cee42",
+   "id": "fdb0a74de4c3d9a2",
    "title": "Punch Up! Comedy",
    "type": "stage",
    "date": "2027-02-12",
@@ -17606,7 +17606,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a93d560a91896cb6",
+   "id": "30a465e197092d64",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
    "date": "2027-02-13",
@@ -17646,7 +17646,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8a29af7565d1c3c1",
+   "id": "c4044cdc8fab6a3b",
    "title": "ELUVEITIE with NiNi & Illumishade",
    "type": "concert",
    "date": "2027-02-26",
@@ -17672,7 +17672,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/modified-ghost/img-banner/8da09256-f25.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "Eventbrite",
      "url": "https://eluveitie-rickshaw-2026.eventbrite.ca"
     }
    ],
@@ -17693,7 +17693,7 @@
    "_src": "showpass"
   },
   {
-   "id": "47d428ad92894825",
+   "id": "c902cff8b3a8e900",
    "title": "Ballet Vancouver’s 2026/27 Season",
    "type": "stage",
    "date": "2026-09-11",
@@ -17818,7 +17818,7 @@
    "_src": "showpass"
   },
   {
-   "id": "e9c2336faa7eef30",
+   "id": "9c347e889b6df6d2",
    "title": "Astra Lumina at Stanley Park",
    "type": "festival",
    "date": "2026-11-08",
@@ -17844,7 +17844,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/img-banner/de1c12cc-e41.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "fever.pxf.io",
      "url": "https://fever.pxf.io/AgeDR7"
     }
    ],
@@ -17871,7 +17871,7 @@
    "_src": "showpass"
   },
   {
-   "id": "7dc7f4cba5f5f446",
+   "id": "33fd91d15b360ca2",
    "title": "UBC Muay Thai Class Drop-In (2026/27)",
    "type": "sports",
    "date": "2026-09-21",
@@ -17913,7 +17913,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f2f970a072233ea2",
+   "id": "777f51e435ea26b9",
    "title": "Mixed Media Sketchbook: A Process-Led Practice Fall 2026",
    "type": "arts",
    "date": "2026-11-15",
@@ -17959,7 +17959,7 @@
    "_src": "showpass"
   },
   {
-   "id": "f827e5dbd33ff01b",
+   "id": "c13abf09c2ef6e24",
    "title": "SVPRO Tour and Walk-Through",
    "type": "tours",
    "date": "2026-11-10",
@@ -17998,7 +17998,7 @@
    "_src": "showpass"
   },
   {
-   "id": "5ced289e03642724",
+   "id": "fd5d025fbae9b382",
    "title": "Candlelight Valentine's Day: Classical Romance at Christ Church Cathedral",
    "type": "concert",
    "date": "2025-02-14",
@@ -18024,7 +18024,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/img-banner/96d26939-0ed.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "fever.pxf.io",
      "url": "https://fever.pxf.io/e1Rxb6"
     }
    ],
@@ -18052,7 +18052,7 @@
    "_src": "showpass"
   },
   {
-   "id": "94c2469b31cc53fe",
+   "id": "09bd37e1432f513c",
    "title": "Term 1 Classes",
    "type": "arts",
    "date": "2026-09-30",
@@ -18093,7 +18093,7 @@
    "_src": "showpass"
   },
   {
-   "id": "616d50bde1c44304",
+   "id": "82470420e1632578",
    "title": "Gastown Historic Walking Food Tour",
    "type": "tours",
    "date": "2025-11-25",
@@ -18119,7 +18119,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-attractions/img-banner/9cf73479-b8c.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "viator.com",
      "url": "https://www.viator.com/tours/Vancouver/Gastown-Walking-Food-Tour/d616-14772P1?pid=P00205580&mcid=42383&medium=link&medium_version=selector"
     }
    ],
@@ -18152,7 +18152,7 @@
    "_src": "showpass"
   },
   {
-   "id": "8a030fb9f7056a73",
+   "id": "c51385a8fe79ccb4",
    "title": "Candlelight: Coldplay & Imagine Dragons at White Rock Baptist Church",
    "type": "concert",
    "date": "2025-05-24",
@@ -18178,7 +18178,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/showpass-events/img-banner/fbc2cc9b-283.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "fever.pxf.io",
      "url": "https://fever.pxf.io/6yx4RQ"
     }
    ],
@@ -18206,7 +18206,7 @@
    "_src": "showpass"
   },
   {
-   "id": "48d806ed239de6ed",
+   "id": "e95ce752339f410e",
    "title": "UBC Taekwondo Term 1 Classes",
    "type": "sports",
    "date": "2026-09-15",
@@ -18247,7 +18247,7 @@
    "_src": "showpass"
   },
   {
-   "id": "9fc19647de69cb4f",
+   "id": "b3d584d897627458",
    "title": "UBC REC x GSS: Yoga Class Fall 2026",
    "type": "sports",
    "date": "2026-10-13",
@@ -18268,7 +18268,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-graduate-student-society/img-banner/4de9028c-896.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "ubc.perfectmind.com",
      "url": "https://ubc.perfectmind.com/24063/Classes/BookMe4LandingPages/CoursesLandingPage?courseId=e1ba8f39-8f69-4b78-a5d3-29bd98ce1d20"
     }
    ],
@@ -18281,7 +18281,7 @@
    "_src": "showpass"
   },
   {
-   "id": "a2e8909f6cc24901",
+   "id": "cc837ae79ab764ba",
    "title": "UBC REC x GSS: Pilates Class Fall 2026",
    "type": "sports",
    "date": "2026-10-14",
@@ -18302,7 +18302,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-graduate-student-society/img-banner/16488f32-93c.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "ubc.perfectmind.com",
      "url": "https://ubc.perfectmind.com/24063/Classes/BookMe4LandingPages/CoursesLandingPage?courseId=182bff22-992e-4f38-b561-7273bc978004"
     }
    ],
@@ -18315,7 +18315,7 @@
    "_src": "showpass"
   },
   {
-   "id": "47bc5af5b433700a",
+   "id": "124156adfac2bea7",
    "title": "UBC REC x GSS: Spin Class Fall 2026",
    "type": "sports",
    "date": "2026-10-15",
@@ -18336,7 +18336,7 @@
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-graduate-student-society/img-banner/07795895-df8.png",
    "sources": [
     {
-     "name": "Showpass",
+     "name": "ubc.perfectmind.com",
      "url": "https://ubc.perfectmind.com/24063/Classes/BookMe4LandingPages/CoursesLandingPage?courseId=7bc4888c-a4fe-42b5-9afd-f6fe9904a250"
     }
    ],
