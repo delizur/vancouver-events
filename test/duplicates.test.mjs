@@ -70,3 +70,39 @@ test('not merged: weekly nights at two different bars or clubs (real Nov 2026 li
   assert.ok(!sameEvent(at('LATIN SATURDAYS (Reggaeton/Latin Infused Dance Party)', 'Aura Nightclub'), at('MANSION SATURDAYS', 'Mansion Nightclub')));
   assert.ok(sameEvent(at('KARAOKE', 'Portside Pub'), at('KARAOKE WEDNESDAYS', 'Portside Pub')), 'same pub, same night: one event');
 });
+
+test('real leftovers from the second Nov 30 run', () => {
+  const sp = (title, venue, start, extra = {}) => ev('showpass', 'Showpass', `https://www.showpass.com/${encodeURIComponent(title)}/`, { title, date: '2027-02-20', start, venue, ...extra });
+  const site = (name, title, venue, start, extra = {}) => ev('venues', name, `https://${name.toLowerCase().replace(/[^a-z]+/g, "-")}.test/${encodeURIComponent(title)}`, { title, date: '2027-02-20', start, venue, ...extra });
+  // Showpass gives the Hollywood's street address as the venue.
+  assert.ok(sameEvent(sp('The Bad Plus - Farewell Tour', '3123 West Broadway', '20:00'), site('Hollywood Theatre', 'The Bad Plus', 'Hollywood Theatre', '20:00', { address: '3123 W Broadway, Vancouver' })));
+  // One showing on each site, two hours apart: one show, with the other time noted.
+  const merged = dedupe([site('Vancouver Civic Theatres', 'Sugar Sammy', 'Orpheum', '20:00', { doors: '19:00' }), sp('Sugar Sammy in Vancouver - 2027', 'Orpheum', '18:00')]);
+  assert.equal(merged.length, 1);
+  assert.equal(merged[0].sources[0].name, 'Showpass');
+  assert.equal(merged[0].timeNote, 'Vancouver Civic Theatres lists 8 pm. Check the link.');
+  // A matinee and an evening show from one source stay two events.
+  const shows = dedupe([
+    sp('[TEST] Nutcracker', 'Centennial Theatre', '14:00'),
+    ev('showpass', 'Showpass', 'https://www.showpass.com/test-nutcracker-evening/', { title: '[TEST] Nutcracker', date: '2027-02-20', start: '19:30', venue: 'Centennial Theatre' }),
+    site('Centennial Theatre', '[TEST] Nutcracker', 'Centennial Theatre', '19:30'),
+  ]);
+  assert.equal(shows.length, 2);
+});
+
+test('times in titles are not names; a time flagged as off gives way to the venue\'s', () => {
+  const sp = (title, start, extra = {}) => ev('showpass', 'Showpass', `https://www.showpass.com/${encodeURIComponent(title)}/`, { title, date: '2026-12-10', start, venue: 'Annex', ...extra });
+  const civic = ev('venues', 'Vancouver Civic Theatres', 'https://vancouvercivictheatres.test/le-nutcracker', { title: 'Le Nutcracker Showgirl Spectacular', date: '2026-12-10', start: '20:00', venue: 'ANNEX' });
+  const out = dedupe([sp('5PM | Le Nutcracker Showgirl Spectacular', '17:00'), sp('8pm | Le Nutcracker Showgirl Spectacular', '20:00'), civic]);
+  assert.equal(out.length, 2, 'two shows that day');
+  assert.equal(out.find((e) => e.start === '20:00').sources.length, 2);
+  assert.equal(out.find((e) => e.start === '17:00').sources.length, 1);
+
+  const [m] = dedupe([
+    sp('[TEST] Comic in Vancouver', '18:00', { timeNote: 'Showpass lists this in Toronto time, so the time may be off. Check the link.' }),
+    ev('venues', 'Vancouver Civic Theatres', 'https://vancouvercivictheatres.test/comic', { title: '[TEST] Comic', date: '2026-12-10', start: '20:00', doors: '19:00', venue: 'ANNEX' }),
+  ]);
+  assert.equal(m.sources[0].name, 'Showpass', 'Showpass still leads (title, link)');
+  assert.deepEqual([m.start, m.doors], ['20:00', '19:00']);
+  assert.equal(m.timeNote, 'Time from Vancouver Civic Theatres. Showpass shows 6 pm, set in another time zone.');
+});
