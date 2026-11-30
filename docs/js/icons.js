@@ -9,6 +9,7 @@ const P = {
   basket: '<path d="M3 10h18l-2 10H5z"/><path d="M8 10l3-6"/><path d="M16 10l-3-6"/><path d="M9 14v3M12 14v3M15 14v3"/>',
   palette: '<path d="M12 3a9 9 0 1 0 0 18c1.2 0 2-.8 2-1.8 0-.5-.2-.9-.5-1.3-.3-.3-.5-.8-.5-1.3 0-1 .8-1.6 1.8-1.6H17a4 4 0 0 0 4-4c0-4.4-4-8-9-8z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/>',
   tent: '<path d="M12 3L2 20h20z"/><path d="M12 3v2"/><path d="M9 20l3-6 3 6"/>',
+  film: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/>',
   masks: '<path d="M3 4h10v5a5 5 0 0 1-10 0z"/><path d="M6 8h.01M10 8h.01"/><path d="M6 11a2 2 0 0 0 4 0"/><path d="M13 9h8v5a5 5 0 0 1-8.7 3.3"/><path d="M16 13h.01M19 13h.01"/><path d="M15.5 17a1.5 1.5 0 0 1 3 0"/>',
   ball: '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 3v4M16 10l4.5-1.5M14.5 14.5l2.5 4M9.5 14.5l-2.5 4M8 10L3.5 8.5"/>',
   fork: '<path d="M7 3v8a2 2 0 0 0 4 0V3"/><path d="M9 3v18"/><path d="M17 21V3c-2 1-3 3.5-3 7v3h3"/>',

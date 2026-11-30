@@ -20,6 +20,7 @@ export const FALLBACK_TYPES = [
   { id: 'arts', label: 'Arts workshop / art crawl', icon: 'palette' },
   { id: 'festival', label: 'Festival / community', icon: 'tent' },
   { id: 'stage', label: 'Comedy / theatre', icon: 'masks' },
+  { id: 'film', label: 'Film / movies', icon: 'film' },
   { id: 'sports', label: 'Sports / fitness', icon: 'ball' },
   { id: 'tours', label: 'Tours / food & drink', icon: 'fork' },
   { id: 'other', label: 'Other', icon: 'pin' },

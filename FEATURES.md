@@ -7,7 +7,7 @@ still to do (TODO, at the top). Newest first in each section. Updated with every
 
 Features still to add. In progress first, then saved for later.
 
-- [ ] **More venue website readers** *(in progress)*: the Rickshaw, the Rio, and the Orpheum and Queen Elizabeth Theatre (Civic Theatres).
+- [ ] **Film sources** *(in progress)*: Cineplex (check its terms first), VIFF and other film festivals.
 - [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
 - [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
 - [ ] **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it.
@@ -21,6 +21,9 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-29 | **Venue websites: Rickshaw Theatre, Rio Theatre, Vancouver Civic Theatres** (Orpheum, Queen Elizabeth Theatre, Playhouse, ANNEX). About 200 more events with start and door times. Broadway runs are split into each performance. |
+| 2026-11-29 | **Film / movies type.** Screenings at the Rio, Hollywood and Orpheum and on This Week in Van, film festivals, "double feature" and the like. New types switch on automatically on devices that had already chosen their types. |
+| 2026-11-29 | **Venue closures left out** ("Happy Holidays! (We're Closed.)"). Comedians named in descriptions mean comedy, and "live music" means a concert. At music venues, "… Tour" is a band's tour. |
 | 2026-11-29 | **Venue websites: Fox Cabaret, The Cobalt, Malkin Bowl** (Squarespace sites, about 45 events; The Cobalt hadn't posted December yet). |
 | 2026-11-29 | **Better sorting of gigs and comedy.** "Timbre Concerts presents…" or "MRG LIVE presents…" means a concert when the title is just a name. "Just For Laughs" and improv mean comedy. "80s vs 90s Night" is a dance night, not sports. |
 | 2026-11-29 | **Venue websites: Vogue Theatre, Biltmore Cabaret, Hollywood Theatre.** About 130 shows read straight from the venues' own listings, with start times (Hollywood: door times, marked as such). The refresh panel shows a count per venue. Vogue and Biltmore come from the list their sites load from AdmitONE (their ticket seller). AdmitONE's terms have no rule about bots, only a general line against "harvesting of information". We read one list per venue a day, like the venue's own page does. |

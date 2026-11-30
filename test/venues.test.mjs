@@ -152,3 +152,41 @@ test('sorting venue listings: promoters, comedy and decade nights', () => {
   // A title that says what it is wins over "MRG Live presents".
   assert.equal(c("Sorry We're Funny: The History of Vancouver Comedy", 'MRG Live presents\n19+', ['live music']), 'stage');
 });
+
+test('Rickshaw: door time from the show page, not its "11:59pm" placeholder', () => {
+  const e = find('The Meteors');
+  assert.deepEqual([e.date, e.start, e.doors], ['2026-12-03', '19:00', '19:00']);
+  assert.match(e.description, /With Billy and The Parole Models/);
+  assert.match(e.description, /\$28/);
+  assert.doesNotMatch(e.description, /DOORS/);
+  assert.equal(find('Insomnium & Amorphis').start, null, 'page not read yet: no time');
+});
+
+test('Rio: listings with start and door times; films marked as films', () => {
+  const film = find("Kevin Smith's Sunday Cinema Side Hustle: Chasing Amy");
+  assert.deepEqual([film.date, film.start, film.doors], ['2026-11-29', '13:00', '12:00']);
+  assert.deepEqual(film.hints, ['film']);
+  assert.match(film.description, /chasing Amy/i);
+  const show = find('Alistair Ogden');
+  assert.equal(show.doors, null);
+  assert.equal(show.description, 'Sold out');
+});
+
+test('Civic Theatres: start and doors for one show; every performance of a run', () => {
+  const one = find('FCM: Escher String Quartet');
+  assert.deepEqual([one.venue, one.date, one.start, one.doors], ['Vancouver Playhouse', '2026-12-01', '19:30', '18:30']);
+  assert.equal(one.address, '600 Hamilton St, Vancouver');
+  const run = raw.filter((r) => r.title === "Broadway Across Canada: Disney's Beauty & The Beast");
+  assert.equal(run.length, 8);
+  assert.deepEqual(run.filter((r) => r.date === '2026-11-28').map((r) => r.start), ['14:00', '19:30']);
+  assert.ok(run.every((r) => r.hints.includes('Broadway')));
+});
+
+test('Film is its own type', () => {
+  const c = (title, description = '', hints = []) => classify({ title, description, _hints: hints });
+  assert.equal(c('Christmas Double Feature: A Muppets Christmas Movie & Eyes Wide Shut'), 'film');
+  assert.equal(c('Chasing Amy', '', ['film']), 'film');
+  assert.equal(c('Astra Lumina at Stanley Park', '', ['music', 'film_media_and_entertainment']), 'festival', 'a broad media category is not a film');
+  assert.equal(c('Petunia & The Vipers', 'a triple-header live music night'), 'concert');
+  assert.equal(c('Susan Rice', 'welcome legendary comic Susan Rice'), 'stage');
+});

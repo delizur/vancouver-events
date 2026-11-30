@@ -197,6 +197,9 @@ of website:
 |---|---|---|
 | `admitone` | Vogue Theatre, Biltmore Cabaret | The list the venue's site loads from AdmitONE, its ticket seller (`venueId` is in the venue's events page). One request per venue. |
 | `webflow` | Hollywood Theatre | The event list page, plus each event's page for the year and door/show time (remembered for 3 days in `cache/venue-pages.json`). |
+| `rickshaw` | Rickshaw Theatre | The home page's show list, plus each show's page for the door time ("DOORS: 7:00PM"; the page's "Doors: 11:59pm" box is a placeholder). |
+| `rio` | Rio Theatre | The calendar's own listings feed (start and door times), plus each event's or film's WordPress record for the description. |
+| `civic` | Orpheum, Queen Elizabeth Theatre, Vancouver Playhouse, ANNEX | Vancouver Civic Theatres' event list, plus each event's page for the start and door times, or every performance of a run. |
 | `squarespace` | Fox Cabaret, The Cobalt, Malkin Bowl | The events page; times come from each listing's "Google Calendar" link (exact UTC times). The site's JSON and iCal views are blocked by robots.txt, so they aren't used. |
 
 The refresh panel shows a count per venue. A venue that suddenly shows an

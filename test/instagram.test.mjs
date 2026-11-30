@@ -60,10 +60,10 @@ test('This Week in Van: carousel slides read by OCR become events of the slide\'
   assert.equal(e.sources[0].url, 'https://www.instagram.com/p/TESTTWIV/?img_index=2', 'links to the slide');
   assert.match(e.description, /^Early show\. Listed by @thisweekinvan under LIVE MUSIC/);
 
-  // The slide's category wins over the type rules ("TRIVIA" stays other, a film stays stage).
+  // The slide's category wins over the type rules ("TRIVIA" stays other, a film stays film).
   const out = buildOutput([{ status: { name: 'Instagram' }, events: evs.map(makeEvent).filter(Boolean) }], { ...c, to: '2027-02-27' });
   assert.equal(out.events.find((x) => x.title === 'MAGIC MONDAYS').type, 'other');
-  assert.equal(out.events.find((x) => x.title === 'FORWARD').type, 'stage');
+  assert.equal(out.events.find((x) => x.title === 'FORWARD').type, 'film');
   assert.ok(!('_typeFixed' in out.events[0]), 'internal flag not published');
 
   // Slides with no clear date heading: the post is listed to check instead.

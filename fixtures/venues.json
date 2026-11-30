@@ -188,6 +188,128 @@
     ]
    },
    "data": "<article class=\"eventlist-event eventlist-event--upcoming eventlist-event--hasimg eventlist-hasimg\">\n\n        <a href=\"/upcoming/2027/05/12\" class=\"eventlist-column-thumbnail content-fill\"></a>\n\n        <a href=\"/upcoming/2027/05/12\" class=\"eventlist-column-date\">\n\n          <div class=\"eventlist-datetag\">\n\n            <div class=\"eventlist-datetag-inner\">\n\n              <div class=\"eventlist-datetag-startdate eventlist-datetag-startdate--month\">May</div>\n              <div class=\"eventlist-datetag-startdate eventlist-datetag-startdate--day\">12</div>\n\n              \n              <div class=\"eventlist-datetag-time\"><span class=\"event-time-12hr\">6:00 PM</span><span class=\"event-time-24hr\">18:00</span></div>\n\n              \n\n              <div class=\"eventlist-datetag-status\"></div>\n\n            </div>\n\n          </div>\n\n        </a>\n\n        <div class=\"eventlist-column-info\">\n\n          \n          <div class=\"eventlist-cats\">\n            <a href=\"?category=Recently+added\">Recently added</a>, <a href=\"?category=September+2026\">September 2026</a>\n          </div>\n          \n\n          <h1 class=\"eventlist-title\"><a href=\"/upcoming/2027/05/12\" class=\"eventlist-title-link\">Saint Levant</a></h1>\n\n          <ul class=\"eventlist-meta event-meta\">\n\n            \n\n            <li class=\"eventlist-meta-item eventlist-meta-date event-meta-item\">\n              <time class=\"event-date\" datetime=\"2027-05-12\">Wednesday, May 12, 2027</time>\n            </li>\n\n            <li class=\"eventlist-meta-item eventlist-meta-time event-meta-item\">\n              <span class=\"event-time-12hr\">\n                <time class=\"event-time-12hr-start\" datetime=\"2027-05-12\">6:00 PM</time>\n                <span class=\"event-datetime-divider\"></span>\n                <time class=\"event-time-12hr-end\" datetime=\"2027-05-12\">10:00 PM</time>\n              </span>\n              <span class=\"event-time-24hr\">\n                <time class=\"event-time-24hr-start\" datetime=\"2027-05-12\">18:00</time>\n                <span class=\"event-datetime-divider\"></span>\n                <time class=\"event-time-12hr-end\" datetime=\"2027-05-12\">22:00</time>\n              </span>\n            </li>\n\n            \n\n            \n              \n            \n\n            <li class=\"eventlist-meta-item eventlist-meta-export event-meta-item\">\n              <a href=\"http://www.google.com/calendar/event?action=TEMPLATE&text=Saint%20Levant&dates=20270513T010000Z/20270513T050000Z\" class=\"eventlist-meta-export-google\">Google Calendar</a>\n              <span class=\"eventlist-meta-export-divider\"></span>\n              <a href=\"/upcoming/2027/05/12?format=ical\" class=\"eventlist-meta-export-ical\">ICS</a>\n            </li>\n\n          </ul>\n\n          \n          <div class=\"eventlist-excerpt\"><p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\"><a target=\"_blank\" href=\"https://www.ticketmaster.ca/saint-levant-afandi-world-tour-vancouver-british-columbia-05-12-2027/event/11006518D9D6ECD7\">BUY NOW</a></p><p style=\"white-space:pre-wrap;\" data-rte-preserve-empty=\"true\"><a target=\"_blank\" href=\"https://www.facebook.com/events/4425085211039467\">RSVP</a></p></div>\n          \n\n          <a href=\"/upcoming/2027/05/12\" class=\"eventlist-button sqs-button-element--primary\">\n            View Event &#8594;\n          </a>\n\n          <div class=\"eventlist-actions\">\n  <span class=\"sqs-simple-like\" data-item-id=\"6a975e1b96489a4efcd6f3ae\" data-like-count=\"0\">\n    <span class=\"like-icon\"></span>\n    <span class=\"like-count\"></span>\n  </span>\n<span class=\"squarespace-social-buttons inline-style\" data-system-data-id=\"1788306201716-Z09RJVZMUXV29YOZT0Q1\" data-asset-url=\"https://images.squarespace-cdn.com/content/v1/588ab0f02e69cf2194b9f041/1788306201716-Z09RJVZMUXV29YOZT0Q1/Saint+Levant.png\" data-record-type=\"12\" data-full-url=\"/upcoming/2027/05/12\" data-title=\"Saint Levant\"></span></div>\n\n        </div>\n\n        <div class=\"clear\"></div>\n\n      </article>"
+  },
+  {
+   "site": {
+    "name": "Rickshaw Theatre",
+    "reader": "rickshaw",
+    "url": "https://www.rickshawtheatre.com/",
+    "address": "254 E Hastings St, Vancouver",
+    "hints": [
+     "live music"
+    ]
+   },
+   "data": {
+    "list": "<article class=\"listing_block listing_block1\" listing_id=\"6128\">\n\t\t\t\t\t<div class=\"listing_thumb\">\n\t\t\t\t\t\t<a href=\"https://rickshawtheatre.com/show_listings/insomnium-amorphis/\" title=\"\">\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t<p class=\"listing_date\">\n\t\t\t\t\t\t<span class=\"listing_list_date\">November 30th, </span>\n\t\t\t\t\t\t<span class=\"listing_list_time\">2026</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t<h2 class=\"listing_title\">\n\t\t\t\t\t\t<a href=\"https://rickshawtheatre.com/show_listings/insomnium-amorphis/\" title=\"\">\n\t\t\t\t\t\tInsomnium & Amorphis\t\t\t\t\t\t</a>\n\t\t\t\t\t</h2>\n\t\t\t\t\t<p class=\"listing_presented\">Hinayana</p>\n\t\t\t\t\t<a class=\"listing_link\" href=\"https://admitone.com/events/insomnium-and-amorphis-vancouver-175092\" title=\"\" target=\"_blank\">\n\t\t\t\t\tGet Tickets\t\t\t\t\t</a>\n\t\t\t\t</article>\n<article class=\"listing_block listing_block2\" listing_id=\"6221\">\n\t\t\t\t\t<div class=\"listing_thumb\">\n\t\t\t\t\t\t<a href=\"https://rickshawtheatre.com/show_listings/the-meteors/\" title=\"\">\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t<p class=\"listing_date\">\n\t\t\t\t\t\t<span class=\"listing_list_date\">December 3rd, </span>\n\t\t\t\t\t\t<span class=\"listing_list_time\">2026</span>\n\t\t\t\t\t</p>\n\t\t\t\t\t<h2 class=\"listing_title\">\n\t\t\t\t\t\t<a href=\"https://rickshawtheatre.com/show_listings/the-meteors/\" title=\"\">\n\t\t\t\t\t\tThe Meteors\t\t\t\t\t\t</a>\n\t\t\t\t\t</h2>\n\t\t\t\t\t<p class=\"listing_presented\">Billy and The Parole Models, Cryptyds</p>\n\t\t\t\t\t<a class=\"listing_link\" href=\"https://the-meteors-rickshaw.eventbrite.ca\" title=\"\" target=\"_blank\">\n\t\t\t\t\tGet Tickets\t\t\t\t\t</a>\n\t\t\t\t</article>",
+    "pages": {
+     "https://rickshawtheatre.com/show_listings/the-meteors/": "<p class=\"single_listing_date\">\n\t\t\t\t\t<span class=\"post_show_date\">December 3rd, </span>\n\t\t\t\t\t<span class=\"post_show_time\">2026</span>\n\t\t\t\t</p>\n\t\t\t\t<p id=\"presented_by\">\n\t\t\t\t\tThe Rickshaw&nbsp;presents\t\t\t\t</p>\n\t\t\t\t<h1 class=\"event_title\">\n\t\t\t\t\tThe Meteors\t\t\t\t</h1>\n\t\t\t\t<h3 class=\"openers\">Billy and The Parole Models, Cryptyds</h3>\n\t\t\t\t\t\t\t\t\t\t\t\t<hr />\n\t\t\t\t<p id=\"ages\">+19 (with 2 pieces of govt issued ID)</p>\n\t\t\t\t<div id=\"ticket_prices\">\n\t\t\t\t\t\t\t\t\t<div class=\"ticket_wrapper\">\n\t\t\t\t\t\t<span class=\"dollars\">$28</span>\n\t\t\t\t\t\t<span class=\"desc\">+S/C adv</span><br />\n\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t\t<a class=\"buy_ticket\" href=\"https://the-meteors-rickshaw.eventbrite.ca\" title=\"\">Buy Tickets</a>\n\t\t\t\t\t\t\t\t\t\t\t\t<hr />\n\t\t\t\t<div class=\"show_nav_footer\">\n\t\t\t\t\t<div class=\"prev_show\">\n\t\t\t\t\t\t<a href=\"https://rickshawtheatre.com/show_listings/insomnium-amorphis/\" title=\"\">< Prev Show</a>\n\t\t\t\t\t</div>\n\t\t\t\t\t<div class=\"next_show\">\n\t\t\t\t\t\t<a href=\"https://rickshawtheatre.com/show_listings/guilt-trip/\" title=\"\">Next Show ></a>\n\t\t\t\t\t</div>\n\t\t\t\t</div>\n\t\t\t\t\n\t\t\t</div>\n\n\t\t\t<div id=\"show_details\" class=\"show_listing_block\">\n\n\t\t\t\t\t\t\t\t\t<img class=\"event_poster\" src=\"https://rickshawtheatre.com/wp-content/uploads/2026/12/METEORS-PORT-V2-400x500.jpg\" alt=\"\">\n\t\t\t\t\t\t\t\t\t\t\t\t<span id=\"rsvp\">\n\t\t\t\t\t<img src=\"https://rickshawtheatre.com/wp-content/themes/Divi-child/assets/imgs/facebook.png\" alt=\"RSVP to the event on Facebook\" />\n\t\t\t\t\t<a href=\"https://www.facebook.com/events/1119275370749581/\" target=\"_blank\" title=\"\">RSVP to the event on Facebook</a>\n\t\t\t\t</span>\n\t\t\t\t\t\t\t\t\t\t\t\t<div id=\"stream_time\">\n\t\t\t\t\tDoors: \t\t\t\t\t11:59pm\t\t\t\t</div>\n\t\t\t\t\t\t\t\t\t\t\t\t<div class=\"show_description\"><h2>DOORS: 7:00PM</h2>\n<p>UK Psychobilly rippers, The Meteors take the Rickshaw stage this December with support from Billy and The Parole Models and CRYPTYDS.</p>\n</div>\n\t\t\t\t\t\t\t\t\t\t\t\t"
+    }
+   }
+  },
+  {
+   "site": {
+    "name": "Rio Theatre",
+    "reader": "rio",
+    "url": "https://riotheatre.ca/",
+    "address": "1660 E Broadway, Vancouver",
+    "hints": []
+   },
+   "data": {
+    "listings": [
+     {
+      "id": 351192,
+      "event": {
+       "id": 351171,
+       "title": "Kevin Smith's Sunday Cinema Side Hustle: Chasing Amy",
+       "link": "https://riotheatre.ca/movie/chasing-amy/"
+      },
+      "start_time": "2026-11-29T13:00:00-07:00",
+      "end_time": "2026-11-29T13:00:00-07:00",
+      "extra": "",
+      "premiere": false,
+      "tickets_link": "https://riotheatretickets.ca/events/45686-kevin-smith-s-sunday-cinema-side-hustle-chasing-amy",
+      "doors_time": "12:00:00",
+      "sold_out": false
+     },
+     {
+      "id": 351148,
+      "event": {
+       "id": 351147,
+       "title": "HUB Cycling Presents: The Bicycle Film Festival 2026",
+       "link": "https://riotheatre.ca/event/hub-cycling-presents-the-bicycle-film-festival-2026/"
+      },
+      "start_time": "2026-12-03T18:15:00-07:00",
+      "end_time": "2026-12-03T18:15:00-07:00",
+      "extra": "",
+      "premiere": false,
+      "tickets_link": "https://riotheatretickets.ca/events/45668-hub-cycling-presents-the-bicycle-film-festival-2026-program-1-double-feature-options",
+      "doors_time": "17:45:00",
+      "sold_out": false
+     },
+     {
+      "id": 349301,
+      "event": {
+       "id": 349298,
+       "title": "Alistair Ogden",
+       "link": "https://riotheatre.ca/event/alistair-ogden/"
+      },
+      "start_time": "2026-12-04T19:00:00-07:00",
+      "end_time": "2026-12-04T19:00:00-07:00",
+      "extra": "",
+      "premiere": false,
+      "tickets_link": "https://www.eventbrite.ca/e/alistair-ogden-live-at-the-rio-theatre-tickets-1987403826344",
+      "doors_time": "",
+      "sold_out": true
+     }
+    ],
+    "records": {
+     "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351171": "{\"id\":351171,\"content\":{\"rendered\":\"<p><strong><em><span class=\\\"duration-200\\\" lang=\\\"en-US\\\" style=\\\"color: #ff0000;\\\">&#8220;So, I&#8217;ve spent every day since then chasing Amy&#8230; so to speak.&#8221;</span></em></strong></p>\\n<p>This Fall, come and kick it at the<strong> Rio Theatre</strong> for <strong>Kevin Smith&#8217;s Sunday Cinema Side Hustle</strong>, a retrospective series featuring some of the maverick filmmaker&#8217;s most beloved works &#8211; hosted by the man himself! We&#8217;re beyond excited to welcome our &#8220;forever friend&#8221; (who so generously donated his time and energy to our #SavetheRio campaign i\"}}"
+    }
+   }
+  },
+  {
+   "site": {
+    "name": "Vancouver Civic Theatres",
+    "reader": "civic",
+    "url": "https://vancouvercivictheatres.com/",
+    "hints": []
+   },
+   "data": {
+    "events": [
+     {
+      "title": "FCM: Escher String Quartet",
+      "type": [
+       "Classical"
+      ],
+      "venue": "Vancouver Playhouse",
+      "startDate": "2026-12-01",
+      "endDate": "2026-12-01",
+      "description": "The Escher String Quartet has received acclaim for its profound musical insight and rare tonal beauty.",
+      "details_url": "/events/friends-of-chamber-music-escher-string-quartet-dec-1-2026/",
+      "tickets_url": "https://www.vtix.com/friends-of-chamber-music-presents---escher-string-quartet-usa/5723/",
+      "image_url": "/media/12480/escher_string_quartet-mobile.jpg?width=370&height=370&mode=crop",
+      "dateRange": "DEC 1"
+     },
+     {
+      "title": "Broadway Across Canada: Disney's Beauty & The Beast",
+      "type": [
+       "Broadway"
+      ],
+      "venue": "Queen Elizabeth Theatre",
+      "startDate": "2026-11-24",
+      "endDate": "2026-11-29",
+      "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
+      "details_url": "/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/",
+      "tickets_url": "https://www.ticketmaster.ca/disneys-beauty-and-the-beast-touring-tickets/artist/803726?venueId=139293",
+      "image_url": "/media/12076/batb_tour_artwork-mobile.jpg?width=370&height=370&mode=crop",
+      "dateRange": "NOV 24-29"
+     }
+    ],
+    "pages": {
+     "https://vancouvercivictheatres.com/events/friends-of-chamber-music-escher-string-quartet-dec-1-2026/": "<div class=\"callout\">\n                                            <div class=\"callout__section\">\n                                <span class=\"label label--grey\">Date</span>\n                                <span class=\"callout__time\">Dec 1</span>\n                            </div>\n                            <div class=\"callout__section\">\n                                <span class=\"label label--grey\">Start time</span>\n                                <span class=\"callout__time\">7:30<small>pm</small></span>\n                            </div>\n                                <div class=\"callout__section\">\n                                    <span class=\"label label--grey\">Doors Open</span>\n                                    <span class=\"callout__time\">\n                                        6:30<small>pm</small>\n                                    </span>\n           ",
+     "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/": "<div class=\"inline-callout\">\n                    <h4 class=\"inline-callout__header\">Performance Dates</h4>\n                    <div class=\"inline-callout__content\">\n\n\n<small>\nNov 24, Tue 7:30pm </small>\n<br>\n\n<small>\nNov 25, Wed 7:30pm </small>\n<br>\n\n<small>\nNov 26, Thu 7:30pm </small>\n<br>\n\n<small>\nNov 27, Fri 7:30pm </small>\n<br>\n\n<small>\nNov 28, Sat 2:00pm </small>\n<br>\n\n<small>\nNov 28, Sat 7:30pm </small>\n<br>\n\n<small>\nNov 29, Sun 1:00pm </small>\n<br>\n\n<small>\nNov 29, Sun 6:30pm </small>\n<br>                    </div>"
+    }
+   }
   }
  ]
 }

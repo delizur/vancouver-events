@@ -3,6 +3,9 @@
 //   admitone - the venue's list comes from AdmitONE, its ticket seller
 //   webflow  - a Webflow event list plus one page per event
 //   squarespace - a Squarespace events page
+//   rickshaw - the Rickshaw's own show list and show pages
+//   rio      - the Rio Theatre's calendar feed (Barker plugin)
+//   civic    - Vancouver Civic Theatres' event list and event pages
 // One venue failing doesn't stop the others; the message lists each venue's
 // count, so a venue whose website changed shows up as a problem.
 
@@ -13,13 +16,16 @@ import { sleep } from '../lib/http.mjs';
 import * as admitone from '../lib/venues/admitone.mjs';
 import * as webflow from '../lib/venues/webflow.mjs';
 import * as squarespace from '../lib/venues/squarespace.mjs';
+import * as rickshaw from '../lib/venues/rickshaw.mjs';
+import * as rio from '../lib/venues/rio.mjs';
+import * as civic from '../lib/venues/civic.mjs';
 
 export const id = 'venues';
 export const name = 'Venue websites';
 export const keyName = null;
 export const fixture = 'venues.json';
 
-export const READERS = { admitone, webflow, squarespace };
+export const READERS = { admitone, webflow, squarespace, rickshaw, rio, civic };
 const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
 const CACHE_DAYS = 30;
 

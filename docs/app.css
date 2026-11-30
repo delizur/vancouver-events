@@ -22,6 +22,7 @@
   --t-arts: #c2255c;
   --t-festival: #d9480f;
   --t-stage: #0c8599;
+  --t-film: #5f3dc4;
   --t-sports: #2b8a3e;
   --t-tours: #a61e4d;
   --t-other: #5c5f66;
@@ -53,6 +54,7 @@
     --t-arts: #f783ac;
     --t-festival: #ffa94d;
     --t-stage: #66d9e8;
+    --t-film: #d0bfff;
     --t-sports: #8ce99a;
     --t-tours: #faa2c1;
     --t-other: #ced4da;
@@ -120,7 +122,7 @@ main { outline: none; }
 .chip.struck .t { text-decoration: line-through; }
 .chip:hover { background: color-mix(in srgb, var(--c) 26%, var(--surface)); }
 .type-rave { --c: var(--t-rave); } .type-concert { --c: var(--t-concert); } .type-market { --c: var(--t-market); }
-.type-arts { --c: var(--t-arts); } .type-festival { --c: var(--t-festival); } .type-stage { --c: var(--t-stage); }
+.type-arts { --c: var(--t-arts); } .type-festival { --c: var(--t-festival); } .type-stage { --c: var(--t-stage); } .type-film { --c: var(--t-film); }
 .type-sports { --c: var(--t-sports); } .type-tours { --c: var(--t-tours); } .type-other { --c: var(--t-other); }
 
 /* --- strips: ongoing and multiple dates --- */

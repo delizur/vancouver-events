@@ -4,7 +4,7 @@
 
 import { addDays } from './format.js';
 
-const KEYS = { types: 've.types.v1', mine: 've.myEvents.v1', cache: 've.lastData.v1' };
+const KEYS = { types: 've.types.v1', known: 've.typesKnown.v1', mine: 've.myEvents.v1', cache: 've.lastData.v1' };
 
 const memory = new Map();
 const storage = {
@@ -40,8 +40,15 @@ export function getTypes() {
   return Array.isArray(t) ? t : null;
 }
 
-export function setTypes(ids) {
+/** known: every type that existed when you chose (so later new ones can be switched on). */
+export function setTypes(ids, known = null) {
   storage.set(KEYS.types, JSON.stringify([...new Set(ids)]));
+  if (known) storage.set(KEYS.known, JSON.stringify(known));
+}
+
+export function getKnownTypes() {
+  const t = readJson(KEYS.known, null);
+  return Array.isArray(t) ? t : null;
 }
 
 // --- your own events ---------------------------------------------------------

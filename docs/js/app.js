@@ -45,9 +45,19 @@ const keyOf = (e) => (e.mine ? `m:${e.id}` : `e:${e.id}`);
 
 // --- data ----------------------------------------------------------------------
 
+// The types before "known types" were remembered (Film was added after).
+const FIRST_TYPES = ['rave', 'concert', 'market', 'arts', 'festival', 'stage', 'sports', 'tours', 'other'];
+
 function setData(data) {
   state.data = data;
   if (Array.isArray(data?.types) && data.types.length) state.types = data.types;
+  // A type added since you chose yours (e.g. Film) starts switched on.
+  if (state.selected) {
+    const known = store.getKnownTypes() || FIRST_TYPES;
+    const fresh = state.types.map((t) => t.id).filter((id) => !known.includes(id));
+    if (fresh.length) state.selected = [...state.selected, ...fresh];
+    store.setTypes(state.selected, state.types.map((t) => t.id));
+  }
   indexEvents();
 }
 
@@ -707,7 +717,7 @@ function saveFilters() {
   state.onlyLiked = $('#only-liked').checked;
   const ids = $$('#type-list input:checked').map((i) => i.value);
   state.selected = ids;
-  store.setTypes(ids);
+  store.setTypes(ids, state.types.map((t) => t.id));
   render();
 }
 
@@ -888,7 +898,7 @@ function wire() {
     // First launch closed without choosing: show everything (changeable later).
     if (state.selected == null) {
       state.selected = state.types.map((t) => t.id);
-      store.setTypes(state.selected);
+      store.setTypes(state.selected, state.types.map((t) => t.id));
       render();
     }
   });
