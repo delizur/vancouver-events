@@ -271,7 +271,7 @@ function timeGrid(days, evs, { day = false } = {}) {
     for (const p of per) html += `<div>${p.allday.map((e) => chip(e, { time: false, sub: day })).join('')}</div>`;
     html += '</div>';
   }
-  html += `<div class="tg-body"><div class="tg-hours">${Array.from({ length: hours }, (_, i) => `<div>${i ? fmtTime(`${String(startH + i).padStart(2, '0')}:00`) : ''}</div>`).join('')}</div>`;
+  html += `<div class="tg-body"><div class="tg-hours">${Array.from({ length: hours }, (_, i) => `<div>${fmtTime(`${String(startH + i).padStart(2, '0')}:00`)}</div>`).join('')}</div>`;
   const now = vancouverNow();
   days.forEach((d, i) => {
     html += `<div class="tg-col${d === t ? ' is-today' : ''}" style="height:calc(var(--hour) * ${hours})">`;

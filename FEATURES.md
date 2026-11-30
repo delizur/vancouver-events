@@ -7,7 +7,6 @@ still to do (TODO, at the top). Newest first in each section. Updated with every
 
 Features still to add. In progress first, then saved for later.
 
-- [ ] **All-day events running into the morning in day view** *(waiting on a screenshot)*: couldn't reproduce on Nov 30 data; the all-day row already grows to fit.
 - [ ] **Film festivals in season:** VAFF, the Jewish, Latin American and Mountain film festivals sell through Elevent, whose data service blocks bots, so their own festival pages need a reader each when their programmes are out. DOXA and the Short Film Festival (Eventive) need an API key that isn't ours to use. The Queer Film Festival's robots.txt blocks us.
 - [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
 - [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
@@ -54,6 +53,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **All-day row clearly separate from the hours.** The first hour is labelled (an event at 7 am no longer looks like a fourth all-day event), with a gap below the all-day row and a shaded background for it. |
 | 2026-11-30 | **Motion between months, weeks and days.** Next and previous slide in from the side you're going to. A swipe drags the calendar with your finger, then the next one slides in, or springs back if the swipe was short. Switching Month / Week / Day zooms a little. Off when the phone asks for reduced motion. |
 | 2026-11-30 | **Several ticket listings for one event.** When more than one ticket page sells the same event (Showpass, a venue's own site, a ticket seller), it stays one event on the calendar. Its details have a swipeable "N ticket listings" section, each card with that page's name, time, price, a short description and its own tickets button. Mentions like Instagram posts or listing sites stay as plain "Also listed on" links. This also merges one outing sold under several names: five Showpass pages for the same 8 pm Christmas cruise on the Burrard Queen. |
 | 2026-11-30 | **"Arts workshop / art crawl" renamed "Art / workshops".** |
