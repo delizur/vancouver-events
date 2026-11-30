@@ -26,5 +26,9 @@
   "thisweekinvan": {
     "test": true,
     "note": "OCR text of one real This Week in Van slide (screenshot shared 2026-11-29) plus one invented [TEST] slide."
+  },
+  "venues": {
+    "test": true,
+    "note": "Real listings copied on 2026-11-29: the first few events of the Vogue Theatre and Biltmore Cabaret AdmitONE feeds, and three Hollywood Theatre list items with two of their event pages (trimmed)."
   }
 }

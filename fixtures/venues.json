@@ -1,0 +1,171 @@
+{
+ "sites": [
+  {
+   "site": {
+    "name": "Vogue Theatre",
+    "reader": "admitone",
+    "venueId": "5f2c38d8b49c2246483017d7",
+    "address": "918 Granville St, Vancouver",
+    "hints": [
+     "live music"
+    ]
+   },
+   "data": {
+    "events": [
+     {
+      "title": "Yung Gravy",
+      "venue": "Vogue Theatre",
+      "city": "Vancouver",
+      "event_image": "https://assets.nuwebgroup.com/public/media/production/5694747/conversions/FTt7WiWmjYhE6GPG-thumb.jpg",
+      "promoter_presents": "RAPSEASON, MRG Live",
+      "event_date": "November 29th, 2026",
+      "doors": "6:00 PM",
+      "age_limit": "All ages",
+      "url": "https://admitone.com/events/yung-gravy-vancouver-174986",
+      "artist": "Yung Gravy",
+      "price_range": "Free",
+      "sold_out": false,
+      "cancelled": false,
+      "new_event": false,
+      "sort_date": "2026-11-30T03:00:00.000Z"
+     },
+     {
+      "title": "Song Dongye",
+      "venue": "Vogue Theatre",
+      "city": "Vancouver",
+      "event_image": "https://assets.nuwebgroup.com/public/media/production/6044144/conversions/stjkHw4JClXZcUbQ-thumb.jpg",
+      "promoter_presents": "LUCID Live Music, AIVN, Tempoflow Present",
+      "event_date": "December 2nd, 2026",
+      "doors": "6:00 PM",
+      "age_limit": "All ages",
+      "url": "https://admitone.com/events/song-dongye-vancouver-179378",
+      "artist": "",
+      "price_range": "Free",
+      "sold_out": false,
+      "cancelled": false,
+      "new_event": false,
+      "sort_date": "2026-12-03T03:00:00.000Z"
+     },
+     {
+      "title": "Storytelling Championship",
+      "venue": "Vogue Theatre",
+      "city": "Vancouver",
+      "event_image": "https://assets.nuwebgroup.com/public/media/production/4473360/conversions/v2cYKzlRfq4iPl01-thumb.jpg",
+      "promoter_presents": "Queen of Crows",
+      "event_date": "December 3rd, 2026",
+      "doors": "6:00 PM",
+      "age_limit": "All ages",
+      "url": "https://admitone.com/events/storytelling-championship-vancouver-154212",
+      "artist": "",
+      "price_range": "Free",
+      "sold_out": false,
+      "cancelled": false,
+      "new_event": false,
+      "sort_date": "2026-12-04T03:00:00.000Z"
+     },
+     {
+      "title": "Choir! Choir! Choir! Un-Silent Night",
+      "venue": "Vogue Theatre",
+      "city": "Vancouver",
+      "event_image": "https://assets.nuwebgroup.com/public/media/production/4891597/conversions/G03NGfGIWKp1vXVZ-thumb.jpg",
+      "promoter_presents": "MRG Live",
+      "event_date": "December 4th, 2026",
+      "doors": "6:00 PM",
+      "age_limit": "All ages",
+      "url": "https://admitone.com/events/choir-choir-choir-vancouver-161816",
+      "artist": "Choir! Choir! Choir!",
+      "price_range": "Free",
+      "sold_out": false,
+      "cancelled": false,
+      "new_event": false,
+      "sort_date": "2026-12-05T03:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "site": {
+    "name": "Biltmore Cabaret",
+    "reader": "admitone",
+    "venueId": "5f2c38d8b49c2246483017df",
+    "address": "2755 Prince Edward St, Vancouver",
+    "hints": [
+     "live music"
+    ]
+   },
+   "data": {
+    "events": [
+     {
+      "title": "Sorry We're Funny: The History of Vancouver Comedy",
+      "venue": "Biltmore Cabaret",
+      "city": "Vancouver",
+      "event_image": "https://assets.nuwebgroup.com/public/media/production/5992908/conversions/EVT0KbH4vDheeLtU-thumb.jpg",
+      "promoter_presents": "MRG Live",
+      "event_date": "November 29th, 2026",
+      "doors": "6:00 PM",
+      "age_limit": "19+",
+      "url": "https://admitone.com/events/sorry-were-funny-vancouver-179115",
+      "artist": "",
+      "price_range": "Free",
+      "sold_out": false,
+      "cancelled": false,
+      "new_event": false,
+      "sort_date": "2026-11-30T03:00:00.000Z"
+     },
+     {
+      "title": "Father Of Peace",
+      "venue": "Biltmore Cabaret",
+      "city": "Vancouver",
+      "event_image": "https://assets.nuwebgroup.com/public/media/production/5297722/conversions/G3fp5uiIBlhlaGsR-thumb.jpg",
+      "promoter_presents": "MRG Live",
+      "event_date": "December 5th, 2026",
+      "doors": "6:00 PM",
+      "age_limit": "19+",
+      "url": "https://admitone.com/events/father-of-peace-vancouver-169437",
+      "artist": "Father of Peace",
+      "price_range": "Free",
+      "sold_out": false,
+      "cancelled": false,
+      "new_event": false,
+      "sort_date": "2026-12-06T02:30:00.000Z"
+     },
+     {
+      "title": "Jordan Jensen",
+      "venue": "Biltmore Cabaret",
+      "city": "Vancouver",
+      "event_image": "https://assets.nuwebgroup.com/public/media/production/6491351/conversions/YP630AfrUPKRMoxS-thumb.jpg",
+      "promoter_presents": "MRG Live",
+      "event_date": "January 8th, 2027",
+      "doors": "5:00 PM",
+      "age_limit": "19+",
+      "url": "https://admitone.com/events/jordan-jensen-vancouver-185503",
+      "artist": "Jordan Jensen",
+      "price_range": "Free",
+      "sold_out": true,
+      "cancelled": false,
+      "new_event": false,
+      "sort_date": "2027-01-09T02:00:00.000Z"
+     }
+    ]
+   }
+  },
+  {
+   "site": {
+    "name": "Hollywood Theatre",
+    "reader": "webflow",
+    "url": "https://www.hollywoodtheatre.ca/events",
+    "address": "3123 W Broadway, Vancouver",
+    "hints": [
+     "live music"
+    ]
+   },
+   "data": {
+    "list": "<div role=\"listitem\" class=\"w-dyn-item\"><div class=\"event_item-2\"><a href=\"/events/kits-joy-on-broadway-9htzi\" class=\"blog49_item-content-2 w-inline-block\"><div class=\"image-wrapper-16-9-2\"><div class=\"event7_date-wrapper\"><div class=\"text-style-allcaps\">Nov</div><div class=\"heading-style-h4 text-weight-light\">29</div></div></div><div class=\"margin-top margin-xsmall\"><div fs-cmsnest-collection=\"categories\" fs-cmsnest-element=\"nest-target\" class=\"event7_meta-wrapper\"></div></div><div class=\"margin-top\"><div fs-cmsfilter-field=\"name\" class=\"heading-small-3\">Kits Joy on Broadway</div></div></a><a href=\"https://app.opendate.io/e/kits-joy-on-broadway-november-29-2026-677430\" target=\"_blank\" class=\"button button-small w-button\">Get Tickets</a></div></div>\n<div role=\"listitem\" class=\"w-dyn-item\"><div class=\"event_item-2\"><a href=\"/events/dj-raphi\" class=\"blog49_item-content-2 w-inline-block\"><div class=\"image-wrapper-16-9-2\"><div class=\"event7_date-wrapper\"><div class=\"text-style-allcaps\">Nov</div><div class=\"heading-style-h4 text-weight-light\">30</div></div></div><div class=\"margin-top margin-xsmall\"><div fs-cmsnest-collection=\"categories\" fs-cmsnest-element=\"nest-target\" class=\"event7_meta-wrapper\"></div></div><div class=\"margin-top\"><div fs-cmsfilter-field=\"name\" class=\"heading-small-3\">DJ Raphi</div></div></a><a href=\"https://www.ticketmaster.ca/event/110064F68F22613F\" target=\"_blank\" class=\"button button-small w-button\">Get Tickets</a></div></div>\n<div role=\"listitem\" class=\"w-dyn-item\"><div class=\"event_item-2\"><a href=\"/events/the-jayhawks\" class=\"blog49_item-content-2 w-inline-block\"><div class=\"image-wrapper-16-9-2\"><div class=\"event7_date-wrapper\"><div class=\"text-style-allcaps\">Dec</div><div class=\"heading-style-h4 text-weight-light\">02</div></div></div><div class=\"margin-top margin-xsmall\"><div fs-cmsnest-collection=\"categories\" fs-cmsnest-element=\"nest-target\" class=\"event7_meta-wrapper\"></div></div><div class=\"margin-top\"><div fs-cmsfilter-field=\"name\" class=\"heading-small-3\">The Jayhawks</div></div></a><a href=\"https://admitone.com/events/vancouver/pro/concerts/hollywood-theatre/the-jayhawks/the-jayhawks/6a30bfe50cad2a60f73feeff\" target=\"_blank\" class=\"button button-small w-button\">Get Tickets</a></div></div>",
+    "pages": {
+     "https://www.hollywoodtheatre.ca/events/kits-joy-on-broadway-9htzi": "<div class=\"heading-small\">Sunday, November 29, 2026</div></div><div class=\"margin-bottom margin-medium\"><div class=\"event_times-wrapper\"><div class=\"padding-right padding-tiny\">Doors</div><div>12m</div><div class=\"times_text-divider w-condition-invisible\">•</div><div class=\"padding-right padding-tiny w-condition-invisible\">Show</div><div class=\"w-dyn-bind-empty\"></div></div></div><div class=\"margin-bottom margin-small\"><div class=\"button-group\"><a href=\"https://app.opendate.io/e/kits-joy-on-broadway-november-29-2026-677430\" target=\"_blank\" class=\"button max-width-small w-inline-block\"><div>Get Tickets</div></a></div></div><div class=\"margin-bottom margin-small\"><div class=\"button-group\"><a data-w-id=\"84078661-b845-7cf2-010b-c591012c5835\" href=\"#\" class=\"button invert-colors max-width-small w-button\">RESERVE A TABLE</a></div></div><div class=\"margin-bottom margin-small w-condition-invisible\"><div class=\"text-size-tiny text-style-italic\">All tables have been booked for this event - for any inquiries, or to be added to the waitlist, <span data-w-id=\"bcdaa6a5-c40a-a883-cde5-c921ccfae97b\" class=\"text-style-link\">click here</span></div></div></div></div><div id=\"w-node-_30bd789a-a5f3-411d-2c0b-5b7cfd98d2bf-59835096\" class=\"event_content\"><div class=\"margin-bottom margin-small\"></div><div class=\"text-rich-text w-richtext\"><p><strong>The West Broadway BIA</strong></p><h2><strong>Kits Joy on Broadway</strong></h2><p>It’s time for holiday magic on Broadway at the beautiful Hollywood Theatre! Enjoy photos with Santa and Mrs. Claus, community booths, merchant prizes, music</p><p>performances by Will’s Jams, and a rockin’ holiday dance party with Rock’N’Beau, and the holiday movie feature <strong>“Elf”!</strong></p><p>Proceeds from ticket sales will be donated to Kitsilano Neighbourhood House and West Side Family Place, providing valuable programs and services for the community ❤️</p><p>Merry thanks to our community sponsors (on Santa’s nice list!) for making the event possible: Safeway, Scotiabank and Michael Tudorie Real Estate Marketing</p><p><strong>DATE:</strong></p><p>Sunday, November 29th</p><p><strong>TIME:</strong></p><p>12pm to 4pm:</p><ul role=\"list\"><li>Santa photos and activities, dance party and music performances: <strong>12pm to 4pm</strong></li><li>Pre-show announcements and holiday movie: <strong>2pm to 4pm</strong></li></ul><p><strong>MOVIE</strong>: <strong>Elf (2003)</strong></p><p>A man raised by Santa&#x27;s elves travels from the North Pole to New York City to meet his biological father, who doesn&#x27;t know he exists and is in desperate need of some Christmas spirit.</p><p><strong>LOCATION:</strong></p><p>Hollywood Theatre, 3123 W. Broadway</p><p><strong>TICKETS:</strong></p><p>Admission is free for children under 2 years of age. <strong>Please select free add on at check-out.</strong></p><p>Enjoy the show! ✨</p><p>For more info and other merry updates, please visit us at</p><p>https://kitsonbroadway.com/whatsnew/ and @kitsonbraodway on Insta and FB ☃️</p><p>‍</p></div>",
+     "https://www.hollywoodtheatre.ca/events/dj-raphi": "<div class=\"heading-small\">Monday, November 30, 2026</div></div><div class=\"margin-bottom margin-medium\"><div class=\"event_times-wrapper\"><div class=\"padding-right padding-tiny\">Doors</div><div>5PM </div><div class=\"times_text-divider w-condition-invisible\">•</div><div class=\"padding-right padding-tiny w-condition-invisible\">Show</div><div class=\"w-dyn-bind-empty\"></div></div></div><div class=\"margin-bottom margin-small\"><div class=\"button-group\"><a href=\"https://www.ticketmaster.ca/event/110064F68F22613F\" target=\"_blank\" class=\"button max-width-small w-inline-block\"><div>Get Tickets</div></a></div></div><div class=\"margin-bottom margin-small\"><div class=\"button-group\"><a data-w-id=\"84078661-b845-7cf2-010b-c591012c5835\" href=\"#\" class=\"button invert-colors max-width-small w-button\">RESERVE A TABLE</a></div></div><div class=\"margin-bottom margin-small w-condition-invisible\"><div class=\"text-size-tiny text-style-italic\">All tables have been booked for this event - for any inquiries, or to be added to the waitlist, <span data-w-id=\"bcdaa6a5-c40a-a883-cde5-c921ccfae97b\" class=\"text-style-link\">click here</span></div></div></div></div><div id=\"w-node-_30bd789a-a5f3-411d-2c0b-5b7cfd98d2bf-59835096\" class=\"event_content\"><div class=\"margin-bottom margin-small\"></div><div class=\"text-rich-text w-richtext\"><p>Live Nation Presents</p><h2><strong>DJ Raphi - HYPE TOUR 2.0</strong></h2></div>"
+    }
+   }
+  }
+ ]
+}

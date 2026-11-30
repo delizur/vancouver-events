@@ -32,6 +32,39 @@
         "election outreach"
       ]
     },
+    "venues": {
+      "enabled": true,
+      "sites": [
+        {
+          "name": "Vogue Theatre",
+          "reader": "admitone",
+          "venueId": "5f2c38d8b49c2246483017d7",
+          "address": "918 Granville St, Vancouver",
+          "hints": [
+            "live music"
+          ]
+        },
+        {
+          "name": "Biltmore Cabaret",
+          "reader": "admitone",
+          "venueId": "5f2c38d8b49c2246483017df",
+          "address": "2755 Prince Edward St, Vancouver",
+          "hints": [
+            "live music"
+          ]
+        },
+        {
+          "name": "Hollywood Theatre",
+          "reader": "webflow",
+          "url": "https://www.hollywoodtheatre.ca/events",
+          "address": "3123 W Broadway, Vancouver",
+          "hints": [
+            "live music"
+          ]
+        }
+      ],
+      "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) or webflow (needs url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."
+    },
     "ical": {
       "enabled": true,
       "feeds": [],

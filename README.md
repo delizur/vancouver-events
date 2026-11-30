@@ -187,6 +187,22 @@ Some venue and promoter websites offer an iCal feed (look for "Subscribe",
 Only add feeds the site offers for subscribing; the collector checks each
 site's robots.txt before reading it.
 
+## Venue websites
+
+Venues without a feed are read from their own event lists
+(`sources.venues.sites` in `config.json`), with a small reader for each kind
+of website:
+
+| Reader | Venues | How |
+|---|---|---|
+| `admitone` | Vogue Theatre, Biltmore Cabaret | The list the venue's site loads from AdmitONE, its ticket seller (`venueId` is in the venue's events page). One request per venue. |
+| `webflow` | Hollywood Theatre | The event list page, plus each event's page for the year and door/show time (remembered for 3 days in `cache/venue-pages.json`). |
+
+The refresh panel shows a count per venue. A venue that suddenly shows an
+error or very few events has probably changed its website, and its reader
+needs updating. `"enabled": false` skips a venue. Door times are marked as
+such. When a page gives no clear time, the event shows "Time not listed".
+
 ## Install it on your Android phone
 
 1. Open **https://delizur.github.io/vancouver-events/** in **Chrome**.

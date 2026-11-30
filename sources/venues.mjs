@@ -1,0 +1,74 @@
+// Venue websites (config.json sources.venues.sites). Each site names a
+// "reader" for the way its website lists events:
+//   admitone - the venue's list comes from AdmitONE, its ticket seller
+//   webflow  - a Webflow event list plus one page per event
+// One venue failing doesn't stop the others; the message lists each venue's
+// count, so a venue whose website changed shows up as a problem.
+
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { sleep } from '../lib/http.mjs';
+import * as admitone from '../lib/venues/admitone.mjs';
+import * as webflow from '../lib/venues/webflow.mjs';
+
+export const id = 'venues';
+export const name = 'Venue websites';
+export const keyName = null;
+export const fixture = 'venues.json';
+
+export const READERS = { admitone, webflow };
+const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
+const CACHE_DAYS = 30;
+
+export function sitesFor(ctx) {
+  return (ctx.config.sources?.[id]?.sites || []).filter((s) => s && s.name && READERS[s.reader] && s.enabled !== false);
+}
+
+export function notConfigured(ctx) {
+  return sitesFor(ctx).length ? null : 'No venue websites listed in config.json';
+}
+
+async function readCache(file) {
+  try {
+    return JSON.parse(await readFile(file, 'utf8'));
+  } catch {
+    return {};
+  }
+}
+
+export async function collect(ctx, { cacheFile = CACHE_FILE } = {}) {
+  const cache = await readCache(cacheFile);
+  const out = [];
+  const counts = [];
+  const problems = [];
+  for (const site of sitesFor(ctx)) {
+    try {
+      const events = await READERS[site.reader].collect(site, ctx, cache);
+      out.push(...events);
+      counts.push(`${site.name} ${events.length}`);
+    } catch (err) {
+      problems.push(`${site.name}: ${err.message}`);
+    }
+    await sleep(500);
+  }
+  // Forget event pages not seen for a month.
+  const keep = {};
+  for (const [k, v] of Object.entries(cache)) if (v?.at && Date.now() - Date.parse(v.at) <= CACHE_DAYS * 86400000) keep[k] = v;
+  await mkdir(path.dirname(cacheFile), { recursive: true });
+  await writeFile(cacheFile, JSON.stringify(keep, null, 1));
+
+  if (problems.length && !out.length) throw new Error(problems.join('; '));
+  out.warnings = [counts.join(', '), ...problems].filter(Boolean);
+  return out;
+}
+
+/** Fixture: { sites: [{ site, data }] } with each reader's saved page/feed. */
+export function parse(data, ctx) {
+  const out = [];
+  for (const { site, data: d } of data.sites || []) {
+    const s = { ...site, test: ctx.test };
+    out.push(...(s.reader === 'webflow' ? webflow.parse(d, s, ctx.from) : READERS[s.reader].parse(d, s)));
+  }
+  return out;
+}
