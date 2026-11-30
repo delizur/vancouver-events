@@ -7,6 +7,7 @@
 //   { "title": "...", "url": "https://...", "type": "other", "was": "rave" }
 
 import { readFile, writeFile } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { TYPES } from '../lib/classify.mjs';
@@ -46,7 +47,7 @@ async function main() {
   const plainFile = path.join(ROOT, 'docs', 'data', 'events.json');
   const encFile = path.join(ROOT, 'docs', 'data', 'events.enc.json');
   try {
-    if (process.env.DATA_PASSWORD) {
+    if (process.env.DATA_PASSWORD && existsSync(encFile)) {
       const key = await keyFromPassword(process.env.DATA_PASSWORD);
       const data = await decryptJson(JSON.parse(await readFile(encFile, 'utf8')), key);
       if (applyCorrections(data.events || [], updated)) await writeFile(encFile, JSON.stringify(await encryptJson(data, key)));

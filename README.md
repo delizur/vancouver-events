@@ -74,6 +74,10 @@ Collect events → Run workflow** once. The password is never written in the
 code; to change it, edit the secret and run the workflow again (every device
 will ask for the new one).
 
+**Currently off:** `"encrypt": false` in `config.json` publishes plain data
+even with the secret set (handy while the app is still being worked on).
+Set it to `true` and run the workflow to lock the calendar again.
+
 What it protects, and what it doesn't: anyone can still download the app's
 code and the encrypted files, but the events are unreadable without the
 password. `config.json` (accounts, search terms), `corrections.json` and

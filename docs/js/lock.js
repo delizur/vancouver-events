@@ -57,6 +57,7 @@ export async function fetchEvents(base, { fresh = false } = {}) {
   }
   const plain = await fetch(`${base}events.json`, { cache });
   if (!plain.ok) throw new Error(`HTTP ${plain.status}`);
+  store.set(PROTECTED, '0'); // not (or no longer) password-protected
   return plain.json();
 }
 

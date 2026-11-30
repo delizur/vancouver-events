@@ -1,0 +1,63 @@
+# Feature log
+
+What the Vancouver Events calendar can do, what we decided against, and what's
+saved for later. Newest first in each section. Updated with every change.
+
+## Done
+
+### Collecting events (runs every night on GitHub)
+
+| Added | Feature |
+|---|---|
+| 2026-11-29 | **Past events stay for 30 days.** Events used to vanish once they'd happened. Now each day's events stay on the calendar for a month (`daysBehind` in config.json). The past fills in day by day from Nov 29, when collection started. |
+| 2026-11-29 | **More venue Instagram accounts:** the.pearl.vancouver, redgateartssociety, greenautomusic. |
+| 2026-11-29 | **Unclear Instagram posts linked to listed events.** When a post clearly names an event that's already on the calendar, the post's link is added to that event. |
+| 2026-11-29 | **This Week in Van slides read with free OCR.** The text in its weekly listing images is read and turned into events. |
+| 2026-11-29 | **Web search (Tavily).** Up to 15 searches a day find event pages and read their event data. It respects robots.txt and skips sites that forbid bots. |
+| 2026-11-29 | **Instagram (official API).** Reads the event accounts listed in config.json. Posts without a clear date go to a "Check post for details" list. The access token renews itself weekly. |
+| 2026-11-29 | **Venue calendars and your private Bandsintown calendar.** Reads iCal feeds. Waiting on the `PRIVATE_ICAL_URL` secret. |
+| 2026-11-29 | **Showpass series split into separate dates.** Memberships, passes, fees and other non-events are left out. |
+| 2026-11-29 | **Types reviewed against real data.** Tours and food & drink were added, and one stray word in a description can no longer decide an event's type. |
+| 2026-11-29 | **Honest times.** Years are shown, multi-day and overnight events are shown properly, and "Time not listed" appears instead of a guess. Each source gets one link. |
+| 2026-11-29 | **Showpass, City of Vancouver, duplicate merging, automatic types.** The starting point. |
+
+### The app (website)
+
+| Added | Feature |
+|---|---|
+| 2026-11-29 | **Google Calendar.** Add any event to Google Calendar, export your events as a calendar file, and import a calendar file into My events. |
+| 2026-11-29 | **Full descriptions with "See more".** |
+| 2026-11-29 | **Password protection.** The data is encrypted with the `DATA_PASSWORD` secret. *Turned off for now* (`"encrypt": false`) to make troubleshooting easier; to be switched back on before the Android app. |
+| 2026-11-29 | **Menu with your lists** (Types, Liked, My events, Hidden, Fixed) and **vertical zoom** in week and day views. |
+| 2026-11-29 | **Like, hide and correct events.** A "wrong type" fix is sent as a GitHub issue and applied automatically. |
+| 2026-11-29 | **Centred, larger date in the top bar.** |
+| 2026-11-29 | **Calendar app:** month, week, day and list views, filters, dark mode, installable on a phone (PWA). |
+
+## Tried and removed
+
+| When | What | Why |
+|---|---|---|
+| 2026-11-29 | "Possible match" links on unclear Instagram posts, and web searches for them | The matches were mostly wrong, and 5 searches found nothing certain. Web search for posts can be turned back on with `postSearchesPerDay` in config.json. |
+
+## Decided against (for now)
+
+| What | Why |
+|---|---|
+| Resident Advisor, Bandsintown website, Eventbrite, Instagram website, Meetup | Their terms or robots.txt forbid bots. Meetup's API needs a paid Pro plan. |
+| Ticketmaster, SeatGeek | Kept off by choice. This also rules out the Commodore, Rogers Arena and Thunderbird Arena, whose sites block bots. |
+| Guilt & Co | Their Tockify calendar feed is blocked by Tockify's robots.txt. Skipped for now. |
+| Take Your Time Back | Closed in March 2026. |
+| Rewriting old data in the repository's history | Not needed for now. |
+| A public calendar subscription feed | Wouldn't help with RA or Bandsintown. |
+
+## In progress
+
+- **Venue website readers.** Biltmore Cabaret, Hollywood Theatre and Vogue Theatre first (same website system), then Fox Cabaret, The Cobalt and Malkin Bowl (Squarespace), the Rickshaw, the Rio, and the Orpheum and Queen Elizabeth Theatre (Civic Theatres).
+
+## Saved for later
+
+- **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it. Turn encryption back on first.
+- **Claude Haiku for flyers.** Read event flyers the free OCR can't (e.g. vancouverislame), and possibly help sort types. Depends on how well the OCR does.
+- **Classifier test set.** About 150 real events with the right type, to measure and improve automatic sorting before deciding on an AI model.
+- **Bandsintown alert emails.** Read your own Bandsintown emails from Gmail to add shows by artists you follow.
+- **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").

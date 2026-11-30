@@ -29,11 +29,11 @@ test('the same password always makes the same key (so a device stays unlocked)',
   assert.equal(a, b);
 });
 
-test('with DATA_PASSWORD set, the collector publishes only encrypted files', async () => {
+test('with DATA_PASSWORD set and encrypt on, the collector publishes only encrypted files', async () => {
   const dir = await mkdtemp(path.join(tmpdir(), 've-enc-'));
   try {
     // A live-style run limited to a source that needs no network (not set up).
-    await main(['--only', 'ical', '--out', dir, '--today', '2026-11-29'], { DATA_PASSWORD: '[TEST] pw' });
+    await main(['--only', 'ical', '--out', dir, '--today', '2026-11-29'], { DATA_PASSWORD: '[TEST] pw' }, { encrypt: true });
     const files = await readdir(dir);
     assert.ok(files.includes('events.enc.json'));
     assert.ok(!files.includes('events.json'), 'no plain copy');
@@ -44,10 +44,15 @@ test('with DATA_PASSWORD set, the collector publishes only encrypted files', asy
     const data = await decryptJson(enc, await keyFromPassword('[TEST] pw'));
     assert.ok(Array.isArray(data.events));
 
-    // Without the password the next run writes plain files and removes the encrypted one.
-    await main(['--only', 'ical', '--out', dir, '--today', '2026-11-29'], {});
+    // Encryption turned off (password still set): plain files, the encrypted one removed.
+    await main(['--only', 'ical', '--out', dir, '--today', '2026-11-29'], { DATA_PASSWORD: '[TEST] pw' }, { encrypt: false });
     const after = await readdir(dir);
     assert.ok(after.includes('events.json') && !after.includes('events.enc.json'));
+    assert.ok(!isEnvelope(JSON.parse(await readFile(path.join(dir, 'sources', 'ical.json'), 'utf8'))));
+
+    // Without the password: plain files too.
+    await main(['--only', 'ical', '--out', dir, '--today', '2026-11-29'], {}, { encrypt: true });
+    assert.ok((await readdir(dir)).includes('events.json'));
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

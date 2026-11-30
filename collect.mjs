@@ -228,10 +228,11 @@ function summaryMarkdown(out, { listEvents = true } = {}) {
   return lines.join('\n') + '\n';
 }
 
-export async function main(argv = process.argv.slice(2), env = process.env) {
+export async function main(argv = process.argv.slice(2), env = process.env, overrides = {}) {
   const a = args(argv);
-  const config = await readJson(path.join(ROOT, 'config.json'));
-  if (!config) throw new Error('config.json is missing or not valid JSON');
+  const fromFile = await readJson(path.join(ROOT, 'config.json'));
+  if (!fromFile) throw new Error('config.json is missing or not valid JSON');
+  const config = { ...fromFile, ...overrides }; // overrides: tests only
 
   const outDir = path.resolve(ROOT, a.out || (a.offline ? 'sample-output' : 'docs/data'));
   const today = a.today || todayLocal();
@@ -249,8 +250,10 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   await mkdir(path.join(outDir, 'sources'), { recursive: true });
 
   // With the DATA_PASSWORD secret set, everything published is encrypted
-  // (the website asks for the password to read it).
+  // (the website asks for the password to read it), unless config.json has
+  // "encrypt": false. The password is still used to read older encrypted files.
   const key = env.DATA_PASSWORD && !a.offline ? await keyFromPassword(env.DATA_PASSWORD) : null;
+  const encrypt = key && config.encrypt !== false;
   const load = async (file) => {
     const v = existsSync(file) ? await readJson(file) : null;
     if (!isEnvelope(v)) return v;
@@ -261,7 +264,7 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
       return null; // password changed: start fresh
     }
   };
-  const save = async (file, value) => writeFile(file, JSON.stringify(key ? await encryptJson(value, key) : value, null, key ? 0 : 1));
+  const save = async (file, value) => writeFile(file, JSON.stringify(encrypt ? await encryptJson(value, key) : value, null, encrypt ? 0 : 1));
 
   const selected = SOURCES.filter((s) => !a.only || s.id === a.only);
   const perSource = [];
@@ -301,13 +304,13 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
   const previousOut = (await load(path.join(outDir, 'events.enc.json'))) || (await load(path.join(outDir, 'events.json')));
   const out = buildOutput(perSource, ctx, previousOut?.events || []);
   // events.enc.json when protected, events.json otherwise (never both).
-  const [name, other] = key ? ['events.enc.json', 'events.json'] : ['events.json', 'events.enc.json'];
+  const [name, other] = encrypt ? ['events.enc.json', 'events.json'] : ['events.json', 'events.enc.json'];
   await save(path.join(outDir, name), out);
   await rm(path.join(outDir, other), { force: true });
-  console.log(`\nWrote ${out.events.length} events to ${path.relative(ROOT, path.join(outDir, name))}${key ? ' (encrypted)' : ''}`);
+  console.log(`\nWrote ${out.events.length} events to ${path.relative(ROOT, path.join(outDir, name))}${encrypt ? ' (encrypted)' : ''}`);
 
   // The Actions log of a public repository is public: no event list when protected.
-  const md = summaryMarkdown(out, { listEvents: !key });
+  const md = summaryMarkdown(out, { listEvents: !encrypt });
   if (env.GITHUB_STEP_SUMMARY) await appendFile(env.GITHUB_STEP_SUMMARY, md);
   else if (a.offline) await writeFile(path.join(outDir, 'summary.md'), md);
 
