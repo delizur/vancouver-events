@@ -9669,7 +9669,7 @@
   {
    "id": "47191dc7ee34c0d7",
    "title": "42nd Street",
-   "type": "other",
+   "type": "stage",
    "date": "2026-12-10",
    "start": "19:30",
    "end": "19:30",
@@ -9694,7 +9694,8 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "97891072d2ca8f71",

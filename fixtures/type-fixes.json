@@ -30,6 +30,16 @@
    "url": "https://www.broadwayworld.com/vancouver/regional/Jack-and-the-Beanstalk-4391753",
    "expected": "stage",
    "added": "2026-11-30"
+  },
+  {
+   "title": "42nd Street",
+   "description": "A Tony Award-Winning, tap-dancing musical spectacular! Peggy Sawyer is a small-town girl with big Broadway dreams. When she arrives in New York City, she lands her first role in a glitzy new musical on Broadway. When the show’s leading lady breaks her ankle just before opening night, Peggy gets her chance in the spotlight and shines. 42nd Street is full of Broadway toe-tapping songs, including “Forty-Second Street,” “We’re In the Money,” “Lullaby of Broadway,” and “Shuffle Off To Buffalo”. With...",
+   "hints": [],
+   "venue": "Gateway Theatre",
+   "source": "tavily",
+   "url": "https://www.broadwayworld.com/vancouver/regional/42nd-Street--4397062",
+   "expected": "stage",
+   "added": "2026-11-30"
   }
  ]
 }
