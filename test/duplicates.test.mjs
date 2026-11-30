@@ -51,3 +51,22 @@ test('not merged: different events at one venue, or one name at two venues', () 
   // Invented titles, unlabelled so the "[TEST]" label doesn't count as a shared word.
   assert.equal(dedupe([at('DJ', 'Aura Nightclub', '22:00'), at('DJ Snake', 'Aura Nightclub', '22:00')]).length, 2, 'too little to go on');
 });
+
+test('real leftovers from the Nov 30 run now merge', () => {
+  const at = (src, title, venue, start, extra = {}) => ev(src, src, `https://${src}.test/${encodeURIComponent(title)}`, { title, date: '2026-12-01', start, venue, ...extra });
+  // Showpass and a concert listing site, same arena, an hour apart.
+  assert.ok(sameEvent(at('showpass', 'Olivia Rodrigo - Rogers Arena', 'Rogers Arena Vancouver', '18:00'), at('tavily', 'Olivia Rodrigo: The Unraveled Tour', 'Rogers Arena', '19:00')));
+  assert.ok(sameEvent(at('tavily', 'An Evening with Lord Huron', 'Orpheum Theatre', '20:00'), at('tavily', 'Lord Huron @ Orpheum Theatre', 'Orpheum Theatre', '20:00')));
+  // Instagram gives no venue; Showpass and Instagram agree on 10 pm.
+  const ig = at('instagram', 'PYRAMIDO at SAGA Fridays 🔥🌴', null, '22:00');
+  assert.ok(sameEvent(at('showpass', 'PYRAMIDO AT AURA NIGHTCLUB (Dec 4)', 'Aura Nightclub', '22:00'), ig));
+  assert.ok(!sameEvent(at('showpass', 'PYRAMIDO AT AURA NIGHTCLUB (Dec 4)', 'Aura Nightclub', '20:00'), ig), 'two hours apart: maybe not');
+  assert.ok(!sameEvent(at('showpass', 'Karaoke at The Cobalt', 'The Cobalt', '22:00'), at('instagram', 'KARAOKE Fridays', null, '22:00')), 'a generic word is not a name');
+});
+
+test('not merged: weekly nights at two different bars or clubs (real Nov 2026 listings)', () => {
+  const at = (title, venue) => ev('instagram', 'Instagram @thisweekinvan', `https://www.instagram.com/p/${encodeURIComponent(title + venue)}/`, { title, date: '2026-11-28', venue });
+  assert.ok(!sameEvent(at('KARAOKE', "Donnellan's"), at('KARAOKE WEDNESDAY: For the Greater Vancouver Food Bank', "Hero's Welcome")));
+  assert.ok(!sameEvent(at('LATIN SATURDAYS (Reggaeton/Latin Infused Dance Party)', 'Aura Nightclub'), at('MANSION SATURDAYS', 'Mansion Nightclub')));
+  assert.ok(sameEvent(at('KARAOKE', 'Portside Pub'), at('KARAOKE WEDNESDAYS', 'Portside Pub')), 'same pub, same night: one event');
+});
