@@ -1,0 +1,4 @@
+{
+ "note": "Real events collected by this app whose type was corrected from the app (\"Wrong type?\"). expected = the type chosen; the rest is the event as collected. Added automatically by scripts/add-correction.mjs.",
+ "cases": []
+}

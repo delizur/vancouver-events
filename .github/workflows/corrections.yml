@@ -45,7 +45,7 @@ jobs:
         run: |
           git config user.name "events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add corrections.json docs/data
+          git add corrections.json docs/data fixtures/type-fixes.json
           if ! git diff --cached --quiet; then
             git commit -m "Type fix from issue #${{ github.event.issue.number }}"
             git pull --rebase --autostash

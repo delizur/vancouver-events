@@ -12,7 +12,7 @@ Features still to add. In progress first, then saved for later.
 - [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
 - [ ] **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it.
 - [ ] **Claude Haiku for flyers.** Read event flyers the free OCR can't (e.g. vancouverislame), and possibly help sort types. Depends on how well the OCR does.
-- [ ] **Classifier test set.** About 150 real events with the right type, to measure and improve automatic sorting before deciding on an AI model.
+- [ ] **Classifier test set.** Growing from your type fixes (fixtures/type-fixes.json); aim for about 150 real events with the right type before deciding on an AI model.
 - [ ] **Bandsintown alert emails.** Read your own Bandsintown emails from Gmail to add shows by artists you follow.
 
 ## Done
@@ -21,6 +21,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **More duplicates caught** (from the first unencrypted run). Olivia Rodrigo (Showpass and a concert site), Lord Huron, and Pyramido (Instagram gave no venue but the same 10 pm start). Two bars' weekly karaoke nights and two clubs' "Saturdays" are no longer mixed up. The sorter ignores "@ Venue" in titles. |
 | 2026-11-29 | **Stronger duplicate check, and the best listing leads.** Two listings on the same day at the same place and about the same time are merged when one's name is inside the other's, ignoring the venue's name and dates in titles ("Pyramido" and "PYRAMIDO AT AURA NIGHTCLUB (Dec 4)"). The merged event takes its title, type, time and first link from the best source: Showpass, then venue and ticket sites, then the City, calendars, web search, and Instagram last. |
 | 2026-11-29 | **The Cinematheque.** Every screening (about 80 through January) with director, year and running time. Rio and Hollywood screenings now come from the venues' own movie listings, and their other events are sorted as usual. Door times are written in lowercase everywhere ("8 pm · doors 7 pm"). |
 | 2026-11-29 | **VIFF.** Every showing at the VIFF Centre (about 115 over the next 10 weeks), with running times. It will also pick up the festival in the fall. |
@@ -47,6 +48,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Type fixes explain themselves.** When you send "Wrong type", the reply on the GitHub issue says why the event was sorted that way (points per type and the words or categories behind them, and how far short the right type was). The event is saved as a test case, and the tests report how many past fixes the rules now get right on their own (`node scripts/check-fixes.mjs` lists the rest). |
 | 2026-11-29 | **Door times shown.** "8 pm · doors 7 pm", or "doors 7 pm" when that's the only time. From the venues (Vogue, Biltmore, Hollywood) and from descriptions that say "Doors 7pm". Also added to Google Calendar exports. |
 | 2026-11-29 | **Back arrow in "+N more" lists.** An event opened from a "+N more" list has a back arrow to that list. |
 | 2026-11-29 | **Google Calendar.** Add any event to Google Calendar, export your events as a calendar file, and import a calendar file into My events. |

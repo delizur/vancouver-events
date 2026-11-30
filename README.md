@@ -30,6 +30,12 @@ same thing, and shown in an installable web app:
   pre-filled GitHub issue; tap **Submit new issue**. A small workflow adds it
   to `corrections.json` (only issues you open are used), fixes today's events
   and closes the issue. The collector applies these fixes every day.
+  Before closing, it replies on the issue with **why** the event was sorted
+  that way (the points each type got, and from which words or source
+  categories), and saves the event as a test case in
+  `fixtures/type-fixes.json`. `node scripts/check-fixes.mjs` (and the tests)
+  report how many past fixes the sorting rules now get right on their own;
+  the rules themselves are only changed by hand, checked against all of them.
 - **Refresh:** the refresh button loads the latest events and shows when each
   source last updated, with a link to run a fresh collection on GitHub.
 - **Add to my calendar:** the + button adds your own events (saved on this
