@@ -17,7 +17,7 @@ export const FALLBACK_TYPES = [
   { id: 'rave', label: 'Rave / club night', icon: 'headphones' },
   { id: 'concert', label: 'Concert / live music', icon: 'guitar' },
   { id: 'market', label: 'Market / craft fair', icon: 'basket' },
-  { id: 'arts', label: 'Arts workshop / art crawl', icon: 'palette' },
+  { id: 'arts', label: 'Art / workshops', icon: 'palette' },
   { id: 'festival', label: 'Festival / community', icon: 'tent' },
   { id: 'stage', label: 'Comedy / theatre', icon: 'masks' },
   { id: 'film', label: 'Film / movies', icon: 'film' },

@@ -48,6 +48,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **"Arts workshop / art crawl" renamed "Art / workshops".** |
 | 2026-11-30 | **Type fixes explain themselves.** When you send "Wrong type", the reply on the GitHub issue says why the event was sorted that way (points per type and the words or categories behind them, and how far short the right type was). The event is saved as a test case, and the tests report how many past fixes the rules now get right on their own (`node scripts/check-fixes.mjs` lists the rest). |
 | 2026-11-29 | **Door times shown.** "8 pm · doors 7 pm", or "doors 7 pm" when that's the only time. From the venues (Vogue, Biltmore, Hollywood) and from descriptions that say "Doors 7pm". Also added to Google Calendar exports. |
 | 2026-11-29 | **Back arrow in "+N more" lists.** An event opened from a "+N more" list has a back arrow to that list. |
