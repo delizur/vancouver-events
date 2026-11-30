@@ -315,7 +315,7 @@
   {
    "id": "ce328751d2781dc9",
    "title": "Theatresports™",
-   "type": "other",
+   "type": "stage",
    "date": "2026-09-04",
    "start": "21:00",
    "end": "22:30",
@@ -340,7 +340,8 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "fceaf064fed4435d",

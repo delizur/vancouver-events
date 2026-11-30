@@ -1,4 +1,15 @@
 {
  "note": "Real events collected by this app whose type was corrected from the app (\"Wrong type?\"). expected = the type chosen; the rest is the event as collected. Added automatically by scripts/add-correction.mjs.",
- "cases": []
+ "cases": [
+  {
+   "title": "Theatresports™",
+   "description": "<p>Two teams of highly skilled improv comedians vie for the laughs and support of audience judges. A high-energy, fast-paced and good-natured competition that will leave you wanting more. It’s Vancouver’s longest running show for over 45 years, so you can bet the comedy in this show is top notch!</p>\\n",
+   "hints": [],
+   "venue": "The Improv Centre",
+   "source": "tavily",
+   "url": "https://granvilleisland.com/event/theatresports-3/",
+   "expected": "stage",
+   "added": "2026-11-30"
+  }
+ ]
 }
