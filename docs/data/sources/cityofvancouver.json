@@ -1,1 +1,1830 @@
-{"encrypted":"vancouver-events","v":1,"z":"gzip","iv":"QUJ+LXux5n2tIkLp","data":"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"}
+{
+ "id": "cityofvancouver",
+ "name": "City of Vancouver",
+ "lastAttempt": "2026-11-30T06:52:42.742Z",
+ "lastSuccess": "2026-11-30T06:52:42.742Z",
+ "status": "ok",
+ "count": 49,
+ "message": null,
+ "events": [
+  {
+   "id": "7f2073c4bcda21ea",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-11-29",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339146"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "566a63bec3d1a540",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-11-30",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339147"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "a33cea72737ea225",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-01",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339148"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "a85bbd20841033f0",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-02",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339149"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "724b1c004b2e8648",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-03",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339150"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "7146d02648460ea3",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-04",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339151"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "e14454000d00bc16",
+   "title": "Clothing Swap",
+   "type": "market",
+   "date": "2026-12-05",
+   "start": "13:00",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Creekside Community Recreation Centre",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "Free"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Community\nCampaign, project, or topic: Share, reuse, repair events\nNeighbourhoods: All of Vancouver\nTicket price: Free\nRegistration website: https://www.eventbrite.ca/e/vancouver-community-clothing-swap-tickets-2005091681194?utm_campaign=social&utm_content=attendeeshare&utm_medium=discovery&utm_term=es1-listing-c&aff=ebdsshcopyurl\nOrganizer type: City of Vancouver\nOrganizer name: Solid Waste Services\nOrganizer email: reduce.waste@vancouver.ca\n\nJoin Threading Change and the City of Vancouver for an afternoon of clothing swapping at Creekside Community Centre, December 5th, 1-4pm.&#160;Clothing swaps are a fun, sustainable way to refresh your wardrobe without getting caught up in the fast fashion cycle, and it&#8217;s free!\n\nBring 1-10 pieces of gently used clothing, no socks or underwear. Please see the Eventbrite event posting for more details.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214471035"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Community",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "5078c69d28509d00",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-05",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339152"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "34ae602f09a18a8b",
+   "title": "National Day of Remembrance and Action on Violence Against Women",
+   "type": "festival",
+   "date": "2026-12-06",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Citywide Vancouver",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Community\nCampaign, project, or topic: Flag observance\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nLanguages: English\nOrganizer type: City of Vancouver\nOrganizer name: External Protocol\n\nCitywide, flags will be at half-mast in honour of&#160;National Day of Remembrance and Action on Violence Against Women.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D150182640"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Community",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "2f1032bc8f8035ad",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-06",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339153"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "34ea112f20f5b7ec",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-07",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339154"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "d8ebe3c5a8b8c924",
+   "title": "Silent Movie Mondays: Charlie Chaplin Shorts",
+   "type": "film",
+   "date": "2026-12-07",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "21"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Arts / film / exhibit\nNeighbourhoods: Downtown\nTicket price: 21\nBuy tickets: https://vancouvercivictheatres.com/events/vct-silent-movie-mondays-chaplin-shorts-dec-7-2026/\nOrganizer type: City of Vancouver\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/\nOrganizer email: vctpresents@vancouver.ca\n\nVancouver Civic Theatres presents Silent Movie Mondays, featuring classic silent films with live accompaniment on the historic Wurlitzer organ&#8212;the last theatre organ in Canada still performing in its original home.\n\nEnjoy a pre-show performance by the Gatsby Strutters Jazz Band , followed by the film with organists Michael Dirk and Koos Van Nieuwkoop . Afterward, Keith Blackmore of Vancouver Film School will lead a discussion on silent-era special effects with a special guest.\n\nThe Champion (1915), The Cure (1917) and The Adventurer (1917)\nThree of Charlie Chaplin's most beloved shorts showcasing his gift for physical comedy and comic mischief. The Champion follows an unlikely boxer who relies on clever tricks to survive in the ring. In The Cure, Charlie causes chaos at a health spa when his hidden supply of alcohol finds its way into the mineral waters, while The Adventurer sees Chaplin as an escaped convict attempting to blend into high society while staying one step ahead of the police.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D206229905"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Arts",
+    "film",
+    "exhibit",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "743e9a1912eb0682",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-08",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339155"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "68c3d0e27fa61418",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-09",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339156"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "42ecc9ea5685c661",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-10",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339157"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "18b29ad66263df4a",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-11",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339158"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "6d5e378e589df3e6",
+   "title": "Santa Swap",
+   "type": "market",
+   "date": "2026-12-12",
+   "start": "10:00",
+   "end": "13:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Douglas Park Community Centre",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "Free"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Community\nCampaign, project, or topic: Share, reuse, repair events\nNeighbourhoods: All of Vancouver\nTicket price: Free\nOrganizer type: City of Vancouver\nOrganizer name: Solid Waste Services\nOrganizer website: https://vancouver.ca/green-vancouver/share-reuse-and-repair.aspx\nOrganizer email: reduce.waste@vancouver.ca\n\nJoin us at this Santa-themed free swap and help your neighbours reduce & reuse this holiday season! At swap events folks give up items they no longer need and find things that will be of use to them. You don't need to bring something to take something! The swap will operate from 10:00am-1:00pm.\n\nGeneral guidelines:\nItems will be accepted from 10:00am-12:45pm.\nSize &#8211; each item will fit in a regular size grocery bag.\nCondition - in clean, good, working order.\nQuantity - bring 1-2 items, take up to 10 items.\n\nWhat to do when you arrive:\nStep 1 - If you have them, check-in your donated items with the event organizers.\nStep 2 - Browse the swap tables and select items you can use.\nStep 3 - Check-out your selected items with event organizers.\n\nWe reserve the right to refuse any item based on size, condition, and type.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214421119"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Community",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "48a6088e5a4c35dc",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-12",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339159"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "ec598a2e59b8b9b5",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-13",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339160"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "4cc04886cf711d49",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-14",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339161"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "278256fade012535",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-15",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339162"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "5fb6d7ca125c17a9",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-16",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339163"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "7256f19b412fb368",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-17",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339164"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "727d6d05cdb5961f",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-18",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339165"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "9d5895e8d294cb1c",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-19",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339166"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "6503ce1ba5130c42",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-20",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339167"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "a91749d0492e720e",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-21",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339168"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "30335b0149c55282",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-22",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339169"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "fd2805289ab65923",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-23",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339170"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "7abbb68aaf120db1",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-24",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339171"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "2f633e42cf0e22b0",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-25",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339172"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "c1bdd149fc989e59",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-26",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339173"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "a94992f6834acd60",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-27",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339174"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "f7a32e9c37f91467",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-28",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339175"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "51817c6b892e263c",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-29",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339176"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "e539ea6331ff2773",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-30",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339177"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "d81e7d4018487168",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2026-12-31",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339178"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "9b8f9325358528b4",
+   "title": "Vancouver Polar Bear Swim",
+   "type": "festival",
+   "date": "2027-01-01",
+   "start": "11:30",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "English Bay Beach",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nNeighbourhoods: West End\nOrganizer type: Vancouver Park Board\nOrganizer name: Parks and Recreation\nOrganizer website: https://vancouver.ca/polarbearswim\n\nJump into 2027 with a splash and take an invigorating dip in English Bay!\n\nCome and enjoy 2027 Vancouver Polar Bear Swim hosted by the Vancouver Board of Parks and Recreation.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D193452731"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "873eb9b653368b2f",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2027-01-01",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339179"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "f9b86443169edf76",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2027-01-02",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339180"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "14a8dcbdce1e3130",
+   "title": "VanDusen Festival of lights",
+   "type": "festival",
+   "date": "2027-01-03",
+   "start": "16:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Celebration / festival\nCampaign, project, or topic: Vandusen\nNeighbourhoods: All of Vancouver\nAudiences: All ages\nRegistration website: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nBuy tickets: https://vancouver.ca/parks-recreation-culture/festival-of-lights.aspx\nOrganizer type: Vancouver Park Board\nOrganizer name: VanDusen Botanical Garden\nOrganizer website: https://vancouver.ca/parks-recreation-culture/vandusen-botanical-garden.aspx\n\nVanDusen Festival of Lights\nNovember 27 to January 3 | 4pm to 10pm (last entry 9pm)\n\nStep into a botanical wonderland this holiday season at VanDusen Festival of Lights! Explore 15 acres illuminated by over one million twinkling lights and experience the magic of the season. Discover themed areas, savour tasty treats from a variety of food vendors, and watch the beloved Dancing Lights show every 20 minutes.\n\nSee event details at vandusenfestivaloflights.ca\n&#160;\n&#160;\n&#160;",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339181"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Celebration",
+    "festival",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "4ba4c637bbb5f11f",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": "tours",
+   "date": "2027-01-09",
+   "start": "11:00",
+   "end": "12:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Education / lecture\nNeighbourhoods: Downtown\nLanguages: English\nTicket price: $12.14\nBuy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92\nOrganizer type: City of Vancouver\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/events/orpheum-tours-2027/\nOrganizer email: vctpresents@vancouver.ca\n\nJoin VCT for a guided tour of the Orpheum, one of the most beautiful concert halls in North America. This designated National Historic Site of Canada first opened its doors on November 7, 1927.\n\nAll year long, Special Centennial Editions of these guided tours offer a closer look at the theatre&#8217;s architecture, backstage history, and evolution over the past century with newly added stories and historical details. Led by the BC Entertainment Hall of Fame and supported by Downtown Van, the 90-minute tours begin at the historic Granville Street box office, continuing through the theatre&#8217;s grand lobbies and opulent auditorium.\nReservations are strongly encouraged as tours frequently fill up in advance. Walk-up patrons will be accepted at the door as space permits.\n\nIMPORTANT DETAILS - PLEASE NOTE:\n&#8226;&#160; As this tour takes place in an operating theatre, some sections of the building may be inaccessible.\n&#8226;&#160; This tour includes walking and stair climbing .\n&#8226;&#160; Please meet tour guides at the Granville Street Entrance .\n&#8226;&#160; Photography is permitted, though this tour is not suited to photography groups or clubs.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543402"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "1fc8a28cd3b6afd0",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": "tours",
+   "date": "2027-01-09",
+   "start": "13:00",
+   "end": "14:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Education / lecture\nNeighbourhoods: Downtown\nLanguages: English\nTicket price: $12.14\nBuy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92\nOrganizer type: City of Vancouver\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/events/orpheum-tours-2027/\nOrganizer email: vctpresents@vancouver.ca\n\nJoin VCT for a guided tour of the Orpheum, one of the most beautiful concert halls in North America. This designated National Historic Site of Canada first opened its doors on November 7, 1927.\n\nAll year long, Special Centennial Editions of these guided tours offer a closer look at the theatre&#8217;s architecture, backstage history, and evolution over the past century with newly added stories and historical details. Led by the BC Entertainment Hall of Fame and supported by Downtown Van, the 90-minute tours begin at the historic Granville Street box office, continuing through the theatre&#8217;s grand lobbies and opulent auditorium.\nReservations are strongly encouraged as tours frequently fill up in advance. Walk-up patrons will be accepted at the door as space permits.\n\nIMPORTANT DETAILS - PLEASE NOTE:\n&#8226;&#160; As this tour takes place in an operating theatre, some sections of the building may be inaccessible.\n&#8226;&#160; This tour includes walking and stair climbing .\n&#8226;&#160; Please meet tour guides at the Granville Street Entrance .\n&#8226;&#160; Photography is permitted, though this tour is not suited to photography groups or clubs.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543404"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "05a7199b3167419a",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": "tours",
+   "date": "2027-01-23",
+   "start": "11:00",
+   "end": "12:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Education / lecture\nNeighbourhoods: Downtown\nLanguages: English\nTicket price: $12.14\nBuy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92\nOrganizer type: City of Vancouver\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/events/orpheum-tours-2027/\nOrganizer email: vctpresents@vancouver.ca\n\nJoin VCT for a guided tour of the Orpheum, one of the most beautiful concert halls in North America. This designated National Historic Site of Canada first opened its doors on November 7, 1927.\n\nAll year long, Special Centennial Editions of these guided tours offer a closer look at the theatre&#8217;s architecture, backstage history, and evolution over the past century with newly added stories and historical details. Led by the BC Entertainment Hall of Fame and supported by Downtown Van, the 90-minute tours begin at the historic Granville Street box office, continuing through the theatre&#8217;s grand lobbies and opulent auditorium.\nReservations are strongly encouraged as tours frequently fill up in advance. Walk-up patrons will be accepted at the door as space permits.\n\nIMPORTANT DETAILS - PLEASE NOTE:\n&#8226;&#160; As this tour takes place in an operating theatre, some sections of the building may be inaccessible.\n&#8226;&#160; This tour includes walking and stair climbing .\n&#8226;&#160; Please meet tour guides at the Granville Street Entrance .\n&#8226;&#160; Photography is permitted, though this tour is not suited to photography groups or clubs.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543406"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "fb226db313d6366e",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": "tours",
+   "date": "2027-01-23",
+   "start": "13:00",
+   "end": "14:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Education / lecture\nNeighbourhoods: Downtown\nLanguages: English\nTicket price: $12.14\nBuy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92\nOrganizer type: City of Vancouver\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/events/orpheum-tours-2027/\nOrganizer email: vctpresents@vancouver.ca\n\nJoin VCT for a guided tour of the Orpheum, one of the most beautiful concert halls in North America. This designated National Historic Site of Canada first opened its doors on November 7, 1927.\n\nAll year long, Special Centennial Editions of these guided tours offer a closer look at the theatre&#8217;s architecture, backstage history, and evolution over the past century with newly added stories and historical details. Led by the BC Entertainment Hall of Fame and supported by Downtown Van, the 90-minute tours begin at the historic Granville Street box office, continuing through the theatre&#8217;s grand lobbies and opulent auditorium.\nReservations are strongly encouraged as tours frequently fill up in advance. Walk-up patrons will be accepted at the door as space permits.\n\nIMPORTANT DETAILS - PLEASE NOTE:\n&#8226;&#160; As this tour takes place in an operating theatre, some sections of the building may be inaccessible.\n&#8226;&#160; This tour includes walking and stair climbing .\n&#8226;&#160; Please meet tour guides at the Granville Street Entrance .\n&#8226;&#160; Photography is permitted, though this tour is not suited to photography groups or clubs.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543405"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "66d1383440fc8b74",
+   "title": "Orpheum 100: Centennial Programming Lineup",
+   "type": "film",
+   "date": "2027-02-08",
+   "start": null,
+   "end": null,
+   "endDate": "2027-11-01",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "Orpheum Theater Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "Starting at $18.00"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Arts / film / exhibit\nNeighbourhoods: All of Vancouver\nTicket price: Starting at $18.00\nBuy tickets: https://vancouvercivictheatres.com/events/vct-presents-silent-movie-mondays-2027\nOrganizer type: Business\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/\nOrganizer email: sonu@workwithcraftedink.com\n\nThe Orpheum revisits its cinematic beginnings with four films originally released in 1927. Presented as part of VCT&#8217;s Silent Movie Mondays series, the screenings will feature live musical accompaniment on the theatre&#8217;s rare Wurlitzer organ, the last theatre organ in Canada still performing in its original home.\n• February 8, 2027, 7:30pm &#8211; My Best Girl (1927): A romantic comedy starring Canadian silent film icon Mary Pickford and Charles &#8220;Buddy&#8221; Rogers.\n\n• April 12, 2027, 7:30pm &#8211; The Kid Brother (1927): Stars Harold Lloyd as a young man determined to prove himself when con artists arrive in town.\n\n• June 7, 2027, 7:30pm &#8211; Chicago (1927): The sensational story of Roxie Hart, starring Phyllis Haver.\nSilent Movie Mondays: Special Centennial Edition\n• November 1, 2027, 7:30pm &#8211; Metropolis (1927): Fritz Lang&#8217;s landmark science fiction film, set in 2026, presented in collaboration with the Vancouver Bach Family of Choirs.The film will be accompanied by the Wurlitzer organ, a six-piece orchestra, and an 80-person choir.\nVCT Presents Orpheum Tours: 100th Anniversary Edition\nJanuary 9 & 23, February 20, March 6 & 20, 2027 | Tours at 11am & 1pm | Additional 2027 dates to be announced.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214603717"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Arts",
+    "film",
+    "exhibit",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "6429b7b4ebaaf1d5",
+   "title": "VCT Presents Silent Movie Mondays: My Best Girl (1927)",
+   "type": "film",
+   "date": "2027-02-08",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum 601 Smithe St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$24 - $34"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Arts / film / exhibit\nNeighbourhoods: Downtown\nTicket price: $24 - $34\nBuy tickets: https://www.ticketmaster.ca/silent-movie-mondays-my-best-girl-vancouver-british-columbia-02-08-2027/event/110065709A984332\nOrganizer type: City of Vancouver\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/events/vct-silent-movie-mondays-my-best-girl-feb-8-2027\nOrganizer email: vctpresents@vancouver.ca\n\nVCT Presents Silent Movie Mondays: Orpheum 100 Season\nMy Best Girl (1927)&#160; Starring Mary Pickford and Buddy Rogers\nOrganist: Michael Dirk\nStarring Canadian movie star Mary Pickford and Charles &#8220;Buddy&#8221; Rogers, this silent romantic comedy holds a special place in the Orpheum&#8217;s history.&#160; My Best Girl follows a&#160;department store's stock girl (Pickford) who falls in love with a co-worker (Rogers), the son of the store's manager. The feeling is mutual though he is engaged to a debutante and focusing on becoming successful without the influence of his father.&#160;Pickford and Rogers fell in love on set and eventually married in 1937.\n\nCelebrate 100 years of the Orpheum at Silent Movie Mondays! For this very special season, we&#8217;ll embark on a thrilling journey back to 1927, the year the theatre opened as a grand movie palace in the golden age of silent cinema. The Silent Movie Mondays: Orpheum 100 experience will also include additional vaudeville-inspired entertainment, a thematic photo booth, food & beverage specials, and more.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543428"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Arts",
+    "film",
+    "exhibit",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "da6fc03354d91708",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": "tours",
+   "date": "2027-02-20",
+   "start": "11:00",
+   "end": "12:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Education / lecture\nNeighbourhoods: Downtown\nLanguages: English\nTicket price: $12.14\nBuy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92\nOrganizer type: City of Vancouver\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/events/orpheum-tours-2027/\nOrganizer email: vctpresents@vancouver.ca\n\nJoin VCT for a guided tour of the Orpheum, one of the most beautiful concert halls in North America. This designated National Historic Site of Canada first opened its doors on November 7, 1927.\n\nAll year long, Special Centennial Editions of these guided tours offer a closer look at the theatre&#8217;s architecture, backstage history, and evolution over the past century with newly added stories and historical details. Led by the BC Entertainment Hall of Fame and supported by Downtown Van, the 90-minute tours begin at the historic Granville Street box office, continuing through the theatre&#8217;s grand lobbies and opulent auditorium.\nReservations are strongly encouraged as tours frequently fill up in advance. Walk-up patrons will be accepted at the door as space permits.\n\nIMPORTANT DETAILS - PLEASE NOTE:\n&#8226;&#160; As this tour takes place in an operating theatre, some sections of the building may be inaccessible.\n&#8226;&#160; This tour includes walking and stair climbing .\n&#8226;&#160; Please meet tour guides at the Granville Street Entrance .\n&#8226;&#160; Photography is permitted, though this tour is not suited to photography groups or clubs.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543407"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  },
+  {
+   "id": "35cc55bd52526fd5",
+   "title": "Orpheum Tours 100th Anniversary Edition",
+   "type": "tours",
+   "date": "2027-02-20",
+   "start": "13:00",
+   "end": "14:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum 884 Granville St, Vancouver",
+   "address": null,
+   "price": {
+    "min": null,
+    "max": null,
+    "currency": "CAD",
+    "text": "$12.14"
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Event type: Education / lecture\nNeighbourhoods: Downtown\nLanguages: English\nTicket price: $12.14\nBuy tickets: https://www.universe.com/events/orpheum-tours-tickets-RG4F92\nOrganizer type: City of Vancouver\nOrganizer name: Vancouver Civic Theatres\nOrganizer website: https://vancouvercivictheatres.com/events/orpheum-tours-2027/\nOrganizer email: vctpresents@vancouver.ca\n\nJoin VCT for a guided tour of the Orpheum, one of the most beautiful concert halls in North America. This designated National Historic Site of Canada first opened its doors on November 7, 1927.\n\nAll year long, Special Centennial Editions of these guided tours offer a closer look at the theatre&#8217;s architecture, backstage history, and evolution over the past century with newly added stories and historical details. Led by the BC Entertainment Hall of Fame and supported by Downtown Van, the 90-minute tours begin at the historic Granville Street box office, continuing through the theatre&#8217;s grand lobbies and opulent auditorium.\nReservations are strongly encouraged as tours frequently fill up in advance. Walk-up patrons will be accepted at the door as space permits.\n\nIMPORTANT DETAILS - PLEASE NOTE:\n&#8226;&#160; As this tour takes place in an operating theatre, some sections of the building may be inaccessible.\n&#8226;&#160; This tour includes walking and stair climbing .\n&#8226;&#160; Please meet tour guides at the Granville Street Entrance .\n&#8226;&#160; Photography is permitted, though this tour is not suited to photography groups or clubs.",
+   "image": null,
+   "sources": [
+    {
+     "name": "City of Vancouver",
+     "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D214543409"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Education",
+    "lecture",
+    "Staff submitted"
+   ],
+   "_typeFixed": false,
+   "_src": "cityofvancouver"
+  }
+ ]
+}
