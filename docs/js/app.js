@@ -384,9 +384,10 @@ function openDetail(e) {
     </div>`;
 
   const dlg = $('#detail');
+  const switching = dlg.dataset.ev !== keyOf(e); // another event (not a refresh after a like etc.)
   dlg.dataset.ev = keyOf(e);
   dlg.innerHTML = `<div class="sheet-in">
-    <div class="sheet-head"><h2 id="detail-title">${esc(e.title)}</h2><button class="icon-btn" data-close aria-label="Close">${icon('close')}</button></div>
+    <div class="sheet-head">${state.detailBack ? `<button class="icon-btn" data-back aria-label="Back to the list">${icon('left')}</button>` : ''}<h2 id="detail-title">${esc(e.title)}</h2><button class="icon-btn" data-close aria-label="Close">${icon('close')}</button></div>
     <div><span class="type-badge type-${typeOf(e)}">${icon(info.icon, { size: 16 })}${esc(info.label)}</span>${status}${testBadge} ${mineBadge}</div>
     ${fixedNote}${similar}
     ${actions}
@@ -396,7 +397,8 @@ function openDetail(e) {
     ${e.multipleDates ? '' : `<div class="link-row"><a class="link-btn" href="${esc(googleCalendarUrl(e))}" target="_blank" rel="noopener">${icon('calendar', { size: 16 })}Add to Google Calendar</a></div>`}
     ${e.mine ? `<div class="row gap"><span class="spacer"></span><button class="text-btn" data-edit="${esc(e.id)}">${icon('edit', { size: 16 })} Edit</button></div>` : ''}
   </div>`;
-  dlg.showModal();
+  if (!dlg.open) dlg.showModal();
+  if (switching) dlg.scrollTop = 0;
 }
 
 // Long descriptions show a preview with "See more" (the full text is kept).
@@ -486,9 +488,13 @@ function toast(msg) {
   t._timer = setTimeout(() => t.classList.remove('show'), 3000);
 }
 
-/** The events behind a "+N" block, as a list to pick from. */
+/**
+ * The events behind a "+N" block, as a list to pick from. An event opened
+ * from it gets a back arrow to this list (until the sheet is closed).
+ */
 function openList(list) {
   if (!list) return;
+  state.detailBack = list;
   const t = today();
   const first = list.events[0];
   const dlg = $('#detail');
@@ -496,7 +502,9 @@ function openList(list) {
     <div class="sheet-head"><h2 id="detail-title">${esc(fmtDate(list.date, t))} · from ${esc(fmtTime(first.start))}</h2><button class="icon-btn" data-close aria-label="Close">${icon('close')}</button></div>
     <div class="agenda list">${list.events.map((e) => chip(e, { sub: true })).join('')}</div>
   </div>`;
-  dlg.showModal();
+  delete dlg.dataset.ev; // a list, not one event
+  if (!dlg.open) dlg.showModal();
+  dlg.scrollTop = 0;
 }
 
 // --- type filters -----------------------------------------------------------------
@@ -856,6 +864,10 @@ function wire() {
         return;
       }
       if (ev.target.closest('[data-reload]')) refresh();
+      if (dlg.id === 'detail' && ev.target.closest('[data-back]')) {
+        openList(state.detailBack);
+        return;
+      }
       if (dlg.id === 'detail' && curate(ev, dlg)) return;
       if (dlg.id === 'filters' && filterAction(ev)) return;
       const k = ev.target.closest('[data-key]');
@@ -871,6 +883,7 @@ function wire() {
   $('#filters-form').addEventListener('submit', (ev) => {
     if (ev.submitter?.value === 'save') saveFilters();
   });
+  $('#detail').addEventListener('close', () => { state.detailBack = null; });
   $('#filters').addEventListener('close', () => {
     // First launch closed without choosing: show everything (changeable later).
     if (state.selected == null) {

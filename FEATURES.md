@@ -8,7 +8,6 @@ still to do (TODO, at the top). Newest first in each section. Updated with every
 Features still to add. In progress first, then saved for later.
 
 - [ ] **More venue website readers** *(in progress)*: Fox Cabaret, The Cobalt and Malkin Bowl (Squarespace), the Rickshaw, the Rio, and the Orpheum and Queen Elizabeth Theatre (Civic Theatres).
-- [ ] **Back arrow in "+N more" lists** *(in progress)*: from an event opened in a "+N more" list, go back to that list instead of only closing.
 - [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
 - [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
 - [ ] **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it.
@@ -40,6 +39,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-29 | **Back arrow in "+N more" lists.** An event opened from a "+N more" list has a back arrow to that list. |
 | 2026-11-29 | **Google Calendar.** Add any event to Google Calendar, export your events as a calendar file, and import a calendar file into My events. |
 | 2026-11-29 | **Full descriptions with "See more".** |
 | 2026-11-29 | **Password protection.** The data is encrypted with the `DATA_PASSWORD` secret. *Turned off for now* (`"encrypt": false`) to make troubleshooting easier; to be switched back on before the Android app. |
