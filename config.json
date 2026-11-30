@@ -61,9 +61,34 @@
           "hints": [
             "live music"
           ]
+        },
+        {
+          "name": "Fox Cabaret",
+          "reader": "squarespace",
+          "url": "https://www.foxcabaret.com/monthly-calendar-list",
+          "address": "2321 Main St, Vancouver",
+          "hints": []
+        },
+        {
+          "name": "The Cobalt",
+          "reader": "squarespace",
+          "url": "https://www.thecobalt.ca/calendar",
+          "address": "917 Main St, Vancouver",
+          "hints": [
+            "live music"
+          ]
+        },
+        {
+          "name": "Malkin Bowl",
+          "reader": "squarespace",
+          "url": "https://www.malkinbowl.com/upcoming",
+          "address": "610 Pipeline Rd, Stanley Park, Vancouver",
+          "hints": [
+            "live music"
+          ]
         }
       ],
-      "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) or webflow (needs url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."
+      "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."
     },
     "ical": {
       "enabled": true,

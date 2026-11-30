@@ -197,6 +197,7 @@ of website:
 |---|---|---|
 | `admitone` | Vogue Theatre, Biltmore Cabaret | The list the venue's site loads from AdmitONE, its ticket seller (`venueId` is in the venue's events page). One request per venue. |
 | `webflow` | Hollywood Theatre | The event list page, plus each event's page for the year and door/show time (remembered for 3 days in `cache/venue-pages.json`). |
+| `squarespace` | Fox Cabaret, The Cobalt, Malkin Bowl | The events page; times come from each listing's "Google Calendar" link (exact UTC times). The site's JSON and iCal views are blocked by robots.txt, so they aren't used. |
 
 The refresh panel shows a count per venue. A venue that suddenly shows an
 error or very few events has probably changed its website, and its reader

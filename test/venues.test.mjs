@@ -132,3 +132,23 @@ test('door times in descriptions, and how they are shown', () => {
   assert.equal(ev('20:00', 'Doors 1pm').doors, null, 'too early: not this show');
   assert.equal(ev('20:00', 'Doors 7pm', false).doors, null, 'source says no');
 });
+
+test('Squarespace venues: times from the calendar link, past listings skipped', () => {
+  const fox = raw.filter((r) => r.venue === 'Fox Cabaret');
+  assert.equal(fox.length, 5, 'the past listing is left out');
+  const party = fox.find((r) => r.title === 'Cheap Thrills Dance Party');
+  assert.deepEqual([party.date, party.start, party.endDate, party.end], ['2026-12-04', '22:30', '2026-12-05', '02:00']);
+  const malkin = find('Saint Levant');
+  assert.deepEqual([malkin.date, malkin.start, malkin.end], ['2027-05-12', '18:00', '22:00']);
+  assert.equal(malkin.description, null, '"BUY NOW" / "RSVP" link text is dropped');
+});
+
+test('sorting venue listings: promoters, comedy and decade nights', () => {
+  const c = (title, description, hints = []) => classify({ title, description, _hints: hints });
+  assert.equal(c('Ruby Haunt', 'MODO-LIVE presents Ruby Haunt with special guests.'), 'concert');
+  assert.equal(c('Mark Simmons', 'Just For Laughs VANCOUVER is proud to present Mark Simmons'), 'stage');
+  assert.equal(c('80s vs 90s Night', 'A throwback dance night'), 'rave');
+  assert.notEqual(c('[TEST] Canucks vs Oilers', ''), 'rave');
+  // A title that says what it is wins over "MRG Live presents".
+  assert.equal(c("Sorry We're Funny: The History of Vancouver Comedy", 'MRG Live presents\n19+', ['live music']), 'stage');
+});

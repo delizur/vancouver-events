@@ -2,6 +2,7 @@
 // "reader" for the way its website lists events:
 //   admitone - the venue's list comes from AdmitONE, its ticket seller
 //   webflow  - a Webflow event list plus one page per event
+//   squarespace - a Squarespace events page
 // One venue failing doesn't stop the others; the message lists each venue's
 // count, so a venue whose website changed shows up as a problem.
 
@@ -11,13 +12,14 @@ import { fileURLToPath } from 'node:url';
 import { sleep } from '../lib/http.mjs';
 import * as admitone from '../lib/venues/admitone.mjs';
 import * as webflow from '../lib/venues/webflow.mjs';
+import * as squarespace from '../lib/venues/squarespace.mjs';
 
 export const id = 'venues';
 export const name = 'Venue websites';
 export const keyName = null;
 export const fixture = 'venues.json';
 
-export const READERS = { admitone, webflow };
+export const READERS = { admitone, webflow, squarespace };
 const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
 const CACHE_DAYS = 30;
 
