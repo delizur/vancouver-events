@@ -44,38 +44,34 @@ export function todaysQueries(all, n, dayNumber) {
 
 const dayNumber = (date) => Math.floor(Date.parse(`${date}T00:00:00Z`) / 86400000);
 
-export async function collect(ctx) {
+/** One basic Tavily search (1 credit) -> its results. */
+export async function search(query, ctx, { maxResults = 10 } = {}) {
   const opts = ctx.config.sources?.[id] || {};
-  const queries = todaysQueries(opts.queries || [], opts.searchesPerDay || DEFAULT_SEARCHES, dayNumber(ctx.from));
-  const exclude = [...BLOCKED, ...(opts.blockedDomains || [])];
-  const results = [];
-  let credits = 0;
-  for (const q of queries) {
-    const body = {
-      query: q,
-      search_depth: 'basic', // 1 credit
-      max_results: 10,
-      topic: 'general',
-      country: 'canada',
-      exclude_domains: exclude.slice(0, 150),
-    };
-    const data = await fetchJson(ENDPOINT, {
-      ua: ctx.ua,
-      retries: 1,
-      method: 'POST',
-      headers: { Authorization: `Bearer ${ctx.env[keyName]}`, 'Content-Type': 'application/json' },
-      body: JSON.stringify(body),
-    });
-    credits += 1;
-    for (const r of data.results || []) results.push({ ...r, query: q });
-    await sleep(400);
-  }
+  const body = {
+    query,
+    search_depth: 'basic', // 1 credit
+    max_results: maxResults,
+    topic: 'general',
+    country: 'canada',
+    exclude_domains: [...BLOCKED, ...(opts.blockedDomains || [])].slice(0, 150),
+  };
+  const data = await fetchJson(ENDPOINT, {
+    ua: ctx.ua,
+    retries: 1,
+    method: 'POST',
+    headers: { Authorization: `Bearer ${ctx.env[keyName]}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  });
+  await sleep(400);
+  return data.results || [];
+}
 
-  // Visit each new page once, politely.
+/** Visit pages once, politely: { pages: { url: html }, skipped }. */
+export async function readPages(urls, ctx) {
+  const opts = ctx.config.sources?.[id] || {};
   const pages = {};
   const skipped = { blocked: 0, robots: 0, failed: 0 };
-  const urls = [...new Set(results.map((r) => r.url))].slice(0, MAX_PAGES);
-  for (const url of urls) {
+  for (const url of [...new Set(urls)].slice(0, MAX_PAGES)) {
     if (isBlocked(url, opts.blockedDomains)) { skipped.blocked++; continue; }
     try {
       if (!(await allowedByRobots(url, ctx.ua))) { skipped.robots++; continue; }
@@ -86,6 +82,19 @@ export async function collect(ctx) {
     }
     await sleep(400);
   }
+  return { pages, skipped };
+}
+
+export async function collect(ctx) {
+  const opts = ctx.config.sources?.[id] || {};
+  const queries = todaysQueries(opts.queries || [], opts.searchesPerDay || DEFAULT_SEARCHES, dayNumber(ctx.from));
+  const results = [];
+  let credits = 0;
+  for (const q of queries) {
+    for (const r of await search(q, ctx)) results.push({ ...r, query: q });
+    credits += 1;
+  }
+  const { pages, skipped } = await readPages(results.map((r) => r.url), ctx);
   const out = parse({ results, pages }, ctx);
   out.warnings = [`${queries.length} searches (${credits} credits); ${Object.keys(pages).length} pages read, `
     + `${skipped.robots} not allowed by robots.txt, ${skipped.blocked} on blocked sites, ${skipped.failed} failed`];

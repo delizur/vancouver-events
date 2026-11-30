@@ -84,7 +84,8 @@
         "New Westminster events upcoming",
         "Commercial Drive Vancouver events",
         "Mount Pleasant Vancouver events"
-      ]
+      ],
+      "postSearchesPerDay": 8
     }
   }
 }

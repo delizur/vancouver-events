@@ -225,6 +225,7 @@ export function parse(data, ctx = {}) {
           url: m.permalink,
           posted: posted.date,
           text: caption.replace(/\s+/g, ' ').trim().slice(0, 220),
+          caption: caption.slice(0, 2000), // for matching it to a listed event
           reason: info.reason,
           test: ctx.test || undefined,
         });

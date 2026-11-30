@@ -175,7 +175,10 @@ function strips(evs, from, to, days = null) {
       + '<p class="small muted">Recent posts that may be events, but don’t clearly say when. Open the post to check.</p>'
       + posts.map((p) => `<a class="post" href="${esc(safeUrl(p.url))}" target="_blank" rel="noopener">`
         + `<span class="post-head">${icon('link', { size: 14 })}<strong>@${esc(p.account)}</strong><span class="muted"> · posted ${esc(fmtDate(p.posted, t, { weekday: false }))}</span></span>`
-        + `<span class="post-text">${esc(p.text || '(no caption)')}</span></a>`).join('')
+        + `<span class="post-text">${esc(p.text || '(no caption)')}</span></a>`
+        + (p.possible && safeUrl(p.possible.url)
+          ? `<a class="possible" href="${esc(safeUrl(p.possible.url))}" target="_blank" rel="noopener">Possible match: ${esc(p.possible.title)} · ${esc(fmtDate(p.possible.date, t))}${p.possible.site ? ` (${esc(p.possible.site)})` : ''}</a>`
+          : '')).join('')
       + '</div></details>';
   }
   return html + '</div>';

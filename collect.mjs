@@ -17,6 +17,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { makeEvent, priceLabel } from './lib/event.mjs';
 import { nonEventReason } from './lib/nonevent.mjs';
 import { applyCorrections } from './lib/corrections.mjs';
+import { findPostDetails } from './lib/postsearch.mjs';
 import { timeText, sourceLinks, moreText } from './docs/js/format.js';
 import { keyFromPassword, encryptJson, decryptJson, isEnvelope } from './docs/js/crypto.js';
 import { classify, TYPES } from './lib/classify.mjs';
@@ -263,6 +264,21 @@ export async function main(argv = process.argv.slice(2), env = process.env) {
     perSource.push(result);
     const s = result.status;
     console.log(`${s.status === 'ok' ? '✓' : s.status === 'error' ? '✗' : '·'} ${src.name}: ${s.status}, ${s.count} events${s.message ? ' — ' + s.message : ''}`);
+  }
+
+  // Unclear Instagram posts: find the event they're about (listed events,
+  // then a few web searches a day).
+  const ig = perSource.find((p) => p.status.id === 'instagram');
+  if (ig?.posts?.length) {
+    try {
+      const report = await findPostDetails(ig, perSource.flatMap((p) => p.events), ctx, { cacheFile: path.join(ROOT, 'cache', 'post-search.json') });
+      if (report) {
+        ig.status = { ...ig.status, message: [ig.status.message, report].filter(Boolean).join('; ') };
+        console.log(`  Instagram: ${report}`);
+      }
+    } catch (err) {
+      console.log(`  Instagram post matching skipped: ${redact(err.message || String(err))}`);
+    }
   }
 
   const out = buildOutput(perSource, ctx);
