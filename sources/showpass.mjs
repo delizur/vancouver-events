@@ -79,6 +79,20 @@ function position(loc) {
   return Number.isFinite(lat) && Number.isFinite(lon) ? { lat, lon } : {};
 }
 
+// Ticket sites Showpass listings sometimes send you to.
+const SITE_NAMES = [
+  [/(?:^|\.)eventbrite\./, 'Eventbrite'], [/(?:^|\.)feverup\.com$/, 'Fever'], [/(?:^|\.)ticketmaster\./, 'Ticketmaster'],
+  [/(?:^|\.)universe\.com$/, 'Universe'], [/(?:^|\.)tixr\.com$/, 'Tixr'], [/(?:^|\.)dice\.fm$/, 'DICE'],
+  [/(?:^|\.)admitone\.com$/, 'AdmitONE'], [/(?:^|\.)ticketweb\./, 'TicketWeb'],
+];
+
+/** The name to show for a link: "Showpass", or the outside site it goes to. */
+export function linkName(url) {
+  const h = host(url);
+  if (!h || /(?:^|\.)showpass\.com$/i.test(h)) return name;
+  return SITE_NAMES.find(([re]) => re.test(h))?.[1] || h.replace(/^www\./, '');
+}
+
 function host(url) {
   try {
     return new URL(url).hostname;
@@ -216,7 +230,7 @@ export function parse(data, ctx = {}) {
         endDate: en?.date || null,
         end: timeKnown ? en?.time || null : null,
         status,
-        sources: url ? [{ name, url }] : [],
+        sources: url ? [{ name: linkName(url), url }] : [],
       };
       const spansDays = en && daysBetween(s.date, en.date) >= 1;
 
@@ -235,7 +249,7 @@ export function parse(data, ctx = {}) {
               endDate: sh.endDate,
               end: sh.end,
               status: sh.soldOut ? 'sold out' : status,
-              sources: showUrl ? [{ name, url: showUrl }] : [],
+              sources: showUrl ? [{ name: linkName(showUrl), url: showUrl }] : [],
             });
           }
           continue;

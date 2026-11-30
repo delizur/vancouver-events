@@ -21,6 +21,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Outside ticket links named correctly.** A Showpass listing whose tickets are sold elsewhere is labelled with that site ("Eventbrite", "riotheatretickets.ca") instead of "Showpass". |
 | 2026-11-30 | **Generic names don't merge events.** "Term 1 Classes" (UBC Latin Dance) is no longer merged with "UBC Taekwondo Term 1 Classes": titles need a shared word that isn't generic. |
 | 2026-11-30 | **Duplicates: addresses and conflicting times.** A street address counts as the venue (Showpass listed The Bad Plus at "3123 West Broadway", the Hollywood). When two sources each list a show once that day at the same venue under the same name, it's one show even if their times disagree, and the event notes the other time. If Showpass flags its time as set in another time zone, the venue's own time is used (Sugar Sammy: 8 pm, not 6 pm). Times in titles ("5PM |") are ignored, so a 5 pm and an 8 pm show stay separate. |
 | 2026-11-30 | **More duplicates caught** (from the first unencrypted run). Olivia Rodrigo (Showpass and a concert site), Lord Huron, and Pyramido (Instagram gave no venue but the same 10 pm start). Two bars' weekly karaoke nights and two clubs' "Saturdays" are no longer mixed up. The sorter ignores "@ Venue" in titles. |

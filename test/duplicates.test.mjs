@@ -129,3 +129,10 @@ test('ticket listings: kept when several places sell it, not for mentions', () =
   const cls = (title, url) => ({ ...makeEvent({ title, date: '2026-09-30', endDate: '2026-12-21', series: true, venue: 'UBC', lat: 49.26658, lon: -123.24983, sources: [{ name: 'Showpass', url }] }), _src: 'showpass' });
   assert.equal(dedupe([cls('Term 1 Classes', 'https://www.showpass.com/term-1-classes/'), cls('UBC Taekwondo Term 1 Classes', 'https://www.showpass.com/ubc-taekwondo-classes/')]).length, 2);
 });
+
+test('a Showpass listing that sends you elsewhere is named after that site', async () => {
+  const { linkName } = await import('../sources/showpass.mjs');
+  assert.equal(linkName('https://www.showpass.com/the-bad-plus-farewell-tour/'), 'Showpass');
+  assert.equal(linkName('https://eluveitie-rickshaw-2026.eventbrite.ca'), 'Eventbrite');
+  assert.equal(linkName('https://riotheatretickets.ca/events/45289-shaun-majumder'), 'riotheatretickets.ca');
+});
