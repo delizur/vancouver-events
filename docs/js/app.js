@@ -351,14 +351,18 @@ function openDetail(e) {
   }
   facts.push(fact('ticket', esc(e.priceLabel || 'Price not listed')));
 
+  const listings = (e.listings || []).filter((l) => safeUrl(l.url));
+  const hasListings = listings.length >= 2;
+  const listed = new Set(hasListings ? listings.map((l) => l.url) : []);
+  const otherSources = (e.sources || []).filter((s) => !listed.has(s.url));
   const groups = new Map();
-  for (const s of e.sources || []) {
+  for (const s of otherSources) {
     const u = safeUrl(s.url);
     if (!u) continue;
     if (!groups.has(s.name)) groups.set(s.name, []);
     if (!groups.get(s.name).includes(u)) groups.get(s.name).push(u);
   }
-  const links = sourceLinks(e.sources).filter((s) => safeUrl(s.url)).map((s) => {
+  const links = sourceLinks(otherSources).filter((s) => safeUrl(s.url)).map((s) => {
     const all = groups.get(s.name) || [];
     const extra = all.slice(1);
     return `<div class="link-row"><a class="link-btn" href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${icon('link', { size: 16 })}${esc(s.name)}</a>`
@@ -403,12 +407,46 @@ function openDetail(e) {
     ${actions}
     <div class="facts">${facts.join('')}</div>
     ${e.description ? descHtml(e.description) : ''}
-    ${links ? `<div class="links"><div class="muted small">${e.mine ? 'Link' : 'Where it’s listed'}</div>${links}</div>` : ''}
+    ${hasListings ? listingsHtml(listings) : ''}
+    ${links ? `<div class="links"><div class="muted small">${e.mine ? 'Link' : hasListings ? 'Also listed on' : 'Where it’s listed'}</div>${links}</div>` : ''}
     ${e.multipleDates ? '' : `<div class="link-row"><a class="link-btn" href="${esc(googleCalendarUrl(e))}" target="_blank" rel="noopener">${icon('calendar', { size: 16 })}Add to Google Calendar</a></div>`}
     ${e.mine ? `<div class="row gap"><span class="spacer"></span><button class="text-btn" data-edit="${esc(e.id)}">${icon('edit', { size: 16 })} Edit</button></div>` : ''}
   </div>`;
   if (!dlg.open) dlg.showModal();
   if (switching) dlg.scrollTop = 0;
+  const track = $('.listings-track', dlg);
+  if (track) track.addEventListener('scroll', () => showListing(track), { passive: true });
+}
+
+/** Ticket pages for one event (several places sell it): swipe between them. */
+function listingsHtml(listings) {
+  const card = (l, i) => {
+    const when = l.start ? timeText({ start: l.start, end: l.end, doors: l.doors }) : null;
+    const facts = [when, l.priceLabel].filter(Boolean).join(' · ');
+    return `<article class="listing-card" aria-label="Listing ${i + 1} of ${listings.length}: ${esc(l.name)}">
+      <div class="listing-src">${esc(l.name)}</div>
+      <div class="listing-title">${esc(l.title)}</div>
+      ${facts ? `<div class="small muted">${esc(facts)}</div>` : ''}
+      ${l.description ? `<p class="small listing-desc">${esc(l.description.length > 260 ? `${l.description.slice(0, 260).trimEnd()}…` : l.description)}</p>` : ''}
+      <a class="link-btn" href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${icon('ticket', { size: 16 })}Tickets on ${esc(l.name)}</a>
+    </article>`;
+  };
+  return `<div class="listings">
+    <div class="listings-head"><span class="muted small">${listings.length} ticket listings</span>
+      <span class="listings-nav"><button class="icon-btn" data-lnav="-1" aria-label="Previous listing">${icon('left', { size: 18 })}</button><span class="listings-pos small muted">1 / ${listings.length}</span><button class="icon-btn" data-lnav="1" aria-label="Next listing">${icon('right', { size: 18 })}</button></span></div>
+    <div class="listings-track" tabindex="0">${listings.map(card).join('')}</div>
+    <div class="listings-dots" aria-hidden="true">${listings.map((_, i) => `<span${i ? '' : ' class="on"'}></span>`).join('')}</div>
+  </div>`;
+}
+
+/** Which listing is in view: update "2 / 3" and the dots. */
+function showListing(track) {
+  const cards = [...track.children];
+  const i = Math.max(0, Math.min(cards.length - 1, Math.round(track.scrollLeft / (cards[0]?.offsetWidth + 10 || 1))));
+  const box = track.closest('.listings');
+  $('.listings-pos', box).textContent = `${i + 1} / ${cards.length}`;
+  [...$('.listings-dots', box).children].forEach((d, k) => d.classList.toggle('on', k === i));
+  return i;
 }
 
 // Long descriptions show a preview with "See more" (the full text is kept).
@@ -874,6 +912,13 @@ function wire() {
         return;
       }
       if (ev.target.closest('[data-reload]')) refresh();
+      const nav = ev.target.closest('[data-lnav]');
+      if (dlg.id === 'detail' && nav) {
+        const track = $('.listings-track', dlg);
+        const card = track?.children[0];
+        if (card) track.scrollBy({ left: Number(nav.dataset.lnav) * (card.offsetWidth + 10), behavior: 'smooth' });
+        return;
+      }
       if (dlg.id === 'detail' && ev.target.closest('[data-back]')) {
         openList(state.detailBack);
         return;

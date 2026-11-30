@@ -183,6 +183,7 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
     .map((e) => {
       const { _hints, _typeFixed, _src, ...rest } = e;
       rest.priceLabel = priceLabel(rest.price);
+      if (rest.listings) rest.listings = rest.listings.map(({ price, ...l }) => ({ ...l, priceLabel: priceLabel(price) }));
       return rest;
     });
   const events = [...merged, ...pastEvents(previousEvents, merged, ctx)]

@@ -21,6 +21,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Generic names don't merge events.** "Term 1 Classes" (UBC Latin Dance) is no longer merged with "UBC Taekwondo Term 1 Classes": titles need a shared word that isn't generic. |
 | 2026-11-30 | **Duplicates: addresses and conflicting times.** A street address counts as the venue (Showpass listed The Bad Plus at "3123 West Broadway", the Hollywood). When two sources each list a show once that day at the same venue under the same name, it's one show even if their times disagree, and the event notes the other time. If Showpass flags its time as set in another time zone, the venue's own time is used (Sugar Sammy: 8 pm, not 6 pm). Times in titles ("5PM |") are ignored, so a 5 pm and an 8 pm show stay separate. |
 | 2026-11-30 | **More duplicates caught** (from the first unencrypted run). Olivia Rodrigo (Showpass and a concert site), Lord Huron, and Pyramido (Instagram gave no venue but the same 10 pm start). Two bars' weekly karaoke nights and two clubs' "Saturdays" are no longer mixed up. The sorter ignores "@ Venue" in titles. |
 | 2026-11-29 | **Stronger duplicate check, and the best listing leads.** Two listings on the same day at the same place and about the same time are merged when one's name is inside the other's, ignoring the venue's name and dates in titles ("Pyramido" and "PYRAMIDO AT AURA NIGHTCLUB (Dec 4)"). The merged event takes its title, type, time and first link from the best source: Showpass, then venue and ticket sites, then the City, calendars, web search, and Instagram last. |
@@ -49,6 +50,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Several ticket listings for one event.** When more than one ticket page sells the same event (Showpass, a venue's own site, a ticket seller), it stays one event on the calendar. Its details have a swipeable "N ticket listings" section, each card with that page's name, time, price, a short description and its own tickets button. Mentions like Instagram posts or listing sites stay as plain "Also listed on" links. This also merges one outing sold under several names: five Showpass pages for the same 8 pm Christmas cruise on the Burrard Queen. |
 | 2026-11-30 | **"Arts workshop / art crawl" renamed "Art / workshops".** |
 | 2026-11-30 | **Type fixes explain themselves.** When you send "Wrong type", the reply on the GitHub issue says why the event was sorted that way (points per type and the words or categories behind them, and how far short the right type was). The event is saved as a test case, and the tests report how many past fixes the rules now get right on their own (`node scripts/check-fixes.mjs` lists the rest). |
 | 2026-11-29 | **Door times shown.** "8 pm · doors 7 pm", or "doors 7 pm" when that's the only time. From the venues (Vogue, Biltmore, Hollywood) and from descriptions that say "Doors 7pm". Also added to Google Calendar exports. |

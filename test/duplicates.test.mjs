@@ -106,3 +106,26 @@ test('times in titles are not names; a time flagged as off gives way to the venu
   assert.deepEqual([m.start, m.doors], ['20:00', '19:00']);
   assert.equal(m.timeNote, 'Time from Vancouver Civic Theatres. Showpass shows 6 pm, set in another time zone.');
 });
+
+test('ticket listings: kept when several places sell it, not for mentions', () => {
+  const sell = (name, src, title, extra = {}) => ev(src, name, `https://${name.toLowerCase().replace(/[^a-z]+/g, '-')}.test/${encodeURIComponent(title)}`, { title, date: '2026-12-19', start: '20:00', venue: 'Burrard Queen', price: { min: 40, max: 65, currency: 'CAD' }, ...extra });
+  // Real Dec 19 listings: one cruise sold under several names.
+  const boat = dedupe([
+    sell('Showpass', 'showpass', 'Vancouver Christmas Nightlife Party 2026 | Xmas Boat Cruise'),
+    sell('Showpass', 'showpass', 'Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise'),
+    sell('Showpass', 'showpass', 'Corporate Christmas Party Vancouver | Holiday Boat Party 2026'),
+    sell('Showpass', 'showpass', 'Christmas on the Waves | Annual Xmas Boat Cruise Vancouver 2026', { start: '19:00' }),
+  ]);
+  assert.equal(boat.length, 2, 'the 7 pm sailing stays separate');
+  const eight = boat.find((e) => e.start === '20:00');
+  assert.equal(eight.listings.length, 3);
+  assert.deepEqual(eight.listings.map((l) => l.title).slice(0, 1), ['Vancouver Christmas Nightlife Party 2026 | Xmas Boat Cruise']);
+
+  // Showpass + an Instagram post: one ticket page, so no listings.
+  const [m] = dedupe([showpass, insta]);
+  assert.equal(m.listings, undefined);
+
+  // A generic name inside another is not the same thing.
+  const cls = (title, url) => ({ ...makeEvent({ title, date: '2026-09-30', endDate: '2026-12-21', series: true, venue: 'UBC', lat: 49.26658, lon: -123.24983, sources: [{ name: 'Showpass', url }] }), _src: 'showpass' });
+  assert.equal(dedupe([cls('Term 1 Classes', 'https://www.showpass.com/term-1-classes/'), cls('UBC Taekwondo Term 1 Classes', 'https://www.showpass.com/ubc-taekwondo-classes/')]).length, 2);
+});
