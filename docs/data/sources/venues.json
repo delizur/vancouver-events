@@ -1,11 +1,11 @@
 {
  "id": "venues",
  "name": "Venue websites",
- "lastAttempt": "2026-11-30T06:52:43.116Z",
- "lastSuccess": "2026-11-30T06:52:43.116Z",
+ "lastAttempt": "2026-11-30T07:32:29.955Z",
+ "lastSuccess": "2026-11-30T07:32:29.955Z",
  "status": "ok",
- "count": 576,
- "message": "Vogue Theatre 59, Biltmore Cabaret 26, Hollywood Theatre 45, Fox Cabaret 40, The Cobalt 1, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 60, Vancouver Civic Theatres 102, VIFF 116, The Cinematheque 82; 1 listing(s) left out (not events or no date): closure 1",
+ "count": 567,
+ "message": "Vogue Theatre 59, Biltmore Cabaret 26, Hollywood Theatre 45, Fox Cabaret 40, The Cobalt 1, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 60, Vancouver Civic Theatres 93, VIFF 116, The Cinematheque 82; 1 listing(s) left out (not events or no date): closure 1",
  "skipped": {
   "closure": 1
  },
@@ -7368,74 +7368,6 @@
    "_src": "venues"
   },
   {
-   "id": "d8caf2bb1ee8cb12",
-   "title": "Kevin Smith's Sunday Cinema Side Hustle: Chasing Amy",
-   "type": "film",
-   "date": "2026-11-29",
-   "start": "13:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "12:00",
-   "description": "\"So, I've spent every day since then chasing Amy… so to speak.\"\n\nThis Fall, come and kick it at the Rio Theatre for Kevin Smith's Sunday Cinema Side Hustle, a retrospective series featuring some of the maverick filmmaker's most beloved works – hosted by the man himself! We're beyond excited to welcome our \"forever friend\" (who so generously donated his time and energy to our #SavetheRio campaign in 2018) back to our stage alongside screenings of fan faves including CLERKS, MALLRATS, CHASING AMY, and JAY AND SILENT BOB STRIKES BACK. Kevin is a naturally gifted storyteller and engaging orator who manages to fill every show with his trademark insight, stories, hilarious anecdotes, and a smart perspective on both the \"the biz\" and \"this thing we call life.\" If you've never had occasion to spend some time with him, then consider clearing your calendar and getting a pass – we can't wait!\n\nCHASING AMY centers in on a New Jersey comic book writer, Holden McNeil (Ben Affleck). He is roommates with his best friend and professional partner, artist Banky Edwards. Their hit comic book series, \"Bluntman and Chronic,\" is loosely patterned after a pair of acquaintances, Jay and Silent Bob. Alyssa Jones, a lesbian and fellow comic book creator, comes into Holden’s life and quickly becomes a close friend, although Holden is powerfully attracted to her. Eventually, Alyssa realizes that she is attracted to Holden as well and they begin a physical relationship, much to the consternation of Banky, whose ire over losing his best friend to a lesbian seems to border on romantic jealousy. After he learns something about Alyssa's sexual past, however, Holden's immature response to his new knowledge destroys both his romance with Alyssa and his friendship with Banky. The third film in Smith's \"New Jersey Trilogy,\" following on from CLERKS and MALLRATS. With Ben Affleck, Joey Lauren Adams, Ethan Suplee, Jason Lee, Kevin Smith, Jason Mewes.\n\nAll screenings feature an intro and post-show Q&A with KEVIN SMITH!\n\nSunday Cinema Side Hustle Series Pass HERE\n\nSunday, November 29 | CHASING AMY\n\n12:00 pm | Event 1:00 pm *SHARP. (We mean it.)\n\nSingle Film Ticket HERE\n\nCHASING AMY (Kevin Smith, 1995 / 114 mins / 14A) Holden and Banky are comic book artists. Everything's going good for them until they meet Alyssa, also a comic book artist. Holden falls for her, but his hopes are crushed when he finds out she's a lesbian.\n\nOther movies screening as part of Kevin Smith’s Sunday Cinema Side Hustle!!\n\nSunday, November 22 | MALLRATS SOLD OUT!\n\n12:00 pm | Event 1:00 pm *SHARP. (We mean it.)\n\nSingle Film Ticket HERE\n\nSunday, November 29 | DOGMA\n\n6:15 pm | Event 7:00 pm *SHARP. (We mean it.)\n\nSingle Film Ticket HERE\n\nSunday, December 6 | JAY AND SILENT BOB STRIKE BACK\n\nDoors 10:00 am | Event 11:00 am *SHARP. (We mean it.)\n\nSingle Film Ticket HERE",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/chasing-amy/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "5af63eeef1458c61",
-   "title": "Kevin Smith's Sunday Cinema Side Hustle: Dogma",
-   "type": "film",
-   "date": "2026-11-29",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "18:15",
-   "description": "\"What He really hates is the shit that gets carried out in his name. Wars. Bigotry. Televangelism.\"\n\nThis Fall, come and kick it at the Rio Theatre for Kevin Smith's Sunday Cinema Side Hustle, a retrospective series featuring some of the maverick filmmaker's most beloved works – hosted by the man himself! We're beyond excited to welcome our \"forever friend\" (who so generously donated his time and energy to our #SavetheRio campaign in 2018) back to our stage alongside screenings of fan faves including MALLRATS, CHASING AMY, DOGMA and JAY AND SILENT BOB STRIKES BACK. Kevin is a naturally gifted storyteller and engaging orator who manages to fill every show with his trademark insight, stories, hilarious anecdotes, and a smart perspective on both the \"the biz\" and \"this thing we call life.\" If you've never had occasion to spend some time with him, then consider clearing your calendar and getting a pass – we can't wait!\n\nIn 1999, our pal Kevin Smith and some friends released DOGMA to the masses, which has become a grade-A cult classic over the years. DOGMA is a satirical fantasy comedy that follows two fallen angels, Bartleby and Loki, who discover a loophole that would allow them to return to Heaven, which would inadvertently undo the creation of the universe. A woman named Bethany, who is struggling with her faith, is tasked with stopping them before their plan succeeds. Along the way, she is joined by various characters, including a muse, a seraphim, and a group of unlikely allies, all as they battle against the forces of heaven and hell. A genuine cult-classic, DOGMA combines dark humor, theological questions, and absurdity to explore topics of faith, redemption, and religious mythology.\n\nAll screenings feature an intro and post-show Q&A with KEVIN SMITH!\n\nSunday Cinema Side Hustle Series Pass HERE\n\nSunday, November 29 | DOGMA\n\n6:15 pm | Event 7:00 pm *SHARP. (We mean it.)\n\nSingle Film Ticket HERE\n\nDOGMA (Kevin Smith, 1999 / 130 mins / 18A) Two fallen angels who were ejected from paradise find themselves banned in Wisconsin. They are now headed for New Jersey where they find a loophole that can get them back into heaven. The only catch is that it will destroy humanity. A group bands together to stop them.\n\nOther movies screening as part of Kevin Smith’s Sunday Cinema Side Hustle!!\n\nSunday, November 29 | CHASING AMY\n\n12:00 pm | Event 1:00 pm *SHARP. (We mean it.)\n\nSingle Film Ticket HERE\n\nSunday, December 6 | JAY AND SILENT BOB STRIKE BACK\n\nDoors 10:00 am | Event 11:00 am *SHARP. (We mean it.)\n\nSingle Film Ticket HERE",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/dogma/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
    "id": "26892c580630c219",
    "title": "Lunar Sway (Filmmakers in Attendance for Q&A)",
    "type": "film",
@@ -9302,6 +9234,70 @@
    "_src": "venues"
   },
   {
+   "id": "4120760d86ed9a79",
+   "title": "JFL Vancouver: Rachel Scanlon",
+   "type": "stage",
+   "date": "2027-02-27",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre",
+   "address": "1660 E Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "17:00",
+   "description": "Just For Laughs Vancouver Presents\n\nRachel Scanlon\n\nSaturday, February 27\n\nDoors 5:00 pm | Show 6:00 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nSaturday, February 27\n\nDoors 7:30 pm | Show 8:30 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nRachel Scanlon is an LA based stand-up comedian, host, writer, and podcaster from Minnesota. She is the co-host of the podcast and nationally touring live show TWO DYKES AND A MIC. Most recently, you've seen Rachel on DON’T TELL COMEDY, STRAIGHT UP, STAND UP on Just For Laughs’ digital platform, and Comedy Central. Her newest hour, GAY FANTASY, is now out on Apple TV, Amazon Prime, Google Play and more. She is currently on tour throughout the US.\n\nJUST FOR LAUGHS VANCOUVER is Western Canada’s biggest comedy festival, and a notable tourist attraction that brings thousands of comedy-lovers to see high-profile national and international comedians alongside local talent to Vancouver in February each year, at multiple venues throughout Vancouver.\n\nJoin us on social media:\n\n#JFLVAN2027\n\nFacebook: JFLVAN\n\nX: @JFLVancouver\n\nInstagram: @JFLVancouver\n\nTikTok: @JFLVancouver",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rio Theatre",
+     "url": "https://riotheatre.ca/event/jfl-vancouver-rachel-scanlon/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "9aa68c241bd97140",
+   "title": "JFL Vancouver: Rachel Scanlon",
+   "type": "stage",
+   "date": "2027-02-27",
+   "start": "20:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre",
+   "address": "1660 E Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:30",
+   "description": "Just For Laughs Vancouver Presents\n\nRachel Scanlon\n\nSaturday, February 27\n\nDoors 5:00 pm | Show 6:00 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nSaturday, February 27\n\nDoors 7:30 pm | Show 8:30 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nRachel Scanlon is an LA based stand-up comedian, host, writer, and podcaster from Minnesota. She is the co-host of the podcast and nationally touring live show TWO DYKES AND A MIC. Most recently, you've seen Rachel on DON’T TELL COMEDY, STRAIGHT UP, STAND UP on Just For Laughs’ digital platform, and Comedy Central. Her newest hour, GAY FANTASY, is now out on Apple TV, Amazon Prime, Google Play and more. She is currently on tour throughout the US.\n\nJUST FOR LAUGHS VANCOUVER is Western Canada’s biggest comedy festival, and a notable tourist attraction that brings thousands of comedy-lovers to see high-profile national and international comedians alongside local talent to Vancouver in February each year, at multiple venues throughout Vancouver.\n\nJoin us on social media:\n\n#JFLVAN2027\n\nFacebook: JFLVAN\n\nX: @JFLVancouver\n\nInstagram: @JFLVancouver\n\nTikTok: @JFLVancouver",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rio Theatre",
+     "url": "https://riotheatre.ca/event/jfl-vancouver-rachel-scanlon/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "68a716cc12ee55b7",
    "title": "VCT Presents Silent Movie Mondays 2026",
    "type": "film",
@@ -9332,346 +9328,6 @@
    "_hints": [
     "VCT Presents",
     "Film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "7dc6218c8a7e014e",
-   "title": "Broadway Across Canada: Disney's Beauty & The Beast",
-   "type": "stage",
-   "date": "2026-11-24",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "630 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Broadway"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "b2e9e2e776883d57",
-   "title": "Broadway Across Canada: Disney's Beauty & The Beast",
-   "type": "stage",
-   "date": "2026-11-25",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "630 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Broadway"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "15ad84e93db284b9",
-   "title": "Broadway Across Canada: Disney's Beauty & The Beast",
-   "type": "stage",
-   "date": "2026-11-26",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "630 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Broadway"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "588d0a4f44879d9b",
-   "title": "Broadway Across Canada: Disney's Beauty & The Beast",
-   "type": "stage",
-   "date": "2026-11-27",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "630 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Broadway"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "9037ebb8f73a4d35",
-   "title": "Broadway Across Canada: Disney's Beauty & The Beast",
-   "type": "stage",
-   "date": "2026-11-28",
-   "start": "14:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "630 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Broadway"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "b9884c4477fa9667",
-   "title": "Broadway Across Canada: Disney's Beauty & The Beast",
-   "type": "stage",
-   "date": "2026-11-28",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "630 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Broadway"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "060b17878e097ca3",
-   "title": "Broadway Across Canada: Disney's Beauty & The Beast",
-   "type": "stage",
-   "date": "2026-11-29",
-   "start": "13:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "630 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Broadway"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "7c53d667e8653aa4",
-   "title": "Broadway Across Canada: Disney's Beauty & The Beast",
-   "type": "stage",
-   "date": "2026-11-29",
-   "start": "18:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "630 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Be Our Guest at Beauty and The Beast, Disney’s first North American touring production of the beloved musical in over 25 years.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/broadway-across-canada-disneys-beauty-the-beast-nov-24-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Broadway"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "0eb205b9646e58cf",
-   "title": "VSO: Beethoven Symphony Cycle - Dance & Vitality",
-   "type": "concert",
-   "date": "2026-11-29",
-   "start": "15:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Orpheum",
-   "address": "601 Smithe St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "The Beethoven Symphony Cycle continues its exploration of the composer as Revolutionary. Exuberant, humorous, and bursting with energy in the 2nd and 7th Symphonies.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/vso-beethoven-2-7-dance-vitality-nov-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Classical"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "f0efe57b49593748",
-   "title": "In the Beginning... There Was Yarilo",
-   "type": "concert",
-   "date": "2026-11-29",
-   "start": "14:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "ANNEX",
-   "address": "823 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "13:00",
-   "description": "In a production combining music, visuals and verse, you will hear the compositions that have defined Yarilo over the years and continue to inspire!",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/in-the-beginning-there-was-yarilo-nov-29-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Classical"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -12801,6 +12457,40 @@
    "lon": null,
    "_hints": [
     "Comedy"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "7f499f9621307845",
+   "title": "VRS: Behzod Abduraimov",
+   "type": "concert",
+   "date": "2027-02-28",
+   "start": "15:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver Playhouse",
+   "address": "600 Hamilton St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A VRS favourite, pianist Behzod Abduraimov's phenomenal technique, flair, and energetic performances have earned him legions of fans. From thunderous power to breathtaking delicacy, his extraordinary range make him one of the greatest pianists of his generation.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/vrs-behzod-abduraimov-feb-28-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Classical"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -16750,7 +16440,7 @@
    "_src": "venues"
   },
   {
-   "id": "4b741615c9885a9f",
+   "id": "2650dfbf4f792f39",
    "title": "3.0 Kilograms of Happiness",
    "type": "film",
    "date": "2026-11-22",
@@ -16772,7 +16462,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/kilograms-happiness"
+     "url": "https://www.thecinematheque.ca/films/2026/kilograms-happiness"
     }
    ],
    "lat": null,
@@ -16784,7 +16474,7 @@
    "_src": "venues"
   },
   {
-   "id": "7b47a7daef32c6f4",
+   "id": "8cb9702838f57673",
    "title": "Escape Net",
    "type": "film",
    "date": "2026-11-22",
@@ -16806,7 +16496,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/escape-net"
+     "url": "https://www.thecinematheque.ca/films/2026/escape-net"
     }
    ],
    "lat": null,
@@ -16818,7 +16508,7 @@
    "_src": "venues"
   },
   {
-   "id": "48c479af0755bee6",
+   "id": "89aa325176fbda22",
    "title": "The Secret of Pin-Up Island",
    "type": "film",
    "date": "2026-11-23",
@@ -16840,7 +16530,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/secret-pin-up-island"
+     "url": "https://www.thecinematheque.ca/films/2026/secret-pin-up-island"
     }
    ],
    "lat": null,
@@ -16852,7 +16542,7 @@
    "_src": "venues"
   },
   {
-   "id": "e1ca5cdbc0f6942e",
+   "id": "41bdfc2ad95ce7f5",
    "title": "The Portuguese",
    "type": "film",
    "date": "2026-11-23",
@@ -16874,7 +16564,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/portuguese"
+     "url": "https://www.thecinematheque.ca/films/2026/portuguese"
     }
    ],
    "lat": null,
@@ -16886,7 +16576,7 @@
    "_src": "venues"
   },
   {
-   "id": "fe236932b431b93e",
+   "id": "1fc2595b9e339eb1",
    "title": "Dražen",
    "type": "film",
    "date": "2026-11-24",
@@ -16908,7 +16598,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/drazen"
+     "url": "https://www.thecinematheque.ca/films/2026/drazen"
     }
    ],
    "lat": null,
@@ -16920,7 +16610,7 @@
    "_src": "venues"
   },
   {
-   "id": "0cc604fdf52431c1",
+   "id": "e64c8291bbd917b5",
    "title": "Invincibles",
    "type": "film",
    "date": "2026-11-24",
@@ -16942,7 +16632,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/invincibles"
+     "url": "https://www.thecinematheque.ca/films/2026/invincibles"
     }
    ],
    "lat": null,
@@ -16954,7 +16644,7 @@
    "_src": "venues"
   },
   {
-   "id": "5e497b4dd878a512",
+   "id": "d43c8db58603005d",
    "title": "Impatience of the Heart",
    "type": "film",
    "date": "2026-11-25",
@@ -16976,7 +16666,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/impatience-heart"
+     "url": "https://www.thecinematheque.ca/films/2026/impatience-heart"
     }
    ],
    "lat": null,
@@ -16988,7 +16678,7 @@
    "_src": "venues"
   },
   {
-   "id": "982f19271c2d84e2",
+   "id": "10e19aab2431b042",
    "title": "The Dormant Account",
    "type": "film",
    "date": "2026-11-25",
@@ -17010,7 +16700,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dormant-account"
+     "url": "https://www.thecinematheque.ca/films/2026/dormant-account"
     }
    ],
    "lat": null,
@@ -17022,7 +16712,7 @@
    "_src": "venues"
   },
   {
-   "id": "bc9d4c147f374bad",
+   "id": "b0656d807bdae495",
    "title": "Hidden People",
    "type": "film",
    "date": "2026-11-26",
@@ -17044,7 +16734,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/hidden-people"
+     "url": "https://www.thecinematheque.ca/films/2026/hidden-people"
     }
    ],
    "lat": null,
@@ -17056,7 +16746,7 @@
    "_src": "venues"
   },
   {
-   "id": "9d8e852c771f472c",
+   "id": "b1ce372fb366436b",
    "title": "Traces",
    "type": "film",
    "date": "2026-11-26",
@@ -17078,7 +16768,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/traces"
+     "url": "https://www.thecinematheque.ca/films/2026/traces"
     }
    ],
    "lat": null,
@@ -17090,7 +16780,7 @@
    "_src": "venues"
   },
   {
-   "id": "9fbfd48959d8cb76",
+   "id": "b45ccc8eb412f4a4",
    "title": "Cairo Station",
    "type": "film",
    "date": "2026-11-27",
@@ -17112,7 +16802,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cairo-station"
+     "url": "https://www.thecinematheque.ca/films/2026/cairo-station"
     }
    ],
    "lat": null,
@@ -17124,7 +16814,7 @@
    "_src": "venues"
   },
   {
-   "id": "8259e867761439f7",
+   "id": "0170323bb12d86ea",
    "title": "Moving Histories: DAVRA",
    "type": "film",
    "date": "2026-11-28",
@@ -17146,7 +16836,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/moving-histories-davra"
+     "url": "https://www.thecinematheque.ca/films/2026/moving-histories-davra"
     }
    ],
    "lat": null,
@@ -17158,7 +16848,7 @@
    "_src": "venues"
   },
   {
-   "id": "422a9f5b47ece957",
+   "id": "16e9271d18cd3fe2",
    "title": "The Host",
    "type": "film",
    "date": "2026-11-29",
@@ -17180,7 +16870,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/host"
+     "url": "https://www.thecinematheque.ca/films/2026/host"
     }
    ],
    "lat": null,
@@ -17192,7 +16882,7 @@
    "_src": "venues"
   },
   {
-   "id": "f868cfd7d3967073",
+   "id": "13b44bd629768b43",
    "title": "Dawn of a New Day",
    "type": "film",
    "date": "2026-11-29",
@@ -17214,7 +16904,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dawn-new-day"
+     "url": "https://www.thecinematheque.ca/films/2026/dawn-new-day"
     }
    ],
    "lat": null,
@@ -17226,7 +16916,7 @@
    "_src": "venues"
   },
   {
-   "id": "e29b1939891c301c",
+   "id": "245dca55e0fb4ad2",
    "title": "Program One: Figure and Ground",
    "type": "film",
    "date": "2026-11-30",
@@ -17248,7 +16938,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/gunvor-nelson-program-one"
+     "url": "https://www.thecinematheque.ca/films/2026/gunvor-nelson-program-one"
     }
    ],
    "lat": null,
@@ -17260,7 +16950,7 @@
    "_src": "venues"
   },
   {
-   "id": "245d8e573949fa6e",
+   "id": "84cc31f5e734dc0b",
    "title": "The Host",
    "type": "film",
    "date": "2026-11-30",
@@ -17282,7 +16972,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/host"
+     "url": "https://www.thecinematheque.ca/films/2026/host"
     }
    ],
    "lat": null,
@@ -17294,7 +16984,7 @@
    "_src": "venues"
   },
   {
-   "id": "cfb88bba58b9f6a3",
+   "id": "a759b2a54e402c30",
    "title": "The Land",
    "type": "film",
    "date": "2026-12-02",
@@ -17316,7 +17006,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/land"
+     "url": "https://www.thecinematheque.ca/films/2026/land"
     }
    ],
    "lat": null,
@@ -17328,7 +17018,7 @@
    "_src": "venues"
   },
   {
-   "id": "ca5ee1c48c9bcb66",
+   "id": "83bccede44694d64",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-03",
@@ -17350,7 +17040,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -17362,7 +17052,7 @@
    "_src": "venues"
   },
   {
-   "id": "66992704e2b0edc0",
+   "id": "0d3243c69c63457f",
    "title": "Dawn of a New Day",
    "type": "film",
    "date": "2026-12-04",
@@ -17384,7 +17074,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dawn-new-day"
+     "url": "https://www.thecinematheque.ca/films/2026/dawn-new-day"
     }
    ],
    "lat": null,
@@ -17396,7 +17086,7 @@
    "_src": "venues"
   },
   {
-   "id": "68df3b4fc7a2faec",
+   "id": "114564fa01adb7c9",
    "title": "The Host",
    "type": "film",
    "date": "2026-12-04",
@@ -17418,7 +17108,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/host"
+     "url": "https://www.thecinematheque.ca/films/2026/host"
     }
    ],
    "lat": null,
@@ -17430,7 +17120,7 @@
    "_src": "venues"
   },
   {
-   "id": "52679d0c35b3c7b6",
+   "id": "e7d8ae2e299e393b",
    "title": "The Calm",
    "type": "film",
    "date": "2026-12-05",
@@ -17452,7 +17142,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/calm"
+     "url": "https://www.thecinematheque.ca/films/2026/calm"
     }
    ],
    "lat": null,
@@ -17464,7 +17154,7 @@
    "_src": "venues"
   },
   {
-   "id": "1b157f958dcf72f2",
+   "id": "0b39b3bb20b50c83",
    "title": "The Scar",
    "type": "film",
    "date": "2026-12-05",
@@ -17486,7 +17176,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/scar"
+     "url": "https://www.thecinematheque.ca/films/2026/scar"
     }
    ],
    "lat": null,
@@ -17498,7 +17188,7 @@
    "_src": "venues"
   },
   {
-   "id": "899af9715bf87ace",
+   "id": "d0770444cdd8c5cf",
    "title": "Cairo Station",
    "type": "film",
    "date": "2026-12-06",
@@ -17520,7 +17210,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cairo-station"
+     "url": "https://www.thecinematheque.ca/films/2026/cairo-station"
     }
    ],
    "lat": null,
@@ -17532,7 +17222,7 @@
    "_src": "venues"
   },
   {
-   "id": "c9434e6112e7eaf2",
+   "id": "ecd2fc683035308a",
    "title": "The Land",
    "type": "film",
    "date": "2026-12-06",
@@ -17554,7 +17244,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/land"
+     "url": "https://www.thecinematheque.ca/films/2026/land"
     }
    ],
    "lat": null,
@@ -17566,7 +17256,7 @@
    "_src": "venues"
   },
   {
-   "id": "5f6046bce0a42fb2",
+   "id": "e949906be6bff14b",
    "title": "Gangsterism",
    "type": "film",
    "date": "2026-12-07",
@@ -17588,7 +17278,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/gangsterism"
+     "url": "https://www.thecinematheque.ca/films/2026/gangsterism"
     }
    ],
    "lat": null,
@@ -17600,7 +17290,7 @@
    "_src": "venues"
   },
   {
-   "id": "4b12fd540b446a1a",
+   "id": "e6a10f4057576641",
    "title": "Another Round",
    "type": "film",
    "date": "2026-12-08",
@@ -17622,7 +17312,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/another-round"
+     "url": "https://www.thecinematheque.ca/films/2026/another-round"
     }
    ],
    "lat": null,
@@ -17634,7 +17324,7 @@
    "_src": "venues"
   },
   {
-   "id": "8301e41e3a2101c9",
+   "id": "1c090463cf5f07fb",
    "title": "Light from the Darkness",
    "type": "film",
    "date": "2026-12-09",
@@ -17656,7 +17346,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/christmas-moose-factory-remaining-native"
+     "url": "https://www.thecinematheque.ca/films/2026/christmas-moose-factory-remaining-native"
     }
    ],
    "lat": null,
@@ -17668,7 +17358,7 @@
    "_src": "venues"
   },
   {
-   "id": "37c428697c0c74b6",
+   "id": "1d0e94f8aed85292",
    "title": "Put Your Soul on Your Hand and Walk",
    "type": "film",
    "date": "2026-12-10",
@@ -17690,7 +17380,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/put-your-soul-hand-walk"
+     "url": "https://www.thecinematheque.ca/films/2026/put-your-soul-hand-walk"
     }
    ],
    "lat": null,
@@ -17702,7 +17392,7 @@
    "_src": "venues"
   },
   {
-   "id": "ac07b5822db2f696",
+   "id": "0d86755cb546f4cb",
    "title": "Adieu Bonaparte",
    "type": "film",
    "date": "2026-12-11",
@@ -17724,7 +17414,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/adieu-bonaparte"
+     "url": "https://www.thecinematheque.ca/films/2026/adieu-bonaparte"
     }
    ],
    "lat": null,
@@ -17736,7 +17426,7 @@
    "_src": "venues"
   },
   {
-   "id": "dda8f0180dee9875",
+   "id": "ab3b892d33200cd1",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-11",
@@ -17758,7 +17448,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17770,7 +17460,7 @@
    "_src": "venues"
   },
   {
-   "id": "d669dd3f4743986c",
+   "id": "60b98c2f9286185f",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-12",
@@ -17792,7 +17482,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17804,7 +17494,7 @@
    "_src": "venues"
   },
   {
-   "id": "dd772b615131eb2d",
+   "id": "2068c1f876086f1d",
    "title": "Kieślowski Documentaries × 6",
    "type": "film",
    "date": "2026-12-12",
@@ -17826,7 +17516,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/kieslowski-documentaries"
+     "url": "https://www.thecinematheque.ca/films/2026/kieslowski-documentaries"
     }
    ],
    "lat": null,
@@ -17838,7 +17528,7 @@
    "_src": "venues"
   },
   {
-   "id": "21ddfe49c7f7469a",
+   "id": "cf147e31a18dd4f7",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-12",
@@ -17860,7 +17550,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17872,7 +17562,7 @@
    "_src": "venues"
   },
   {
-   "id": "b182b96ba67dd24d",
+   "id": "b808b83e3abb6dd1",
    "title": "Camera Buff",
    "type": "film",
    "date": "2026-12-12",
@@ -17894,7 +17584,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/camera-buff"
+     "url": "https://www.thecinematheque.ca/films/2026/camera-buff"
     }
    ],
    "lat": null,
@@ -17906,7 +17596,7 @@
    "_src": "venues"
   },
   {
-   "id": "5e91d12ac3430030",
+   "id": "0c9f2bd36df038c4",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -17928,7 +17618,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17940,7 +17630,7 @@
    "_src": "venues"
   },
   {
-   "id": "5985d28ed6283ab9",
+   "id": "829452cd2ccc62ec",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -17962,7 +17652,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17974,7 +17664,7 @@
    "_src": "venues"
   },
   {
-   "id": "20aad8b283c9f4ce",
+   "id": "5f1cb269979f8776",
    "title": "Adieu Bonaparte",
    "type": "film",
    "date": "2026-12-13",
@@ -17996,7 +17686,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/adieu-bonaparte"
+     "url": "https://www.thecinematheque.ca/films/2026/adieu-bonaparte"
     }
    ],
    "lat": null,
@@ -18008,7 +17698,7 @@
    "_src": "venues"
   },
   {
-   "id": "0509e2a6d84a5953",
+   "id": "560a5dbb186e03c9",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -18030,7 +17720,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -18042,7 +17732,7 @@
    "_src": "venues"
   },
   {
-   "id": "3cceb3d8f9129c81",
+   "id": "d890ac6997274a5a",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-14",
@@ -18064,7 +17754,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -18076,7 +17766,7 @@
    "_src": "venues"
   },
   {
-   "id": "06614bf2776158c6",
+   "id": "42438d16290480e5",
    "title": "Program Two: Mother and Daughter",
    "type": "film",
    "date": "2026-12-14",
@@ -18098,7 +17788,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/gunvor-nelson-program-two"
+     "url": "https://www.thecinematheque.ca/films/2026/gunvor-nelson-program-two"
     }
    ],
    "lat": null,
@@ -18110,7 +17800,7 @@
    "_src": "venues"
   },
   {
-   "id": "6666bdb1ba92050d",
+   "id": "da38483b4b61c3f5",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-16",
@@ -18132,7 +17822,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -18144,7 +17834,7 @@
    "_src": "venues"
   },
   {
-   "id": "1279e39763d0cd25",
+   "id": "5fec1e0400590a50",
    "title": "I Swear",
    "type": "film",
    "date": "2026-12-16",
@@ -18166,7 +17856,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/i-swear"
+     "url": "https://www.thecinematheque.ca/films/2026/i-swear"
     }
    ],
    "lat": null,
@@ -18178,7 +17868,7 @@
    "_src": "venues"
   },
   {
-   "id": "0d4b14f4f2e3fd08",
+   "id": "d9346191c19addab",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-17",
@@ -18200,7 +17890,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -18212,7 +17902,7 @@
    "_src": "venues"
   },
   {
-   "id": "a1c108ad0dba534b",
+   "id": "02a4001fddd5b48b",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2026-12-17",
@@ -18234,7 +17924,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/day-beach"
+     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -18246,7 +17936,7 @@
    "_src": "venues"
   },
   {
-   "id": "b4ed31e944ee4e6d",
+   "id": "0081ee460afb6f0f",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-18",
@@ -18268,7 +17958,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -18280,7 +17970,7 @@
    "_src": "venues"
   },
   {
-   "id": "205094149805d57a",
+   "id": "2b644312c21688aa",
    "title": "The Misfits",
    "type": "film",
    "date": "2026-12-18",
@@ -18302,7 +17992,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/misfits"
+     "url": "https://www.thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
@@ -18314,7 +18004,7 @@
    "_src": "venues"
   },
   {
-   "id": "a9ededb28291d797",
+   "id": "7be6fa9daed94581",
    "title": "Blind Chance",
    "type": "film",
    "date": "2026-12-19",
@@ -18336,7 +18026,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/blind-chance"
+     "url": "https://www.thecinematheque.ca/films/2026/blind-chance"
     }
    ],
    "lat": null,
@@ -18348,7 +18038,7 @@
    "_src": "venues"
   },
   {
-   "id": "5051fb39e84ab77d",
+   "id": "5ffd681888183999",
    "title": "Three Colours: Blue",
    "type": "film",
    "date": "2026-12-19",
@@ -18370,7 +18060,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-blue"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-blue"
     }
    ],
    "lat": null,
@@ -18382,7 +18072,7 @@
    "_src": "venues"
   },
   {
-   "id": "e92cad9ef50d58e7",
+   "id": "c1b4147e63e157b4",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2026-12-19",
@@ -18404,7 +18094,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -18416,7 +18106,7 @@
    "_src": "venues"
   },
   {
-   "id": "919231a306bab4ae",
+   "id": "1e6e495d0afd47d9",
    "title": "Rex: A Dinosaur’s Story",
    "type": "film",
    "date": "2026-12-20",
@@ -18438,7 +18128,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/rex-dinosaurs-story"
+     "url": "https://www.thecinematheque.ca/films/2026/rex-dinosaurs-story"
     }
    ],
    "lat": null,
@@ -18450,7 +18140,7 @@
    "_src": "venues"
   },
   {
-   "id": "f0582634fd5706ef",
+   "id": "5533d5e5aeb1ab5d",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2026-12-20",
@@ -18472,7 +18162,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/day-beach"
+     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -18484,7 +18174,7 @@
    "_src": "venues"
   },
   {
-   "id": "272988943941d70b",
+   "id": "1bfd0a1fc311a830",
    "title": "Camera Buff",
    "type": "film",
    "date": "2026-12-20",
@@ -18506,7 +18196,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/camera-buff"
+     "url": "https://www.thecinematheque.ca/films/2026/camera-buff"
     }
    ],
    "lat": null,
@@ -18518,7 +18208,7 @@
    "_src": "venues"
   },
   {
-   "id": "a8174dd36c2cfb8e",
+   "id": "cfcae61c8b2e7cf2",
    "title": "No End",
    "type": "film",
    "date": "2026-12-20",
@@ -18540,7 +18230,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/no-end"
+     "url": "https://www.thecinematheque.ca/films/2026/no-end"
     }
    ],
    "lat": null,
@@ -18552,7 +18242,7 @@
    "_src": "venues"
   },
   {
-   "id": "197c1ebf63eb16ed",
+   "id": "2c5cec7a10b5028e",
    "title": "Three Colours: White",
    "type": "film",
    "date": "2026-12-21",
@@ -18574,7 +18264,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-white"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-white"
     }
    ],
    "lat": null,
@@ -18586,7 +18276,7 @@
    "_src": "venues"
   },
   {
-   "id": "0d4f7d91af498bd7",
+   "id": "cc4daa46b46f17e8",
    "title": "The Piano",
    "type": "film",
    "date": "2026-12-21",
@@ -18608,7 +18298,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/piano"
+     "url": "https://www.thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -18620,7 +18310,7 @@
    "_src": "venues"
   },
   {
-   "id": "dd45384d3959584b",
+   "id": "3f288a3608cff70b",
    "title": "A Short Film About Love",
    "type": "film",
    "date": "2026-12-22",
@@ -18642,7 +18332,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/short-film-about-love"
+     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-love"
     }
    ],
    "lat": null,
@@ -18654,7 +18344,7 @@
    "_src": "venues"
   },
   {
-   "id": "2cc77a234e240d21",
+   "id": "7ed9ecf8600901a1",
    "title": "A Short Film About Killing",
    "type": "film",
    "date": "2026-12-22",
@@ -18676,7 +18366,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/short-film-about-killing"
+     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-killing"
     }
    ],
    "lat": null,
@@ -18688,7 +18378,7 @@
    "_src": "venues"
   },
   {
-   "id": "0c4f3ba64607b002",
+   "id": "a73d8294b571a9ac",
    "title": "Three Colours: Red",
    "type": "film",
    "date": "2026-12-23",
@@ -18710,7 +18400,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-red"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-red"
     }
    ],
    "lat": null,
@@ -18722,7 +18412,7 @@
    "_src": "venues"
   },
   {
-   "id": "80294caac8ff9d92",
+   "id": "18f7263572ba5db3",
    "title": "Morvern Callar",
    "type": "film",
    "date": "2026-12-23",
@@ -18744,7 +18434,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/morvern-callar"
+     "url": "https://www.thecinematheque.ca/films/2026/morvern-callar"
     }
    ],
    "lat": null,
@@ -18756,7 +18446,7 @@
    "_src": "venues"
   },
   {
-   "id": "45f65ac2fe1500a1",
+   "id": "d34cb2bc502bbe3b",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2026-12-26",
@@ -18778,7 +18468,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -18790,7 +18480,7 @@
    "_src": "venues"
   },
   {
-   "id": "d27f171408904ce0",
+   "id": "2f747d258bfc0632",
    "title": "The Piano",
    "type": "film",
    "date": "2026-12-26",
@@ -18812,7 +18502,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/piano"
+     "url": "https://www.thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -18824,7 +18514,7 @@
    "_src": "venues"
   },
   {
-   "id": "da1bcaaea2867b18",
+   "id": "a9c92103e8e7eddf",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-26",
@@ -18846,7 +18536,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18858,7 +18548,7 @@
    "_src": "venues"
   },
   {
-   "id": "d44347620964fc0a",
+   "id": "1042081224521c20",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-27",
@@ -18880,7 +18570,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18892,7 +18582,7 @@
    "_src": "venues"
   },
   {
-   "id": "2c9f5d18b01f3ab2",
+   "id": "069b57c92476eed0",
    "title": "Morvern Callar",
    "type": "film",
    "date": "2026-12-27",
@@ -18914,7 +18604,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/morvern-callar"
+     "url": "https://www.thecinematheque.ca/films/2026/morvern-callar"
     }
    ],
    "lat": null,
@@ -18926,7 +18616,7 @@
    "_src": "venues"
   },
   {
-   "id": "e3324de03694dcb2",
+   "id": "5d0807ebba4424e5",
    "title": "Three Colours: Blue",
    "type": "film",
    "date": "2026-12-27",
@@ -18948,7 +18638,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-blue"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-blue"
     }
    ],
    "lat": null,
@@ -18960,7 +18650,7 @@
    "_src": "venues"
   },
   {
-   "id": "7f23d2f2772fb2f7",
+   "id": "4dc95f12656c4cdc",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2026-12-28",
@@ -18982,7 +18672,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -18994,7 +18684,7 @@
    "_src": "venues"
   },
   {
-   "id": "40b1d7ddd72b8b1d",
+   "id": "67d1369596778098",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-28",
@@ -19016,7 +18706,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -19028,7 +18718,7 @@
    "_src": "venues"
   },
   {
-   "id": "b5529c4196cf9156",
+   "id": "8a5356134aa53987",
    "title": "Blind Chance",
    "type": "film",
    "date": "2026-12-28",
@@ -19050,7 +18740,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/blind-chance"
+     "url": "https://www.thecinematheque.ca/films/2026/blind-chance"
     }
    ],
    "lat": null,
@@ -19062,7 +18752,7 @@
    "_src": "venues"
   },
   {
-   "id": "334fcfd9999c2a8f",
+   "id": "e6b992fddb244111",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2026-12-29",
@@ -19084,7 +18774,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -19096,7 +18786,7 @@
    "_src": "venues"
   },
   {
-   "id": "9163f10fd35f28b2",
+   "id": "069a45337dc3b621",
    "title": "Three Colours: White",
    "type": "film",
    "date": "2026-12-29",
@@ -19118,7 +18808,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-white"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-white"
     }
    ],
    "lat": null,
@@ -19130,7 +18820,7 @@
    "_src": "venues"
   },
   {
-   "id": "f71060bcbf3d2d33",
+   "id": "642ba2377bb9a7d3",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-29",
@@ -19152,7 +18842,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -19164,7 +18854,7 @@
    "_src": "venues"
   },
   {
-   "id": "5e264c50284e89b6",
+   "id": "c171d2a880e26bd8",
    "title": "A Short Film About Love",
    "type": "film",
    "date": "2026-12-30",
@@ -19186,7 +18876,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/short-film-about-love"
+     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-love"
     }
    ],
    "lat": null,
@@ -19198,7 +18888,7 @@
    "_src": "venues"
   },
   {
-   "id": "2f31863d7884d22c",
+   "id": "25c642ccf5ab70ba",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-30",
@@ -19220,7 +18910,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -19232,7 +18922,7 @@
    "_src": "venues"
   },
   {
-   "id": "bbebce1adaf6e5ed",
+   "id": "d1b3dee41a2202dd",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-30",
@@ -19254,7 +18944,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -19266,7 +18956,7 @@
    "_src": "venues"
   },
   {
-   "id": "9721ba8511deb8b1",
+   "id": "8a099b9aafb0c765",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2027-01-02",
@@ -19288,7 +18978,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/day-beach"
+     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -19300,7 +18990,7 @@
    "_src": "venues"
   },
   {
-   "id": "8bf6ed8a0f5838b7",
+   "id": "a4c9034703c6afd6",
    "title": "The Misfits",
    "type": "film",
    "date": "2027-01-02",
@@ -19322,7 +19012,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/misfits"
+     "url": "https://www.thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
@@ -19334,7 +19024,7 @@
    "_src": "venues"
   },
   {
-   "id": "19f679d6986357f7",
+   "id": "2681b13cb0c65cd1",
    "title": "Three Colours: Red",
    "type": "film",
    "date": "2027-01-02",
@@ -19356,7 +19046,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-red"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-red"
     }
    ],
    "lat": null,
@@ -19368,7 +19058,7 @@
    "_src": "venues"
   },
   {
-   "id": "a9455eb9d90f229f",
+   "id": "5a8c62b78dbb58a8",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2027-01-03",
@@ -19390,7 +19080,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -19402,7 +19092,7 @@
    "_src": "venues"
   },
   {
-   "id": "38cfd34dcf156ce5",
+   "id": "677204707401009b",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2027-01-03",
@@ -19424,7 +19114,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -19436,7 +19126,7 @@
    "_src": "venues"
   },
   {
-   "id": "3de2f62c5249198f",
+   "id": "8c976753af8ec40d",
    "title": "The Piano",
    "type": "film",
    "date": "2027-01-03",
@@ -19458,7 +19148,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/piano"
+     "url": "https://www.thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -19470,7 +19160,7 @@
    "_src": "venues"
   },
   {
-   "id": "40ae400267942bbd",
+   "id": "ddb43329ea1cc550",
    "title": "A Short Film About Killing",
    "type": "film",
    "date": "2027-01-04",
@@ -19492,7 +19182,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/short-film-about-killing"
+     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-killing"
     }
    ],
    "lat": null,
@@ -19504,7 +19194,7 @@
    "_src": "venues"
   },
   {
-   "id": "fca7ce74b2494e0d",
+   "id": "caffbdc513025e2b",
    "title": "The Misfits",
    "type": "film",
    "date": "2027-01-04",
@@ -19526,7 +19216,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/misfits"
+     "url": "https://www.thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
