@@ -45,7 +45,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
-| 2026-11-29 | **Door times shown.** "8 pm · doors 7 pm", or "Doors 7 pm" when that's the only time. From the venues (Vogue, Biltmore, Hollywood) and from descriptions that say "Doors 7pm". Also added to Google Calendar exports. |
+| 2026-11-29 | **Door times shown.** "8 pm · doors 7 pm", or "doors 7 pm" when that's the only time. From the venues (Vogue, Biltmore, Hollywood) and from descriptions that say "Doors 7pm". Also added to Google Calendar exports. |
 | 2026-11-29 | **Back arrow in "+N more" lists.** An event opened from a "+N more" list has a back arrow to that list. |
 | 2026-11-29 | **Google Calendar.** Add any event to Google Calendar, export your events as a calendar file, and import a calendar file into My events. |
 | 2026-11-29 | **Full descriptions with "See more".** |

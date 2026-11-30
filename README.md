@@ -208,7 +208,7 @@ error or very few events has probably changed its website, and its reader
 needs updating. `"enabled": false` skips a venue. When a page gives no clear
 time, the event shows "Time not listed".
 
-**Door times** are shown as "8 pm · doors 7 pm", or "Doors 7 pm" when that's
+**Door times** are shown as "8 pm · doors 7 pm", or "doors 7 pm" when that's
 the only time given. They come from the venue (AdmitONE, Hollywood) or from a
 description saying "Doors 7pm" when that fits the start time (at most 3 hours
 before it). AdmitONE's feed writes door times by the old Pacific winter clock

@@ -126,8 +126,8 @@ test('door times in descriptions, and how they are shown', () => {
   assert.equal(shortTime(both), '8 pm');
   const only = ev(null, null, '19:00');
   assert.deepEqual([only.start, only.doors], ['19:00', '19:00']);
-  assert.equal(timeText(only), 'Doors 7 pm');
-  assert.equal(shortTime(only), 'Doors 7 pm');
+  assert.equal(timeText(only), 'doors 7 pm');
+  assert.equal(shortTime(only), 'doors 7 pm');
   assert.equal(ev('20:00', 'Doors 9pm').doors, null, 'after the start: not this show');
   assert.equal(ev('20:00', 'Doors 1pm').doors, null, 'too early: not this show');
   assert.equal(ev('20:00', 'Doors 7pm', false).doors, null, 'source says no');
@@ -202,4 +202,11 @@ test('VIFF: every showing, with the year from the weekday and the end from the r
   assert.equal(viffDate('Mon Nov 30', '2026-11-29'), '2026-11-30');
   assert.equal(viffDate('Sat Jan 09', '2026-11-29'), '2027-01-09', 'next year, by the weekday');
   assert.equal(viffDate('Fri Nov 30', '2026-11-29'), null, 'no nearby year has that weekday: no guess');
+});
+
+test('the Rio\'s own "movie" listings are films; its other events are sorted as usual', () => {
+  const film = find("Kevin Smith's Sunday Cinema Side Hustle: Chasing Amy");
+  assert.deepEqual([film.type, film.typeFixed], ['film', true]);
+  const show = find('Alistair Ogden');
+  assert.equal(show.type, undefined, 'not a movie listing: the sorter decides');
 });
