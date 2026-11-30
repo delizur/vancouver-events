@@ -210,3 +210,10 @@ test('the Rio\'s own "movie" listings are films; its other events are sorted as 
   const show = find('Alistair Ogden');
   assert.equal(show.type, undefined, 'not a movie listing: the sorter decides');
 });
+
+test('The Cinematheque: every screening from its calendar, all films', () => {
+  const host = find('The Host');
+  assert.deepEqual([host.date, host.start, host.type], ['2026-11-29', '18:00', 'film']);
+  assert.match(host.description, /^Dir\. Bong Joon Ho · South Korea 2006 · 119 min/);
+  assert.ok(raw.filter((r) => r.venue === 'The Cinematheque').length >= 2);
+});

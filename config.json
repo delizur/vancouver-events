@@ -117,6 +117,15 @@
           "hints": [
             "film"
           ]
+        },
+        {
+          "name": "The Cinematheque",
+          "reader": "cinematheque",
+          "url": "https://thecinematheque.ca/films/calendar",
+          "address": "1131 Howe St, Vancouver",
+          "hints": [
+            "film"
+          ]
         }
       ],
       "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."

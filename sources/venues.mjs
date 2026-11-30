@@ -7,6 +7,7 @@
 //   rio      - the Rio Theatre's calendar feed (Barker plugin)
 //   civic    - Vancouver Civic Theatres' event list and event pages
 //   viff     - VIFF's What's On pages (every showing)
+//   cinematheque - The Cinematheque's calendar page
 // One venue failing doesn't stop the others; the message lists each venue's
 // count, so a venue whose website changed shows up as a problem.
 
@@ -21,13 +22,14 @@ import * as rickshaw from '../lib/venues/rickshaw.mjs';
 import * as rio from '../lib/venues/rio.mjs';
 import * as civic from '../lib/venues/civic.mjs';
 import * as viff from '../lib/venues/viff.mjs';
+import * as cinematheque from '../lib/venues/cinematheque.mjs';
 
 export const id = 'venues';
 export const name = 'Venue websites';
 export const keyName = null;
 export const fixture = 'venues.json';
 
-export const READERS = { admitone, webflow, squarespace, rickshaw, rio, civic, viff };
+export const READERS = { admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque };
 const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
 const CACHE_DAYS = 30;
 

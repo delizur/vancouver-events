@@ -200,6 +200,7 @@ of website:
 | `rickshaw` | Rickshaw Theatre | The home page's show list, plus each show's page for the door time ("DOORS: 7:00PM"; the page's "Doors: 11:59pm" box is a placeholder). |
 | `rio` | Rio Theatre | The calendar's own listings feed (start and door times), plus each event's or film's WordPress record for the description. |
 | `civic` | Orpheum, Queen Elizabeth Theatre, Vancouver Playhouse, ANNEX | Vancouver Civic Theatres' event list, plus each event's page for the start and door times, or every performance of a run. |
+| `cinematheque` | The Cinematheque | Its calendar page (every screening, with the year), plus each film's page for director, year, running time and blurb (cached). |
 | `viff` | VIFF (VIFF Centre, and the festival in the fall) | Every showing on the What's On pages. Dates have no year; the weekday settles it. End time from the running time. |
 | `squarespace` | Fox Cabaret, The Cobalt, Malkin Bowl | The events page; times come from each listing's "Google Calendar" link (exact UTC times). The site's JSON and iCal views are blocked by robots.txt, so they aren't used. |
 
