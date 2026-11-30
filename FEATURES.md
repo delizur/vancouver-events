@@ -7,7 +7,7 @@ still to do (TODO, at the top). Newest first in each section. Updated with every
 
 Features still to add. In progress first, then saved for later.
 
-- [ ] **Film sources** *(in progress)*: Cineplex (check its terms first), VIFF and other film festivals.
+- [ ] **More film sources:** The Cinematheque (allowed by its robots.txt), and festivals such as DOXA, the Vancouver Queer Film Festival and the Vancouver Asian Film Festival (most sell through Eventive; check each one's rules).
 - [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
 - [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
 - [ ] **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it.
@@ -21,6 +21,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-29 | **VIFF.** Every showing at the VIFF Centre (about 115 over the next 10 weeks), with running times. It will also pick up the festival in the fall. |
 | 2026-11-29 | **Venue websites: Rickshaw Theatre, Rio Theatre, Vancouver Civic Theatres** (Orpheum, Queen Elizabeth Theatre, Playhouse, ANNEX). About 200 more events with start and door times. Broadway runs are split into each performance. |
 | 2026-11-29 | **Film / movies type.** Screenings at the Rio, Hollywood and Orpheum and on This Week in Van, film festivals, "double feature" and the like. New types switch on automatically on devices that had already chosen their types. |
 | 2026-11-29 | **Venue closures left out** ("Happy Holidays! (We're Closed.)"). Comedians named in descriptions mean comedy, and "live music" means a concert. At music venues, "… Tour" is a band's tour. |
@@ -67,6 +68,7 @@ Features still to add. In progress first, then saved for later.
 | Resident Advisor, Bandsintown website, Eventbrite, Instagram website, Meetup | Their terms or robots.txt forbid bots. Meetup's API needs a paid Pro plan. |
 | Ticketmaster, SeatGeek | Kept off by choice. |
 | Commodore Ballroom, Rogers Arena, Thunderbird Arena | Their websites block bots (robots.txt or refused requests). |
+| Cineplex | Its robots.txt allows only named search engines and blocks everyone else. |
 | Guilt & Co | Their Tockify calendar feed is blocked by Tockify's robots.txt. Skipped for now. |
 | Take Your Time Back | Closed in March 2026. |
 | Rewriting old data in the repository's history | Not needed for now. |

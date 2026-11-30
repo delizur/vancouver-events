@@ -190,3 +190,16 @@ test('Film is its own type', () => {
   assert.equal(c('Petunia & The Vipers', 'a triple-header live music night'), 'concert');
   assert.equal(c('Susan Rice', 'welcome legendary comic Susan Rice'), 'stage');
 });
+
+test('VIFF: every showing, with the year from the weekday and the end from the running time', async () => {
+  const { viffDate } = await import('../lib/venues/viff.mjs');
+  const shows = raw.filter((r) => r.title === 'The Wrong Man');
+  assert.ok(shows.length >= 2);
+  const first = shows.find((r) => r.date === '2026-11-30');
+  assert.deepEqual([first.start, first.end, first.venue], ['11:00', '12:45', 'VIFF Centre - VIFF Cinema']);
+  assert.equal(first.address, '1181 Seymour St, Vancouver');
+  assert.match(first.description, /Dir\. Alfred Hitchcock · 105 min/);
+  assert.equal(viffDate('Mon Nov 30', '2026-11-29'), '2026-11-30');
+  assert.equal(viffDate('Sat Jan 09', '2026-11-29'), '2027-01-09', 'next year, by the weekday');
+  assert.equal(viffDate('Fri Nov 30', '2026-11-29'), null, 'no nearby year has that weekday: no guess');
+});

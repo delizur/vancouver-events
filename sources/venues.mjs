@@ -6,6 +6,7 @@
 //   rickshaw - the Rickshaw's own show list and show pages
 //   rio      - the Rio Theatre's calendar feed (Barker plugin)
 //   civic    - Vancouver Civic Theatres' event list and event pages
+//   viff     - VIFF's What's On pages (every showing)
 // One venue failing doesn't stop the others; the message lists each venue's
 // count, so a venue whose website changed shows up as a problem.
 
@@ -19,13 +20,14 @@ import * as squarespace from '../lib/venues/squarespace.mjs';
 import * as rickshaw from '../lib/venues/rickshaw.mjs';
 import * as rio from '../lib/venues/rio.mjs';
 import * as civic from '../lib/venues/civic.mjs';
+import * as viff from '../lib/venues/viff.mjs';
 
 export const id = 'venues';
 export const name = 'Venue websites';
 export const keyName = null;
 export const fixture = 'venues.json';
 
-export const READERS = { admitone, webflow, squarespace, rickshaw, rio, civic };
+export const READERS = { admitone, webflow, squarespace, rickshaw, rio, civic, viff };
 const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
 const CACHE_DAYS = 30;
 
@@ -76,7 +78,7 @@ export function parse(data, ctx) {
   const out = [];
   for (const { site, data: d } of data.sites || []) {
     const s = { ...site, test: ctx.test };
-    out.push(...(s.reader === 'webflow' ? webflow.parse(d, s, ctx.from) : READERS[s.reader].parse(d, s)));
+    out.push(...(['webflow', 'viff'].includes(s.reader) ? READERS[s.reader].parse(d, s, ctx.from) : READERS[s.reader].parse(d, s)));
   }
   return out;
 }

@@ -108,6 +108,14 @@
           "reader": "civic",
           "url": "https://vancouvercivictheatres.com/",
           "hints": []
+        },
+        {
+          "name": "VIFF",
+          "reader": "viff",
+          "url": "https://viff.org/whats-on/",
+          "hints": [
+            "film"
+          ]
         }
       ],
       "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."
