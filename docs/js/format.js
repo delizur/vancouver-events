@@ -66,7 +66,14 @@ export function timeText(e) {
   if (!e.start) return NO_TIME;
   if (e.multiDay) return `Starts ${fmtTime(e.start)}`;
   const end = e.end ? ` – ${fmtTime(e.end)}${e.overnight ? ' (next day)' : ''}` : '';
-  return `${fmtTime(e.start)}${end}`;
+  if (e.doors && e.doors === e.start) return `Doors ${fmtTime(e.start)}${end}`;
+  return `${fmtTime(e.start)}${end}${e.doors ? ` · doors ${fmtTime(e.doors)}` : ''}`;
+}
+
+/** The short time on a calendar block: "8 pm", or "Doors 7 pm" when that's the only time given. */
+export function shortTime(e) {
+  if (!e.start) return '';
+  return e.doors && e.doors === e.start ? `Doors ${fmtTime(e.start)}` : fmtTime(e.start);
 }
 
 /**

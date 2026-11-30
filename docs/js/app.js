@@ -2,7 +2,7 @@
 // collect.mjs) and shows it as a month, week or day calendar, always in
 // Vancouver time.
 
-import { vancouverNow, fmtDate, fmtTime, timeText, whenText, sourceLinks, moreText, addDays, previewText } from './format.js';
+import { vancouverNow, fmtDate, fmtTime, timeText, shortTime, whenText, sourceLinks, moreText, addDays, previewText } from './format.js';
 import * as cal from './calendar.js';
 import { icon } from './icons.js';
 import { googleCalendarUrl, buildIcs, importIcs } from './gcal.js';
@@ -135,10 +135,10 @@ function chip(e, { time = true, range = false, sub = false, date = false } = {})
   const t = typeOf(e);
   const info = typeInfo(t);
   const struck = e.status && /cancel/i.test(e.status);
-  const tm = range ? `<span class="tm">${esc(range)}</span>` : time && e.start ? `<span class="tm">${fmtTime(e.start)}</span>` : '';
+  const tm = range ? `<span class="tm">${esc(range)}</span>` : time && e.start ? `<span class="tm">${esc(shortTime(e))}</span>` : '';
   const when = date ? (e.multipleDates || e.multiDay ? whenText(e, today()) : `${fmtDate(e.date, today())} · ${timeText(e)}`) : timeText(e);
   const subline = sub ? `<span class="sub">${esc([when, e.venue].filter(Boolean).join(' · '))}</span>` : '';
-  const label = `${e.title}. ${info.label}${e.start ? `, ${fmtTime(e.start)}` : ''}${e._liked ? '. Liked' : e._similar ? '. You might like this' : ''}`;
+  const label = `${e.title}. ${info.label}${e.start ? `, ${shortTime(e)}` : ''}${e._liked ? '. Liked' : e._similar ? '. You might like this' : ''}`;
   const mark = e._liked ? `<span class="mark liked">${icon('heart', { size: 12 })}</span>` : e._similar ? `<span class="mark similar">${icon('sparkle', { size: 12 })}</span>` : '';
   const cls = `chip type-${t}${e.mine ? ' mine' : ''}${struck ? ' struck' : ''}${e._liked ? ' liked' : ''}`;
   if (sub) {

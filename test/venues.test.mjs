@@ -6,6 +6,8 @@ import { readFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import * as venues from '../sources/venues.mjs';
 import * as admitone from '../lib/venues/admitone.mjs';
+import { makeEvent, doorsFromText } from '../lib/event.mjs';
+import { timeText, shortTime } from '../docs/js/format.js';
 import { readTime, guessDate, parseDetail } from '../lib/venues/webflow.mjs';
 import { classify } from '../lib/classify.mjs';
 
@@ -36,7 +38,7 @@ test('Hollywood Theatre: date and year from the event page, doors time noted', (
   const e = find('DJ Raphi');
   assert.equal(e.date, '2026-11-30');
   assert.equal(e.start, '17:00');
-  assert.match(e.timeNote, /doors open/);
+  assert.equal(e.doors, '17:00', 'only a door time on the page');
   assert.match(e.description, /HYPE TOUR/);
   // "12m" on the page isn't a clear time: no guess.
   assert.equal(find('Kits Joy on Broadway').start, null);
@@ -86,4 +88,47 @@ test('one venue failing doesn\'t stop the others; counts are reported', async ()
   } finally {
     venues.READERS.admitone = saved;
   }
+});
+
+// Strawberry Guy at the Vogue (real, 2026-11-29): the page says "Doors: 7:00
+// p.m. - Show: 8:00 p.m."; the feed says doors "6:00 PM", show 03:00Z.
+const strawberry = { title: 'Strawberry Guy', url: 'https://admitone.com/events/strawberry-guy-vancouver-165872', doors: '6:00 PM', sort_date: '2026-12-06T03:00:00.000Z' };
+const summer = { title: '[TEST] Summer', url: 'https://admitone.com/events/t', doors: '7:00 PM', sort_date: '2027-07-10T03:00:00.000Z' };
+
+test('AdmitONE door times: the old Pacific winter time in the feed is corrected', () => {
+  assert.equal(admitone.feedDoors(strawberry, 'old'), '19:00');
+  assert.equal(admitone.feedDoors(strawberry, 'bc'), '18:00');
+  assert.equal(admitone.feedDoors(summer, 'old'), '19:00', 'summer: same either way');
+  assert.equal(admitone.feedDoors(strawberry, null), null);
+});
+
+test('AdmitONE door rule: checked against one event page, else no door times', async () => {
+  const ctx = { ua: 'test' };
+  const yes = async () => true; // robots.txt (no network in tests)
+  const page = (doors) => async () => `<div>Time</div><div>Doors: ${doors} - Show: 8:00 p.m.</div>`;
+  assert.equal(await admitone.doorsRule([summer, strawberry], ctx, yes, page('7:00 p.m.')), 'old');
+  assert.equal(await admitone.doorsRule([strawberry], ctx, yes, page('6:00 p.m.')), 'bc', 'if AdmitONE fixes its clock');
+  assert.equal(await admitone.doorsRule([strawberry], ctx, yes, page('9:00 p.m.')), null);
+  assert.equal(await admitone.doorsRule([strawberry], ctx, yes, async () => { throw new Error('HTTP 500'); }), null);
+  assert.equal(await admitone.doorsRule([summer], ctx, yes, page('x')), 'bc', 'no page needed when the rules agree');
+  const [ev] = admitone.parse({ events: [strawberry] }, { name: 'Vogue Theatre' }, 'old');
+  assert.deepEqual([ev.date, ev.start, ev.doors], ['2026-12-05', '20:00', '19:00']);
+});
+
+test('door times in descriptions, and how they are shown', () => {
+  assert.equal(doorsFromText('Doors 7pm / Show 8pm'), '19:00');
+  assert.equal(doorsFromText('doors open at 7:30 p.m.'), '19:30');
+  assert.equal(doorsFromText('Come indoors at 7pm'), null);
+  const ev = (start, description, doors) => makeEvent({ title: '[TEST] Show', date: '2026-12-05', start, doors, description, sources: [{ name: 'x', url: 'https://x.test' }] });
+  const both = ev('20:00', 'Doors 7pm / Show 8pm');
+  assert.equal(both.doors, '19:00');
+  assert.equal(timeText(both), '8 pm · doors 7 pm');
+  assert.equal(shortTime(both), '8 pm');
+  const only = ev(null, null, '19:00');
+  assert.deepEqual([only.start, only.doors], ['19:00', '19:00']);
+  assert.equal(timeText(only), 'Doors 7 pm');
+  assert.equal(shortTime(only), 'Doors 7 pm');
+  assert.equal(ev('20:00', 'Doors 9pm').doors, null, 'after the start: not this show');
+  assert.equal(ev('20:00', 'Doors 1pm').doors, null, 'too early: not this show');
+  assert.equal(ev('20:00', 'Doors 7pm', false).doors, null, 'source says no');
 });

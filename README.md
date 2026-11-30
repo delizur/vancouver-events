@@ -200,8 +200,15 @@ of website:
 
 The refresh panel shows a count per venue. A venue that suddenly shows an
 error or very few events has probably changed its website, and its reader
-needs updating. `"enabled": false` skips a venue. Door times are marked as
-such. When a page gives no clear time, the event shows "Time not listed".
+needs updating. `"enabled": false` skips a venue. When a page gives no clear
+time, the event shows "Time not listed".
+
+**Door times** are shown as "8 pm · doors 7 pm", or "Doors 7 pm" when that's
+the only time given. They come from the venue (AdmitONE, Hollywood) or from a
+description saying "Doors 7pm" when that fits the start time (at most 3 hours
+before it). AdmitONE's feed writes door times by the old Pacific winter clock
+(an hour early); each run checks one event page per venue to confirm before
+correcting them, and leaves door times out if the page doesn't settle it.
 
 ## Install it on your Android phone
 

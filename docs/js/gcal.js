@@ -31,6 +31,7 @@ function extraNotes(e) {
   if ((e.multiDay || e.longRunning) && e.start) {
     notes.push(`Starts ${e.start} on the first day${e.end ? `, ends ${e.end} on the last day` : ''} (Vancouver time).`);
   }
+  if (e.doors) notes.push(e.doors === e.start ? `Doors open ${e.doors} (no show time listed).` : `Doors open ${e.doors}.`);
   if (e.timeNote) notes.push(e.timeNote);
   const links = (e.sources || []).map((s) => `${s.name}: ${s.url}`);
   if (links.length) notes.push(links.join('\n'));
