@@ -1,7 +1,19 @@
 # Feature log
 
 What the Vancouver Events calendar can do, what we decided against, and what's
-saved for later. Newest first in each section. Updated with every change.
+still to do (TODO, at the top). Newest first in each section. Updated with every change.
+
+## TODO
+
+Features still to add. In progress first, then saved for later.
+
+- [ ] **Venue website readers** *(in progress)*: Biltmore Cabaret, Hollywood Theatre and Vogue Theatre first (same website system), then Fox Cabaret, The Cobalt and Malkin Bowl (Squarespace), the Rickshaw, the Rio, and the Orpheum and Queen Elizabeth Theatre (Civic Theatres).
+- [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
+- [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
+- [ ] **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it.
+- [ ] **Claude Haiku for flyers.** Read event flyers the free OCR can't (e.g. vancouverislame), and possibly help sort types. Depends on how well the OCR does.
+- [ ] **Classifier test set.** About 150 real events with the right type, to measure and improve automatic sorting before deciding on an AI model.
+- [ ] **Bandsintown alert emails.** Read your own Bandsintown emails from Gmail to add shows by artists you follow.
 
 ## Done
 
@@ -49,15 +61,3 @@ saved for later. Newest first in each section. Updated with every change.
 | Take Your Time Back | Closed in March 2026. |
 | Rewriting old data in the repository's history | Not needed for now. |
 | A public calendar subscription feed | Wouldn't help with RA or Bandsintown. |
-
-## In progress
-
-- **Venue website readers.** Biltmore Cabaret, Hollywood Theatre and Vogue Theatre first (same website system), then Fox Cabaret, The Cobalt and Malkin Bowl (Squarespace), the Rickshaw, the Rio, and the Orpheum and Queen Elizabeth Theatre (Civic Theatres).
-
-## Saved for later
-
-- **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it. Turn encryption back on first.
-- **Claude Haiku for flyers.** Read event flyers the free OCR can't (e.g. vancouverislame), and possibly help sort types. Depends on how well the OCR does.
-- **Classifier test set.** About 150 real events with the right type, to measure and improve automatic sorting before deciding on an AI model.
-- **Bandsintown alert emails.** Read your own Bandsintown emails from Gmail to add shows by artists you follow.
-- **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
