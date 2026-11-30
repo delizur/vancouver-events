@@ -1,50 +1,15 @@
 {
  "id": "venues",
  "name": "Venue websites",
- "lastAttempt": "2026-11-30T08:03:28.907Z",
- "lastSuccess": "2026-11-30T08:03:28.907Z",
+ "lastAttempt": "2026-11-30T23:27:17.624Z",
+ "lastSuccess": "2026-11-30T23:27:17.624Z",
  "status": "ok",
- "count": 554,
- "message": "Vogue Theatre 59, Biltmore Cabaret 26, Hollywood Theatre 44, Fox Cabaret 40, The Cobalt 1, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 60, Vancouver Civic Theatres 93, VIFF 116, The Cinematheque 70; 1 listing(s) left out (not events or no date): closure 1",
+ "count": 556,
+ "message": "Vogue Theatre 59, Biltmore Cabaret 25, Hollywood Theatre 47, Fox Cabaret 41, The Cobalt 1, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 61, Vancouver Civic Theatres 93, VIFF 114, The Cinematheque 70; 1 listing(s) left out (not events or no date): closure 1",
  "skipped": {
   "closure": 1
  },
  "events": [
-  {
-   "id": "34660d1f40507e9b",
-   "title": "Yung Gravy",
-   "type": "concert",
-   "date": "2026-11-29",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vogue Theatre",
-   "address": "918 Granville St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:00",
-   "description": "RAPSEASON, MRG Live present\nAll ages",
-   "image": "https://assets.nuwebgroup.com/public/media/production/5694747/conversions/FTt7WiWmjYhE6GPG-thumb.jpg",
-   "sources": [
-    {
-     "name": "Vogue Theatre",
-     "url": "https://admitone.com/events/yung-gravy-vancouver-174986"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music",
-    "concert"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
   {
    "id": "7e860bb20473a8d2",
    "title": "Song Dongye",
@@ -1516,7 +1481,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": "19:00",
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5959365/conversions/AAYiQX1nl1P6QwpV-thumb.jpg",
    "sources": [
@@ -1565,6 +1530,40 @@
    "_hints": [
     "live music",
     "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "9abae97027685565",
+   "title": "Ty Myers",
+   "type": "concert",
+   "date": "2027-04-03",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Live Nation presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6669919/conversions/KOchLBPf4V8fCyjb-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/ty-myers-vancouver-184730"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -2056,40 +2055,6 @@
    "_src": "venues"
   },
   {
-   "id": "6a454594552d1cbd",
-   "title": "Sorry We're Funny: The History of Vancouver Comedy",
-   "type": "stage",
-   "date": "2026-11-29",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Biltmore Cabaret",
-   "address": "2755 Prince Edward St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:00",
-   "description": "MRG Live presents\n19+",
-   "image": "https://assets.nuwebgroup.com/public/media/production/5992908/conversions/EVT0KbH4vDheeLtU-thumb.jpg",
-   "sources": [
-    {
-     "name": "Biltmore Cabaret",
-     "url": "https://admitone.com/events/sorry-were-funny-vancouver-179115"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "004a061f974611de",
    "title": "Father Of Peace",
    "type": "concert",
@@ -2113,41 +2078,6 @@
     {
      "name": "Biltmore Cabaret",
      "url": "https://admitone.com/events/father-of-peace-vancouver-169437"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music",
-    "concert"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "66ced32f12fe735a",
-   "title": "Jordan Jensen",
-   "type": "concert",
-   "date": "2027-01-08",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Biltmore Cabaret",
-   "address": "2755 Prince Edward St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "18:00",
-   "description": "MRG Live presents\n19+\nSold out",
-   "image": "https://assets.nuwebgroup.com/public/media/production/6491351/conversions/YP630AfrUPKRMoxS-thumb.jpg",
-   "sources": [
-    {
-     "name": "Biltmore Cabaret",
-     "url": "https://admitone.com/events/jordan-jensen-vancouver-185503"
     }
    ],
    "lat": null,
@@ -2599,6 +2529,41 @@
     {
      "name": "Biltmore Cabaret",
      "url": "https://admitone.com/events/caroline-rose-vancouver-181301"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music",
+    "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "2554d3a553cc0349",
+   "title": "Janet McNamara",
+   "type": "concert",
+   "date": "2027-03-11",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Biltmore Cabaret",
+   "address": "2755 Prince Edward St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "MRG Live presents\n19+",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6618162/conversions/pP85rVm5V6X6xrOS-thumb.jpg",
+   "sources": [
+    {
+     "name": "Biltmore Cabaret",
+     "url": "https://admitone.com/events/janet-mcnamara-vancouver-185270"
     }
    ],
    "lat": null,
@@ -3368,6 +3333,40 @@
    "_src": "venues"
   },
   {
+   "id": "b16c4766c1c3ab77",
+   "title": "Craft Club Cinema: A Nightmare Before Christmas",
+   "type": "film",
+   "date": "2026-12-14",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "18:00",
+   "description": "Presented by Hollywood Theatre\nCraft Club Cinema: A Nightmare Before Christmas\n\nRag Doll Workshop with Sadie Gilker: 6pm\n\nGA Doors (Bring your own craft!): 7pm\n\nShow: 7:30pm\n\nAll Ages with 19+ bar\n\nIt's the 1 YEAR anniversary of Craft Club Cinema and to celebrate we're bringing out a fan favourite: The Nightmare Before Christmas. Kick back and watch Jack and Sally sing their way through trials and tribulations! We are so stoked to have been doing this for a whole year! Come and celebrate with us by bringing your own craft or joining in the workshop before hand and watching a movie! It's the perfect way to unwind before the holidays kick off!\n\nWe'll keep the house lights soft and will have some lamps scattered throughout the venue, but feel free to bring your own book lights.\n\nWhether you're a dedicated maker, trying out a new hobby, or just craving a relaxed, communal night with fellow crafters, Craft Club Cinema is designed to help you slow down, connect, and enjoy a unique experience in the Hollywood Theatre.\nNot sure what to make? Want to learn something new? We got you.\n\nPurchase a workshop ticket for a hands-on rag doll making workshop before the show led by local artist and educator Sadie Gilker (they/she). For this workshop, Sadie will be guiding you through the basic construction of how to make a rag doll using upcycled and scrap fabric. You will learn 1-2 basic stitches to decorate your doll + there will be tons of scrap fabric to play with! You will have creative control over your own design.\n\nAll materials are provided. Spots are limited!\n\nSadie Gilker is an avid embroiderer, painter, and designer whose practice explores texture, memory, and the natural world. With over 10 years of embroidery experience and a teaching approach rooted in sustainability and collective care, Sadie creates a welcoming space for all skill levels.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/craft-club-cinema-a-nightmare-before-christmas"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
    "id": "e1c306c11016fdc6",
    "title": "The Wes Anderson Social Club",
    "type": "film",
@@ -3697,6 +3696,40 @@
     {
      "name": "Hollywood Theatre",
      "url": "https://www.hollywoodtheatre.ca/events/best-of-1990s-2000s-music-video-pop-party"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "73a8baf19150da7b",
+   "title": "Greylab Presents: Home From The Holidays!",
+   "type": "concert",
+   "date": "2027-01-09",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Greylab Presents: Home From The Holidays!\nFeaturing: Chopping Spree!, Cherry Pick, Dirty Aesthetic, Benzonn, Blue Rivera, Davin",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/greylab-presents-home-from-the-holidays"
     }
    ],
    "lat": null,
@@ -4116,6 +4149,40 @@
    "_src": "venues"
   },
   {
+   "id": "2ae187ed9a8b0074",
+   "title": "Emily McDonald - Rewire Your Brain 2027 Tour",
+   "type": "concert",
+   "date": "2027-03-22",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Show Info\nMODO-LIVE Presents...\nEmily McDonald - Rewire Your Brain 2027 Tour\nJoin neuroscientist and author Emily McDonald (Em on the Brain) for a transformative live experience designed to help you break free from the patterns keeping you stuck and unlock your full potential. Discover how to rewire your brain, shift your identity, and break through the limitations holding you back from the life you want. Learn to cultivate unshakable self-belief and step into your next chapter feeling unstoppable.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/emily-mcdonald---rewire-your-brain-2027-tour"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "3239558cae0235e6",
    "title": "Charlotte Adigéry & Bolis Pupul",
    "type": "concert",
@@ -4456,10 +4523,10 @@
    "_src": "venues"
   },
   {
-   "id": "2193eac38d205f5f",
-   "title": "The Sunday Service",
-   "type": "stage",
-   "date": "2026-11-29",
+   "id": "f33fc199cfde6fd3",
+   "title": "Absolute Unit",
+   "type": "concert",
+   "date": "2026-12-03",
    "start": "19:00",
    "end": "22:00",
    "endDate": null,
@@ -4473,12 +4540,44 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Live Improv Comedy Every Sunday!",
+   "description": "For those looking for an unusual musical experience, Absolute Unit is an unpredictable 18-piece spectral post-lounge orchestra, combining drum'n'bass, ambient, noise, soundart, and a few funky hits from the 70s. Absolute Unit is made up of an all-star collection of Vancouver's top artists: 4 laptop/ electronica performers, 2 drummers, 3 keyboard players, bassist, 6 horns, vocalist and projection artist.",
    "image": null,
    "sources": [
     {
      "name": "Fox Cabaret",
-     "url": "https://www.foxcabaret.com/monthly-calendar-list/wbs6jhrwsc5m3p6-ggenf-fyr2y-3hspn-a7579-kl89a-cfeem-y5lh4-67s6r"
+     "url": "https://www.foxcabaret.com/monthly-calendar-list/2026/dec/absoluteunit"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "4beee422038ce591",
+   "title": "The Big Christmas Roast",
+   "type": "stage",
+   "date": "2026-12-04",
+   "start": "19:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fox Cabaret",
+   "address": "2321 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Get ready for a holiday night filled with big laughs, bold jokes, and a little festive disrespect! The Big Christmas Roast brings together Indigenous comedians for a hilarious evening of sharp observations, playful jabs, and unapologetic roasting. With plenty of holiday spirits, these comedians are putting each other on the naughty list and leaving nothing off the table.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Fox Cabaret",
+     "url": "https://www.foxcabaret.com/monthly-calendar-list/2026/dec/indigegirlxmas"
     }
    ],
    "lat": null,
@@ -4906,7 +5005,7 @@
   {
    "id": "843ee2b758c3032a",
    "title": "Millennium - Foxing Day Edition!",
-   "type": "other",
+   "type": "rave",
    "date": "2026-12-26",
    "start": "22:30",
    "end": "02:00",
@@ -7866,7 +7965,7 @@
   {
    "id": "8be970671c7ee68d",
    "title": "Mountains on Stage: Winter 2026",
-   "type": "other",
+   "type": "film",
    "date": "2026-12-09",
    "start": "19:00",
    "end": null,
@@ -7919,6 +8018,40 @@
     {
      "name": "Rio Theatre",
      "url": "https://riotheatre.ca/movie/queens-for-a-day-the-x-files-i-want-to-believe-vrach-frankenshteyn-with-chris-carter-qa/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
+   "id": "8eed5a7834a1f7a0",
+   "title": "The X-Files: I Want to Believe - Vrach Frankenshteyn (With Chris Carter & Erin Boyes Q&A)",
+   "type": "film",
+   "date": "2026-12-10",
+   "start": "20:50",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre",
+   "address": "1660 E Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "20:30",
+   "description": "Q&A + The X-Files: I Want To Believe - Vrach Frankenshteyn\n\nBe careful what you wish for.\n\nJoin us at the Rio Theatre on Thursday, December 10 for a very special one-night-only screening of the 2026 director's cut of THE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN following a live Q&A with Golden Globe-winning X-Files creator and writer-director Chris Carter together with the lead actress Erin Boyes of his latest feature, QUEENS FOR A DAY.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN\n\nChris Carter‘s 2026 director's cut of the 2008 film restores the horror cut from the original. Mulder (David Duchovny) and Scully (Gillian Anderson) are pulled back in by the FBI to help find a missing agent. They're aided by a disgraced ex-priest (Billy Connolly) who claims visions of the case, and the investigation leads into an organ-harvesting ring. This cut is the Frankenstein story Carter set out to make, with the romance trimmed and the horror dialed up. Also stars Amanda Peet and Xzibit.\n\nThe Q&A with writer, director and X-Files creator Chris Carter and Queens for a Day lead actress, Erin Boyes, will happen immediately before the screening!\n\nThursday, December 10\n\nDoors: 8:30 PM | Q&A with Chris Carter & Erin Boyes: 8.50 PM (approx 30mins) *Start times are approximate and subject to change. Please arrive on time.\n\nThe X-Files: I Want to Believe – Vrach Frankenshteyn: to follow the Q&A\n\nQ&A + The X-Files: I Want To Believe – Vrach Frankenshteyn: $22 + s/c available HERE Doors: 8:30 PM | Q&A: 8:50 PM *Start times are approximate and subject to change. Please arrive on time.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN (Chris Carter, 2026 Director's Cut / NR / 98 mins) Mulder and Scully are pulled back in by the FBI to find a missing agent, in a gorier, scarier cut of Carter's Frankenstein story.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rio Theatre",
+     "url": "https://riotheatre.ca/movie/the-x-files-i-want-to-believe-vrach-frankenshteyn-with-chris-carter-erin-boyes-qa/"
     }
    ],
    "lat": null,
@@ -8032,7 +8165,7 @@
   {
    "id": "b046b5e07d7c41a6",
    "title": "Tits the Season! 2026",
-   "type": "other",
+   "type": "stage",
    "date": "2026-12-12",
    "start": "21:00",
    "end": null,
@@ -8328,7 +8461,7 @@
   {
    "id": "ab87c2688a98c5ae",
    "title": "The Saturday Morning All-You-Can-Eat Cereal Cartoon Party: Christmas Edition",
-   "type": "other",
+   "type": "stage",
    "date": "2026-12-19",
    "start": "10:00",
    "end": null,
@@ -8690,7 +8823,7 @@
   {
    "id": "89184f9fe9655d5f",
    "title": "Shawn Chidiac",
-   "type": "other",
+   "type": "concert",
    "date": "2027-01-11",
    "start": "19:00",
    "end": null,
@@ -12462,312 +12595,6 @@
    "_src": "venues"
   },
   {
-   "id": "329768d75e58f8e6",
-   "title": "The Wrong Man",
-   "type": "film",
-   "date": "2026-11-30",
-   "start": "11:00",
-   "end": "12:45",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Alfred Hitchcock · 105 min\n\nSeries: FRAMEWORK\n\nOne of Hitchcock's most underrated films, The Wrong Man returns to one of his most common themes, the innocent man falsely accused, but the treatment here is stark and soul-searching. Intro by Michael van den Bos (Monday only).",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-wrong-man/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "238e85ce102ceaeb",
-   "title": "The Wrong Man",
-   "type": "film",
-   "date": "2026-12-02",
-   "start": "17:50",
-   "end": "19:35",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Alfred Hitchcock · 105 min\n\nSeries: FRAMEWORK\n\nOne of Hitchcock's most underrated films, The Wrong Man returns to one of his most common themes, the innocent man falsely accused, but the treatment here is stark and soul-searching. Intro by Michael van den Bos (Monday only).",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-wrong-man/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "a031a75132aff215",
-   "title": "Hen",
-   "type": "film",
-   "date": "2026-11-30",
-   "start": "13:30",
-   "end": "15:07",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "9151527609358538",
-   "title": "Hen",
-   "type": "film",
-   "date": "2026-12-02",
-   "start": "13:30",
-   "end": "15:07",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "869519bd2ae0316b",
-   "title": "Hen",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "16:00",
-   "end": "17:37",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "1905a9773285c5a5",
-   "title": "The Ashes",
-   "type": "film",
-   "date": "2026-11-30",
-   "start": "14:00",
-   "end": "17:47",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 227 min\n\nSeries: Andrzej Wajda 100\n\nWajda's massive historical epic chronicles Poland's tragic involvement in the Napoleonic Wars, 1797-1812. The Poles fight alongside Napoleon in the hope of gaining independence, but it's a deal with the devil...",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-ashes/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "8c707ebf588b73b2",
-   "title": "Raise the Red Lantern",
-   "type": "film",
-   "date": "2026-11-30",
-   "start": "15:45",
-   "end": "17:50",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Zhang Yimou · 125 min\n\nAmong the greatest of Chinese films, Raise the Red Lantern is an unforgettable critique of sexual subjugation. Gong Li is the young, beautiful fourth concubine to a powerful landowner, living in fiercely luxuriant competition with her three predecessors.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/raise-the-red-lantern/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "d154e3fd12cbd01a",
-   "title": "Raise the Red Lantern",
-   "type": "film",
-   "date": "2026-12-06",
-   "start": "20:15",
-   "end": "22:20",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Zhang Yimou · 125 min\n\nAmong the greatest of Chinese films, Raise the Red Lantern is an unforgettable critique of sexual subjugation. Gong Li is the young, beautiful fourth concubine to a powerful landowner, living in fiercely luxuriant competition with her three predecessors.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/raise-the-red-lantern/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "447fb2d11fbae7c6",
-   "title": "Raise the Red Lantern",
-   "type": "film",
-   "date": "2026-12-08",
-   "start": "14:45",
-   "end": "16:50",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Zhang Yimou · 125 min\n\nAmong the greatest of Chinese films, Raise the Red Lantern is an unforgettable critique of sexual subjugation. Gong Li is the young, beautiful fourth concubine to a powerful landowner, living in fiercely luxuriant competition with her three predecessors.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/raise-the-red-lantern/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "926a7e58bfecaacc",
    "title": "Minotaur",
    "type": "film",
@@ -12972,7 +12799,7 @@
    "_src": "venues"
   },
   {
-   "id": "8c24af9790a0bc12",
+   "id": "b749816d85cc306b",
    "title": "The Yellow Tie",
    "type": "film",
    "date": "2026-12-01",
@@ -13029,6 +12856,142 @@
     {
      "name": "VIFF",
      "url": "https://viff.org/whats-on/the-law-school-gang/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "9151527609358538",
+   "title": "Hen",
+   "type": "film",
+   "date": "2026-12-02",
+   "start": "13:30",
+   "end": "15:07",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/hen/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "869519bd2ae0316b",
+   "title": "Hen",
+   "type": "film",
+   "date": "2026-12-03",
+   "start": "16:00",
+   "end": "17:37",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/hen/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "5fb8c9d13ca1c890",
+   "title": "Hen",
+   "type": "film",
+   "date": "2026-12-03",
+   "start": "20:50",
+   "end": "22:27",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/hen/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "35819c05c5e8dde8",
+   "title": "The Wrong Man",
+   "type": "film",
+   "date": "2026-12-02",
+   "start": "17:50",
+   "end": "19:35",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Alfred Hitchcock · 105 min\n\nSeries: FRAMEWORK\n\nOne of Hitchcock's most underrated films, The Wrong Man returns to one of his most common themes, the innocent man falsely accused, but the treatment here is stark and soul-searching. Intro by Michael van den Bos (Monday only).",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/the-wrong-man/"
     }
    ],
    "lat": null,
@@ -13743,6 +13706,108 @@
     {
      "name": "VIFF",
      "url": "https://viff.org/whats-on/nuisance-bear-reframe/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "d154e3fd12cbd01a",
+   "title": "Raise the Red Lantern",
+   "type": "film",
+   "date": "2026-12-06",
+   "start": "20:15",
+   "end": "22:20",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Zhang Yimou · 125 min\n\nAmong the greatest of Chinese films, Raise the Red Lantern is an unforgettable critique of sexual subjugation. Gong Li is the young, beautiful fourth concubine to a powerful landowner, living in fiercely luxuriant competition with her three predecessors.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/raise-the-red-lantern/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "447fb2d11fbae7c6",
+   "title": "Raise the Red Lantern",
+   "type": "film",
+   "date": "2026-12-08",
+   "start": "14:45",
+   "end": "16:50",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - VIFF Cinema",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Zhang Yimou · 125 min\n\nAmong the greatest of Chinese films, Raise the Red Lantern is an unforgettable critique of sexual subjugation. Gong Li is the young, beautiful fourth concubine to a powerful landowner, living in fiercely luxuriant competition with her three predecessors.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/raise-the-red-lantern/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "977a9040f9e036e6",
+   "title": "Raise the Red Lantern",
+   "type": "film",
+   "date": "2026-12-18",
+   "start": "17:45",
+   "end": "19:50",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Zhang Yimou · 125 min\n\nAmong the greatest of Chinese films, Raise the Red Lantern is an unforgettable critique of sexual subjugation. Gong Li is the young, beautiful fourth concubine to a powerful landowner, living in fiercely luxuriant competition with her three predecessors.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/raise-the-red-lantern/"
     }
    ],
    "lat": null,
@@ -16406,7 +16471,7 @@
    "_src": "venues"
   },
   {
-   "id": "422a9f5b47ece957",
+   "id": "16e9271d18cd3fe2",
    "title": "The Host",
    "type": "film",
    "date": "2026-11-29",
@@ -16428,7 +16493,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/host"
+     "url": "https://www.thecinematheque.ca/films/2026/host"
     }
    ],
    "lat": null,
@@ -16440,7 +16505,7 @@
    "_src": "venues"
   },
   {
-   "id": "f868cfd7d3967073",
+   "id": "13b44bd629768b43",
    "title": "Dawn of a New Day",
    "type": "film",
    "date": "2026-11-29",
@@ -16462,7 +16527,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dawn-new-day"
+     "url": "https://www.thecinematheque.ca/films/2026/dawn-new-day"
     }
    ],
    "lat": null,
@@ -16474,7 +16539,7 @@
    "_src": "venues"
   },
   {
-   "id": "e29b1939891c301c",
+   "id": "245dca55e0fb4ad2",
    "title": "Program One: Figure and Ground",
    "type": "film",
    "date": "2026-11-30",
@@ -16496,7 +16561,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/gunvor-nelson-program-one"
+     "url": "https://www.thecinematheque.ca/films/2026/gunvor-nelson-program-one"
     }
    ],
    "lat": null,
@@ -16508,7 +16573,7 @@
    "_src": "venues"
   },
   {
-   "id": "245d8e573949fa6e",
+   "id": "84cc31f5e734dc0b",
    "title": "The Host",
    "type": "film",
    "date": "2026-11-30",
@@ -16530,7 +16595,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/host"
+     "url": "https://www.thecinematheque.ca/films/2026/host"
     }
    ],
    "lat": null,
@@ -16542,7 +16607,7 @@
    "_src": "venues"
   },
   {
-   "id": "cfb88bba58b9f6a3",
+   "id": "a759b2a54e402c30",
    "title": "The Land",
    "type": "film",
    "date": "2026-12-02",
@@ -16564,7 +16629,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/land"
+     "url": "https://www.thecinematheque.ca/films/2026/land"
     }
    ],
    "lat": null,
@@ -16576,7 +16641,7 @@
    "_src": "venues"
   },
   {
-   "id": "ca5ee1c48c9bcb66",
+   "id": "83bccede44694d64",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-03",
@@ -16598,7 +16663,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -16610,7 +16675,7 @@
    "_src": "venues"
   },
   {
-   "id": "66992704e2b0edc0",
+   "id": "0d3243c69c63457f",
    "title": "Dawn of a New Day",
    "type": "film",
    "date": "2026-12-04",
@@ -16632,7 +16697,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dawn-new-day"
+     "url": "https://www.thecinematheque.ca/films/2026/dawn-new-day"
     }
    ],
    "lat": null,
@@ -16644,7 +16709,7 @@
    "_src": "venues"
   },
   {
-   "id": "68df3b4fc7a2faec",
+   "id": "114564fa01adb7c9",
    "title": "The Host",
    "type": "film",
    "date": "2026-12-04",
@@ -16666,7 +16731,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/host"
+     "url": "https://www.thecinematheque.ca/films/2026/host"
     }
    ],
    "lat": null,
@@ -16678,7 +16743,7 @@
    "_src": "venues"
   },
   {
-   "id": "52679d0c35b3c7b6",
+   "id": "e7d8ae2e299e393b",
    "title": "The Calm",
    "type": "film",
    "date": "2026-12-05",
@@ -16700,7 +16765,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/calm"
+     "url": "https://www.thecinematheque.ca/films/2026/calm"
     }
    ],
    "lat": null,
@@ -16712,7 +16777,7 @@
    "_src": "venues"
   },
   {
-   "id": "1b157f958dcf72f2",
+   "id": "0b39b3bb20b50c83",
    "title": "The Scar",
    "type": "film",
    "date": "2026-12-05",
@@ -16734,7 +16799,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/scar"
+     "url": "https://www.thecinematheque.ca/films/2026/scar"
     }
    ],
    "lat": null,
@@ -16746,7 +16811,7 @@
    "_src": "venues"
   },
   {
-   "id": "899af9715bf87ace",
+   "id": "d0770444cdd8c5cf",
    "title": "Cairo Station",
    "type": "film",
    "date": "2026-12-06",
@@ -16768,7 +16833,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cairo-station"
+     "url": "https://www.thecinematheque.ca/films/2026/cairo-station"
     }
    ],
    "lat": null,
@@ -16780,7 +16845,7 @@
    "_src": "venues"
   },
   {
-   "id": "c9434e6112e7eaf2",
+   "id": "ecd2fc683035308a",
    "title": "The Land",
    "type": "film",
    "date": "2026-12-06",
@@ -16802,7 +16867,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/land"
+     "url": "https://www.thecinematheque.ca/films/2026/land"
     }
    ],
    "lat": null,
@@ -16814,7 +16879,7 @@
    "_src": "venues"
   },
   {
-   "id": "5f6046bce0a42fb2",
+   "id": "e949906be6bff14b",
    "title": "Gangsterism",
    "type": "film",
    "date": "2026-12-07",
@@ -16836,7 +16901,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/gangsterism"
+     "url": "https://www.thecinematheque.ca/films/2026/gangsterism"
     }
    ],
    "lat": null,
@@ -16848,7 +16913,7 @@
    "_src": "venues"
   },
   {
-   "id": "4b12fd540b446a1a",
+   "id": "e6a10f4057576641",
    "title": "Another Round",
    "type": "film",
    "date": "2026-12-08",
@@ -16870,7 +16935,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/another-round"
+     "url": "https://www.thecinematheque.ca/films/2026/another-round"
     }
    ],
    "lat": null,
@@ -16882,7 +16947,7 @@
    "_src": "venues"
   },
   {
-   "id": "8301e41e3a2101c9",
+   "id": "1c090463cf5f07fb",
    "title": "Light from the Darkness",
    "type": "film",
    "date": "2026-12-09",
@@ -16904,7 +16969,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/christmas-moose-factory-remaining-native"
+     "url": "https://www.thecinematheque.ca/films/2026/christmas-moose-factory-remaining-native"
     }
    ],
    "lat": null,
@@ -16916,7 +16981,7 @@
    "_src": "venues"
   },
   {
-   "id": "37c428697c0c74b6",
+   "id": "1d0e94f8aed85292",
    "title": "Put Your Soul on Your Hand and Walk",
    "type": "film",
    "date": "2026-12-10",
@@ -16938,7 +17003,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/put-your-soul-hand-walk"
+     "url": "https://www.thecinematheque.ca/films/2026/put-your-soul-hand-walk"
     }
    ],
    "lat": null,
@@ -16950,7 +17015,7 @@
    "_src": "venues"
   },
   {
-   "id": "ac07b5822db2f696",
+   "id": "0d86755cb546f4cb",
    "title": "Adieu Bonaparte",
    "type": "film",
    "date": "2026-12-11",
@@ -16972,7 +17037,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/adieu-bonaparte"
+     "url": "https://www.thecinematheque.ca/films/2026/adieu-bonaparte"
     }
    ],
    "lat": null,
@@ -16984,7 +17049,7 @@
    "_src": "venues"
   },
   {
-   "id": "dda8f0180dee9875",
+   "id": "ab3b892d33200cd1",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-11",
@@ -17006,7 +17071,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17018,7 +17083,7 @@
    "_src": "venues"
   },
   {
-   "id": "d669dd3f4743986c",
+   "id": "60b98c2f9286185f",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-12",
@@ -17040,7 +17105,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17052,7 +17117,7 @@
    "_src": "venues"
   },
   {
-   "id": "dd772b615131eb2d",
+   "id": "2068c1f876086f1d",
    "title": "Kieślowski Documentaries × 6",
    "type": "film",
    "date": "2026-12-12",
@@ -17074,7 +17139,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/kieslowski-documentaries"
+     "url": "https://www.thecinematheque.ca/films/2026/kieslowski-documentaries"
     }
    ],
    "lat": null,
@@ -17086,7 +17151,7 @@
    "_src": "venues"
   },
   {
-   "id": "21ddfe49c7f7469a",
+   "id": "cf147e31a18dd4f7",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-12",
@@ -17108,7 +17173,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17120,7 +17185,7 @@
    "_src": "venues"
   },
   {
-   "id": "b182b96ba67dd24d",
+   "id": "b808b83e3abb6dd1",
    "title": "Camera Buff",
    "type": "film",
    "date": "2026-12-12",
@@ -17142,7 +17207,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/camera-buff"
+     "url": "https://www.thecinematheque.ca/films/2026/camera-buff"
     }
    ],
    "lat": null,
@@ -17154,7 +17219,7 @@
    "_src": "venues"
   },
   {
-   "id": "5e91d12ac3430030",
+   "id": "0c9f2bd36df038c4",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -17176,7 +17241,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17188,7 +17253,7 @@
    "_src": "venues"
   },
   {
-   "id": "5985d28ed6283ab9",
+   "id": "829452cd2ccc62ec",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -17210,7 +17275,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17222,7 +17287,7 @@
    "_src": "venues"
   },
   {
-   "id": "20aad8b283c9f4ce",
+   "id": "5f1cb269979f8776",
    "title": "Adieu Bonaparte",
    "type": "film",
    "date": "2026-12-13",
@@ -17244,7 +17309,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/adieu-bonaparte"
+     "url": "https://www.thecinematheque.ca/films/2026/adieu-bonaparte"
     }
    ],
    "lat": null,
@@ -17256,7 +17321,7 @@
    "_src": "venues"
   },
   {
-   "id": "0509e2a6d84a5953",
+   "id": "560a5dbb186e03c9",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-13",
@@ -17278,7 +17343,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17290,7 +17355,7 @@
    "_src": "venues"
   },
   {
-   "id": "3cceb3d8f9129c81",
+   "id": "d890ac6997274a5a",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-14",
@@ -17312,7 +17377,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17324,7 +17389,7 @@
    "_src": "venues"
   },
   {
-   "id": "06614bf2776158c6",
+   "id": "42438d16290480e5",
    "title": "Program Two: Mother and Daughter",
    "type": "film",
    "date": "2026-12-14",
@@ -17346,7 +17411,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/gunvor-nelson-program-two"
+     "url": "https://www.thecinematheque.ca/films/2026/gunvor-nelson-program-two"
     }
    ],
    "lat": null,
@@ -17358,7 +17423,7 @@
    "_src": "venues"
   },
   {
-   "id": "6666bdb1ba92050d",
+   "id": "da38483b4b61c3f5",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-16",
@@ -17380,7 +17445,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17392,7 +17457,7 @@
    "_src": "venues"
   },
   {
-   "id": "1279e39763d0cd25",
+   "id": "5fec1e0400590a50",
    "title": "I Swear",
    "type": "film",
    "date": "2026-12-16",
@@ -17414,7 +17479,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/i-swear"
+     "url": "https://www.thecinematheque.ca/films/2026/i-swear"
     }
    ],
    "lat": null,
@@ -17426,7 +17491,7 @@
    "_src": "venues"
   },
   {
-   "id": "0d4b14f4f2e3fd08",
+   "id": "d9346191c19addab",
    "title": "Cameron Winter at Carnegie Hall",
    "type": "film",
    "date": "2026-12-17",
@@ -17448,7 +17513,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
+     "url": "https://www.thecinematheque.ca/films/2026/cameron-winter-carnegie-hall"
     }
    ],
    "lat": null,
@@ -17460,7 +17525,7 @@
    "_src": "venues"
   },
   {
-   "id": "a1c108ad0dba534b",
+   "id": "02a4001fddd5b48b",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2026-12-17",
@@ -17482,7 +17547,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/day-beach"
+     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -17494,7 +17559,7 @@
    "_src": "venues"
   },
   {
-   "id": "b4ed31e944ee4e6d",
+   "id": "0081ee460afb6f0f",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-18",
@@ -17516,7 +17581,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -17528,7 +17593,7 @@
    "_src": "venues"
   },
   {
-   "id": "205094149805d57a",
+   "id": "2b644312c21688aa",
    "title": "The Misfits",
    "type": "film",
    "date": "2026-12-18",
@@ -17550,7 +17615,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/misfits"
+     "url": "https://www.thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
@@ -17562,7 +17627,7 @@
    "_src": "venues"
   },
   {
-   "id": "a9ededb28291d797",
+   "id": "7be6fa9daed94581",
    "title": "Blind Chance",
    "type": "film",
    "date": "2026-12-19",
@@ -17584,7 +17649,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/blind-chance"
+     "url": "https://www.thecinematheque.ca/films/2026/blind-chance"
     }
    ],
    "lat": null,
@@ -17596,7 +17661,7 @@
    "_src": "venues"
   },
   {
-   "id": "5051fb39e84ab77d",
+   "id": "5ffd681888183999",
    "title": "Three Colours: Blue",
    "type": "film",
    "date": "2026-12-19",
@@ -17618,7 +17683,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-blue"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-blue"
     }
    ],
    "lat": null,
@@ -17630,7 +17695,7 @@
    "_src": "venues"
   },
   {
-   "id": "e92cad9ef50d58e7",
+   "id": "c1b4147e63e157b4",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2026-12-19",
@@ -17652,7 +17717,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -17664,7 +17729,7 @@
    "_src": "venues"
   },
   {
-   "id": "919231a306bab4ae",
+   "id": "1e6e495d0afd47d9",
    "title": "Rex: A Dinosaur’s Story",
    "type": "film",
    "date": "2026-12-20",
@@ -17686,7 +17751,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/rex-dinosaurs-story"
+     "url": "https://www.thecinematheque.ca/films/2026/rex-dinosaurs-story"
     }
    ],
    "lat": null,
@@ -17698,7 +17763,7 @@
    "_src": "venues"
   },
   {
-   "id": "f0582634fd5706ef",
+   "id": "5533d5e5aeb1ab5d",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2026-12-20",
@@ -17720,7 +17785,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/day-beach"
+     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -17732,7 +17797,7 @@
    "_src": "venues"
   },
   {
-   "id": "272988943941d70b",
+   "id": "1bfd0a1fc311a830",
    "title": "Camera Buff",
    "type": "film",
    "date": "2026-12-20",
@@ -17754,7 +17819,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/camera-buff"
+     "url": "https://www.thecinematheque.ca/films/2026/camera-buff"
     }
    ],
    "lat": null,
@@ -17766,7 +17831,7 @@
    "_src": "venues"
   },
   {
-   "id": "a8174dd36c2cfb8e",
+   "id": "cfcae61c8b2e7cf2",
    "title": "No End",
    "type": "film",
    "date": "2026-12-20",
@@ -17788,7 +17853,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/no-end"
+     "url": "https://www.thecinematheque.ca/films/2026/no-end"
     }
    ],
    "lat": null,
@@ -17800,7 +17865,7 @@
    "_src": "venues"
   },
   {
-   "id": "197c1ebf63eb16ed",
+   "id": "2c5cec7a10b5028e",
    "title": "Three Colours: White",
    "type": "film",
    "date": "2026-12-21",
@@ -17822,7 +17887,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-white"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-white"
     }
    ],
    "lat": null,
@@ -17834,7 +17899,7 @@
    "_src": "venues"
   },
   {
-   "id": "0d4f7d91af498bd7",
+   "id": "cc4daa46b46f17e8",
    "title": "The Piano",
    "type": "film",
    "date": "2026-12-21",
@@ -17856,7 +17921,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/piano"
+     "url": "https://www.thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -17868,7 +17933,7 @@
    "_src": "venues"
   },
   {
-   "id": "dd45384d3959584b",
+   "id": "3f288a3608cff70b",
    "title": "A Short Film About Love",
    "type": "film",
    "date": "2026-12-22",
@@ -17890,7 +17955,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/short-film-about-love"
+     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-love"
     }
    ],
    "lat": null,
@@ -17902,7 +17967,7 @@
    "_src": "venues"
   },
   {
-   "id": "2cc77a234e240d21",
+   "id": "7ed9ecf8600901a1",
    "title": "A Short Film About Killing",
    "type": "film",
    "date": "2026-12-22",
@@ -17924,7 +17989,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/short-film-about-killing"
+     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-killing"
     }
    ],
    "lat": null,
@@ -17936,7 +18001,7 @@
    "_src": "venues"
   },
   {
-   "id": "0c4f3ba64607b002",
+   "id": "a73d8294b571a9ac",
    "title": "Three Colours: Red",
    "type": "film",
    "date": "2026-12-23",
@@ -17958,7 +18023,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-red"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-red"
     }
    ],
    "lat": null,
@@ -17970,7 +18035,7 @@
    "_src": "venues"
   },
   {
-   "id": "80294caac8ff9d92",
+   "id": "18f7263572ba5db3",
    "title": "Morvern Callar",
    "type": "film",
    "date": "2026-12-23",
@@ -17992,7 +18057,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/morvern-callar"
+     "url": "https://www.thecinematheque.ca/films/2026/morvern-callar"
     }
    ],
    "lat": null,
@@ -18004,7 +18069,7 @@
    "_src": "venues"
   },
   {
-   "id": "45f65ac2fe1500a1",
+   "id": "d34cb2bc502bbe3b",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2026-12-26",
@@ -18026,7 +18091,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -18038,7 +18103,7 @@
    "_src": "venues"
   },
   {
-   "id": "d27f171408904ce0",
+   "id": "2f747d258bfc0632",
    "title": "The Piano",
    "type": "film",
    "date": "2026-12-26",
@@ -18060,7 +18125,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/piano"
+     "url": "https://www.thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -18072,7 +18137,7 @@
    "_src": "venues"
   },
   {
-   "id": "da1bcaaea2867b18",
+   "id": "a9c92103e8e7eddf",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-26",
@@ -18094,7 +18159,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18106,7 +18171,7 @@
    "_src": "venues"
   },
   {
-   "id": "d44347620964fc0a",
+   "id": "1042081224521c20",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-27",
@@ -18128,7 +18193,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18140,7 +18205,7 @@
    "_src": "venues"
   },
   {
-   "id": "2c9f5d18b01f3ab2",
+   "id": "069b57c92476eed0",
    "title": "Morvern Callar",
    "type": "film",
    "date": "2026-12-27",
@@ -18162,7 +18227,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/morvern-callar"
+     "url": "https://www.thecinematheque.ca/films/2026/morvern-callar"
     }
    ],
    "lat": null,
@@ -18174,7 +18239,7 @@
    "_src": "venues"
   },
   {
-   "id": "e3324de03694dcb2",
+   "id": "5d0807ebba4424e5",
    "title": "Three Colours: Blue",
    "type": "film",
    "date": "2026-12-27",
@@ -18196,7 +18261,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-blue"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-blue"
     }
    ],
    "lat": null,
@@ -18208,7 +18273,7 @@
    "_src": "venues"
   },
   {
-   "id": "7f23d2f2772fb2f7",
+   "id": "4dc95f12656c4cdc",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2026-12-28",
@@ -18230,7 +18295,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -18242,7 +18307,7 @@
    "_src": "venues"
   },
   {
-   "id": "40b1d7ddd72b8b1d",
+   "id": "67d1369596778098",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-28",
@@ -18264,7 +18329,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18276,7 +18341,7 @@
    "_src": "venues"
   },
   {
-   "id": "b5529c4196cf9156",
+   "id": "8a5356134aa53987",
    "title": "Blind Chance",
    "type": "film",
    "date": "2026-12-28",
@@ -18298,7 +18363,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/blind-chance"
+     "url": "https://www.thecinematheque.ca/films/2026/blind-chance"
     }
    ],
    "lat": null,
@@ -18310,7 +18375,7 @@
    "_src": "venues"
   },
   {
-   "id": "334fcfd9999c2a8f",
+   "id": "e6b992fddb244111",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2026-12-29",
@@ -18332,7 +18397,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -18344,7 +18409,7 @@
    "_src": "venues"
   },
   {
-   "id": "9163f10fd35f28b2",
+   "id": "069a45337dc3b621",
    "title": "Three Colours: White",
    "type": "film",
    "date": "2026-12-29",
@@ -18366,7 +18431,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-white"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-white"
     }
    ],
    "lat": null,
@@ -18378,7 +18443,7 @@
    "_src": "venues"
   },
   {
-   "id": "f71060bcbf3d2d33",
+   "id": "642ba2377bb9a7d3",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-29",
@@ -18400,7 +18465,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18412,7 +18477,7 @@
    "_src": "venues"
   },
   {
-   "id": "5e264c50284e89b6",
+   "id": "c171d2a880e26bd8",
    "title": "A Short Film About Love",
    "type": "film",
    "date": "2026-12-30",
@@ -18434,7 +18499,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/short-film-about-love"
+     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-love"
     }
    ],
    "lat": null,
@@ -18446,7 +18511,7 @@
    "_src": "venues"
   },
   {
-   "id": "2f31863d7884d22c",
+   "id": "25c642ccf5ab70ba",
    "title": "Dekalog",
    "type": "film",
    "date": "2026-12-30",
@@ -18468,7 +18533,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/dekalog"
+     "url": "https://www.thecinematheque.ca/films/2026/dekalog"
     }
    ],
    "lat": null,
@@ -18480,7 +18545,7 @@
    "_src": "venues"
   },
   {
-   "id": "bbebce1adaf6e5ed",
+   "id": "d1b3dee41a2202dd",
    "title": "The Double Life of Véronique",
    "type": "film",
    "date": "2026-12-30",
@@ -18502,7 +18567,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/double-life-veronique"
+     "url": "https://www.thecinematheque.ca/films/2026/double-life-veronique"
     }
    ],
    "lat": null,
@@ -18514,7 +18579,7 @@
    "_src": "venues"
   },
   {
-   "id": "9721ba8511deb8b1",
+   "id": "8a099b9aafb0c765",
    "title": "That Day, on the Beach",
    "type": "film",
    "date": "2027-01-02",
@@ -18536,7 +18601,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/day-beach"
+     "url": "https://www.thecinematheque.ca/films/2026/day-beach"
     }
    ],
    "lat": null,
@@ -18548,7 +18613,7 @@
    "_src": "venues"
   },
   {
-   "id": "8bf6ed8a0f5838b7",
+   "id": "a4c9034703c6afd6",
    "title": "The Misfits",
    "type": "film",
    "date": "2027-01-02",
@@ -18570,7 +18635,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/misfits"
+     "url": "https://www.thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
@@ -18582,7 +18647,7 @@
    "_src": "venues"
   },
   {
-   "id": "19f679d6986357f7",
+   "id": "2681b13cb0c65cd1",
    "title": "Three Colours: Red",
    "type": "film",
    "date": "2027-01-02",
@@ -18604,7 +18669,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/three-colours-red"
+     "url": "https://www.thecinematheque.ca/films/2026/three-colours-red"
     }
    ],
    "lat": null,
@@ -18616,7 +18681,7 @@
    "_src": "venues"
   },
   {
-   "id": "a9455eb9d90f229f",
+   "id": "5a8c62b78dbb58a8",
    "title": "Marketa Lazarová",
    "type": "film",
    "date": "2027-01-03",
@@ -18638,7 +18703,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/marketa-lazarova"
+     "url": "https://www.thecinematheque.ca/films/2026/marketa-lazarova"
     }
    ],
    "lat": null,
@@ -18650,7 +18715,7 @@
    "_src": "venues"
   },
   {
-   "id": "38cfd34dcf156ce5",
+   "id": "677204707401009b",
    "title": "The Tales of Hoffmann",
    "type": "film",
    "date": "2027-01-03",
@@ -18672,7 +18737,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/tales-hoffmann"
+     "url": "https://www.thecinematheque.ca/films/2026/tales-hoffmann"
     }
    ],
    "lat": null,
@@ -18684,7 +18749,7 @@
    "_src": "venues"
   },
   {
-   "id": "3de2f62c5249198f",
+   "id": "8c976753af8ec40d",
    "title": "The Piano",
    "type": "film",
    "date": "2027-01-03",
@@ -18706,7 +18771,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/piano"
+     "url": "https://www.thecinematheque.ca/films/2026/piano"
     }
    ],
    "lat": null,
@@ -18718,7 +18783,7 @@
    "_src": "venues"
   },
   {
-   "id": "40ae400267942bbd",
+   "id": "ddb43329ea1cc550",
    "title": "A Short Film About Killing",
    "type": "film",
    "date": "2027-01-04",
@@ -18740,7 +18805,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/short-film-about-killing"
+     "url": "https://www.thecinematheque.ca/films/2026/short-film-about-killing"
     }
    ],
    "lat": null,
@@ -18752,7 +18817,7 @@
    "_src": "venues"
   },
   {
-   "id": "fca7ce74b2494e0d",
+   "id": "caffbdc513025e2b",
    "title": "The Misfits",
    "type": "film",
    "date": "2027-01-04",
@@ -18774,7 +18839,7 @@
    "sources": [
     {
      "name": "The Cinematheque",
-     "url": "https://thecinematheque.ca/films/2026/misfits"
+     "url": "https://www.thecinematheque.ca/films/2026/misfits"
     }
    ],
    "lat": null,
