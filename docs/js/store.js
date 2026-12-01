@@ -209,12 +209,15 @@ export function toggleLike(key, e) {
   return setPrefs(p);
 }
 
+/** An event's name at its place ("karaoke@the cobalt"): "every date of it". */
+export const titleKey = (e) => norm(e.title) + (norm(e.venue) ? `@${norm(e.venue)}` : '');
+
 /** how: 'event' | 'title' | 'venue'. */
 export function hide(how, key, e) {
   const p = getPrefs();
   const add = (list, v) => { if (v && !list.includes(v)) list.push(v); };
   if (how === 'event') add(p.hidden.events, key);
-  if (how === 'title') add(p.hidden.titles, norm(e.title));
+  if (how === 'title') add(p.hidden.titles, titleKey(e));
   if (how === 'venue') add(p.hidden.venues, norm(e.venue));
   return setPrefs(p);
 }
@@ -227,7 +230,7 @@ export function unhide(kind, value) {
 
 export function isHidden(p, key, e) {
   return p.hidden.events.includes(key)
-    || (e.title && p.hidden.titles.includes(norm(e.title)))
+    || (e.title && p.hidden.titles.some((t) => t === titleKey(e) || t === norm(e.title))) // a bare name: hidden before places counted
     || (e.venue && p.hidden.venues.includes(norm(e.venue)));
 }
 

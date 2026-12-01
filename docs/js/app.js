@@ -24,7 +24,11 @@ const safeUrl = (u) => {
 };
 
 const VIEWS = ['month', 'week', 'day'];
+const ALLDAY_KEY = 've.alldayOpen.v1';
+const savedFlag = (k) => { try { return localStorage.getItem(k) === '1'; } catch { return false; } };
+
 const state = {
+  alldayOpen: savedFlag(ALLDAY_KEY), // the all-day row shows everything
   data: null,
   types: FALLBACK_TYPES,
   selected: store.getTypes(), // null until chosen on first launch
@@ -300,8 +304,23 @@ function timeGrid(days, evs, { day = false } = {}) {
   }
   html += '</div>';
   if (per.some((p) => p.allday.length)) {
-    html += '<div class="tg-allday"><span class="lbl">All day</span>';
-    for (const p of per) html += `<div>${p.allday.map((e) => chip(e, { time: false, sub: day })).join('')}</div>`;
+    // Long all-day lists are folded to the first few (liked ones first); "+N
+    // more" or the label opens the whole row.
+    const cap = day || wide ? 3 : 2;
+    const folds = (p) => p.allday.length > cap + 1;
+    const open = state.alldayOpen;
+    const label = per.some(folds)
+      ? `<button type="button" class="lbl" data-allday aria-expanded="${open}" aria-label="All day: ${open ? 'show fewer' : 'show all'}">All day<span class="chev">${open ? '▴' : '▾'}</span></button>`
+      : '<span class="lbl">All day</span>';
+    html += `<div class="tg-allday">${label}`;
+    for (const p of per) {
+      const list = [...p.allday].sort((a, b) => !!b._liked - !!a._liked);
+      const shown = open || !folds(p) ? list : list.slice(0, cap);
+      html += `<div>${shown.map((e) => chip(e, { time: false, sub: day })).join('')}`;
+      if (shown.length < list.length) html += `<button type="button" class="ad-more" data-allday aria-label="${list.length - shown.length} more all-day events">+${list.length - shown.length}${day || wide ? ' more' : ''}</button>`;
+      else if (open && folds(p) && day) html += '<button type="button" class="ad-more" data-allday>Show fewer</button>';
+      html += '</div>';
+    }
     html += '</div>';
   }
   html += `<div class="tg-body" data-start="${startH}"><div class="tg-hours">${Array.from({ length: hours }, (_, i) => `<div>${fmtTime(`${String(startH + i).padStart(2, '0')}:00`)}</div>`).join('')}</div>`;
@@ -444,14 +463,19 @@ function openDetail(e) {
   const actions = e.mine ? '' : `
     <div class="actions">
       <button class="act${e._liked ? ' on' : ''}" data-like aria-pressed="${e._liked}">${icon('heart', { size: 18 })}${e._liked ? 'Liked' : 'Like'}</button>
-      <button class="act" data-panel-open="hide" aria-expanded="false">${icon('eyeOff', { size: 18 })}Hide…</button>
+      <button class="act" data-panel-open="remove" aria-expanded="false">${icon('trash', { size: 18 })}Remove…</button>
       <button class="act" data-panel-open="type" aria-expanded="false">${icon('tag', { size: 18 })}Wrong type?</button>
     </div>
-    <div class="act-panel" data-panel="hide" hidden>
-      <button class="text-btn" data-hide="event">Hide just this event</button>
-      <button class="text-btn" data-hide="title">Hide every “${esc(e.title.length > 40 ? `${e.title.slice(0, 39)}…` : e.title)}” date</button>
-      ${e.venue ? `<button class="text-btn" data-hide="venue">Hide everything at ${esc(e.venue)}</button>` : ''}
-      <p class="small muted">You can bring hidden events back from the filter button.</p>
+    <div class="act-panel remove" data-panel="remove" hidden>
+      <label>Remove <select data-rm-scope>
+        <option value="event">just this event</option>
+        <option value="title">every date of it</option>
+        ${e.venue ? `<option value="venue">everything at ${esc(e.venue.length > 32 ? `${e.venue.slice(0, 31)}…` : e.venue)}</option>` : ''}
+      </select></label>
+      <label>Why? <select data-rm-reason>${Object.entries(REMOVE_REASONS).map(([id, label]) => `<option value="${id}">${esc(label)}</option>`).join('')}</select></label>
+      <label>Details (optional) <input data-rm-note maxlength="200" autocomplete="off" placeholder="What’s wrong, or which event it repeats"></label>
+      <p class="small muted" data-rm-help></p>
+      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-rm="here">Remove on this device</button><button class="primary" data-rm="send">Remove and send to GitHub</button></div>
     </div>
     <div class="act-panel" data-panel="type" hidden>
       <label>What type is it really? <select data-typefix>${typeOptions}</select></label>
@@ -547,13 +571,18 @@ function curate(ev, dlg) {
   if (open) {
     for (const p of $$('[data-panel]', dlg)) p.hidden = p.dataset.panel !== open.dataset.panelOpen || !p.hidden;
     for (const b of $$('[data-panel-open]', dlg)) b.setAttribute('aria-expanded', String(!$(`[data-panel="${b.dataset.panelOpen}"]`, dlg).hidden));
+    removeHelp(dlg);
     return true;
   }
-  const h = btn('[data-hide]');
-  if (h) {
-    savePrefs(store.hide(h.dataset.hide, key, e));
+  const rm = btn('[data-rm]');
+  if (rm) {
+    const scope = $('[data-rm-scope]', dlg).value;
+    const send = rm.dataset.rm === 'send' && scope !== 'venue';
+    if (send) window.open(removeIssueUrl(e, { scope, reason: $('[data-rm-reason]', dlg).value, note: $('[data-rm-note]', dlg).value }), '_blank', 'noopener');
+    savePrefs(store.hide(scope, key, e));
     dlg.close();
-    toast(h.dataset.hide === 'event' ? 'Event hidden.' : h.dataset.hide === 'title' ? 'All dates of this event hidden.' : `Everything at ${e.venue} hidden.`);
+    const what = scope === 'event' ? 'Removed' : scope === 'title' ? 'All dates removed' : `Everything at ${e.venue} removed`;
+    toast(send ? `${what}. Finish sending it on GitHub.` : `${what} on this device. Undo in Menu → Removed.`);
     return true;
   }
   if (btn('[data-undo-type]')) {
@@ -574,12 +603,50 @@ function curate(ev, dlg) {
   return false;
 }
 
-/** A pre-filled GitHub issue that the "Save type fix" workflow turns into a correction. */
+// Same ids as lib/removals.mjs.
+const REMOVE_REASONS = {
+  'not-interested': 'Not interested',
+  duplicate: 'Duplicate of another event',
+  'wrong-info': 'Wrong date, time, place or details',
+  'not-real': 'Doesn’t exist, or was cancelled',
+  'not-event': 'Not an event',
+  other: 'Something else',
+};
+
+/** "@name" in an event's title, without notifying that person on GitHub. */
+const quiet = (s) => String(s).replace(/@(?=[A-Za-z0-9])/g, '@\u200b');
+
+/** What the two Remove buttons will do, for the choices made. */
+function removeHelp(dlg) {
+  const box = $('[data-rm-help]', dlg);
+  if (!box) return;
+  const venue = $('[data-rm-scope]', dlg).value === 'venue';
+  const error = $('[data-rm-reason]', dlg).value !== 'not-interested';
+  $('[data-rm="send"]', dlg).disabled = venue;
+  box.innerHTML = venue ? 'A whole venue is removed on this device only.'
+    : `<strong>Send to GitHub</strong> removes it on every device: it opens GitHub with the details filled in; tap <strong>Submit new issue</strong> there (it’s public).${error ? ' The reply says where the event came from, and the mistake is kept so it can be fixed.' : ''}`;
+}
+
+/** A pre-filled GitHub issue that the "Save fixes" workflow turns into a removal (or takes one back). */
+function removeIssueUrl(e, { scope, reason, note = '' }, restore = false) {
+  const data = {
+    id: e.id, title: e.title, date: e.date, endDate: e.endDate || null, start: e.start || null, venue: e.venue || null,
+    urls: (e.sources || []).slice(0, 20).map((s) => s.url), scope: scope === 'title' || scope === 'all' ? 'all' : 'date', reason, note: note.replace(/`/g, "'").trim(),
+  };
+  const what = quiet(`**${e.title}** (${data.scope === 'all' ? 'every date' : e.date})`);
+  const body = restore
+    ? `Sent from the Vancouver Events app. Tap **Submit new issue**; it's handled automatically and this issue closes itself.\n\nBring back ${what}.`
+    : `Sent from the Vancouver Events app. Tap **Submit new issue**; it's handled automatically and this issue closes itself.\n\nRemove ${what}: ${REMOVE_REASONS[reason]}.${data.note ? `\n\n> ${quiet(data.note)}` : ''}`;
+  const title = `${restore ? 'Restore' : 'Remove'} event: ${quiet(e.title.slice(0, 80))}`;
+  return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(`${body}\n\n\`\`\`json\n${JSON.stringify(data, null, 1)}\n\`\`\`\n`)}`;
+}
+
+/** A pre-filled GitHub issue that the "Save fixes" workflow turns into a correction. */
 function fixIssueUrl(e, type) {
   const fix = { title: e.title, url: e.sources?.[0]?.url || null, type, was: e._origType, date: e.date };
   const label = typeInfo(type).label;
-  const body = `Sent from the Vancouver Events app. Tap **Submit new issue**; it's saved automatically and this issue closes itself.\n\n**${e.title}** (${e.date}) should be **${label}**, not ${typeInfo(e._origType).label}.\n\n\`\`\`json\n${JSON.stringify(fix, null, 1)}\n\`\`\`\n`;
-  const title = `Type fix: ${e.title.slice(0, 80)} → ${label}`;
+  const body = `Sent from the Vancouver Events app. Tap **Submit new issue**; it's saved automatically and this issue closes itself.\n\n**${quiet(e.title)}** (${e.date}) should be **${label}**, not ${typeInfo(e._origType).label}.\n\n\`\`\`json\n${JSON.stringify(fix, null, 1)}\n\`\`\`\n`;
+  const title = `Type fix: ${quiet(e.title.slice(0, 80))} → ${label}`;
   return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
 }
 
@@ -684,7 +751,7 @@ function renderLists() {
   const counts = {
     liked: liked.length,
     mine: mine.length,
-    hidden: p.hidden.events.length + p.hidden.titles.length + p.hidden.venues.length,
+    hidden: p.hidden.events.length + p.hidden.titles.length + p.hidden.venues.length + (state.data?.removals?.length || 0),
     fixed: fixed.length + sentFixes.length,
   };
   for (const b of $$('#menu-tabs [data-tab]')) {
@@ -703,7 +770,7 @@ function renderHiddenList() {
   if (single.length || gone) {
     parts.push('<h3 class="list-h">Single events</h3>'
       + single.sort(byDate).map((e) => `<div class="list-item">${chip(e, { sub: true, date: true })}<div class="row small list-extra"><span class="spacer"></span>${show('events', e._key)}</div></div>`).join('')
-      + (gone ? `<p class="small muted">${gone} hidden event(s) have passed.</p>` : ''));
+      + (gone ? `<p class="small muted">${gone} more have passed or are removed on every device.</p>` : ''));
   }
   const rule = (kind, value, label, match) => {
     const n = state.all.filter((e) => !e.mine && match(e)).length;
@@ -711,10 +778,21 @@ function renderHiddenList() {
   };
   // Show the real name (hidden rules store a simplified one).
   const realName = (field, v) => state.all.find((e) => store.norm(e[field]) === v)?.[field] || v;
-  if (h.titles.length) parts.push('<h3 class="list-h">Every date of</h3>' + h.titles.map((v) => rule('titles', v, `“${realName('title', v)}”`, (e) => store.norm(e.title) === v)).join(''));
+  if (h.titles.length) parts.push('<h3 class="list-h">Every date of</h3>' + h.titles.map((v) => {
+    const [t, at] = v.split('@');
+    const match = (e) => store.titleKey(e) === v || store.norm(e.title) === v;
+    return rule('titles', v, `“${realName('title', t)}”${at ? ` at ${realName('venue', at)}` : ''}`, match);
+  }).join(''));
   if (h.venues.length) parts.push('<h3 class="list-h">Everything at</h3>' + h.venues.map((v) => rule('venues', v, realName('venue', v), (e) => store.norm(e.venue) === v)).join(''));
+  const all = state.data?.removals || [];
+  if (all.length) {
+    const label = (r) => `${r.title} · ${r.scope === 'all' ? 'every date' : fmtDate(r.date, today())}`;
+    parts.push(`<h3 class="list-h">Removed on every device <span class="muted">· ${all.length}</span></h3>`
+      + [...all].reverse().map((r) => `<div class="row gap hidden-row"><span>${esc(label(r))} <span class="muted small">${esc(REMOVE_REASONS[r.reason] || '')}</span></span><span class="spacer"></span><button type="button" class="text-btn" data-restore-event="${all.indexOf(r)}">Restore</button></div>`).join('')
+      + '<p class="small muted">Restore opens GitHub; tap <strong>Submit new issue</strong>. The event comes back with the next collection.</p>');
+  }
   $('#hidden-list').innerHTML = parts.length ? parts.join('')
-    : '<p class="small muted">Nothing hidden. Use “Hide…” on an event to hide it, every date of it, or everything at its venue.</p>';
+    : '<p class="small muted">Nothing removed. Use “Remove…” on an event to remove it, every date of it, or everything at its venue.</p>';
 }
 
 /** Buttons inside the filter sheet. Returns true if handled. */
@@ -744,6 +822,19 @@ function filterAction(ev) {
   const undo = ev.target.closest('[data-undo-fix]');
   if (undo) {
     savePrefs(store.setTypeFix(undo.dataset.undoFix, null));
+    return true;
+  }
+  const back = ev.target.closest('[data-restore-event]');
+  if (back) {
+    const r = state.data?.removals?.[Number(back.dataset.restoreEvent)];
+    if (r) {
+      window.open(removeIssueUrl(r, r, true), '_blank', 'noopener');
+      // Not removed on this device either, once it's back.
+      if (r.id) store.unhide('events', `e:${r.id}`);
+      savePrefs(r.scope === 'all' ? store.unhide('titles', store.titleKey(r)) : store.getPrefs());
+      renderLists();
+      toast('Finish restoring it on GitHub.');
+    }
     return true;
   }
   const u = ev.target.closest('[data-unhide]');
@@ -953,6 +1044,13 @@ function wire() {
     if (d) return go('day', d.dataset.day);
     const m = ev.target.closest('[data-more]');
     if (m) return openList(state.moreLists[Number(m.dataset.more)]);
+    if (ev.target.closest('[data-allday]')) {
+      state.alldayOpen = !state.alldayOpen;
+      try { localStorage.setItem(ALLDAY_KEY, state.alldayOpen ? '1' : '0'); } catch { /* private mode */ }
+      render();
+      if (!state.alldayOpen) $('.tg-allday')?.scrollIntoView({ block: 'nearest' });
+      return undefined;
+    }
     const p = ev.target.closest('[data-pick]');
     if (p) {
       state.pick = p.dataset.pick;
@@ -1001,6 +1099,7 @@ function wire() {
     if (ev.submitter?.value === 'save') saveFilters();
   });
   $('#detail').addEventListener('close', () => { state.detailBack = null; });
+  $('#detail').addEventListener('change', (ev) => { if (ev.target.matches('[data-rm-scope], [data-rm-reason]')) removeHelp($('#detail')); });
   $('#filters').addEventListener('close', () => {
     // First launch closed without choosing: show everything (changeable later).
     if (state.selected == null) {

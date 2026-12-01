@@ -17,6 +17,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import { makeEvent, priceLabel } from './lib/event.mjs';
 import { nonEventReason } from './lib/nonevent.mjs';
 import { applyCorrections } from './lib/corrections.mjs';
+import { applyRemovals, publicList } from './lib/removals.mjs';
 import { findPostDetails } from './lib/postsearch.mjs';
 import { timeText, sourceLinks, moreText } from './docs/js/format.js';
 import { keyFromPassword, encryptJson, decryptJson, isEnvelope } from './docs/js/crypto.js';
@@ -210,6 +211,8 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
       || a.title.localeCompare(b.title));
   // Your "wrong type" fixes from the app (corrections.json) have the last word.
   applyCorrections(events, ctx.corrections);
+  // Events you removed for every device (removals.json).
+  const left = applyRemovals(events, ctx.removals).events;
 
   return {
     generatedAt: new Date().toISOString(),
@@ -218,7 +221,8 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
     testData: ctx.offline || undefined,
     types: TYPES,
     sources: perSource.map((p) => p.status),
-    events,
+    events: left,
+    removals: publicList(ctx.removals),
     // Recent posts with no clear date ("Check post for details").
     posts: perSource.flatMap((p) => (p.posts || []).map((post) => ({ ...post, source: p.status.name }))),
   };
@@ -266,6 +270,7 @@ export async function main(argv = process.argv.slice(2), env = process.env, over
     keepFrom: addDays(today, -(config.daysBehind ?? 30)),
     ua: userAgent(config),
     corrections: await readJson(path.join(ROOT, 'corrections.json'), { corrections: [] }),
+    removals: a.offline ? { removals: [] } : await readJson(path.join(ROOT, 'removals.json'), { removals: [] }),
   };
 
   await mkdir(path.join(outDir, 'sources'), { recursive: true });

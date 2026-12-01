@@ -190,6 +190,12 @@ button.mcell { cursor: pointer; text-align: left; min-height: 64px; font: inheri
 .tg-allday > div { padding: 3px 1px; display: grid; gap: 2px; align-content: start; min-width: 0; border-left: 1px solid var(--line); }
 .tg-allday .lbl, .tg-hours div { font-size: 10px; color: var(--muted); text-align: right; padding-right: 4px; border-left: 0; }
 .tg-allday .lbl { align-self: center; }
+.tg-allday { scroll-margin-top: calc(var(--bar-h, 104px) + 64px); }
+button.lbl { border: 0; background: transparent; font: inherit; font-size: 10px; cursor: pointer; padding: 8px 4px 8px 0; min-height: 44px; display: grid; justify-items: end; align-content: center; }
+.lbl .chev { font-size: 12px; line-height: 1; }
+.ad-more { border: 0; background: transparent; color: var(--accent); font: inherit; font-size: 12px; font-weight: 600; cursor: pointer; padding: 3px 4px; min-height: 28px; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; border-radius: 6px; }
+.ad-more:hover { background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.day .ad-more { font-size: 14px; padding: 6px 10px; min-height: 40px; }
 .tg-body { position: relative; margin-top: 10px; } /* room for the first hour's label below the all-day row */
 .tg-hours div { height: var(--hour); transform: translateY(-6px); }
 .tg-col { position: relative; border-left: 1px solid var(--line); background:
@@ -293,6 +299,11 @@ textarea { resize: vertical; }
 @media (prefers-color-scheme: dark) { .act.on { color: #ff8787; } }
 .act-panel { display: grid; gap: 4px; background: var(--surface-2); border-radius: var(--radius); padding: 8px 10px; }
 .act-panel .text-btn { text-align: left; justify-content: flex-start; }
+.act-panel.remove { gap: 10px; }
+.act-panel.remove label { display: grid; gap: 4px; font-size: 13px; color: var(--muted); }
+.act-panel.remove select, .act-panel.remove input { font: inherit; font-size: 16px; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; width: 100%; min-height: 44px; }
+.act-panel.remove p { margin: 0; }
+.act-panel .primary:disabled { opacity: .45; cursor: default; }
 .mark { display: inline-grid; flex: none; margin-left: 2px; }
 .mark.liked { color: #e03131; }
 .mark.liked .icon { fill: currentColor; }

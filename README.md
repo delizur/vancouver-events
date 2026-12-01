@@ -36,6 +36,13 @@ same thing, and shown in an installable web app:
   `fixtures/type-fixes.json`. `node scripts/check-fixes.mjs` (and the tests)
   report how many past fixes the sorting rules now get right on their own;
   the rules themselves are only changed by hand, checked against all of them.
+- **Remove events:** "Remove…" takes an event, every date of it, or a whole
+  venue off this device, or (with **send to GitHub**) an event off every
+  device, with a reason. It works like type fixes: a pre-filled issue, saved
+  in `removals.json`, with a reply. For errors the reply says where the event
+  came from and, for duplicates, why the two weren't merged;
+  `node scripts/check-removals.mjs` lists them by reason. **Menu → Removed**
+  undoes either kind.
 - **Refresh:** the refresh button loads the latest events and shows when each
   source last updated, with a link to run a fresh collection on GitHub.
 - **Add to my calendar:** the + button adds your own events (saved on this

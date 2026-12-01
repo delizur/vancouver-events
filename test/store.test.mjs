@@ -58,7 +58,9 @@ test('likes, hiding and type fixes (saved on this device)', async () => {
   assert.deepEqual(p.liked, []);
 
   p = s.hide('title', 'e:5', ev);
-  assert.ok(s.isHidden(p, 'e:9', { title: '[TEST] candlelight - example', venue: 'x' }), 'every date of a series');
+  assert.ok(s.isHidden(p, 'e:9', { ...ev, title: '[TEST] candlelight - example' }), 'every date of a series');
+  assert.ok(!s.isHidden(p, 'e:9', { ...ev, venue: 'Somewhere Else' }), 'the same name at another place stays');
+  assert.ok(s.isHidden({ ...p, hidden: { ...p.hidden, titles: [s.norm(ev.title)] } }, 'e:9', { ...ev, venue: 'Anywhere' }), 'a bare name, hidden before places counted');
   p = s.hide('venue', 'e:5', { venue: 'Club X' });
   assert.ok(s.isHidden(p, 'e:7', { title: 'Y', venue: 'CLUB X' }));
   p = s.unhide('venues', 'club x');
