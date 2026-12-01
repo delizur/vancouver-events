@@ -22,6 +22,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Likes on Showpass events last.** Showpass's own id for a listing changes on every request, so about 315 events got a new id with each collection and lost their likes, removals and type changes on this device. They now use its permanent number; the app re-attaches likes when exactly one event fits. |
 | 2026-11-30 | **MakerLabs (104) and Baaad Anna's (36)** through Google's official Calendar API: woodworking, laser cutting, ceramics, sewing, knitting, weaving. "Register Here" in an entry becomes the event's link. |
 | 2026-11-30 | **A site that fails for a night keeps its events,** instead of all of them disappearing until it works again. |
 | 2026-11-30 | **Separate showings stay separate.** One website listing a name at several times that day (three CYO concerts) is several shows, not one with three cards. A post without a time no longer joins two showings. |

@@ -71,6 +71,7 @@ function setData(data) {
     if (fresh.length) state.selected = [...state.selected, ...fresh];
     store.setTypes(state.selected, state.types.map((t) => t.id));
   }
+  if (store.relinkLikes(data?.events || [])) state.prefs = store.getPrefs();
   indexEvents();
 }
 

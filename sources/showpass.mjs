@@ -224,7 +224,9 @@ export function parse(data, ctx = {}) {
       };
       const whole = {
         ...common,
-        sourceId: e.uuid || String(e.item_id),
+        // Not uuid: Showpass gives a listing a new one on every request, and
+        // the event's id (your likes) would change with it.
+        sourceId: e.item_id ? String(e.item_id) : url || e.uuid,
         date: s.date,
         start: timeKnown ? s.time : null,
         endDate: en?.date || null,

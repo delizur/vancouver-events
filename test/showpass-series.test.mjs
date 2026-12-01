@@ -100,3 +100,11 @@ test('an event set up in another time zone gets a warning, not a guessed time', 
   const [v] = showpass.parse({ results: [{ item_id: 3, type: 'event', name: '[TEST] Local', status: 'sp_event_active', timezone: 'Canada/Pacific', starts_on: '2027-02-21T03:00:00Z', slug: 'x' }] }, ctx);
   assert.equal(v.timeNote, null);
 });
+
+test("ids don't depend on Showpass's uuid, which changes on every request", () => {
+  const again = JSON.parse(JSON.stringify(fixture));
+  for (const p of again.pages) for (const e of p.results) e.uuid = `changed-${e.item_id}`;
+  const ids = (d) => showpass.parse(d, ctx).map((e) => makeEvent(e)?.id);
+  assert.deepEqual(ids(again), ids(fixture));
+  assert.equal(new Set(ids(fixture)).size, ids(fixture).length);
+});

@@ -75,3 +75,24 @@ test('likes, hiding and type fixes (saved on this device)', async () => {
   assert.equal(s.getPrefs().typeFix['e:5'], 'other');
   assert.throws(() => s.importBackup('{"app":"other"}'), /not a Vancouver Events backup/);
 });
+
+test('a liked event keeps its like under a new id; never guessed when two fit', async () => {
+  const s = await import('../docs/js/store.js');
+  s.setPrefs({ liked: [], hidden: { events: [], titles: [], venues: [] }, typeFix: {}, likedInfo: {} });
+  const e = { id: 'old1', title: '[TEST] Show', venue: 'The Pearl', date: '2026-12-05', start: '20:00' };
+  s.toggleLike('e:old1', e);
+  assert.equal(s.relinkLikes([e]), 0, 'same id: nothing to do');
+  const now = [{ ...e, id: 'new1' }, { ...e, id: 'new2', date: '2026-12-12' }];
+  assert.equal(s.relinkLikes(now), 1);
+  assert.deepEqual(s.getPrefs().liked, ['e:new1']);
+  // Liked before dates were kept: only when a single event fits.
+  const bare = { title: e.title, venue: e.venue, type: '' };
+  s.setPrefs({ ...s.getPrefs(), liked: ['e:gone'], likedInfo: { 'e:gone': bare } });
+  assert.equal(s.relinkLikes(now), 0);
+  assert.equal(s.relinkLikes([now[1]]), 1);
+  assert.deepEqual([s.getPrefs().liked, s.getPrefs().likedInfo['e:new2'].date], [['e:new2'], '2026-12-12']);
+  s.toggleLike('e:new2', now[1]);
+  // An event that has ended stays as it is.
+  s.toggleLike('e:new1', now[0]);
+  assert.equal(s.relinkLikes([now[1]]), 0);
+});

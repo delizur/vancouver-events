@@ -166,7 +166,7 @@ export function deleteMine(id) {
 //   liked:   [eventKey],            // ♥
 //   hidden:  { events: [eventKey], titles: [normTitle], venues: [normVenue] },
 //   typeFix: { eventKey: typeId },  // "wrong type?" corrections on this device
-//   likedInfo: { eventKey: { title, venue, type } } // to spot similar events later
+//   likedInfo: { eventKey: { title, venue, type, date, start } } // to spot similar events, and the same one under a new id
 // }
 
 const PREFS = 've.prefs.v1';
@@ -204,9 +204,40 @@ export function toggleLike(key, e) {
     delete p.likedInfo[key];
   } else {
     p.liked.push(key);
-    p.likedInfo[key] = { title: e?.title || '', venue: e?.venue || '', type: e?.type || '' };
+    p.likedInfo[key] = { title: e?.title || '', venue: e?.venue || '', type: e?.type || '', date: e?.date || '', start: e?.start || '' };
   }
   return setPrefs(p);
+}
+
+/**
+ * Likes whose event has a new id (a source changed how it numbers listings):
+ * move them to the same event, when exactly one fits. Returns how many moved.
+ */
+export function relinkLikes(events) {
+  const p = getPrefs();
+  const byKey = new Map(events.map((e) => [`e:${e.id}`, e]));
+  const same = (e, i) => norm(e.title) === norm(i.title) && norm(e.venue) === norm(i.venue)
+    && (!i.date || (e.date === i.date && (e.start || '') === (i.start || '')));
+  let moved = 0;
+  let changed = false;
+  for (const key of [...p.liked]) {
+    const info = p.likedInfo[key];
+    const now = byKey.get(key);
+    if (now && info && !info.date) {
+      Object.assign(info, { date: now.date, start: now.start || '' }); // liked before dates were kept
+      changed = true;
+    }
+    if (now || !info?.title || !key.startsWith('e:')) continue;
+    const fits = events.filter((e) => same(e, info));
+    const to = fits.length === 1 && `e:${fits[0].id}`;
+    if (!to || p.liked.includes(to)) continue;
+    p.liked[p.liked.indexOf(key)] = to;
+    delete p.likedInfo[key];
+    p.likedInfo[to] = { ...info, date: fits[0].date, start: fits[0].start || '' };
+    moved++;
+  }
+  if (moved || changed) setPrefs(p);
+  return moved;
 }
 
 /** An event's name at its place ("karaoke@the cobalt"): "every date of it". */
