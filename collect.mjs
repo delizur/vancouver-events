@@ -104,7 +104,7 @@ export async function runSource(src, ctx, previous) {
       const fx = await loadFixture(src);
       raw = src.parse(fx.data, { ...ctx, test: fx.test });
     } else {
-      raw = await src.collect(ctx);
+      raw = await src.collect({ ...ctx, previousEvents: previous?.events || [] });
     }
     // Not events at all: memberships, fees, passes... (counted by reason).
     const skipped = { ...(raw.skipped || {}) };

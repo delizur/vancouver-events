@@ -154,6 +154,36 @@
           "reader": "farmersmarket",
           "url": "https://eatlocal.org/find-your-market/",
           "hints": []
+        },
+        {
+          "name": "MakerLabs",
+          "reader": "gcal",
+          "calendarId": "cso3jb8oleatpd36am4b2cfejs@group.calendar.google.com",
+          "homepage": "https://www.makerlabs.com/classes",
+          "address": "780 E Cordova St, Vancouver",
+          "hints": [
+            "workshop"
+          ],
+          "exclude": [
+            "closed",
+            "private",
+            "hold"
+          ]
+        },
+        {
+          "name": "Baaad Anna's",
+          "reader": "gcal",
+          "calendarId": "b9ea115ddd13a6db99f335d625f099081733b0953a7a3980a08b99f84c19813c@group.calendar.google.com",
+          "homepage": "https://baaadannas.com/classes/",
+          "address": "2667 E Hastings St, Vancouver",
+          "hints": [
+            "workshop"
+          ],
+          "exclude": [
+            "closed",
+            "private",
+            "hold"
+          ]
         }
       ],
       "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."

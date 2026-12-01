@@ -211,6 +211,7 @@ of website:
 | `dirtyapron` | The Dirty Apron | The feed behind its class calendar. Private bookings are left out. |
 | `farmersmarket` | Vancouver Farmers Markets | Each market's page: day, hours, season and closures. One event per market day. |
 | `aletrail` | guide: BC Ale Trail | Its events page (exact times and places). Breweries within `radiusKm`; `exclude` drops titles with those words. |
+| `gcal` | MakerLabs, Baaad Anna's | Their public Google Calendars, through Google's official Calendar API (`GOOGLE_CALENDAR_KEY` secret, below). `exclude` drops entries with those words. |
 | `jsonld` | guides: Discover Surrey, Visit Richmond | Event pages with standard event data (`links`: a pattern for their paths). |
 | `viff` | VIFF (VIFF Centre, and the festival in the fall) | Every showing on the What's On pages. Dates have no year; the weekday settles it. End time from the running time. |
 | `squarespace` | Fox Cabaret, The Cobalt, Malkin Bowl | The events page; times come from each listing's "Google Calendar" link (exact UTC times). The site's JSON and iCal views are blocked by robots.txt, so they aren't used. |
@@ -218,6 +219,21 @@ of website:
 **Event guides** (`sources.guides.sites`) use the same readers but are a
 source of their own: they list other places' events and don't sell tickets,
 so they never lead a merged event or get a ticket card.
+
+A site that fails keeps the upcoming events it had, and the panel says so.
+
+**Google Calendar key** (free, for the `gcal` venues):
+
+1. On console.cloud.google.com: **Menu → IAM & Admin → Create a Project**,
+   any name, **Create**. Skip anything about billing.
+2. **Menu → APIs & Services → Library**: search "Google Calendar API", open
+   it, **Enable**.
+3. **Menu → APIs & Services → Credentials → Create credentials → API key**.
+   Under **API restrictions** choose **Restrict key** → Google Calendar API.
+   Leave application restrictions at None (GitHub's addresses change).
+4. On GitHub: **Settings → Secrets and variables → Actions → New repository
+   secret**, name `GOOGLE_CALENDAR_KEY`, value = the key. Run **Collect
+   events**.
 
 The refresh panel shows a count per venue. A venue that suddenly shows an
 error or very few events has probably changed its website, and its reader

@@ -13,6 +13,8 @@ import { isSeller } from '../lib/dedupe.mjs';
 import { classify } from '../lib/classify.mjs';
 import { carryOver } from '../collect.mjs';
 import { makeEvent } from '../lib/event.mjs';
+import { dedupe } from '../lib/dedupe.mjs';
+import * as gcal from '../lib/venues/gcal.mjs';
 
 const read = (f) => JSON.parse(readFileSync(new URL(`../fixtures/${f}`, import.meta.url), 'utf8'));
 const ctx = { test: true, from: '2026-11-30', to: '2027-02-28' };
@@ -102,4 +104,52 @@ test('crafts and food words sort where you would look for them', () => {
   assert.equal(c('KRAMPUSMRKT'), 'market');
   assert.equal(c('MINI POP-UP RECYCLING EVENT', 'Bring your electronic items.'), 'other');
   assert.equal(c('[TEST] Tuesday Stand-Up', 'Three comics and a headliner, all stand-up comics.'), 'stage');
+});
+
+test('Google Calendar: documented response layout (invented [TEST] entries)', async () => {
+  const site = { name: '[TEST] Studio', homepage: 'https://studio.test/classes', address: '1 Test St', hints: ['workshop'], exclude: ['closed'] };
+  const data = { items: [
+    { id: 'a1', status: 'confirmed', summary: '[TEST] Intro to Laser Cutting', description: 'Bring <b>files</b>', start: { dateTime: '2026-12-08T18:00:00-07:00' }, end: { dateTime: '2026-12-08T21:00:00-07:00' } },
+    { id: 'a2', status: 'confirmed', summary: '[TEST] Open House Weekend', start: { date: '2026-12-12' }, end: { date: '2026-12-14' } },
+    { id: 'a3', status: 'confirmed', summary: '[TEST] Closed for the holidays', start: { date: '2026-12-25' }, end: { date: '2026-12-26' } },
+    { id: 'a4', status: 'cancelled', summary: '[TEST] Off', start: { date: '2026-12-25' } },
+    { id: 'a5', status: 'confirmed', start: { dateTime: '2026-12-09T18:00:00-07:00' } },
+  ] };
+  const l = gcal.parse(data, site);
+  assert.deepEqual(l.map((e) => [e.date, e.start, e.endDate, e.end]), [['2026-12-08', '18:00', null, '21:00'], ['2026-12-12', null, '2026-12-13', null]]);
+  assert.equal(l[0].sources[0].url, 'https://studio.test/classes');
+  await assert.rejects(gcal.collect(site, { env: {} }), /GOOGLE_CALENDAR_KEY/);
+});
+
+test('a site that fails keeps the events it had; the others carry on', async () => {
+  const { tmpdir } = await import('node:os');
+  const old = [makeEvent({ title: '[TEST] Pottery', date: '2026-12-10', start: '18:00', hints: ['workshop'], sources: [{ name: 'Down', url: 'https://down.test/1' }] }),
+    makeEvent({ title: '[TEST] Over', date: '2026-11-01', sources: [{ name: 'Down', url: 'https://down.test/2' }] })];
+  const saved = venues.READERS.tribe;
+  venues.READERS.tribe = { collect: async (s) => { if (s.name === 'Down') throw new Error('HTTP 403'); return [{ title: '[TEST] Up', date: '2026-12-01' }]; } };
+  try {
+    const out = await venues.collect({ from: '2026-11-30', previousEvents: old, config: { sources: { venues: { sites: [{ name: 'Down', reader: 'tribe' }, { name: 'Up', reader: 'tribe' }] } } } }, { cacheFile: `${tmpdir()}/ve-keep-${process.pid}.json` });
+    assert.deepEqual(out.map((e) => e.title), ['[TEST] Pottery', '[TEST] Up']);
+    assert.match(out.warnings.join('; '), /Down: HTTP 403 \(kept 1 from before\)/);
+    const again = makeEvent(out[0]);
+    assert.deepEqual([again.id, again.start, again._hints], [old[0].id, '18:00', ['workshop']], 'unchanged');
+  } finally {
+    venues.READERS.tribe = saved;
+  }
+});
+
+test('one website, one name, several times: separate shows', () => {
+  const at = (start, src = 'venues', name = 'Evergreen Cultural Centre') => ({ ...makeEvent({ title: '2026 CYO Holiday Concert', date: '2026-12-05', start, venue: 'Evergreen Cultural Centre', sources: [{ name, url: `https://${src}.test/${start}` }] }), _src: src });
+  assert.equal(dedupe([at('11:30'), at('12:45'), at('14:15')]).length, 3);
+  const merged = dedupe([at('11:30'), at('12:45'), at('12:45', 'showpass', 'Showpass')]);
+  assert.equal(merged.length, 2, 'the Showpass page joins its own show');
+  assert.equal(merged.find((e) => e.start === '12:45').sources.length, 2);
+});
+
+test('a post without a time does not bridge two showings', () => {
+  const at = (src, name, start) => ({ ...makeEvent({ title: 'The Bicycle Film Festival', date: '2026-12-03', start, venue: 'Rio Theatre', sources: [{ name, url: `https://${src}.test/${start}` }] }), _src: src });
+  const post = at('instagram', 'Instagram @x', null);
+  for (const order of [[post, at('venues', 'Rio Theatre', '18:15'), at('venues', 'Rio Theatre', '20:30')], [at('venues', 'Rio Theatre', '18:15'), post, at('venues', 'Rio Theatre', '20:30')]]) {
+    assert.deepEqual(dedupe(order).map((e) => e.start).sort(), ['18:15', '20:30']);
+  }
 });

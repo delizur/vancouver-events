@@ -7,6 +7,9 @@ still to do (TODO, at the top). Newest first in each section. Updated with every
 
 Features still to add. In progress first, then saved for later.
 
+- [ ] **MakerLabs and Baaad Anna's classes** *(waiting on your key)*: the reader is built (Google's official Calendar API); add the `GOOGLE_CALENDAR_KEY` secret (steps in the README).
+- [ ] **Roundhouse and Granville Island**: both refuse requests from GitHub's servers (they work from a home connection). Check the next runs; switch them off if they keep refusing.
+- [ ] **Guilt & Co**: ask them whether their calendar may be read once a day.
 - [ ] **Film festivals in season:** VAFF, the Jewish, Latin American and Mountain film festivals sell through Elevent, whose data service blocks bots, so their own festival pages need a reader each when their programmes are out. DOXA and the Short Film Festival (Eventive) need an API key that isn't ours to use. The Queer Film Festival's robots.txt blocks us.
 - [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
 - [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
@@ -21,6 +24,9 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **A site that fails for a night keeps its events,** instead of all of them disappearing until it works again. |
+| 2026-11-30 | **Separate showings stay separate.** One website listing a name at several times that day (three CYO concerts) is several shows, not one with three cards. A post without a time no longer joins two showings. |
+| 2026-11-30 | **Weekly brewery trivia** included from the BC Ale Trail. |
 | 2026-11-30 | **Arts, workshops and food.** New: Roundhouse (33), Evergreen Cultural Centre (115: ceramics, life drawing, family workshops), The Dirty Apron (56 cooking classes), Vancouver Farmers Markets (26 market days), and event guides: BC Ale Trail (paint nights, wreath and cookie workshops, weekly trivia, live music, holiday markets), Discover Surrey, Granville Island, Visit Richmond. Ten new web searches for pottery, printmaking, cooking classes, supper clubs, tastings and the like. |
 | 2026-11-30 | **Web search keeps what it finds.** Each run searches part of the list, and used to replace the previous finds (142 events fell to 5). Upcoming finds now stay for two weeks, or until their page is read again. |
 | 2026-11-30 | **Sorting:** comic-making is art, not comedy; gingerbread, cookie and wreath making are workshops; "MRKT" is a market; recycling days are "Other"; candlelight concerts are concerts. |
@@ -86,7 +92,6 @@ Features still to add. In progress first, then saved for later.
 | Ticketmaster, SeatGeek | Kept off by choice. |
 | Commodore Ballroom, Rogers Arena, Thunderbird Arena | Their websites block bots (robots.txt or refused requests). |
 | Wines of BC, Opus Art Supplies, Collage Collage, Blim, Marquis Wines, South Granville | Their terms forbid bots or scraping. |
-| MakerLabs, Baaad Anna's | Their class calendars are public Google Calendars, whose robots.txt blocks bots (like Guilt & Co's Tockify). Both could be added if you decide reading a calendar feed is fine. |
 | Tourism Burnaby | Only one (mall) event in readable form. |
 | West End Community Centre | Readable, but almost all are term-long children's classes and private lessons. |
 | Cineplex | Its robots.txt allows only named search engines and blocks everyone else. |
