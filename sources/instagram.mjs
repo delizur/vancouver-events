@@ -46,7 +46,7 @@ export function notConfigured(ctx) {
  * the account is that type; otherwise it counts strongly towards it.
  */
 export function accountType(ctx, handle) {
-  const all = ctx.config.sources?.[id]?.accountTypes || {};
+  const all = ctx.config?.sources?.[id]?.accountTypes || {};
   const key = Object.keys(all).find((k) => k.replace(/^@/, '').toLowerCase() === String(handle).toLowerCase());
   return key ? all[key] : null;
 }

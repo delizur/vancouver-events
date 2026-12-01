@@ -102,7 +102,13 @@ a { color: var(--accent); }
 
 .notice { margin: 8px; padding: 10px 12px; border-radius: var(--radius); background: color-mix(in srgb, var(--t-market) 16%, var(--surface)); font-size: 14px; }
 .loading, .empty { padding: 32px 16px; text-align: center; color: var(--muted); }
-main { outline: none; }
+/* Clips the neighbouring page: without it phones zoom out to fit both. */
+.pages { overflow-x: clip; }
+main { outline: none; position: relative; touch-action: pan-y pinch-zoom; }
+/* The neighbouring page, beside the current one while a page is turned (js/pager.js). */
+.peek { position: absolute; top: 0; width: 100%; min-height: 100%; background: var(--bg); pointer-events: none; }
+.peek-next { left: 100%; border-left: 1px solid var(--line); }
+.peek-prev { right: 100%; border-right: 1px solid var(--line); }
 
 /* --- event chips --- */
 .chip {

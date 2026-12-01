@@ -4,11 +4,11 @@
 // - events.json: always fetched fresh when online; the last copy is used
 //   offline.
 
-const CACHE = 've-app-v17';
+const CACHE = 've-app-v18';
 const DATA = 've-data-v1';
 const SHELL = [
   './', 'index.html', 'app.css', 'manifest.webmanifest',
-  'js/app.js', 'js/format.js', 'js/calendar.js', 'js/icons.js', 'js/store.js', 'js/config.js', 'js/lock.js', 'js/crypto.js', 'js/gcal.js', 'js/shared/ics.js', 'js/shared/time.js',
+  'js/app.js', 'js/format.js', 'js/calendar.js', 'js/icons.js', 'js/store.js', 'js/config.js', 'js/lock.js', 'js/crypto.js', 'js/gcal.js', 'js/pager.js', 'js/shared/ics.js', 'js/shared/time.js',
   'icons/icon.svg', 'icons/icon-192.png',
 ];
 

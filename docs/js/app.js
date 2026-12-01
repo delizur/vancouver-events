@@ -4,6 +4,7 @@
 
 import { vancouverNow, fmtDate, fmtTime, timeText, shortTime, whenText, sourceLinks, moreText, addDays, previewText } from './format.js';
 import * as cal from './calendar.js';
+import { createPager, wireSwipe } from './pager.js';
 import { icon } from './icons.js';
 import { googleCalendarUrl, buildIcs, importIcs } from './gcal.js';
 import * as store from './store.js';
@@ -124,13 +125,15 @@ function readHash() {
   if (/^\d{4}-\d{2}-\d{2}$/.test(d || '')) state.date = d;
 }
 
-// How the next render should move in: a slide from the side you're going
-// to (next/previous), or a small zoom when switching between month, week
-// and day. Off when the phone asks for reduced motion.
+// How the next render should move in: a slide from the side you're going to
+// (a jump to another date), or a small zoom when switching between month,
+// week and day. Page turns are moved by the pager instead. Off when the phone
+// asks for reduced motion.
 let motion = null;
 const reduceMotion = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 function go(view = state.view, date = state.date) {
+  pager.finish();
   if (view !== state.view) motion = { zoom: view === 'month' ? -1 : 1 };
   else if (date !== state.date) motion = motion || { dir: date > state.date ? 1 : -1 };
   state.view = view;
@@ -140,11 +143,41 @@ function go(view = state.view, date = state.date) {
   render();
 }
 
-function step(dir) {
+/** The date one month, week or day on (1) or back (-1). */
+function neighbourDate(dir) {
   const d = state.date;
-  if (state.view === 'month') go('month', cal.addMonths(d, dir));
-  else if (state.view === 'week') go('week', addDays(d, 7 * dir));
-  else go('day', addDays(d, dir));
+  if (state.view === 'month') return cal.addMonths(d, dir);
+  return addDays(d, state.view === 'week' ? 7 * dir : dir);
+}
+
+function turnPage(dir) {
+  motion = { none: true }; // the pager has already moved it into place
+  go(state.view, neighbourDate(dir));
+}
+
+/** Run fn as if the neighbouring date were showing, changing nothing. */
+function asNeighbour(dir, fn) {
+  const saved = { date: state.date, pick: state.pick, moreLists: state.moreLists };
+  state.date = neighbourDate(dir);
+  state.moreLists = [];
+  try {
+    return fn();
+  } finally {
+    Object.assign(state, saved);
+  }
+}
+
+const pager = createPager({
+  main: $('#main'),
+  draw: (dir) => asNeighbour(dir, pageHtml),
+  turn: turnPage,
+  starting: (dir) => { $('#label').textContent = asNeighbour(dir, headerLabel); },
+  reduced: reduceMotion,
+});
+
+function step(dir) {
+  if (!state.data && !state.mine.length) go(state.view, neighbourDate(dir));
+  else pager.slide(dir);
 }
 
 // --- pieces -----------------------------------------------------------------------
@@ -271,7 +304,7 @@ function timeGrid(days, evs, { day = false } = {}) {
     for (const p of per) html += `<div>${p.allday.map((e) => chip(e, { time: false, sub: day })).join('')}</div>`;
     html += '</div>';
   }
-  html += `<div class="tg-body"><div class="tg-hours">${Array.from({ length: hours }, (_, i) => `<div>${fmtTime(`${String(startH + i).padStart(2, '0')}:00`)}</div>`).join('')}</div>`;
+  html += `<div class="tg-body" data-start="${startH}"><div class="tg-hours">${Array.from({ length: hours }, (_, i) => `<div>${fmtTime(`${String(startH + i).padStart(2, '0')}:00`)}</div>`).join('')}</div>`;
   const now = vancouverNow();
   days.forEach((d, i) => {
     html += `<div class="tg-col${d === t ? ' is-today' : ''}" style="height:calc(var(--hour) * ${hours})">`;
@@ -321,14 +354,21 @@ function headerLabel() {
   return fmtDate(d, t);
 }
 
+/** The current view's page. */
+function pageHtml() {
+  const evs = visibleEvents();
+  return state.view === 'month' ? renderMonth(evs) : state.view === 'week' ? renderWeek(evs) : renderDay(evs);
+}
+
 function render() {
+  pager.finish();
+  pager.clear();
   $('#label').textContent = headerLabel();
   for (const b of $$('.seg button')) b.setAttribute('aria-selected', String(b.dataset.view === state.view));
   const main = $('#main');
   if (!state.data && !state.mine.length) return;
-  const evs = visibleEvents();
   state.moreLists = [];
-  main.innerHTML = state.view === 'month' ? renderMonth(evs) : state.view === 'week' ? renderWeek(evs) : renderDay(evs);
+  main.innerHTML = pageHtml();
   animateIn(main);
   document.documentElement.style.setProperty('--bar-h', `${$('.bar').offsetHeight}px`);
   if ($('#filters').open && $('#filters').dataset.first !== '1') renderLists();
@@ -340,10 +380,10 @@ function animateIn(main) {
   motion = null;
   main.style.transform = '';
   main.style.opacity = '';
-  if (!m || reduceMotion() || !main.animate) return;
+  if (!m || m.none || reduceMotion() || !main.animate) return;
   const from = m.zoom
     ? { transform: `scale(${m.zoom > 0 ? 0.97 : 1.03})`, opacity: 0.4 }
-    : { transform: `translateX(${m.dir * (m.fromSwipe ? 30 : 48)}px)`, opacity: m.fromSwipe ? 0.6 : 0.2 };
+    : { transform: `translateX(${m.dir * 48}px)`, opacity: 0.2 };
   main.animate([from, { transform: 'none', opacity: 1 }], { duration: m.zoom ? 200 : 240, easing: 'cubic-bezier(.2,.7,.2,1)' });
 }
 
@@ -997,44 +1037,8 @@ function wire() {
   let resizeT;
   window.addEventListener('resize', () => { clearTimeout(resizeT); resizeT = setTimeout(render, 150); });
 
-  // Swipe left/right to move between months, weeks or days. The view follows
-  // the finger; past the threshold the next one slides in, otherwise it
-  // springs back.
-  let touch = null;
-  const mainEl = $('#main');
-  const settle = () => {
-    mainEl.style.transition = 'transform .18s ease-out, opacity .18s ease-out';
-    mainEl.style.transform = '';
-    mainEl.style.opacity = '';
-    setTimeout(() => { mainEl.style.transition = ''; }, 200);
-  };
-  mainEl.addEventListener('touchstart', (ev) => {
-    touch = ev.touches.length === 1 ? { x: ev.touches[0].clientX, y: ev.touches[0].clientY, dragging: false } : null;
-  }, { passive: true });
-  mainEl.addEventListener('touchmove', (ev) => {
-    if (!touch || ev.touches.length !== 1 || reduceMotion()) return;
-    const dx = ev.touches[0].clientX - touch.x;
-    const dy = ev.touches[0].clientY - touch.y;
-    if (!touch.dragging && Math.abs(dx) > 12 && Math.abs(dx) > Math.abs(dy) * 1.5) touch.dragging = true;
-    if (!touch.dragging) return;
-    mainEl.style.transition = '';
-    mainEl.style.transform = `translateX(${dx * 0.6}px)`;
-    mainEl.style.opacity = String(Math.max(0.5, 1 - Math.abs(dx) / 700));
-  }, { passive: true });
-  mainEl.addEventListener('touchend', (ev) => {
-    if (!touch) return;
-    const dx = ev.changedTouches[0].clientX - touch.x;
-    const dy = ev.changedTouches[0].clientY - touch.y;
-    const dragged = touch.dragging;
-    touch = null;
-    if (Math.abs(dx) > 70 && Math.abs(dx) > Math.abs(dy) * 2) {
-      motion = { dir: dx < 0 ? 1 : -1, fromSwipe: true };
-      step(dx < 0 ? 1 : -1);
-    } else if (dragged) {
-      settle();
-    }
-  }, { passive: true });
-  mainEl.addEventListener('touchcancel', () => { if (touch?.dragging) settle(); touch = null; }, { passive: true });
+  // Swipe left/right to move between months, weeks or days (js/pager.js).
+  wireSwipe($('#main'), pager, { reduced: reduceMotion, onTurn: turnPage });
 }
 
 // --- vertical zoom of the week/day time grid (like Google Calendar) ---------------
