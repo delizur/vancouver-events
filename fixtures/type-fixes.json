@@ -97,6 +97,16 @@
    "url": "https://www.paintnite.com/events/10374881",
    "expected": "arts",
    "added": "2026-12-01"
+  },
+  {
+   "title": "Paint Nite: Milky Way in the Forest",
+   "description": null,
+   "hints": [],
+   "venue": "Orrange Kitchen and Bar",
+   "source": "tavily",
+   "url": "https://www.paintnite.com/events/10373806",
+   "expected": "arts",
+   "added": "2026-12-01"
   }
  ]
 }

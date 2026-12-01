@@ -4282,7 +4282,7 @@
   {
    "id": "871cad00ce42b3d6",
    "title": "Paint Nite: Milky Way in the Forest",
-   "type": "other",
+   "type": "arts",
    "date": "2026-12-01",
    "start": "18:00",
    "end": "20:00",
@@ -4312,7 +4312,8 @@
    ],
    "lat": 49.2579289,
    "lon": -122.7455127,
-   "priceLabel": "$45"
+   "priceLabel": "$45",
+   "typeCorrected": true
   },
   {
    "id": "8c24af9790a0bc12",
