@@ -62,6 +62,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Month view on a phone:** tapping a day of the previous or next month turns to that month with the day picked. The "Also ongoing: …" line under the day's list is gone (they're in the Ongoing strip). |
 | 2026-11-30 | **Venues and Areas tabs** in the menu. Venues with 5 or more upcoming events first, a search, and the rest folded; areas are the City's 22 official neighbourhoods (a few borders moved to match everyday use: the Rio is Commercial Drive) plus Stanley Park, UBC and the surrounding cities. Open one to see its events, or show only it on the calendar. An event with no location of its own gets its neighbourhood from another listing at the same venue or a short hand-written list (docs/js/places.js); about 110 of 1,795 stay "Not known". |
 | 2026-11-30 | **Trivia / Games is its own type** (trivia, quizzes, bingo, board games, poker, chess). Karaoke stays in Other; "Comedy Bingo" stays comedy. |
 | 2026-11-30 | **Type names in title case** ("Rave / Club Night"). |

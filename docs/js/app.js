@@ -293,12 +293,11 @@ function renderMonth(evs) {
   }
   html += '</div>';
   if (!wide) {
-    const { timed, allday, ongoing } = cal.forDate(evs, pick);
+    const { timed, allday } = cal.forDate(evs, pick);
     const items = [...allday, ...timed];
     html += `<section class="agenda" aria-label="Events on ${esc(fmtDate(pick, t, { long: true }))}">
       <div class="agenda-head"><h2>${esc(fmtDate(pick, t, { long: true }))}</h2><button class="text-btn" data-day="${pick}">Day view</button></div>
       ${items.length ? items.map((e) => chip(e, { sub: true })).join('') : '<p class="muted">Nothing listed on this day.</p>'}
-      ${ongoing.length ? `<p class="muted small">Also ongoing: ${ongoing.map((e) => esc(e.title)).join(', ')}</p>` : ''}
     </section>`;
   }
   return `${html}</div>`;
@@ -1157,7 +1156,14 @@ function wire() {
     }
     const p = ev.target.closest('[data-pick]');
     if (p) {
-      state.pick = p.dataset.pick;
+      pager.finish(); // a second tap while the page is still turning
+      const picked = p.dataset.pick;
+      state.pick = picked;
+      // A day of the month before or after: turn to that month, that day picked.
+      if (picked.slice(0, 7) !== state.date.slice(0, 7)) {
+        step(picked > state.date ? 1 : -1);
+        return undefined;
+      }
       render();
       $('.agenda')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
     }
