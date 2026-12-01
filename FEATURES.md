@@ -21,6 +21,9 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Arts, workshops and food.** New: Roundhouse (33), Evergreen Cultural Centre (115: ceramics, life drawing, family workshops), The Dirty Apron (56 cooking classes), Vancouver Farmers Markets (26 market days), and event guides: BC Ale Trail (144: paint nights, wreath and cookie workshops, tastings, holiday markets), Discover Surrey, Granville Island, Visit Richmond. Ten new web searches for pottery, printmaking, cooking classes, supper clubs, tastings and the like. |
+| 2026-11-30 | **Web search keeps what it finds.** Each run searches part of the list, and used to replace the previous finds (142 events fell to 5). Upcoming finds now stay for two weeks, or until their page is read again. |
+| 2026-11-30 | **Sorting:** comic-making is art, not comedy; gingerbread, cookie and wreath making are workshops; "MRKT" is a market; recycling days are "Other"; candlelight concerts are concerts. |
 | 2026-11-30 | **Account types for Instagram.** Vantek events are always club nights. vanravecommunity's count strongly towards club night (`accountTypes` in config.json). Fun runs ("The Big Elf Run") are sports, and case competitions and hackathons are "Other". All 7 saved type fixes are now sorted right by the rules on their own. |
 | 2026-11-30 | **Better sorting when only the description says what it is** (from your first 5 type fixes, all web-search listings). When neither the title nor the source gives a type, description words count double ("improv comedians", "panto", "musical"). "Rave reviews" no longer means a rave, and the title exceptions ("capital markets", "world tour") apply to descriptions too. All 5 fixes are now sorted right by the rules on their own, and 188 events moved out of "Other" with no already-typed event changed. |
 | 2026-11-30 | **Outside ticket links named correctly.** A Showpass listing whose tickets are sold elsewhere is labelled with that site ("Eventbrite", "riotheatretickets.ca") instead of "Showpass". |
@@ -82,6 +85,10 @@ Features still to add. In progress first, then saved for later.
 | Resident Advisor, Bandsintown website, Eventbrite, Instagram website, Meetup | Their terms or robots.txt forbid bots. Meetup's API needs a paid Pro plan. |
 | Ticketmaster, SeatGeek | Kept off by choice. |
 | Commodore Ballroom, Rogers Arena, Thunderbird Arena | Their websites block bots (robots.txt or refused requests). |
+| Wines of BC, Opus Art Supplies, Collage Collage, Blim, Marquis Wines, South Granville | Their terms forbid bots or scraping. |
+| MakerLabs, Baaad Anna's | Their class calendars are public Google Calendars, whose robots.txt blocks bots (like Guilt & Co's Tockify). Both could be added if you decide reading a calendar feed is fine. |
+| Tourism Burnaby | Only one (mall) event in readable form. |
+| West End Community Centre | Readable, but almost all are term-long children's classes and private lessons. |
 | Cineplex | Its robots.txt allows only named search engines and blocks everyone else. |
 | Guilt & Co | Their Tockify calendar feed is blocked by Tockify's robots.txt. Skipped for now. |
 | Take Your Time Back | Closed in March 2026. |

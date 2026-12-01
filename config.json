@@ -126,9 +126,77 @@
           "hints": [
             "film"
           ]
+        },
+        {
+          "name": "Roundhouse",
+          "reader": "tribe",
+          "url": "https://www.roundhouse.ca",
+          "venue": "Roundhouse Arts & Recreation Centre",
+          "address": "181 Roundhouse Mews, Vancouver",
+          "hints": []
+        },
+        {
+          "name": "Evergreen Cultural Centre",
+          "reader": "tribe",
+          "url": "https://evergreenarts.ca",
+          "address": "1205 Pinetree Way, Coquitlam",
+          "hints": []
+        },
+        {
+          "name": "The Dirty Apron",
+          "reader": "dirtyapron",
+          "url": "https://www.dirtyapron.com",
+          "address": "540 Beatty St, Vancouver",
+          "hints": []
+        },
+        {
+          "name": "Vancouver Farmers Markets",
+          "reader": "farmersmarket",
+          "url": "https://eatlocal.org/find-your-market/",
+          "hints": []
         }
       ],
       "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."
+    },
+    "guides": {
+      "enabled": true,
+      "sites": [
+        {
+          "name": "Granville Island",
+          "reader": "tribe",
+          "url": "https://granvilleisland.com",
+          "address": "Granville Island, Vancouver",
+          "hints": []
+        },
+        {
+          "name": "BC Ale Trail",
+          "reader": "aletrail",
+          "url": "https://bcaletrail.ca/events/",
+          "radiusKm": 45,
+          "hints": [],
+          "exclude": [
+            "trivia",
+            "bingo"
+          ]
+        },
+        {
+          "name": "Discover Surrey",
+          "reader": "jsonld",
+          "url": "https://discoversurreybc.com/events/",
+          "links": "^/events/[^/]+/$",
+          "city": "Surrey",
+          "hints": []
+        },
+        {
+          "name": "Visit Richmond",
+          "reader": "jsonld",
+          "url": "https://www.visitrichmondbc.com/events/",
+          "links": "^/calendar-events/[^/]+/$",
+          "city": "Richmond",
+          "hints": []
+        }
+      ],
+      "_help": "Regional and themed guides (they list events, they don't sell tickets). Same readers as venues; jsonld needs links, a pattern for event page paths, or reads the list page itself."
     },
     "ical": {
       "enabled": true,
@@ -197,7 +265,17 @@
         "Surrey BC events upcoming",
         "New Westminster events upcoming",
         "Commercial Drive Vancouver events",
-        "Mount Pleasant Vancouver events"
+        "Mount Pleasant Vancouver events",
+        "pottery wheel throwing workshop Vancouver BC December January",
+        "printmaking linocut screen printing workshop Vancouver BC dates",
+        "wreath making floral workshop Vancouver BC",
+        "knitting sewing textile workshop Vancouver BC upcoming",
+        "life drawing paint night Vancouver BC upcoming",
+        "cooking class Vancouver BC upcoming dates",
+        "supper club pop-up dinner Vancouver BC tickets",
+        "wine tasting cheese tasting event Vancouver BC upcoming",
+        "baking cookie decorating chocolate class Vancouver BC",
+        "long table dinner food tour Vancouver BC upcoming"
       ],
       "postSearchesPerDay": 0
     }

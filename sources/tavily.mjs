@@ -11,6 +11,8 @@ export const id = 'tavily';
 export const name = 'Web search';
 export const keyName = 'TAVILY_API_KEY';
 export const fixture = 'tavily.json';
+// Each run searches only part of the list, so finds are kept for two weeks.
+export const carryDays = 14;
 
 const ENDPOINT = 'https://api.tavily.com/search';
 const DEFAULT_SEARCHES = 15; // basic search = 1 credit; keep well under ~25/day
@@ -96,6 +98,7 @@ export async function collect(ctx) {
   }
   const { pages, skipped } = await readPages(results.map((r) => r.url), ctx);
   const out = parse({ results, pages }, ctx);
+  out.readUrls = Object.keys(pages);
   out.warnings = [`${queries.length} searches (${credits} credits); ${Object.keys(pages).length} pages read, `
     + `${skipped.robots} not allowed by robots.txt, ${skipped.blocked} on blocked sites, ${skipped.failed} failed`];
   return out;

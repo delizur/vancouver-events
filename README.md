@@ -207,8 +207,17 @@ of website:
 | `rio` | Rio Theatre | The calendar's own listings feed (start and door times), plus each event's or film's WordPress record for the description. |
 | `civic` | Orpheum, Queen Elizabeth Theatre, Vancouver Playhouse, ANNEX | Vancouver Civic Theatres' event list, plus each event's page for the start and door times, or every performance of a run. |
 | `cinematheque` | The Cinematheque | Its calendar page (every screening, with the year), plus each film's page for director, year, running time and blurb (cached). |
+| `tribe` | Roundhouse, Evergreen Cultural Centre; guides: Granville Island | The data feed of WordPress's "The Events Calendar" plugin. |
+| `dirtyapron` | The Dirty Apron | The feed behind its class calendar. Private bookings are left out. |
+| `farmersmarket` | Vancouver Farmers Markets | Each market's page: day, hours, season and closures. One event per market day. |
+| `aletrail` | guide: BC Ale Trail | Its events page (exact times and places). Breweries within `radiusKm`; `exclude` drops titles with those words. |
+| `jsonld` | guides: Discover Surrey, Visit Richmond | Event pages with standard event data (`links`: a pattern for their paths). |
 | `viff` | VIFF (VIFF Centre, and the festival in the fall) | Every showing on the What's On pages. Dates have no year; the weekday settles it. End time from the running time. |
 | `squarespace` | Fox Cabaret, The Cobalt, Malkin Bowl | The events page; times come from each listing's "Google Calendar" link (exact UTC times). The site's JSON and iCal views are blocked by robots.txt, so they aren't used. |
+
+**Event guides** (`sources.guides.sites`) use the same readers but are a
+source of their own: they list other places' events and don't sell tickets,
+so they never lead a merged event or get a ticket card.
 
 The refresh panel shows a count per venue. A venue that suddenly shows an
 error or very few events has probably changed its website, and its reader

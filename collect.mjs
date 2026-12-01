@@ -30,10 +30,11 @@ import * as showpass from './sources/showpass.mjs';
 import * as cityofvancouver from './sources/cityofvancouver.mjs';
 import * as ical from './sources/ical.mjs';
 import * as venues from './sources/venues.mjs';
+import * as guides from './sources/guides.mjs';
 import * as instagram from './sources/instagram.mjs';
 import * as tavily from './sources/tavily.mjs';
 
-export const SOURCES = [ticketmaster, showpass, cityofvancouver, venues, ical, instagram, tavily];
+export const SOURCES = [ticketmaster, showpass, cityofvancouver, venues, guides, ical, instagram, tavily];
 
 const ROOT = path.dirname(fileURLToPath(import.meta.url));
 
@@ -61,6 +62,19 @@ async function loadFixture(src) {
   const file = path.join(ROOT, 'fixtures', src.fixture);
   const text = await readFile(file, 'utf8');
   return { data: src.fixture.endsWith('.json') ? JSON.parse(text) : text, test: meta.test !== false, note: meta.note };
+}
+
+/**
+ * A source that looks at a different part of the web each day (web search):
+ * upcoming events it found earlier are kept for `days` days, unless their
+ * page was read again today (then today's reading counts).
+ */
+export function carryOver(previous, current, readUrls, from, days) {
+  const ids = new Set(current.map((e) => e.id));
+  const urls = new Set([...(readUrls || []), ...current.flatMap((e) => (e.sources || []).map((s) => s.url))]);
+  const oldest = addDays(from, -days);
+  return (previous || []).map((e) => ({ ...e, _found: e._found || addDays(from, -1) }))
+    .filter((e) => (e.endDate || e.date) >= from && e._found >= oldest && !ids.has(e.id) && !(e.sources || []).some((s) => urls.has(s.url)));
 }
 
 /** Run one source. Never throws: problems become a status. */
@@ -109,6 +123,10 @@ export async function runSource(src, ctx, previous) {
     }).filter(Boolean);
     const dropped = kept.length - events.length;
     const notes = [];
+    const carried = ctx.offline || !src.carryDays ? [] : carryOver(previous?.events, events, raw.readUrls, ctx.from, src.carryDays);
+    if (src.carryDays) for (const e of events) e._found = ctx.from;
+    if (carried.length) notes.push(`${events.length} found today, ${carried.length} still coming up from earlier searches`);
+    events.push(...carried);
     if (dropped) notes.push(`${dropped} listing(s) skipped (no date or no link)`);
     for (const w of raw.warnings || []) notes.push(w);
     if (raw.posts?.length) notes.push(`${raw.posts.length} recent post(s) without a clear date: listed under "Check post for details"`);
@@ -181,7 +199,7 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
   const merged = dedupe(all)
     .filter((e) => (e.endDate || e.date) >= ctx.from && e.date <= ctx.to)
     .map((e) => {
-      const { _hints, _typeFixed, _src, ...rest } = e;
+      const { _hints, _typeFixed, _src, _found, ...rest } = e;
       rest.priceLabel = priceLabel(rest.price);
       if (rest.listings) rest.listings = rest.listings.map(({ price, ...l }) => ({ ...l, priceLabel: priceLabel(price) }));
       return rest;

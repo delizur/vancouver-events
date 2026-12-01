@@ -1,0 +1,102 @@
+// Arts, workshop and food sources: the Events Calendar feeds, BC Ale Trail,
+// Dirty Apron, farmers markets and the guides with event data in their pages.
+// The fixtures are real listings copied on 2026-11-30 (fixtures/index.json).
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import * as venues from '../sources/venues.mjs';
+import * as guides from '../sources/guides.mjs';
+import { readCost, toRaw } from '../lib/venues/tribe.mjs';
+import { joinRuns, eventLinks } from '../lib/venues/jsonld.mjs';
+import { parseMarket } from '../lib/venues/farmersmarket.mjs';
+import { isSeller } from '../lib/dedupe.mjs';
+import { classify } from '../lib/classify.mjs';
+import { carryOver } from '../collect.mjs';
+import { makeEvent } from '../lib/event.mjs';
+
+const read = (f) => JSON.parse(readFileSync(new URL(`../fixtures/${f}`, import.meta.url), 'utf8'));
+const ctx = { test: true, from: '2026-11-30', to: '2027-02-28' };
+const v = venues.parse(read('venues.json'), ctx);
+const g = guides.parse(read('guides.json'), ctx);
+const by = (list, name) => list.filter((e) => e.sources[0].name === name);
+const type = (r) => r.type || classify({ title: r.title, description: r.description, _hints: r.hints });
+
+test('Events Calendar feeds: times as written, categories as hints, placeholder ends dropped', () => {
+  const comic = by(v, 'Roundhouse').find((e) => /COMIC MAKER/.test(e.title));
+  assert.deepEqual([comic.date, comic.start, comic.end, comic.venue], ['2026-12-02', '19:00', '21:30', 'Roundhouse Arts & Recreation Centre']);
+  assert.deepEqual(comic.price, { min: 0, max: 0 });
+  assert.equal(type(comic), 'arts');
+  const choir = by(v, 'Evergreen Cultural Centre').find((e) => /Coastal Sound/.test(e.title));
+  assert.deepEqual([choir.endDate, choir.end], [null, null], '"ends" 24 hours later is a placeholder');
+  assert.equal(type(by(v, 'Evergreen Cultural Centre').find((e) => /Life Drawing/.test(e.title))), 'arts');
+  assert.equal(toRaw({ title: '[TEST] x', url: 'https://x.test/1', start_date: '2026-12-02 19:00:00', timezone: 'America/Toronto' }, { name: 'x' }), null, 'another time zone is not guessed at');
+  assert.deepEqual(readCost('$10 – $20'), { min: 10, max: 20 });
+  assert.deepEqual(readCost('By Donation'), { text: 'By Donation' });
+});
+
+test('BC Ale Trail: breweries near Vancouver, exact times, no promos or trivia', () => {
+  const l = by(g, 'BC Ale Trail');
+  const paint = l.filter((e) => e.title === 'Paint Night');
+  assert.ok(paint.length >= 2);
+  assert.deepEqual([paint[0].date, paint[0].start, paint[0].end, paint[0].venue], ['2026-12-08', '18:00', '20:00', 'Mariner Brewing']);
+  assert.deepEqual(paint[0].price, { min: 39, max: 39 });
+  assert.equal(type(paint[0]), 'arts');
+  assert.ok(!l.some((e) => /trivia|gift card/i.test(e.title)));
+  assert.ok(l.every((e) => e.lon < -122.3 && e.lat > 49), 'nothing from Kelowna or Chilliwack');
+  const run = l.find((e) => /Miracle on Main/.test(e.title));
+  assert.deepEqual([run.date, run.start, run.endDate], ['2026-11-30', undefined, '2026-12-11'], 'all day, every day: one run');
+});
+
+test('Dirty Apron: every public class, as food & drink; private bookings left out', () => {
+  const l = by(v, 'The Dirty Apron');
+  assert.equal(l.length, 2);
+  assert.ok(l.every((e) => e.type === 'tours' && /\(cooking class\)$/.test(e.title) && e.start));
+});
+
+test('farmers markets: one event per market day, closures skipped', () => {
+  const l = by(v, 'Vancouver Farmers Markets').filter((e) => /Riley/.test(e.title));
+  assert.deepEqual([l[0].title, l[0].date, l[0].start, l[0].end], ['Riley Park Farmers Market', '2026-12-05', '10:00', '14:00']);
+  assert.equal(l[0].address, '50 E 30th Ave & Ontario St, Vancouver');
+  const dates = l.map((e) => e.date);
+  assert.ok(!dates.includes('2026-12-26') && !dates.includes('2027-01-02'), 'closed');
+  assert.ok(dates.includes('2027-01-09'));
+  assert.equal(parseMarket('<p>Opening hours to be announced</p>').market, null, 'unclear: no guess');
+});
+
+test('guides with event data: runs joined, filler prices and site names dropped', () => {
+  const skate = by(g, 'Discover Surrey').filter((e) => /Outdoor Skating/.test(e.title));
+  assert.equal(skate.length, 1, '25 pieces of one run');
+  assert.deepEqual([skate[0].date, skate[0].start, skate[0].endDate], ['2026-11-21', null, '2027-02-15']);
+  const musical = by(g, 'Visit Richmond')[0];
+  assert.deepEqual([musical.title, musical.price, musical.venue], ['42nd Street', null, 'Gateway Theatre'], 'a price of 0 here means "not given"');
+  const shows = Array.from({ length: 9 }, (_, i) => ({ date: `2026-12-${String(1 + i * 3).padStart(2, '0')}`, start: '19:30', endDate: null }));
+  assert.equal(joinRuns(shows).length, 9, 'separate dates stay separate');
+  assert.deepEqual(eventLinks('<a href="/events/a-fair/">x</a><a href="/about/">y</a><a href="https://other.test/events/b/">z</a>', { url: 'https://s.test/events/', links: '^/events/[^/]+/$' }), ['https://s.test/events/a-fair/']);
+});
+
+test('a guide mentions events; it does not sell tickets', () => {
+  assert.equal(isSeller({ _src: 'guides' }), false);
+  assert.equal(isSeller({ _src: 'venues' }), true);
+});
+
+test('web search finds are kept for two weeks, unless their page was read again', () => {
+  const ev = (title, date, url, found) => ({ ...makeEvent({ title, date, sources: [{ name: 'x.test', url }] }), _found: found });
+  const prev = [
+    ev('[TEST] Pottery Night', '2026-12-10', 'https://x.test/pottery', '2026-11-29'),
+    ev('[TEST] Over', '2026-11-28', 'https://x.test/over', '2026-11-27'),
+    ev('[TEST] Found long ago', '2026-12-20', 'https://x.test/old', '2026-11-10'),
+    ev('[TEST] Moved', '2026-12-12', 'https://x.test/moved', '2026-11-29'),
+    ev('[TEST] Again', '2026-12-13', 'https://x.test/again', '2026-11-29'),
+  ];
+  const now = [ev('[TEST] Again', '2026-12-13', 'https://x.test/again')];
+  assert.deepEqual(carryOver(prev, now, ['https://x.test/moved'], '2026-11-30', 14).map((e) => e.title), ['[TEST] Pottery Night']);
+});
+
+test('crafts and food words sort where you would look for them', () => {
+  const c = (title, description = '') => classify({ title, description, _hints: [] });
+  assert.equal(c('Gingerbread House Decorating'), 'arts');
+  assert.equal(c('Holiday Wreath Workshop'), 'arts');
+  assert.equal(c('KRAMPUSMRKT'), 'market');
+  assert.equal(c('MINI POP-UP RECYCLING EVENT', 'Bring your electronic items.'), 'other');
+  assert.equal(c('[TEST] Tuesday Stand-Up', 'Three comics and a headliner, all stand-up comics.'), 'stage');
+});

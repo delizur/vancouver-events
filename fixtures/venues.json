@@ -342,6 +342,299 @@
      "https://thecinematheque.ca/films/2026/host": "<meta name=\"description\" content=\"With The Host, Bong Joon Ho breathed new life into the otherwise dormant creature feature while demonstrating that his socially trenchant sensibilities could thrive in the realm of popcorn entertainment.\" />\n<li class=\"filmCountryYear\">\n  <span class=\"filmCountry\">South Korea/<wbr>Japan</span\n  ><span class=\"filmYear\">2006</span>\n</li>\n<li class=\"filmDirector\">Bong Joon Ho</li>\n<li class=\"filmSpecs\">\n  <span class=\"filmRuntime\">119</span>\n  <span class=\"filmFormat\">DCP</span>\n</li>\n<li class=\"filmRating\"><span data-rating=\"14A\">14A</span></li>\n  </ul>"
     }
    }
+  },
+  {
+   "site": {
+    "name": "Roundhouse",
+    "reader": "tribe",
+    "url": "https://www.roundhouse.ca",
+    "venue": "Roundhouse Arts & Recreation Centre",
+    "address": "181 Roundhouse Mews, Vancouver",
+    "hints": []
+   },
+   "data": {
+    "events": [
+     {
+      "title": "COMIC MAKER MEET-UP",
+      "url": "https://www.roundhouse.ca/event/comic-maker-meet-up/2026-12-02/",
+      "start_date": "2026-12-02 19:00:00",
+      "end_date": "2026-12-02 21:30:00",
+      "all_day": false,
+      "timezone": "America/Vancouver",
+      "cost": "Free",
+      "venue": {
+       "venue": "Roundhouse Arts &#038; Recreation Centre",
+       "address": "181 Roundhouse Mews",
+       "city": "Vancouver"
+      },
+      "categories": [
+       {
+        "name": "Cartooning"
+       },
+       {
+        "name": "Community"
+       }
+      ],
+      "description": " @ A Roundhouse partnership with Cloudscape Comics Every Wed, Jan 8-Aug 22, 7-9:30pm Room varies, please check at front desk INFO cloudscapecomics.com , jeffrey@cloudscapecomics.com Continues into Fall Season! Every Wed, Sep 2-Dec 16 7-9:30PM, Free D"
+     },
+     {
+      "title": "Gingerbread House Decorating",
+      "url": "https://www.roundhouse.ca/event/gingerbread-house-decorating/",
+      "start_date": "2026-12-07 16:00:00",
+      "end_date": "2026-12-07 17:30:00",
+      "all_day": false,
+      "timezone": "America/Vancouver",
+      "cost": "$23",
+      "venue": {
+       "venue": "Roundhouse Arts &#038; Recreation Centre",
+       "address": "181 Roundhouse Mews",
+       "city": "Vancouver"
+      },
+      "categories": [
+       {
+        "name": "Children"
+       },
+       {
+        "name": "Family-friendly"
+       },
+       {
+        "name": "Holiday Season"
+       },
+       {
+        "name": "Special Event"
+       }
+      ],
+      "description": " @ REGISTER Tickets $23/kit Bring as many people as you like! All children must be supervised by an adult. Reg #633503 Exhibition Hall Build your extra festive gingerbread house! We will provide all the kids, supplies and festive joy including hot ch"
+     },
+     {
+      "title": "COMIC MAKER MEET-UP",
+      "url": "https://www.roundhouse.ca/event/comic-maker-meet-up/2026-12-09/",
+      "start_date": "2026-12-09 19:00:00",
+      "end_date": "2026-12-09 21:30:00",
+      "all_day": false,
+      "timezone": "America/Vancouver",
+      "cost": "Free",
+      "venue": {
+       "venue": "Roundhouse Arts &#038; Recreation Centre",
+       "address": "181 Roundhouse Mews",
+       "city": "Vancouver"
+      },
+      "categories": [
+       {
+        "name": "Cartooning"
+       },
+       {
+        "name": "Community"
+       }
+      ],
+      "description": " @ A Roundhouse partnership with Cloudscape Comics Every Wed, Jan 8-Aug 22, 7-9:30pm Room varies, please check at front desk INFO cloudscapecomics.com , jeffrey@cloudscapecomics.com Continues into Fall Season! Every Wed, Sep 2-Dec 16 7-9:30PM, Free D"
+     },
+     {
+      "title": "COMIC MAKER MEET-UP",
+      "url": "https://www.roundhouse.ca/event/comic-maker-meet-up/2026-12-16/",
+      "start_date": "2026-12-16 19:00:00",
+      "end_date": "2026-12-16 21:30:00",
+      "all_day": false,
+      "timezone": "America/Vancouver",
+      "cost": "Free",
+      "venue": {
+       "venue": "Roundhouse Arts &#038; Recreation Centre",
+       "address": "181 Roundhouse Mews",
+       "city": "Vancouver"
+      },
+      "categories": [
+       {
+        "name": "Cartooning"
+       },
+       {
+        "name": "Community"
+       }
+      ],
+      "description": " @ A Roundhouse partnership with Cloudscape Comics Every Wed, Jan 8-Aug 22, 7-9:30pm Room varies, please check at front desk INFO cloudscapecomics.com , jeffrey@cloudscapecomics.com Continues into Fall Season! Every Wed, Sep 2-Dec 16 7-9:30PM, Free D"
+     }
+    ]
+   }
+  },
+  {
+   "site": {
+    "name": "Evergreen Cultural Centre",
+    "reader": "tribe",
+    "url": "https://evergreenarts.ca",
+    "address": "1205 Pinetree Way, Coquitlam",
+    "hints": []
+   },
+   "data": {
+    "events": [
+     {
+      "title": "Coastal Sound Music: Constellations",
+      "url": "https://evergreenarts.ca/event/coastal-sound-music-constellations/2026-12-06/1/",
+      "start_date": "2026-12-06 16:00:00",
+      "end_date": "2026-12-06 16:00:00",
+      "all_day": false,
+      "timezone": "America/Vancouver",
+      "cost": "",
+      "venue": [],
+      "categories": [
+       {
+        "name": "Co-Presentations"
+       }
+      ],
+      "description": " CONSTELLATIONS Presented by Coastal Sound ABOUT THE SHOW Join Coastal Sound’s choirs for two different programs featuring music of belonging, joy, and light! As we move throughout the shortest days of the year, we look to the stars in the night sky "
+     },
+     {
+      "title": "Coastal Sound Music: Constellations",
+      "url": "https://evergreenarts.ca/event/coastal-sound-music-constellations/2026-12-06/2/",
+      "start_date": "2026-12-06 19:30:00",
+      "end_date": "2026-12-06 21:30:00",
+      "all_day": false,
+      "timezone": "America/Vancouver",
+      "cost": "",
+      "venue": [],
+      "categories": [
+       {
+        "name": "Co-Presentations"
+       }
+      ],
+      "description": " CONSTELLATIONS Presented by Coastal Sound ABOUT THE SHOW Join Coastal Sound’s choirs for two different programs featuring music of belonging, joy, and light! As we move throughout the shortest days of the year, we look to the stars in the night sky "
+     },
+     {
+      "title": "Life Drawing Artist Sessions 2026",
+      "url": "https://evergreenarts.ca/event/life-drawing-artist-sessions/2026-12-07/",
+      "start_date": "2026-12-07 18:00:00",
+      "end_date": "2026-12-07 21:00:00",
+      "all_day": false,
+      "timezone": "America/Vancouver",
+      "cost": "",
+      "venue": {
+       "venue": "Studio D"
+      },
+      "categories": [
+       {
+        "name": "Adult Art Program"
+       }
+      ],
+      "description": " LIFE DRAWING ARTIST SESSIONS Non-Instructional Studio Sessions &nbsp; Life Drawing at Evergreen Arts are non-instructional sessions intended for artists of all skill levels. We provide the studio space, easels, drawing boards, and undraped models fo"
+     },
+     {
+      "title": "Ceramics: What We Make of It",
+      "url": "https://evergreenarts.ca/event/clay-what-we-make-of-it-2/2026-12-09/",
+      "start_date": "2026-12-09 18:00:00",
+      "end_date": "2026-12-09 21:00:00",
+      "all_day": false,
+      "timezone": "America/Vancouver",
+      "cost": "",
+      "venue": [],
+      "categories": [
+       {
+        "name": "Adult Art Program"
+       }
+      ],
+      "description": " CERAMICS: WHAT WE MAKE OF IT with Educator Julie Epp &nbsp; Get inspired by the contemporary art on view at The Art Gallery at Evergreen Arts and explore the endless possibilities of clay with artist Julie Epp. Begin with a guided tour and in-depth "
+     }
+    ]
+   }
+  },
+  {
+   "site": {
+    "name": "The Dirty Apron",
+    "reader": "dirtyapron",
+    "url": "https://www.dirtyapron.com",
+    "address": "540 Beatty St, Vancouver",
+    "hints": []
+   },
+   "data": [
+    {
+     "Id": 6538,
+     "eventSlug": "private-event",
+     "eventInstanceSlug": "11.00am-fri-18-dec-2026",
+     "EventId": 60,
+     "title": "Private Event (AM)",
+     "Description": "<div>The Cooking School is booked for a private event during this time. If you are interested in booking a private or corporate event please call us at +1.604.879.8588 for further information, or visi",
+     "start": "2026-12-18 11:00:00",
+     "end": "2026-12-18 15:00:00",
+     "url": "/cooking-school/calendar/classes/private-event/11.00am-fri-18-dec-2026/",
+     "slug": "/cooking-school/calendar/classes/private-event/11.00am-fri-18-dec-2026/",
+     "image": "DA-joeyarmstrong-lowres-2807.jpg",
+     "classtype": "Corporate/Private",
+     "totalseats": 1000,
+     "categories": [
+      471
+     ],
+     "isprivate": true,
+     "FoodCourses": [],
+     "WaitlistEnabled": true
+    },
+    {
+     "Id": 6358,
+     "eventSlug": "mamma-mia-2026",
+     "eventInstanceSlug": "5.30pm-sat-19-dec-2026",
+     "EventId": 564,
+     "title": "MAMMA MIA - THE ORIGINAL ITALIAN CLASS",
+     "Description": "<p style=\"text-align:justify;\">There are two things you need to know about Italians. They love life, and they LOVE to eat. Explore the culinary delights of Italy and take your taste buds beyond pizza ",
+     "start": "2026-12-19 17:30:00",
+     "end": "2026-12-19 21:30:00",
+     "url": "/cooking-school/calendar/classes/mamma-mia-2026/5.30pm-sat-19-dec-2026/",
+     "slug": "/cooking-school/calendar/classes/mamma-mia-2026/5.30pm-sat-19-dec-2026/",
+     "image": "Browned-Butter-Sage-Ravioli-foodiecrush.com-003-1026x1536(2).jpg",
+     "classtype": "4-Hour Hands-on",
+     "totalseats": 1000,
+     "categories": [
+      423,
+      428,
+      453,
+      458,
+      470,
+      481,
+      483,
+      486
+     ],
+     "isprivate": false,
+     "FoodCourses": [],
+     "WaitlistEnabled": true
+    },
+    {
+     "Id": 6357,
+     "eventSlug": "mamma-mia-2026",
+     "eventInstanceSlug": "11.00am-sat-19-dec-2026",
+     "EventId": 564,
+     "title": "MAMMA MIA - THE ORIGINAL ITALIAN CLASS",
+     "Description": "<p style=\"text-align:justify;\">There are two things you need to know about Italians. They love life, and they LOVE to eat. Explore the culinary delights of Italy and take your taste buds beyond pizza ",
+     "start": "2026-12-19 11:00:00",
+     "end": "2026-12-19 15:00:00",
+     "url": "/cooking-school/calendar/classes/mamma-mia-2026/11.00am-sat-19-dec-2026/",
+     "slug": "/cooking-school/calendar/classes/mamma-mia-2026/11.00am-sat-19-dec-2026/",
+     "image": "Browned-Butter-Sage-Ravioli-foodiecrush.com-003-1026x1536(2).jpg",
+     "classtype": "4-Hour Hands-on",
+     "totalseats": 1000,
+     "categories": [
+      423,
+      428,
+      453,
+      458,
+      470,
+      481,
+      483,
+      486
+     ],
+     "isprivate": false,
+     "FoodCourses": [],
+     "WaitlistEnabled": true
+    }
+   ]
+  },
+  {
+   "site": {
+    "name": "Vancouver Farmers Markets",
+    "reader": "farmersmarket",
+    "url": "https://eatlocal.org/find-your-market/",
+    "hints": []
+   },
+   "data": {
+    "pages": {
+     "https://eatlocal.org/markets/riley-park-winter/": "<h1>Riley Park (Winter)</h1><img class=\"icon\" src=\"https://eatlocal.org/assets/themes/VFM-2018/img/calendar_icon.svg\">\n                            Saturdays 10am -2pm<br>Nov 7, 2026 - Mar 27, 2027                        </div>\n\n                                                    <div class=\"primary-info small-12 medium-4 columns\">\n                                <img class=\"icon\" src=\"https://eatlocal.org/assets/themes/VFM-2018/img/location_icon.svg\">\n                                50 E 30th Ave & Ontario St<br>\n\n                                                                <a href=\"https://www.google.com/maps/dir/?api=1&#038;destination=Riley+Park+%28Winter%29+Farmers+Market%2C+Vancouver+BC&#038;destination_place_id=ChIJ9WR6-fVzhlQRPr5nk6m9M8s\" target=\"_blank\">\n                                    Directions\n                                </a>\n                            </div>\n                        \n                                                    <div class=\"primary-info small-12 medium-4 columns\">\n                                <img class=\"icon\" src=\"https://eatlocal.org/assets/themes/VFM-2018/img/vendor_icon.svg\">\n\n                                <a href=\"https://eatlocal.org/riley-park-winter-market-map/\" target=\"_blank\">\n                                    Vendor Listing &<br> Market Map\n                                </a>\n                            </div>\n                        \n                    </div>\n\n                \n                <div class=\"body-copy-container row\">\n                    <div class=\"body-copy small-12 columns\">\n                        <div class='market_content has_sidebar'>\n                            <h3>RILEY PARK WINTER FARMERS MARKET</h3>\n<p>Riley Park Farmers Market – Winter is now <em><strong>OPEN</strong></em>! The market will operate from<span style=\"font-weight: 400;\"> <strong>November 7 2026</strong> and will go on till <strong>March 27 2027</strong>, with markets every <strong>Saturday from 10am &#8211; 2pm</strong> at <strong>30th Ave. &amp; Ontario St.</strong> Closures on Dec 26 &amp; Jan 2 from 10am &#8211; 2pm.</span></p>\n<p><b>EACH WEEK AT THE MARKET:</b><span style=\"font-weight: 400;\"> over 85+ farms and producers, food and coffee trucks</span></p>\n<h3>Read before you head to the Market</h3>\n<div>\n<ul>\n<li><strong>Dress for the weather</strong> – layer up, bring a warm jacket and don&#8217;t forget your rain gear!</li>\n<li><strong>Watch your step</strong> – winter weather can mean slippery paths, puddles and occasional snow. Take care as you make your way around the market.</li>\n<li><strong>Bring a reusable bag</strong> – stock up on fresh local produce, pantry staples, baked goods and more.</li>\n<li><strong>Discover winter&#8217;s abundance</strong> – there&#8217;s plenty of fresh, local food to enjoy, even in the colder months. Come see what&#8217;s in season!</li>\n<li><strong>Reduce waste</strong> – use recycling and compost stations where available.</li>\n<li><strong>Be respectful</strong> – our markets are welcoming spaces for everyone.</li>\n<li><strong>Take your time</strong> – chat with vendors, ask questions and discover what&#8217;s growing and being made locally.</li>\n<li><strong>Share your market experience</strong> – post your photos and tag <a href=\"https://www.instagram.com/vanmarkets/\">@vanmarkets</a></li>\n</ul>\n</div>\n<h3>Vendor Listing</h3>\n<p>Use the filters below to find your favourite products and vendors. Browse by product category or vendor type, and select the date of your planned market visit to see who&#8217;s attending.</p>\n<div id=\"riley-park-farmers-market-winter-edition-vendors-145\"></div>\n<p><script src=\"https://marketspread.com/widget/market/24934/?type=vendors&#038;element=riley-park-farmers-market-winter-edition-vendors&#038;widget_id=145\"></script></p>\n                        </div>\n\n                        <div class='market_sidebar'>\n                                                            <div class='market_amenities'>\n\n                                    <h4>Market Amenities</h4>\n\n                                    <div class='amenity_list'>\n                                        \n                                            <div class='amenity amenity_food_trucks'>\n                                                Food Trucks                                            </div>\n\n                                        \n                                            <div class='amenity amenity_bike_racks'>\n                                                Bike Racks                                            </div>\n\n                                                                            </div>\n\n                                </div>\n                            \n                            \n<div class=\"markets_list\">\n    <h4>Currently Open</h4>\n    <ul>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/downtown/\">\n                    <div>Downtown</div>\n                </a>\n\n                <div>May 13 - Dec 23</div>\n                <div>Wednesdays 2pm - 6pm</div>\n            </li>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/kitsilano-winter/\">\n                    <div>Kitsilano Winter</div>\n                </a>\n\n                <div>Nov 8 - Apr 25</div>\n                <div>Sundays 10am - 2pm</div>\n            </li>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/riley-park-winter/\">\n                    <div>Riley Park (Winter)</div>\n                </a>\n\n                <div>Nov 7 - Mar 27</div>\n                <div>Saturdays 10am -2pm</div>\n            </li>\n            </ul>\n\n    <h4>Opening Soon</h4>\n    <ul>\n            </ul>\n\n    <h4>Closed for the season</h4>\n    <ul>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/false-creek/\">\n                    <div>False Creek</div>\n                </a>\n\n                <div>May 14 - Oct 29</div>\n            </li>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/kitsilano/\">\n                    <div>Kitsilano</div>\n                </a>",
+     "https://eatlocal.org/markets/kitsilano-winter/": "<h1>Kitsilano Winter</h1><img class=\"icon\" src=\"https://eatlocal.org/assets/themes/VFM-2018/img/calendar_icon.svg\">\n                            Sundays 10am - 2pm<br>Nov 8, 2026 - Apr 25, 2027                        </div>\n\n                                                    <div class=\"primary-info small-12 medium-4 columns\">\n                                <img class=\"icon\" src=\"https://eatlocal.org/assets/themes/VFM-2018/img/location_icon.svg\">\n                                Kitsilano Secondary School<br>\n\n                                                                <a href=\"https://www.google.com/maps/dir/?api=1&#038;destination=Kitsilano+Winter+Farmers+Market%2C+Vancouver+BC&#038;destination_place_id=ChIJE4JL9K5zhlQRcJoPnzh71_4\" target=\"_blank\">\n                                    Directions\n                                </a>\n                            </div>\n                        \n                                                    <div class=\"primary-info small-12 medium-4 columns\">\n                                <img class=\"icon\" src=\"https://eatlocal.org/assets/themes/VFM-2018/img/vendor_icon.svg\">\n\n                                <a href=\"https://eatlocal.org/kitsilano-winter-market-map/\" target=\"_blank\">\n                                    Vendor Listing &<br> Market Map\n                                </a>\n                            </div>\n                        \n                    </div>\n\n                \n                <div class=\"body-copy-container row\">\n                    <div class=\"body-copy small-12 columns\">\n                        <div class='market_content has_sidebar'>\n                            <h3>KITSILANO WINTER FARMERS MARKET</h3>\n<p>Kitsilano Winter Farmers Market is now <em><strong>OPEN</strong></em>! The market will operate from <strong>November 8 2026</strong> and will go on till <strong>April 25 2027</strong>, with markets <strong>every Sunday from 10am &#8211; 2pm</strong> at <b><strong>W 10th Ave &amp; Trafalgar St. </strong></b>Closures on Dec 27 &amp; Jan 3 from 10am &#8211; 2pm.</p>\n<p><strong>EACH WEEK AT THE MARKET:</strong> 50+ farms and producers, food and coffee trucks.</p>\n<h3>Read before you head to the Market</h3>\n<div>\n<ul>\n<li><strong>Dress for the weather</strong> – layer up, bring a warm jacket and don&#8217;t forget your rain gear!</li>\n<li><strong>Watch your step</strong> – winter weather can mean slippery paths, puddles and occasional snow. Take care as you make your way around the market.</li>\n<li><strong>Bring a reusable bag</strong> – stock up on fresh local produce, pantry staples, baked goods and more.</li>\n<li><strong>Discover winter&#8217;s abundance</strong> – there&#8217;s plenty of fresh, local food to enjoy, even in the colder months. Come see what&#8217;s in season!</li>\n<li><strong>Reduce waste</strong> – use recycling and compost stations where available.</li>\n<li><strong>Be respectful</strong> – our markets are welcoming spaces for everyone.</li>\n<li><strong>Take your time</strong> – chat with vendors, ask questions and discover what&#8217;s growing and being made locally.</li>\n<li><strong>Share your market experience</strong> – post your photos and tag <a href=\"https://www.instagram.com/vanmarkets/\">@vanmarkets</a></li>\n</ul>\n</div>\n<h3>Vendor Listing</h3>\n<p>Use the filters below to find your favourite products and vendors. Browse by product category or vendor type, and select the date of your planned market visit to see who&#8217;s attending.</p>\n<div id=\"kitsilano-farmers-market-winter-vendors-78\"></div>\n<p><script src=\"https://marketspread.com/widget/market/24933/?type=vendors&#038;element=kitsilano-farmers-market-winter-vendors&#038;widget_id=78\"></script></p>\n                        </div>\n\n                        <div class='market_sidebar'>\n                                                            <div class='market_amenities'>\n\n                                    <h4>Market Amenities</h4>\n\n                                    <div class='amenity_list'>\n                                        \n                                            <div class='amenity amenity_food_trucks'>\n                                                Food Trucks                                            </div>\n\n                                        \n                                            <div class='amenity amenity_bike_racks'>\n                                                Bike Racks                                            </div>\n\n                                                                            </div>\n\n                                </div>\n                            \n                            \n<div class=\"markets_list\">\n    <h4>Currently Open</h4>\n    <ul>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/downtown/\">\n                    <div>Downtown</div>\n                </a>\n\n                <div>May 13 - Dec 23</div>\n                <div>Wednesdays 2pm - 6pm</div>\n            </li>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/kitsilano-winter/\">\n                    <div>Kitsilano Winter</div>\n                </a>\n\n                <div>Nov 8 - Apr 25</div>\n                <div>Sundays 10am - 2pm</div>\n            </li>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/riley-park-winter/\">\n                    <div>Riley Park (Winter)</div>\n                </a>\n\n                <div>Nov 7 - Mar 27</div>\n                <div>Saturdays 10am -2pm</div>\n            </li>\n            </ul>\n\n    <h4>Opening Soon</h4>\n    <ul>\n            </ul>\n\n    <h4>Closed for the season</h4>\n    <ul>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/false-creek/\">\n                    <div>False Creek</div>\n                </a>\n\n                <div>May 14 - Oct 29</div>\n            </li>\n                    <li>\n                <a href=\"https://eatlocal.org/markets/kitsilano/\">\n                    <div>Kitsilano</div>\n                </a>\n\n                <div>May 3 - Nov 1</div>\n            </li>\n                    <li>\n           "
+    }
+   }
   }
  ]
 }

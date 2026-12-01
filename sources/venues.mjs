@@ -8,6 +8,12 @@
 //   civic    - Vancouver Civic Theatres' event list and event pages
 //   viff     - VIFF's What's On pages (every showing)
 //   cinematheque - The Cinematheque's calendar page
+//   tribe    - the data feed of WordPress's "The Events Calendar"
+//   jsonld   - event pages carrying standard (schema.org) event data
+//   aletrail - BC Ale Trail's events page (breweries near Vancouver)
+//   dirtyapron - the Dirty Apron's cooking classes
+//   farmersmarket - Vancouver Farmers Markets (one event per market day)
+// The event guides (sources/guides.mjs) use the same readers.
 // One venue failing doesn't stop the others; the message lists each venue's
 // count, so a venue whose website changed shows up as a problem.
 
@@ -22,6 +28,11 @@ import * as rickshaw from '../lib/venues/rickshaw.mjs';
 import * as rio from '../lib/venues/rio.mjs';
 import * as civic from '../lib/venues/civic.mjs';
 import * as viff from '../lib/venues/viff.mjs';
+import * as tribe from '../lib/venues/tribe.mjs';
+import * as jsonld from '../lib/venues/jsonld.mjs';
+import * as aletrail from '../lib/venues/aletrail.mjs';
+import * as dirtyapron from '../lib/venues/dirtyapron.mjs';
+import * as farmersmarket from '../lib/venues/farmersmarket.mjs';
 import * as cinematheque from '../lib/venues/cinematheque.mjs';
 
 export const id = 'venues';
@@ -29,12 +40,15 @@ export const name = 'Venue websites';
 export const keyName = null;
 export const fixture = 'venues.json';
 
-export const READERS = { admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque };
+export const READERS = {
+  admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque, tribe, jsonld, aletrail, dirtyapron, farmersmarket,
+};
 const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
 const CACHE_DAYS = 30;
+const NEEDS_DATE = ['webflow', 'viff', 'jsonld', 'dirtyapron', 'farmersmarket'];
 
-export function sitesFor(ctx) {
-  return (ctx.config.sources?.[id]?.sites || []).filter((s) => s && s.name && READERS[s.reader] && s.enabled !== false);
+export function sitesFor(ctx, key = id) {
+  return (ctx.config.sources?.[key]?.sites || []).filter((s) => s && s.name && READERS[s.reader] && s.enabled !== false);
 }
 
 export function notConfigured(ctx) {
@@ -49,12 +63,12 @@ async function readCache(file) {
   }
 }
 
-export async function collect(ctx, { cacheFile = CACHE_FILE } = {}) {
+export async function collect(ctx, { cacheFile = CACHE_FILE, key = id } = {}) {
   const cache = await readCache(cacheFile);
   const out = [];
   const counts = [];
   const problems = [];
-  for (const site of sitesFor(ctx)) {
+  for (const site of sitesFor(ctx, key)) {
     try {
       const events = await READERS[site.reader].collect(site, ctx, cache);
       out.push(...events);
@@ -80,7 +94,8 @@ export function parse(data, ctx) {
   const out = [];
   for (const { site, data: d } of data.sites || []) {
     const s = { ...site, test: ctx.test };
-    out.push(...(['webflow', 'viff'].includes(s.reader) ? READERS[s.reader].parse(d, s, ctx.from) : READERS[s.reader].parse(d, s)));
+    // The date (and end of the window) matters to some readers; the rest ignore it.
+    out.push(...READERS[s.reader].parse(d, s, ...(NEEDS_DATE.includes(s.reader) ? [ctx.from, ctx.to] : [])));
   }
   return out;
 }
