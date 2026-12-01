@@ -25,6 +25,7 @@
   --t-film: #5f3dc4;
   --t-sports: #2b8a3e;
   --t-tours: #a61e4d;
+  --t-trivia: #806600;
   --t-other: #5c5f66;
   --t-mine: #3b5bdb;
 
@@ -57,6 +58,7 @@
     --t-film: #d0bfff;
     --t-sports: #8ce99a;
     --t-tours: #faa2c1;
+    --t-trivia: #ffe066;
     --t-other: #ced4da;
     --t-mine: #91a7ff;
   }
@@ -129,7 +131,7 @@ main { outline: none; position: relative; touch-action: pan-y pinch-zoom; }
 .chip:hover { background: color-mix(in srgb, var(--c) 26%, var(--surface)); }
 .type-rave { --c: var(--t-rave); } .type-concert { --c: var(--t-concert); } .type-market { --c: var(--t-market); }
 .type-arts { --c: var(--t-arts); } .type-festival { --c: var(--t-festival); } .type-stage { --c: var(--t-stage); } .type-film { --c: var(--t-film); }
-.type-sports { --c: var(--t-sports); } .type-tours { --c: var(--t-tours); } .type-other { --c: var(--t-other); }
+.type-sports { --c: var(--t-sports); } .type-tours { --c: var(--t-tours); } .type-trivia { --c: var(--t-trivia); } .type-other { --c: var(--t-other); }
 
 /* --- strips: ongoing and multiple dates --- */
 .strips { padding: 6px 8px 0; display: grid; gap: 6px; }
@@ -349,8 +351,7 @@ button.link-btn { border: 0; cursor: pointer; font: inherit; }
 .post-text { color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 
 /* --- menu tabs and lists --- */
-.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; margin: 0 -4px; padding: 0 4px 2px; border-bottom: 1px solid var(--line); }
-.tabs::-webkit-scrollbar { display: none; }
+.tabs { display: flex; flex-wrap: wrap; gap: 0 4px; margin: 0 -4px; padding: 0 4px 2px; border-bottom: 1px solid var(--line); }
 .tabs button {
   flex: none; border: 0; background: transparent; padding: 10px 10px; font-weight: 600; color: var(--muted); cursor: pointer;
   border-bottom: 2px solid transparent; display: inline-flex; align-items: center; gap: 5px; min-height: 44px;
@@ -365,6 +366,21 @@ button.link-btn { border: 0; cursor: pointer; font: inherit; }
 .list-h { font-size: 14px; margin: 8px 0 2px; }
 .past summary { cursor: pointer; color: var(--muted); font-weight: 600; font-size: 14px; padding: 8px 0; }
 .past .list-item { opacity: .7; margin-bottom: 6px; }
+
+/* --- menu: venues and areas --- */
+#venue-search { width: 100%; min-height: 44px; }
+.place { border: 1px solid var(--line); border-radius: 8px; }
+.place > summary { display: flex; align-items: center; gap: 6px; min-height: 44px; padding: 6px 10px; cursor: pointer; list-style: none; }
+.place > summary::-webkit-details-marker { display: none; }
+.place > summary::after { content: '▾'; color: var(--muted); font-size: 12px; }
+.place[open] > summary::after { content: '▴'; }
+.place-name { flex: 1; min-width: 0; font-weight: 600; overflow-wrap: anywhere; }
+.place-name .muted { font-weight: 400; }
+.place-body { display: grid; gap: 6px; padding: 0 8px 8px; }
+.place-body:empty { display: none; }
+.badge.on { background: var(--accent); color: var(--accent-text); }
+.place-bar { display: flex; align-items: center; gap: 8px; margin: 8px 8px 0; padding: 2px 4px 2px 12px; border-radius: var(--radius); background: color-mix(in srgb, var(--accent) 14%, var(--surface)); font-size: 14px; }
+.place-bar > span:not(.spacer) { min-width: 0; overflow-wrap: anywhere; }
 
 /* --- zoom buttons in the time grid's corner --- */
 .tgrid-wrap { touch-action: pan-x pan-y; }

@@ -40,7 +40,7 @@
     </div>
     <button class="text-btn" id="today">Today</button>
     <span class="spacer"></span>
-    <button class="icon-btn" id="filter-btn" aria-label="Menu: types, liked, my events, hidden, fixed"></button>
+    <button class="icon-btn" id="filter-btn" aria-label="Menu: types, venues, areas, liked, my events, hidden, fixed"></button>
     <button class="icon-btn" id="refresh-btn" aria-label="Refresh events"></button>
     <button class="icon-btn accent" id="add-btn" aria-label="Add to my calendar"></button>
   </div>
@@ -61,6 +61,8 @@
     </div>
     <div class="tabs" role="tablist" aria-label="Menu" id="menu-tabs">
       <button type="button" role="tab" data-tab="types">Types</button>
+      <button type="button" role="tab" data-tab="venues">Venues</button>
+      <button type="button" role="tab" data-tab="areas">Areas</button>
       <button type="button" role="tab" data-tab="liked">Liked</button>
       <button type="button" role="tab" data-tab="mine">My events</button>
       <button type="button" role="tab" data-tab="hidden">Removed</button>
@@ -88,6 +90,8 @@
         </div></details>
       </div>
     </section>
+    <section role="tabpanel" data-panel="venues" class="list-panel" hidden></section>
+    <section role="tabpanel" data-panel="areas" class="list-panel" hidden></section>
     <section role="tabpanel" data-panel="liked" class="list-panel" hidden></section>
     <section role="tabpanel" data-panel="mine" class="list-panel" hidden></section>
     <section role="tabpanel" data-panel="hidden" class="list-panel" hidden><div id="hidden-list"></div></section>

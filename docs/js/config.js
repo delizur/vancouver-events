@@ -14,14 +14,15 @@ export function dataBase() {
 
 // Used if events.json can't be loaded at all (same list as lib/classify.mjs).
 export const FALLBACK_TYPES = [
-  { id: 'rave', label: 'Rave / club night', icon: 'headphones' },
-  { id: 'concert', label: 'Concert / live music', icon: 'guitar' },
-  { id: 'market', label: 'Market / craft fair', icon: 'basket' },
-  { id: 'arts', label: 'Art / workshops', icon: 'palette' },
-  { id: 'festival', label: 'Festival / community', icon: 'tent' },
-  { id: 'stage', label: 'Comedy / theatre', icon: 'masks' },
-  { id: 'film', label: 'Film / movies', icon: 'film' },
-  { id: 'sports', label: 'Sports / fitness', icon: 'ball' },
-  { id: 'tours', label: 'Tours / food & drink', icon: 'fork' },
+  { id: 'rave', label: 'Rave / Club Night', icon: 'headphones' },
+  { id: 'concert', label: 'Concert / Live Music', icon: 'guitar' },
+  { id: 'market', label: 'Market / Craft Fair', icon: 'basket' },
+  { id: 'arts', label: 'Art / Workshops', icon: 'palette' },
+  { id: 'festival', label: 'Festival / Community', icon: 'tent' },
+  { id: 'stage', label: 'Comedy / Theatre', icon: 'masks' },
+  { id: 'film', label: 'Film / Movies', icon: 'film' },
+  { id: 'sports', label: 'Sports / Fitness', icon: 'ball' },
+  { id: 'tours', label: 'Tours / Food & Drink', icon: 'fork' },
+  { id: 'trivia', label: 'Trivia / Games', icon: 'dice' },
   { id: 'other', label: 'Other', icon: 'pin' },
 ];

@@ -61,6 +61,9 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **Venues and Areas tabs** in the menu. Venues with 5 or more upcoming events first, a search, and the rest folded; areas are the City's 22 official neighbourhoods plus Stanley Park, UBC and the surrounding cities. Open one to see its events, or show only it on the calendar. An event with no location of its own gets its neighbourhood from another listing at the same venue or a short hand-written list (docs/js/places.js); about 110 of 1,795 stay "Not known". |
+| 2026-11-30 | **Trivia / Games is its own type** (trivia, quizzes, bingo, board games, poker, chess). Karaoke stays in Other; "Comedy Bingo" stays comedy. |
+| 2026-11-30 | **Type names in title case** ("Rave / Club Night"). |
 | 2026-12-01 | **Remove events** (replaces Hide). Choose this event, every date of it, or a whole venue, and why: not interested, duplicate, wrong info, doesn't exist or cancelled, not an event, something else. Remove it on this device, or send it to GitHub to remove it on every device. For errors the reply says where the event came from and, for a duplicate, what it copies and why they weren't merged; the mistake is kept for fixing (`node scripts/check-removals.mjs`). Menu → Removed brings things back. Removing a duplicate never removes the good copy, and an event with wrong info comes back once the site corrects it. |
 | 2026-12-01 | **All-day row folds.** The first 3 (2 per day in a phone's week view, liked ones first) and "+N more"; tapping that or the "All day" label opens the whole row. Remembered on the device. |
 | 2026-11-30 | **Swipes show the next page,** like Google Calendar. The next or previous month, week or day is drawn beside the current one and both move with your finger. Let go past 40% of the width, or flick, and it turns; otherwise both spring back. In week and day views the hours of both pages line up, and nothing jumps on release. The arrows use the same slide. |
@@ -89,6 +92,7 @@ Features still to add. In progress first, then saved for later.
 
 | What | Why |
 |---|---|
+| opendata.vancouver.ca and the B.C. address geocoder | The data site's robots.txt disallows its API (one copy of the neighbourhood map, open licence, was fetched once; the collector never uses it). The geocoder seems to need a key and its reuse terms are unclear. |
 | Resident Advisor, Bandsintown website, Eventbrite, Instagram website, Meetup | Their terms or robots.txt forbid bots. Meetup's API needs a paid Pro plan. |
 | Ticketmaster, SeatGeek | Kept off by choice. |
 | Commodore Ballroom, Rogers Arena, Thunderbird Arena | Their websites block bots (robots.txt or refused requests). |

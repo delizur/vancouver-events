@@ -46,7 +46,7 @@ test('BC Ale Trail: breweries near Vancouver, exact times, weekly trivia, no pro
   assert.ok(!l.some((e) => /gift card/i.test(e.title)));
   const trivia = l.filter((e) => /^Trivia with Joe/.test(e.title));
   assert.ok(trivia.length > 4, 'every week');
-  assert.deepEqual([trivia[0].date, trivia[0].start, type(trivia[0])], ['2026-11-30', '18:30', 'other']);
+  assert.deepEqual([trivia[0].date, trivia[0].start, type(trivia[0])], ['2026-11-30', '18:30', 'trivia']);
   assert.ok(l.every((e) => e.lon < -122.3 && e.lat > 49), 'nothing from Kelowna or Chilliwack');
   const run = l.find((e) => /Miracle on Main/.test(e.title));
   assert.deepEqual([run.date, run.start, run.endDate], ['2026-11-30', undefined, '2026-12-11'], 'all day, every day: one run');

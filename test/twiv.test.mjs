@@ -13,7 +13,7 @@ test('every listing on the real slide is read, with date, venue and type', () =>
   assert.equal(real.events.length, 28, '12 live music + 11 trivia/games + 5 film');
   const byType = {};
   for (const e of real.events) byType[e.type] = (byType[e.type] || 0) + 1;
-  assert.deepEqual(byType, { concert: 12, other: 11, film: 5 });
+  assert.deepEqual(byType, { concert: 12, trivia: 11, film: 5 });
   const amanda = real.events[0];
   assert.deepEqual([amanda.title, amanda.venue, amanda.category], ['AMANDA MARSHALL w/ Kellie Loder', 'Orpheum', 'LIVE MUSIC']);
 });

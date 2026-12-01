@@ -17,10 +17,13 @@ same thing, and shown in an installable web app:
   dates aren't published (e.g. Candlelight concerts).
 - **Event details:** tap any event for its date and time, venue (with a map
   link), price, type, status (postponed, sold out) and a link to every source.
-- **Types:** rave / club night, concert, market / craft fair, arts workshop /
-  art crawl, festival / community, comedy / theatre, sports / fitness, tours /
-  food & drink, other. The app asks which you want the first time; the filter
+- **Types:** rave / club night, concert / live music, market / craft fair, art /
+  workshops, festival / community, comedy / theatre, film / movies, sports /
+  fitness, tours / food & drink, trivia / games, other. The app asks which you want the first time; the filter
   button changes it.
+- **Venues and Areas** (in the menu): upcoming events by venue (the busy ones
+  first, with a search) or by neighbourhood. **Show only this on the calendar**
+  filters every view until you tap **Show all**.
 - **Curate:** on any event, **♥ Like** it, **Hide** it (just this event,
   every date of it, or everything at that venue), or say it has the **wrong
   type**. Events similar to ones you liked (same series or venue) get a ✦.

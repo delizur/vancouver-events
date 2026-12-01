@@ -4,6 +4,7 @@
 
 import { vancouverNow, fmtDate, fmtTime, timeText, shortTime, whenText, sourceLinks, moreText, addDays, previewText } from './format.js';
 import * as cal from './calendar.js';
+import { locate, groupVenues, groupAreas, UNKNOWN_AREA } from './places.js';
 import { createPager, wireSwipe } from './pager.js';
 import { icon } from './icons.js';
 import { googleCalendarUrl, buildIcs, importIcs } from './gcal.js';
@@ -40,6 +41,10 @@ const state = {
   moreLists: [],
   prefs: store.getPrefs(), // likes, hidden events, type fixes (this device only)
   onlyLiked: false,
+  place: null, // { kind: 'venue' | 'area', key, label }: show only that place (until cleared)
+  where: new Map(), // event -> { venue, area }
+  openPlaces: new Set(), // unfolded in the Venues and Areas tabs
+  venueSearch: '',
   all: [],
 };
 
@@ -55,7 +60,10 @@ const FIRST_TYPES = ['rave', 'concert', 'market', 'arts', 'festival', 'stage', '
 
 function setData(data) {
   state.data = data;
-  if (Array.isArray(data?.types) && data.types.length) state.types = data.types;
+  // The app's own list, plus any type the data has that this copy of the app
+  // doesn't know yet (before "Other").
+  const extra = (Array.isArray(data?.types) ? data.types : []).filter((t) => !FALLBACK_TYPES.some((x) => x.id === t.id));
+  state.types = [...FALLBACK_TYPES.slice(0, -1), ...extra, FALLBACK_TYPES.at(-1)];
   // A type added since you chose yours (e.g. Film) starts switched on.
   if (state.selected) {
     const known = store.getKnownTypes() || FIRST_TYPES;
@@ -90,6 +98,7 @@ function indexEvents() {
     state.byKey.set(key, e);
     state.all.push(e);
   }
+  state.where = locate(state.all);
 }
 
 function savePrefs(p) {
@@ -99,11 +108,18 @@ function savePrefs(p) {
 
 }
 
+/** Is it at the venue or in the area being shown (always true when none is)? */
+function atPlace(e) {
+  if (!state.place) return true;
+  const w = state.where.get(e);
+  return (state.place.kind === 'venue' ? w?.venue : w?.area) === state.place.key;
+}
+
 /** Events to show: collected ones of the chosen types (not hidden), plus all of your own. */
 function visibleEvents() {
   const chosen = state.selected ?? state.types.map((t) => t.id);
   const collected = cal.filterTypes(state.all.filter((e) => !e.mine && !e._hidden), chosen);
-  const list = [...collected, ...state.all.filter((e) => e.mine)];
+  const list = [...collected, ...state.all.filter((e) => e.mine)].filter(atPlace);
   return state.onlyLiked ? list.filter((e) => e._liked || e.mine) : list;
 }
 
@@ -208,7 +224,7 @@ function chip(e, { time = true, range = false, sub = false, date = false } = {})
 function strips(evs, from, to, days = null) {
   const ongoing = cal.ongoingIn(evs, from, to);
   const series = cal.seriesIn(evs, from, to);
-  const posts = state.onlyLiked ? [] : (state.data?.posts || []).filter((p) => safeUrl(p.url));
+  const posts = state.onlyLiked || state.place ? [] : (state.data?.posts || []).filter((p) => safeUrl(p.url));
   if (!ongoing.length && !series.length && !posts.length) return '';
   const t = today();
   const until = (e) => `until ${fmtDate(e.endDate, t, { weekday: false })}`;
@@ -376,7 +392,9 @@ function headerLabel() {
 /** The current view's page. */
 function pageHtml() {
   const evs = visibleEvents();
-  return state.view === 'month' ? renderMonth(evs) : state.view === 'week' ? renderWeek(evs) : renderDay(evs);
+  const p = state.place;
+  const bar = p ? `<div class="place-bar">${icon('pin', { size: 16 })}<span>Only: <strong>${esc(p.label)}</strong></span><span class="spacer"></span><button type="button" class="text-btn" data-place-clear>Show all</button></div>` : '';
+  return bar + (state.view === 'month' ? renderMonth(evs) : state.view === 'week' ? renderWeek(evs) : renderDay(evs));
 }
 
 function render() {
@@ -724,6 +742,80 @@ function eventList(events, empty, extra = () => '') {
     + (past.length ? `<details class="past"><summary>Past · ${past.length}</summary>${past.map(item).join('')}</details>` : '');
 }
 
+// --- Venues and Areas tabs ---------------------------------------------------------
+
+const MAJOR_VENUE = 5; // upcoming events for a venue to be listed straight away
+const PLACE_EVENTS = 40; // listed at once under one place
+
+/** Upcoming events of the chosen types (what the Venues and Areas tabs count). */
+function placeEvents() {
+  const chosen = state.selected ?? state.types.map((t) => t.id);
+  return cal.filterTypes(state.all.filter((e) => !e._hidden && !isPast(e)), chosen);
+}
+
+const placeId = (kind, key) => `${kind}:${key}`;
+
+function placeRow(kind, g, sub = '') {
+  const id = placeId(kind, g.key);
+  const on = state.place?.kind === kind && state.place.key === g.key;
+  return `<details class="place" data-place="${esc(id)}"${state.openPlaces.has(id) ? ' open' : ''}><summary><span class="place-name">${esc(g.label)}${sub ? `<span class="muted small"> ${esc(sub)}</span>` : ''}</span>${on ? '<span class="badge on">showing</span>' : ''}<span class="badge">${g.events.length}</span></summary>`
+    + `<div class="place-body">${state.openPlaces.has(id) ? placeBody(kind, g) : ''}</div></details>`;
+}
+
+function placeBody(kind, g) {
+  const list = [...g.events].sort(byDate);
+  const on = state.place?.kind === kind && state.place.key === g.key;
+  const more = list.length - PLACE_EVENTS;
+  return (on ? '<button type="button" class="text-btn" data-place-clear>Show all on the calendar</button>'
+    : `<button type="button" class="text-btn" data-place-only data-kind="${kind}" data-key-of="${esc(g.key)}" data-label="${esc(g.label)}">${icon('pin', { size: 16 })} Show only this on the calendar</button>`)
+    + list.slice(0, PLACE_EVENTS).map((e) => `<div class="list-item">${chip(e, { sub: true, date: true })}</div>`).join('')
+    + (more > 0 ? `<p class="small muted">${more} more; show only this on the calendar to see them all.</p>` : '');
+}
+
+/** The groups the two tabs list: { venue: [...], area: [...] }. */
+function places() {
+  const evs = placeEvents();
+  const areas = groupAreas(evs, state.where);
+  return { venue: groupVenues(evs, state.where), areas, area: [...areas.vancouver, ...areas.around, ...areas.unknown] };
+}
+
+function renderPlaces() {
+  const p = places();
+  $('[data-panel="venues"]').innerHTML = `<input type="search" id="venue-search" placeholder="Find a venue" aria-label="Find a venue" autocomplete="off" value="${esc(state.venueSearch)}">
+    <div id="venue-list" class="list-panel"></div>`;
+  renderVenueList(p.venue);
+  const section = (title, list) => (list.length ? `<h3 class="list-h">${title}</h3>${list.map((a) => placeRow('area', a)).join('')}` : '');
+  $('[data-panel="areas"]').innerHTML = (section('Vancouver neighbourhoods', p.areas.vancouver) + section('Around Vancouver', p.areas.around)
+    + section('No location given', p.areas.unknown) || '<p class="small muted">No upcoming events of the types you chose.</p>')
+    + '<p class="small muted">Neighbourhoods follow the City of Vancouver’s local area map. Contains information licensed under the Open Government Licence – Vancouver.</p>';
+}
+
+function renderVenueList(all = places().venue) {
+  const q = venueSearchText(state.venueSearch);
+  const row = (v) => placeRow('venue', v, v.area === UNKNOWN_AREA ? '' : v.area);
+  if (q) {
+    const hits = all.filter((v) => venueSearchText(v.label).includes(q) || v.key.includes(q) || v.events.some((e) => venueSearchText(e.venue).includes(q)));
+    $('#venue-list').innerHTML = hits.length ? hits.map(row).join('') : '<p class="small muted">No venue with upcoming events matches.</p>';
+    return;
+  }
+  const major = all.filter((v) => v.events.length >= MAJOR_VENUE);
+  const rest = all.filter((v) => v.events.length < MAJOR_VENUE).sort((a, b) => a.label.localeCompare(b.label));
+  const open = state.openPlaces.has('rest');
+  $('#venue-list').innerHTML = (all.length ? '' : '<p class="small muted">No upcoming events of the types you chose.</p>')
+    + major.map(row).join('')
+    + (rest.length ? `<details class="past" data-place="rest"${open ? ' open' : ''}><summary>All other venues · ${rest.length}</summary><div class="list-panel">${rest.map(row).join('')}</div></details>` : '');
+}
+
+const venueSearchText = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f'’.]/g, '').toLowerCase().trim();
+
+/** Show only this place on the calendar (null: everything). */
+function setPlace(place) {
+  state.place = place;
+  if ($('#detail').open) $('#detail').close();
+  if ($('#filters').open) $('#filters').close();
+  render();
+}
+
 /** The Liked, My events, Hidden and Fixed tabs, and the counts on the tabs. */
 function renderLists() {
   const p = state.prefs;
@@ -744,6 +836,7 @@ function renderLists() {
     + '<div class="row gap"><span class="spacer"></span><button type="button" class="primary" data-pick-ics>Choose file…</button></div></div>'
     + eventList(mine, 'You haven’t added any events yet (for example something you found on Resident Advisor).');
   renderHiddenList();
+  renderPlaces();
   $('[data-panel="fixed"]').innerHTML = eventList(fixed, sentFixes.length ? '' : 'No type changes yet. Use “Wrong type?” on an event.',
     (e) => `<div class="row gap small list-extra"><span class="muted">Was ${esc(typeInfo(e._origType).label)}</span><span class="spacer"></span><button type="button" class="text-btn" data-undo-fix="${esc(e._key)}">Undo</button></div>`)
     + (sentFixes.length ? `<h3 class="list-h">Fixed for every device <span class="muted">· ${sentFixes.length}</span></h3>${eventList(sentFixes, '')}` : '');
@@ -800,6 +893,15 @@ function filterAction(ev) {
   const tab = ev.target.closest('[data-tab]');
   if (tab) {
     showTab(tab.dataset.tab);
+    return true;
+  }
+  const only = ev.target.closest('[data-place-only]');
+  if (only) {
+    setPlace({ kind: only.dataset.kind, key: only.dataset.keyOf, label: only.dataset.label });
+    return true;
+  }
+  if (ev.target.closest('[data-place-clear]')) {
+    setPlace(null);
     return true;
   }
   if (ev.target.closest('[data-add-mine]')) {
@@ -1040,6 +1142,7 @@ function wire() {
   $('#main').addEventListener('click', (ev) => {
     const c = ev.target.closest('[data-key]');
     if (c) return openDetail(state.byKey.get(c.dataset.key));
+    if (ev.target.closest('[data-place-clear]')) return setPlace(null);
     const d = ev.target.closest('[data-day]');
     if (d) return go('day', d.dataset.day);
     const m = ev.target.closest('[data-more]');
@@ -1095,6 +1198,25 @@ function wire() {
       }
     });
   }
+  // A place's events are filled in when it's unfolded.
+  $('#filters').addEventListener('toggle', (ev) => {
+    const d = ev.target.closest?.('[data-place]');
+    if (!d) return;
+    const id = d.dataset.place;
+    if (d.open) state.openPlaces.add(id);
+    else state.openPlaces.delete(id);
+    const body = $(':scope > .place-body', d);
+    if (!d.open || !body || body.innerHTML) return;
+    const [kind, ...key] = id.split(':');
+    const g = places()[kind]?.find((x) => x.key === key.join(':'));
+    if (g) body.innerHTML = placeBody(kind, g);
+  }, true);
+  $('#filters').addEventListener('input', (ev) => {
+    if (ev.target.id !== 'venue-search') return;
+    state.venueSearch = ev.target.value;
+    renderVenueList();
+  });
+  $('#filters').addEventListener('keydown', (ev) => { if (ev.target.id === 'venue-search' && ev.key === 'Enter') ev.preventDefault(); });
   $('#filters-form').addEventListener('submit', (ev) => {
     if (ev.submitter?.value === 'save') saveFilters();
   });
