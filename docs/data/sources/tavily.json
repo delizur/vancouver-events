@@ -1,11 +1,11 @@
 {
  "id": "tavily",
  "name": "Web search",
- "lastAttempt": "2026-12-01T04:41:13.062Z",
- "lastSuccess": "2026-12-01T04:41:13.062Z",
+ "lastAttempt": "2026-12-01T04:56:27.185Z",
+ "lastSuccess": "2026-12-01T04:56:27.185Z",
  "status": "ok",
  "count": 172,
- "message": "168 found today, 4 still coming up from earlier searches; 15 searches (15 credits); 47 pages read, 2 not allowed by robots.txt, 0 on blocked sites, 11 failed",
+ "message": "106 found today, 66 still coming up from earlier searches; 15 searches (15 credits); 51 pages read, 1 not allowed by robots.txt, 0 on blocked sites, 8 failed",
  "events": [
   {
    "id": "0e8a193e31a987e9",
@@ -3282,6 +3282,305 @@
    "_found": "2026-11-30"
   },
   {
+   "id": "e73d9e4ac39f4dbc",
+   "title": "Candlelight: Christmas Classics",
+   "type": "concert",
+   "date": "2026-12-17",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Kerrisdale Presbyterian Church",
+   "address": "2733 West 41st Avenue, Vancouver",
+   "price": {
+    "min": 30,
+    "max": 30,
+    "currency": "USD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "With a program covering Christmas classics from Wham to Wet Wet Wet, The Nutcracker to Feliz Navidad, fever's Candlelight Christmas Classics is a treat that'll get the family in the festive mood. So take a break from the dreaded Christmas shopping and the stress of the in-laws and enjoy an evening of musical merriment in a venue glittering with more fairy lights than a fairy light factory!",
+   "image": null,
+   "sources": [
+    {
+     "name": "vancouver-theatre.com",
+     "url": "https://www.vancouver-theatre.com/shows/kerrisdale-presbyterian-church/candlelight-christmas-classics"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-11-30"
+  },
+  {
+   "id": "08e8815b33e00e25",
+   "title": "Mrs. Doubtfire",
+   "type": "film",
+   "date": "2027-01-19",
+   "start": null,
+   "end": null,
+   "endDate": "2027-01-24",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Queen Elizabeth Theatre",
+   "address": "600 Block Hamilton St, Vancouver",
+   "price": {
+    "min": 96,
+    "max": 96,
+    "currency": "USD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "She's the nanny we all wanted in the '90s and now she's back to give the 21st century a spin in this high-spirited musical adaptation of the beloved 1993 classic. From the minds behind Something Rotten! and Hello, Dolly! This glorious production captures the film's original fun and chaos - with added theatrical pizazz!",
+   "image": null,
+   "sources": [
+    {
+     "name": "vancouver-theatre.com",
+     "url": "https://www.vancouver-theatre.com/shows/queen-elizabeth-theatre/mrs-doubtfire"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-11-30"
+  },
+  {
+   "id": "9141b0cdb4731044",
+   "title": "Elf the Musical",
+   "type": "stage",
+   "date": "2026-12-16",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Stanley Industrial Alliance Stage",
+   "address": "2750 Granville St, Vancouver",
+   "price": {
+    "min": 47,
+    "max": 47,
+    "currency": "USD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Elf: The Musical is the hilarious tale of Buddy, a young orphan who accidentally crawls into Santa's sack of gifts and is taken to the North Pole. Buddy is raised unaware that he is actually a human, until his enormous size and poor toy-making abilities cause him to face the truth. The heartwarming musical follows Buddy on his quest for his real family, as well as bringing much-needed Christmas spirit to the city of New York.",
+   "image": null,
+   "sources": [
+    {
+     "name": "vancouver-theatre.com",
+     "url": "https://www.vancouver-theatre.com/shows/stanley-industrial-alliance-stage/elf-the-musical"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-11-30"
+  },
+  {
+   "id": "c378481dca57cc8c",
+   "title": "Royal Winnipeg Ballet - The Nutcracker",
+   "type": "stage",
+   "date": "2026-12-09",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-13",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Queen Elizabeth Theatre",
+   "address": "600 Block Hamilton St, Vancouver",
+   "price": {
+    "min": 81,
+    "max": 81,
+    "currency": "USD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "The Nutcracker returns for the RWB's Winter season to delight children - of all ages! This sparkling Christmas tradition is a festive feast for the senses with enchanting costumes, timeless choreography, and a brilliant score by Tchaikovsky. Join our hero Clara as she helps the Nutcracker prince defeat the wicked Mouse King on Parliament Hill, and meet the regal Sugar Plum fairy in her candy-filled dominion!",
+   "image": null,
+   "sources": [
+    {
+     "name": "vancouver-theatre.com",
+     "url": "https://www.vancouver-theatre.com/shows/queen-elizabeth-theatre/royal-winnipeg-ballet-the-nutcracker"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-11-30"
+  },
+  {
+   "id": "848b1be4f035917b",
+   "title": "Candlelight: Christmas Carols on Strings",
+   "type": "concert",
+   "date": "2026-12-10",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Christ Church Central Cathedral",
+   "address": "690 Burrard Street, Vancouver",
+   "price": {
+    "min": 34,
+    "max": 34,
+    "currency": "USD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "The holidays are on the way and what's more Christmassy than the carols? If you're in the mood for a festive sing-a-long, our friends at fever have you covered with this wonderful yuletide concert, featuring all your favorite carols played by a talented string quartet in an evocative candlelit venue. So Come All Ye Faithful and enjoy a not-so-Silent Night of Joy To The World!",
+   "image": null,
+   "sources": [
+    {
+     "name": "vancouver-theatre.com",
+     "url": "https://www.vancouver-theatre.com/shows/christ-church-central-cathedral/candlelight-christmas-carols-on-strings"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-11-30"
+  },
+  {
+   "id": "b9f734612d16bb4c",
+   "title": "Hamilton",
+   "type": "stage",
+   "date": "2027-05-26",
+   "start": null,
+   "end": null,
+   "endDate": "2027-06-13",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Queen Elizabeth Theatre",
+   "address": "600 Block Hamilton St, Vancouver",
+   "price": {
+    "min": 137,
+    "max": 137,
+    "currency": "USD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Critics Pick: A true cultural phenomenon, Lin-Manuel Miranda's Pulitzer Prize-winning Hamilton is changing the face of the modern musical. An exhilarating historical epic, that is equal parts Sondheim and Notorious B.I.G., this record-breaking Broadway musical traces the life and times of Alexander Hamilton, one of America's most important (and colorful) historical figures.",
+   "image": null,
+   "sources": [
+    {
+     "name": "vancouver-theatre.com",
+     "url": "https://www.vancouver-theatre.com/shows/queen-elizabeth-theatre/hamilton"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-11-30"
+  },
+  {
+   "id": "8d7a8e43fa2fd20d",
+   "title": "Jimbo Ruins XXXMAS",
+   "type": "concert",
+   "date": "2026-12-06",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-07",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre On Broadway",
+   "address": "1660 E Broadway, Vancouver",
+   "price": {
+    "min": 129,
+    "max": 129,
+    "currency": "USD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Limited Run: Hold onto your wigs henny, Drag Race star Jimbo is coming to town to ruin you XXXmas! The iconic winner of season 8 of RuPaul's Drag Race All Stars is setting off on a festive tour across the country. As with all of her shows, Jimbo's sparkling seasonal romp promises to be one of the the weirdest and most outrageous on earth, and what more could you ask for from a queen with such huge... assets? You better work and get your tickets before they sell out.",
+   "image": null,
+   "sources": [
+    {
+     "name": "vancouver-theatre.com",
+     "url": "https://www.vancouver-theatre.com/shows/rio-theatre-on-broadway/jimbo-ruins-xxxmas"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-11-30"
+  },
+  {
+   "id": "ce328751d2781dc9",
+   "title": "Theatresports™",
+   "type": "stage",
+   "date": "2026-09-04",
+   "start": "21:00",
+   "end": "22:30",
+   "endDate": "2026-12-19",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "The Improv Centre",
+   "address": "Canada, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "<p>Two teams of highly skilled improv comedians vie for the laughs and support of audience judges. A high-energy, fast-paced and good-natured competition that will leave you wanting more. It’s Vancouver’s longest running show for over 45 years, so you can bet the comedy in this show is top notch!</p>\\n",
+   "image": null,
+   "sources": [
+    {
+     "name": "granvilleisland.com",
+     "url": "https://granvilleisland.com/event/theatresports-3/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-11-30"
+  },
+  {
    "id": "5d1322a3bd61d79c",
    "title": "Sip and Paint &#8211; Barnwood Peace (BYOB 19+)",
    "type": "arts",
@@ -4957,272 +5256,6 @@
    "_found": "2026-11-30"
   },
   {
-   "id": "e73d9e4ac39f4dbc",
-   "title": "Candlelight: Christmas Classics",
-   "type": "concert",
-   "date": "2026-12-17",
-   "start": null,
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Kerrisdale Presbyterian Church",
-   "address": "2733 West 41st Avenue, Vancouver",
-   "price": {
-    "min": 30,
-    "max": 30,
-    "currency": "USD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "With a program covering Christmas classics from Wham to Wet Wet Wet, The Nutcracker to Feliz Navidad, fever's Candlelight Christmas Classics is a treat that'll get the family in the festive mood. So take a break from the dreaded Christmas shopping and the stress of the in-laws and enjoy an evening of musical merriment in a venue glittering with more fairy lights than a fairy light factory!",
-   "image": null,
-   "sources": [
-    {
-     "name": "vancouver-theatre.com",
-     "url": "https://www.vancouver-theatre.com/shows/kerrisdale-presbyterian-church/candlelight-christmas-classics"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-11-30"
-  },
-  {
-   "id": "08e8815b33e00e25",
-   "title": "Mrs. Doubtfire",
-   "type": "film",
-   "date": "2027-01-19",
-   "start": null,
-   "end": null,
-   "endDate": "2027-01-24",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "600 Block Hamilton St, Vancouver",
-   "price": {
-    "min": 96,
-    "max": 96,
-    "currency": "USD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "She's the nanny we all wanted in the '90s and now she's back to give the 21st century a spin in this high-spirited musical adaptation of the beloved 1993 classic. From the minds behind Something Rotten! and Hello, Dolly! This glorious production captures the film's original fun and chaos - with added theatrical pizazz!",
-   "image": null,
-   "sources": [
-    {
-     "name": "vancouver-theatre.com",
-     "url": "https://www.vancouver-theatre.com/shows/queen-elizabeth-theatre/mrs-doubtfire"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-11-30"
-  },
-  {
-   "id": "9141b0cdb4731044",
-   "title": "Elf the Musical",
-   "type": "stage",
-   "date": "2026-12-16",
-   "start": null,
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Stanley Industrial Alliance Stage",
-   "address": "2750 Granville St, Vancouver",
-   "price": {
-    "min": 47,
-    "max": 47,
-    "currency": "USD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Elf: The Musical is the hilarious tale of Buddy, a young orphan who accidentally crawls into Santa's sack of gifts and is taken to the North Pole. Buddy is raised unaware that he is actually a human, until his enormous size and poor toy-making abilities cause him to face the truth. The heartwarming musical follows Buddy on his quest for his real family, as well as bringing much-needed Christmas spirit to the city of New York.",
-   "image": null,
-   "sources": [
-    {
-     "name": "vancouver-theatre.com",
-     "url": "https://www.vancouver-theatre.com/shows/stanley-industrial-alliance-stage/elf-the-musical"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-11-30"
-  },
-  {
-   "id": "c378481dca57cc8c",
-   "title": "Royal Winnipeg Ballet - The Nutcracker",
-   "type": "stage",
-   "date": "2026-12-09",
-   "start": null,
-   "end": null,
-   "endDate": "2026-12-13",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "600 Block Hamilton St, Vancouver",
-   "price": {
-    "min": 81,
-    "max": 81,
-    "currency": "USD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "The Nutcracker returns for the RWB's Winter season to delight children - of all ages! This sparkling Christmas tradition is a festive feast for the senses with enchanting costumes, timeless choreography, and a brilliant score by Tchaikovsky. Join our hero Clara as she helps the Nutcracker prince defeat the wicked Mouse King on Parliament Hill, and meet the regal Sugar Plum fairy in her candy-filled dominion!",
-   "image": null,
-   "sources": [
-    {
-     "name": "vancouver-theatre.com",
-     "url": "https://www.vancouver-theatre.com/shows/queen-elizabeth-theatre/royal-winnipeg-ballet-the-nutcracker"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-11-30"
-  },
-  {
-   "id": "848b1be4f035917b",
-   "title": "Candlelight: Christmas Carols on Strings",
-   "type": "concert",
-   "date": "2026-12-10",
-   "start": null,
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Christ Church Central Cathedral",
-   "address": "690 Burrard Street, Vancouver",
-   "price": {
-    "min": 34,
-    "max": 34,
-    "currency": "USD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "The holidays are on the way and what's more Christmassy than the carols? If you're in the mood for a festive sing-a-long, our friends at fever have you covered with this wonderful yuletide concert, featuring all your favorite carols played by a talented string quartet in an evocative candlelit venue. So Come All Ye Faithful and enjoy a not-so-Silent Night of Joy To The World!",
-   "image": null,
-   "sources": [
-    {
-     "name": "vancouver-theatre.com",
-     "url": "https://www.vancouver-theatre.com/shows/christ-church-central-cathedral/candlelight-christmas-carols-on-strings"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-11-30"
-  },
-  {
-   "id": "b9f734612d16bb4c",
-   "title": "Hamilton",
-   "type": "stage",
-   "date": "2027-05-26",
-   "start": null,
-   "end": null,
-   "endDate": "2027-06-13",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Queen Elizabeth Theatre",
-   "address": "600 Block Hamilton St, Vancouver",
-   "price": {
-    "min": 137,
-    "max": 137,
-    "currency": "USD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Critics Pick: A true cultural phenomenon, Lin-Manuel Miranda's Pulitzer Prize-winning Hamilton is changing the face of the modern musical. An exhilarating historical epic, that is equal parts Sondheim and Notorious B.I.G., this record-breaking Broadway musical traces the life and times of Alexander Hamilton, one of America's most important (and colorful) historical figures.",
-   "image": null,
-   "sources": [
-    {
-     "name": "vancouver-theatre.com",
-     "url": "https://www.vancouver-theatre.com/shows/queen-elizabeth-theatre/hamilton"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-11-30"
-  },
-  {
-   "id": "8d7a8e43fa2fd20d",
-   "title": "Jimbo Ruins XXXMAS",
-   "type": "concert",
-   "date": "2026-12-06",
-   "start": null,
-   "end": null,
-   "endDate": "2026-12-07",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre On Broadway",
-   "address": "1660 E Broadway, Vancouver",
-   "price": {
-    "min": 129,
-    "max": 129,
-    "currency": "USD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Limited Run: Hold onto your wigs henny, Drag Race star Jimbo is coming to town to ruin you XXXmas! The iconic winner of season 8 of RuPaul's Drag Race All Stars is setting off on a festive tour across the country. As with all of her shows, Jimbo's sparkling seasonal romp promises to be one of the the weirdest and most outrageous on earth, and what more could you ask for from a queen with such huge... assets? You better work and get your tickets before they sell out.",
-   "image": null,
-   "sources": [
-    {
-     "name": "vancouver-theatre.com",
-     "url": "https://www.vancouver-theatre.com/shows/rio-theatre-on-broadway/jimbo-ruins-xxxmas"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-11-30"
-  },
-  {
    "id": "47191dc7ee34c0d7",
    "title": "42nd Street",
    "type": "stage",
@@ -5609,39 +5642,6 @@
     {
      "name": "broadwayworld.com",
      "url": "https://www.broadwayworld.com/vancouver/regional/Jack-and-the-Beanstalk-4391950"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-11-30"
-  },
-  {
-   "id": "ce328751d2781dc9",
-   "title": "Theatresports™",
-   "type": "stage",
-   "date": "2026-09-04",
-   "start": "21:00",
-   "end": "22:30",
-   "endDate": "2026-12-19",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "The Improv Centre",
-   "address": "Canada, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "<p>Two teams of highly skilled improv comedians vie for the laughs and support of audience judges. A high-energy, fast-paced and good-natured competition that will leave you wanting more. It’s Vancouver’s longest running show for over 45 years, so you can bet the comedy in this show is top notch!</p>\\n",
-   "image": null,
-   "sources": [
-    {
-     "name": "granvilleisland.com",
-     "url": "https://granvilleisland.com/event/theatresports-3/"
     }
    ],
    "lat": null,

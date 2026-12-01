@@ -1,11 +1,11 @@
 {
  "id": "instagram",
  "name": "Instagram",
- "lastAttempt": "2026-12-01T04:40:34.096Z",
- "lastSuccess": "2026-12-01T04:40:34.096Z",
+ "lastAttempt": "2026-12-01T04:56:14.028Z",
+ "lastSuccess": "2026-12-01T04:56:14.028Z",
  "status": "ok",
  "count": 944,
- "message": "OCR: 51 recent slide(s); 17 read now, 34 from earlier runs; 25 recent post(s) without a clear date: listed under \"Check post for details\"",
+ "message": "OCR: 51 recent slide(s); 0 read now, 51 from earlier runs; 25 recent post(s) without a clear date: listed under \"Check post for details\"",
  "events": [
   {
    "id": "05f6d98ac67c7ca9",
