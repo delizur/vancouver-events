@@ -107,6 +107,16 @@
    "url": "https://www.paintnite.com/events/10373806",
    "expected": "arts",
    "added": "2026-12-01"
+  },
+  {
+   "title": "Matt Hansen @ Commodore Ballroom",
+   "description": "Matt Hansen and Ashley Singh at Commodore Ballroom at 2026-12-01T19:00:00-0800",
+   "hints": [],
+   "venue": "Commodore Ballroom",
+   "source": "tavily",
+   "url": "https://www.songkick.com/concerts/43237255-matt-hansen-at-commodore-ballroom?utm_medium=organic&utm_source=microformat",
+   "expected": "concert",
+   "added": "2026-12-01"
   }
  ]
 }

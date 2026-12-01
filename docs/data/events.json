@@ -4581,7 +4581,7 @@
   {
    "id": "3ddc62dcdb0b7b21",
    "title": "Matt Hansen @ Commodore Ballroom",
-   "type": "other",
+   "type": "concert",
    "date": "2026-12-01",
    "start": "19:00",
    "end": null,
@@ -4606,7 +4606,8 @@
    ],
    "lat": 49.28065,
    "lon": -123.12089,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "9c409ee3acfb2018",
