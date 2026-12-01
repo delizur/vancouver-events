@@ -49,6 +49,17 @@ export function venueKey(venue) {
 
 export const UNKNOWN_AREA = 'Not known';
 
+const DRIVE = 'Commercial Drive (Grandview-Woodland)';
+const RENAMED = { 'Grandview-Woodland': DRIVE };
+
+// Where the official borders differ from what people call the area (checked
+// first): [west, south, east, north].
+const LOCALLY = [
+  [DRIVE, [-123.074, 49.2588, -123.064, 49.264]], // Commercial & Broadway, down to 12th (the Rio)
+  [DRIVE, [-123.0788, 49.2625, -123.077, 49.285]], // both sides of Clark Drive
+  ['Strathcona', [-123.1012, 49.2735, -123.099, 49.2795]], // both sides of Main, Union to Terminal
+  ['Kerrisdale', [-123.17, 49.2335, -123.15, 49.2365]], // both sides of W 41st in Kerrisdale village
+];
 // Outside the city's neighbourhood map.
 const BOXES = [
   ['Stanley Park', [-123.162, 49.2945, -123.1165, 49.3155]],
@@ -67,9 +78,11 @@ function inside(lon, lat, ring) {
 
 /** The Vancouver neighbourhood at a point, or null outside the city. */
 export function areaAt(lat, lon) {
-  const a = AREAS.find((x) => inside(lon, lat, x.ring));
-  if (a) return a.name;
-  return BOXES.find(([, [w, s, e, n]]) => lon >= w && lon <= e && lat >= s && lat <= n)?.[0] || null;
+  const within = ([, [w, s, e, n]]) => lon >= w && lon <= e && lat >= s && lat <= n;
+  const local = LOCALLY.find(within);
+  if (local) return local[0];
+  const a = AREAS.find((x) => inside(lon, lat, x.ring))?.name;
+  return RENAMED[a] || a || BOXES.find(within)?.[0] || null;
 }
 
 // Longest names first, so "North Vancouver" isn't read as "Vancouver".
@@ -100,12 +113,11 @@ const KNOWN = {
     "Riley's Fish & Steak", 'The Lobby Lounge & Rawbar', 'Good Co. Granville', 'Good Co', 'Dublin Calling', 'Tyrant Studios', "Donnellan's Irish Pub",
     'Vancouver Convention Centre', 'Harbour Convention Centre', 'Jack Poole Plaza', '2nd Floor Gastown', 'VIFF Centre', 'The Cinematheque', 'Dirty Apron',
     'The Dirty Apron Cooking School', 'Roundhouse', 'Orpheum', 'Vogue Theatre', 'Commodore Ballroom', 'Queen Elizabeth Theatre', 'Vancouver Playhouse', 'Rogers Arena', 'BC Place',
-    'Vancouver Art Gallery', 'Aura Nightclub', 'Downtown Farmers Market', 'Trees Organic Coffee (450 Granville)', 'The Cobalt'],
+    'Vancouver Art Gallery', 'Aura Nightclub', 'Downtown Farmers Market', 'Trees Organic Coffee (450 Granville)'],
   'West End': ['The Junction', 'Junction Pub', 'Sylvia Hotel', 'Numbers', 'Celebrities', 'Celebrities Nightclub', 'English Bay Beach', 'English Bay'],
-  Strathcona: ['The Heatley', 'The Astoria', 'MakerLabs', "Lana Lou's", 'Rickshaw Theatre', 'Ivanhoe Pub'],
+  Strathcona: ['The Heatley', 'The Astoria', 'MakerLabs', "Lana Lou's", 'Rickshaw Theatre', 'Ivanhoe Pub', 'The Cobalt'],
   'Mount Pleasant': ['Biltmore Cabaret', 'The Birdhouse', 'Anza Club', 'Red Gate', 'Red Gate Arts Society', 'Steamworks Mount Pleasant', 'Fable Diner', 'Electric Bicycle Brewing', 'Take Your Time', 'Creekside Community Recreation Centre', 'Fox Cabaret'],
-  'Grandview-Woodland': ['Princeton Pub', 'Princeton Pub & Grill', 'WISE Hall', 'Green Auto', 'Strange Fellows Brewing', 'East Van Brewing', 'York Theatre', 'The Cultch', 'Commercial Legion #179', 'Pivot Theatre'],
-  'Kensington-Cedar Cottage': ['Rio Theatre'], // on Broadway's south side, the official boundary
+  [DRIVE]: ['Rio Theatre', 'Princeton Pub', 'Princeton Pub & Grill', 'WISE Hall', 'Green Auto', 'Strange Fellows Brewing', 'East Van Brewing', 'York Theatre', 'The Cultch', 'Commercial Legion #179', 'Pivot Theatre'],
   'Hastings-Sunrise': ["Baaad Anna's", 'Famee Furlane', 'PNE'],
   Kitsilano: ["Wolf & Hound", "The Wolf & Hound", 'Billy Bishop Legion', 'Mel Lehan Hall', 'Hollywood Theatre', 'Kitsilano Farmers Market'],
   'Riley Park': ["Hero's Welcome", 'The Main', 'Riley Park Farmers Market'],
@@ -117,7 +129,7 @@ const KNOWN = {
 const knownVenue = new Map(Object.entries(KNOWN).flatMap(([area, list]) => list.map((v) => [venueKey(v) || plain(v), area])));
 
 // A building with no city or coordinates given.
-const KNOWN_STREETS = { '1675 discovery': 'West Point Grey', '2195 w 45th': 'Kerrisdale', '2750 granville': 'Fairview', '1869 venables': 'Grandview-Woodland', '1201 franklin': 'Grandview-Woodland', '648 kingsway': 'Mount Pleasant', '450 granville': 'Downtown', '917 main': 'Downtown', '1601 johnston': 'Fairview', '162 w 1st': 'Mount Pleasant' };
+const KNOWN_STREETS = { '1675 discovery': 'West Point Grey', '2195 w 45th': 'Kerrisdale', '2750 granville': 'Fairview', '1869 venables': DRIVE, '1201 franklin': DRIVE, '648 kingsway': 'Mount Pleasant', '450 granville': 'Downtown', '917 main': 'Strathcona', '1601 johnston': 'Fairview', '162 w 1st': 'Mount Pleasant' };
 
 const STREET = /^\s*(?:#?\w+\s*-\s*)?(\d+\s+(?:[nsew]\b\.?\s+|east\s+|west\s+|north\s+|south\s+)?[\p{L}\p{N}'’]+)/iu;
 /** "1515 West 41st Ave, Vancouver" -> "1515 w 41st": the same building, however it's written. */
@@ -188,7 +200,7 @@ export function groupVenues(events, where) {
     .sort((a, b) => b.events.length - a.events.length || a.label.localeCompare(b.label));
 }
 
-const IN_VANCOUVER = new Set([...AREAS.map((a) => a.name), ...BOXES.map(([n]) => n)]);
+const IN_VANCOUVER = new Set([...AREAS.map((a) => RENAMED[a.name] || a.name), ...BOXES.map(([n]) => n)]);
 
 /** { vancouver, around, unknown }: areas with their events, by name. */
 export function groupAreas(events, where) {

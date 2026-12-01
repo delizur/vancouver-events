@@ -22,8 +22,10 @@ test('one venue, however a site writes it', () => {
   for (const v of ['2nd Floor Gastown', '8EAST', '604 Studios', 'English Bay Beach']) assert.ok(venueKey(v), v);
 });
 
-test("neighbourhoods follow the city's map; Stanley Park and UBC are outside it", () => {
+test("neighbourhoods follow the city's map, with a few borders moved; Stanley Park and UBC are outside it", () => {
   assert.equal(areaAt(49.2836, -123.104), 'Downtown'); // Gastown
+  for (const [la, lo] of [[49.26233, -123.0706], [49.262027, -123.070483], [49.2735, -123.0695]]) assert.equal(areaAt(la, lo), 'Commercial Drive (Grandview-Woodland)'); // the Rio's two pins; the Drive
+  assert.equal(areaAt(49.2768, -123.1004), 'Strathcona'); // Main Street's west side
   assert.equal(areaAt(49.2712, -123.134), 'Fairview'); // Granville Island
   assert.equal(areaAt(49.2827, -123.038), 'Hastings-Sunrise'); // PNE
   assert.equal(areaAt(49.3017, -123.1417), 'Stanley Park');

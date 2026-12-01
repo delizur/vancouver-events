@@ -24,11 +24,11 @@ same thing, and shown in an installable web app:
 - **Venues and Areas** (in the menu): upcoming events by venue (the busy ones
   first, with a search) or by neighbourhood. **Show only this on the calendar**
   filters every view until you tap **Show all**.
-- **Curate:** on any event, **♥ Like** it, **Hide** it (just this event,
+- **Curate:** on any event, **♥ Like** it, **Remove…** it (just this event,
   every date of it, or everything at that venue), or say it has the **wrong
   type**. Events similar to ones you liked (same series or venue) get a ✦.
-  The filter button has "only show liked", your hidden list (to undo), and
-  backup / restore. Likes and hides stay on your phone.
+  The filter button has "only show liked", your removed list (to undo), and
+  backup / restore. Likes stay on your phone; removals do too unless you send them to GitHub.
 - **Type fixes for everyone:** "Wrong type? → Save and send fix" opens a
   pre-filled GitHub issue; tap **Submit new issue**. A small workflow adds it
   to `corrections.json` (only issues you open are used), fixes today's events

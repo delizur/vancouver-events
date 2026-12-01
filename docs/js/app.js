@@ -39,7 +39,7 @@ const state = {
   byKey: new Map(),
   stripOpen: { ongoing: true, series: false, posts: false },
   moreLists: [],
-  prefs: store.getPrefs(), // likes, hidden events, type fixes (this device only)
+  prefs: store.getPrefs(), // likes, removed events, type fixes (this device only)
   onlyLiked: false,
   place: null, // { kind: 'venue' | 'area', key, label }: show only that place (until cleared)
   where: new Map(), // event -> { venue, area }
@@ -76,7 +76,7 @@ function setData(data) {
 
 /**
  * Every event as it should be shown: your type fixes applied, and marked as
- * liked / hidden / "you might like".
+ * liked / removed / "you might like".
  */
 function indexEvents() {
   const p = state.prefs;
@@ -562,7 +562,7 @@ function descHtml(text) {
     + '<button type="button" class="link see-more" data-see-more aria-expanded="false">See more</button></div>';
 }
 
-/** Like / hide / wrong-type buttons on the details sheet. Returns true if handled. */
+/** Like / remove / wrong-type buttons on the details sheet. Returns true if handled. */
 function curate(ev, dlg) {
   const more = ev.target.closest('[data-see-more]');
   if (more) {
@@ -787,7 +787,7 @@ function renderPlaces() {
   const section = (title, list) => (list.length ? `<h3 class="list-h">${title}</h3>${list.map((a) => placeRow('area', a)).join('')}` : '');
   $('[data-panel="areas"]').innerHTML = (section('Vancouver neighbourhoods', p.areas.vancouver) + section('Around Vancouver', p.areas.around)
     + section('No location given', p.areas.unknown) || '<p class="small muted">No upcoming events of the types you chose.</p>')
-    + '<p class="small muted">Neighbourhoods follow the City of Vancouver’s local area map. Contains information licensed under the Open Government Licence – Vancouver.</p>';
+    + '<p class="small muted">Neighbourhoods are based on the City of Vancouver’s local area map, with a few borders moved. Contains information licensed under the Open Government Licence – Vancouver.</p>';
 }
 
 function renderVenueList(all = places().venue) {
@@ -816,7 +816,7 @@ function setPlace(place) {
   render();
 }
 
-/** The Liked, My events, Hidden and Fixed tabs, and the counts on the tabs. */
+/** The Liked, My events, Removed and Fixed tabs, and the counts on the tabs. */
 function renderLists() {
   const p = state.prefs;
   const liked = state.all.filter((e) => e._liked);
