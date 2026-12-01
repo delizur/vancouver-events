@@ -196,7 +196,9 @@
           "reader": "tribe",
           "url": "https://granvilleisland.com",
           "address": "Granville Island, Vancouver",
-          "hints": []
+          "hints": [],
+          "enabled": false,
+          "_why": "refuses GitHub's servers (HTTP 403)"
         },
         {
           "name": "BC Ale Trail",

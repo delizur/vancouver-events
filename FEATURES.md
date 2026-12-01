@@ -7,8 +7,6 @@ still to do (TODO, at the top). Newest first in each section. Updated with every
 
 Features still to add. In progress first, then saved for later.
 
-- [ ] **MakerLabs and Baaad Anna's classes** *(waiting on your key)*: the reader is built (Google's official Calendar API); add the `GOOGLE_CALENDAR_KEY` secret (steps in the README).
-- [ ] **Roundhouse and Granville Island**: both refuse requests from GitHub's servers (they work from a home connection). Check the next runs; switch them off if they keep refusing.
 - [ ] **Guilt & Co**: ask them whether their calendar may be read once a day.
 - [ ] **Film festivals in season:** VAFF, the Jewish, Latin American and Mountain film festivals sell through Elevent, whose data service blocks bots, so their own festival pages need a reader each when their programmes are out. DOXA and the Short Film Festival (Eventive) need an API key that isn't ours to use. The Queer Film Festival's robots.txt blocks us.
 - [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
@@ -24,6 +22,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-11-30 | **MakerLabs (104) and Baaad Anna's (36)** through Google's official Calendar API: woodworking, laser cutting, ceramics, sewing, knitting, weaving. "Register Here" in an entry becomes the event's link. |
 | 2026-11-30 | **A site that fails for a night keeps its events,** instead of all of them disappearing until it works again. |
 | 2026-11-30 | **Separate showings stay separate.** One website listing a name at several times that day (three CYO concerts) is several shows, not one with three cards. A post without a time no longer joins two showings. |
 | 2026-11-30 | **Weekly brewery trivia** included from the BC Ale Trail. |
@@ -94,6 +93,7 @@ Features still to add. In progress first, then saved for later.
 | Wines of BC, Opus Art Supplies, Collage Collage, Blim, Marquis Wines, South Granville | Their terms forbid bots or scraping. |
 | Tourism Burnaby | Only one (mall) event in readable form. |
 | West End Community Centre | Readable, but almost all are term-long children's classes and private lessons. |
+| Granville Island | Refuses requests from GitHub's servers (tried twice). Roundhouse did once, then worked. |
 | Cineplex | Its robots.txt allows only named search engines and blocks everyone else. |
 | Guilt & Co | Their Tockify calendar feed is blocked by Tockify's robots.txt. Skipped for now. |
 | Take Your Time Back | Closed in March 2026. |

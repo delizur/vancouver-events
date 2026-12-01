@@ -119,6 +119,15 @@ test('Google Calendar: documented response layout (invented [TEST] entries)', as
   assert.deepEqual(l.map((e) => [e.date, e.start, e.endDate, e.end]), [['2026-12-08', '18:00', null, '21:00'], ['2026-12-12', null, '2026-12-13', null]]);
   assert.equal(l[0].sources[0].url, 'https://studio.test/classes');
   await assert.rejects(gcal.collect(site, { env: {} }), /GOOGLE_CALENDAR_KEY/);
+  // "Register Here" becomes the event's link.
+  assert.equal(gcal.registerLink('<a href="https://book.test/laser?x=1&amp;y=2"><b>Register Here</b></a><br>Learn to use it'), 'https://book.test/laser?x=1&y=2');
+  assert.equal(gcal.registerLink('<a href="https://www.google.com/url?q=https://book.test/a&amp;sa=D">Register here</a>'), 'https://book.test/a');
+  assert.equal(gcal.registerLink('<a href="javascript:alert(1)">Register</a>'), null);
+  assert.equal(gcal.registerLink('See <a href="https://x.test/">our shop</a>'), null);
+  const c = (title, hints = ['workshop']) => classify({ title, description: '', _hints: hints });
+  assert.equal(c('MIG Welding & Metal Fabrication 101'), 'arts');
+  assert.equal(c('Bandsaw Box Workshop'), 'arts');
+  assert.equal(c('[TEST] Death Metal Night', []), 'concert');
 });
 
 test('a site that fails keeps the events it had; the others carry on', async () => {
