@@ -1,8 +1,8 @@
 {
  "id": "instagram",
  "name": "Instagram",
- "lastAttempt": "2026-12-01T04:56:14.028Z",
- "lastSuccess": "2026-12-01T04:56:14.028Z",
+ "lastAttempt": "2026-12-01T05:38:42.900Z",
+ "lastSuccess": "2026-12-01T05:38:42.900Z",
  "status": "ok",
  "count": 944,
  "message": "OCR: 51 recent slide(s); 0 read now, 51 from earlier runs; 25 recent post(s) without a clear date: listed under \"Check post for details\"",
@@ -1615,7 +1615,7 @@
   {
    "id": "1486adc5f10da586",
    "title": "DREW'S CLUES TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -1649,7 +1649,7 @@
   {
    "id": "349c875a0cbb1338",
    "title": "FREE POOL AND BOARD GAMES",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -1683,7 +1683,7 @@
   {
    "id": "8c110032e6a8188f",
    "title": "1Q 2000 TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -1717,7 +1717,7 @@
   {
    "id": "998503d731796ac8",
    "title": "1Q 2000 TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -1751,7 +1751,7 @@
   {
    "id": "e3aa50038126dbd6",
    "title": "MAGIC MONDAYS",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -1785,7 +1785,7 @@
   {
    "id": "f0615724abe0d410",
    "title": "MONDAY NIGHT TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -1819,7 +1819,7 @@
   {
    "id": "0441c2f9a7ee308b",
    "title": "ROCK & ROLL FLEA MARKET & BINGO",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -1853,7 +1853,7 @@
   {
    "id": "48919793bbfbd569",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -1887,7 +1887,7 @@
   {
    "id": "16085ba6c1546aca",
    "title": "VANCOUVER GAYMERS BOARD GAME PUB SOCIAL",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2635,7 +2635,7 @@
   {
    "id": "7fdc1e6e10e7f2bb",
    "title": "BINGO FOR LIFE",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2669,7 +2669,7 @@
   {
    "id": "64d4fa018b106fe7",
    "title": "BINGO! & GAMES",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2703,7 +2703,7 @@
   {
    "id": "dca554e0f82a97b6",
    "title": "BLOOD ON THE CLOCKTOWER",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2737,7 +2737,7 @@
   {
    "id": "6434cc2e5a6d4514",
    "title": "DREW'S CLUES TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2771,7 +2771,7 @@
   {
    "id": "fa3a0799f9e43eb0",
    "title": "1Q 2000 TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2805,7 +2805,7 @@
   {
    "id": "cebf26a2d1b63f82",
    "title": "1Q 2000 TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2839,7 +2839,7 @@
   {
    "id": "52a1688a41899dc3",
    "title": "POKER NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2873,7 +2873,7 @@
   {
    "id": "3f5e5635748dc248",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2907,7 +2907,7 @@
   {
    "id": "5f92b7f55bab84f7",
    "title": "TRIVIA & TACOS",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -2941,7 +2941,7 @@
   {
    "id": "92bd5155d817fde5",
    "title": "TRIVIA TUESDAYS",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-30",
    "start": null,
    "end": null,
@@ -4573,7 +4573,7 @@
   {
    "id": "37db842f4ffb3249",
    "title": "BINGPOT! TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-02",
    "start": null,
    "end": null,
@@ -4607,7 +4607,7 @@
   {
    "id": "ca66d7bbeb5bcb02",
    "title": "CAMBIE PONG",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-02",
    "start": null,
    "end": null,
@@ -4641,7 +4641,7 @@
   {
    "id": "0539f94e32f7b4cd",
    "title": "NICE GUYS TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-02",
    "start": null,
    "end": null,
@@ -4675,7 +4675,7 @@
   {
    "id": "e20a703bebc1c3f6",
    "title": "PUB TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-02",
    "start": null,
    "end": null,
@@ -4709,7 +4709,7 @@
   {
    "id": "aaad9acaee038104",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-02",
    "start": null,
    "end": null,
@@ -4743,7 +4743,7 @@
   {
    "id": "caf41826ec8d13d2",
    "title": "TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-02",
    "start": null,
    "end": null,
@@ -4777,7 +4777,7 @@
   {
    "id": "150dee9d6d330e18",
    "title": "TRIVIA WITH THE RIDDLER",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-02",
    "start": null,
    "end": null,
@@ -6579,7 +6579,7 @@
   {
    "id": "b7fe80c2a9b9bcb7",
    "title": "MUSICAL BINGO",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-03",
    "start": null,
    "end": null,
@@ -6613,7 +6613,7 @@
   {
    "id": "0ffde0c18f8132c3",
    "title": "SHITMIX BINGO",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-03",
    "start": null,
    "end": null,
@@ -6647,7 +6647,7 @@
   {
    "id": "ba75d9ce95f3417e",
    "title": "THINKY THURSDAYS TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-03",
    "start": null,
    "end": null,
@@ -6681,7 +6681,7 @@
   {
    "id": "66343cfd9c3033d2",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-03",
    "start": null,
    "end": null,
@@ -6715,7 +6715,7 @@
   {
    "id": "223e181096434dee",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-03",
    "start": null,
    "end": null,
@@ -13549,7 +13549,7 @@
   {
    "id": "5def3b4666081f22",
    "title": "COFFEE & CHESS",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-06",
    "start": null,
    "end": null,
@@ -13583,7 +13583,7 @@
   {
    "id": "aa14fcdb56a4107f",
    "title": "VANCOUVER GAYMERS BOARD GAME PUB SOCIAL",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-12-06",
    "start": null,
    "end": null,
@@ -14127,7 +14127,7 @@
   {
    "id": "518e47e20997771a",
    "title": "CLOCKTOWER",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14161,7 +14161,7 @@
   {
    "id": "f7328844634608d4",
    "title": "DRAWING FROM MEMORY",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14195,7 +14195,7 @@
   {
    "id": "72fc89a46c8e6697",
    "title": "DREW'S CLUES TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14229,7 +14229,7 @@
   {
    "id": "ecfdebd047714228",
    "title": "FREE POOL AND BOARD GAMES",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14263,7 +14263,7 @@
   {
    "id": "e3e257499fbbf7a1",
    "title": "1Q 2000 TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14297,7 +14297,7 @@
   {
    "id": "061776517dde09c0",
    "title": "MAGIC MONDAYS",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14331,7 +14331,7 @@
   {
    "id": "2d89a92d974355c4",
    "title": "ROCK & ROLL FLEA MARKET & BINGO",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14365,7 +14365,7 @@
   {
    "id": "99bf88e11dc65522",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14399,7 +14399,7 @@
   {
    "id": "bdd6cd9b089a0bee",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14433,7 +14433,7 @@
   {
    "id": "6cfa2b386c922d46",
    "title": "VANCOUVER BEER CHESS: Beginners Night",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -14467,7 +14467,7 @@
   {
    "id": "08b37d9042a6152f",
    "title": "WOO HOO! CLASSIC SIMPSONS TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -15385,7 +15385,7 @@
   {
    "id": "4f21f3d55adc9226",
    "title": "BINGO FOR LIFE",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -15419,7 +15419,7 @@
   {
    "id": "92893c635471f24f",
    "title": "BINGO! & GAMES",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -15453,7 +15453,7 @@
   {
    "id": "1a4ed7c108d7e094",
    "title": "DIVINE KNOWLEDGE TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-23",
    "start": null,
    "end": null,
@@ -15487,7 +15487,7 @@
   {
    "id": "d6592643514cbc99",
    "title": "DREW'S CLUES TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -15521,7 +15521,7 @@
   {
    "id": "9a2b4a3c4aa71612",
    "title": "DREW'S CLUES TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -15555,7 +15555,7 @@
   {
    "id": "a35c6c4a51dfdaba",
    "title": "Q 2000 TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -15589,7 +15589,7 @@
   {
    "id": "5761be9b1db03041",
    "title": "1Q 2000 TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -15623,7 +15623,7 @@
   {
    "id": "9b535ec721d31549",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -15657,7 +15657,7 @@
   {
    "id": "66ee30318a590b91",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -15691,7 +15691,7 @@
   {
    "id": "14199b9e0af205e5",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -15725,7 +15725,7 @@
   {
    "id": "98fa44476ecb141a",
    "title": "TRIVIA & TACOS",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -15759,7 +15759,7 @@
   {
    "id": "ab8bea6de503c540",
    "title": "VANCOUVER DARTS ASSOCIATION",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-24",
    "start": null,
    "end": null,
@@ -18037,7 +18037,7 @@
   {
    "id": "ca7e742c7103ea8d",
    "title": "BINGPOT! TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-25",
    "start": null,
    "end": null,
@@ -18071,7 +18071,7 @@
   {
    "id": "94394b2aa1ffdd18",
    "title": "CAMBIE PONG",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-25",
    "start": null,
    "end": null,
@@ -18105,7 +18105,7 @@
   {
    "id": "7a795d52bc1d2eca",
    "title": "NICE GUYS TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-25",
    "start": null,
    "end": null,
@@ -18139,7 +18139,7 @@
   {
    "id": "28e88af43a7ec8f2",
    "title": "PUB TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-25",
    "start": null,
    "end": null,
@@ -18173,7 +18173,7 @@
   {
    "id": "53e74d3aaae5d8d4",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-25",
    "start": null,
    "end": null,
@@ -18207,7 +18207,7 @@
   {
    "id": "910b3a1d053c3cc7",
    "title": "TRIVIA NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-25",
    "start": null,
    "end": null,
@@ -18241,7 +18241,7 @@
   {
    "id": "7b4c3a2d4d1072ca",
    "title": "TRIVIA WITH THE RIDDLER",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-25",
    "start": null,
    "end": null,
@@ -21029,7 +21029,7 @@
   {
    "id": "1240ac07b06488ea",
    "title": "FANDOM TRIVIA LEAGUE",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-26",
    "start": null,
    "end": null,
@@ -21063,7 +21063,7 @@
   {
    "id": "abcf8286dcb4161f",
    "title": "MAGIC NIGHT",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-26",
    "start": null,
    "end": null,
@@ -21097,7 +21097,7 @@
   {
    "id": "0e9aab3b449cb62d",
    "title": "MUSICAL BINGO",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-26",
    "start": null,
    "end": null,
@@ -21131,7 +21131,7 @@
   {
    "id": "c1b963f4aa414f90",
    "title": "THINKY THURSDAYS TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-26",
    "start": null,
    "end": null,
@@ -21165,7 +21165,7 @@
   {
    "id": "a15e407a771a0587",
    "title": "THRONE OF GLASS TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-26",
    "start": null,
    "end": null,
@@ -21199,7 +21199,7 @@
   {
    "id": "d032191f9d5a7af1",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-26",
    "start": null,
    "end": null,
@@ -21233,7 +21233,7 @@
   {
    "id": "c216572bff3e7f6e",
    "title": "TRIVIA",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-26",
    "start": null,
    "end": null,
@@ -25755,7 +25755,7 @@
   {
    "id": "b9c8a4c7491ac498",
    "title": "MAHJONG",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-27",
    "start": null,
    "end": null,
@@ -30345,7 +30345,7 @@
   {
    "id": "0fa898ed217e02ee",
    "title": "TABLETOP RPG",
-   "type": "other",
+   "type": "trivia",
    "date": "2026-11-28",
    "start": null,
    "end": null,
