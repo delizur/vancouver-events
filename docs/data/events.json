@@ -14956,7 +14956,7 @@
   {
    "id": "12878d11cadd3d22",
    "title": "WHY? @ Fortune Sound Club",
-   "type": "other",
+   "type": "concert",
    "date": "2026-12-05",
    "start": null,
    "end": null,
@@ -14981,7 +14981,8 @@
    ],
    "lat": 49.28053,
    "lon": -123.10075,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "8b60bb052e618928",
