@@ -4610,7 +4610,7 @@
   {
    "id": "9c409ee3acfb2018",
    "title": "Paint Nite: Penguin Snow Family",
-   "type": "other",
+   "type": "arts",
    "date": "2026-12-01",
    "start": "19:00",
    "end": "21:00",
@@ -4640,7 +4640,8 @@
    ],
    "lat": 49.222575299999995,
    "lon": -122.9442744,
-   "priceLabel": "$45"
+   "priceLabel": "$45",
+   "typeCorrected": true
   },
   {
    "id": "13c8d092758cf01d",

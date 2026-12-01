@@ -87,6 +87,16 @@
    "url": "https://rickshawtheatre.com/show_listings/indie-sleaze-night/",
    "expected": "rave",
    "added": "2026-11-30"
+  },
+  {
+   "title": "Paint Nite: Penguin Snow Family",
+   "description": null,
+   "hints": [],
+   "venue": "Oliver Twist Pub & Grill",
+   "source": "tavily",
+   "url": "https://www.paintnite.com/events/10374881",
+   "expected": "arts",
+   "added": "2026-12-01"
   }
  ]
 }
