@@ -34,14 +34,17 @@ test('Events Calendar feeds: times as written, categories as hints, placeholder 
   assert.deepEqual(readCost('By Donation'), { text: 'By Donation' });
 });
 
-test('BC Ale Trail: breweries near Vancouver, exact times, no promos or trivia', () => {
+test('BC Ale Trail: breweries near Vancouver, exact times, weekly trivia, no promos', () => {
   const l = by(g, 'BC Ale Trail');
   const paint = l.filter((e) => e.title === 'Paint Night');
   assert.ok(paint.length >= 2);
   assert.deepEqual([paint[0].date, paint[0].start, paint[0].end, paint[0].venue], ['2026-12-08', '18:00', '20:00', 'Mariner Brewing']);
   assert.deepEqual(paint[0].price, { min: 39, max: 39 });
   assert.equal(type(paint[0]), 'arts');
-  assert.ok(!l.some((e) => /trivia|gift card/i.test(e.title)));
+  assert.ok(!l.some((e) => /gift card/i.test(e.title)));
+  const trivia = l.filter((e) => /^Trivia with Joe/.test(e.title));
+  assert.ok(trivia.length > 4, 'every week');
+  assert.deepEqual([trivia[0].date, trivia[0].start, type(trivia[0])], ['2026-11-30', '18:30', 'other']);
   assert.ok(l.every((e) => e.lon < -122.3 && e.lat > 49), 'nothing from Kelowna or Chilliwack');
   const run = l.find((e) => /Miracle on Main/.test(e.title));
   assert.deepEqual([run.date, run.start, run.endDate], ['2026-11-30', undefined, '2026-12-11'], 'all day, every day: one run');

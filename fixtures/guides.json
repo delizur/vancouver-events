@@ -64,7 +64,6 @@
     "radiusKm": 45,
     "hints": [],
     "exclude": [
-     "trivia",
      "bingo"
     ]
    },
