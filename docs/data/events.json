@@ -58132,7 +58132,19 @@
    "priceLabel": null
   }
  ],
- "removals": [],
+ "removals": [
+  {
+   "id": "4fd9db50b186be2f",
+   "title": "PYRAMIDO at SAGA Fridays 🔥🌴",
+   "date": "2026-12-04",
+   "endDate": "2026-12-05",
+   "start": "22:00",
+   "venue": null,
+   "scope": "date",
+   "reason": "duplicate",
+   "added": "2026-12-01"
+  }
+ ],
  "posts": [
   {
    "id": "18123626210068854",

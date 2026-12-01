@@ -1,3 +1,20 @@
 {
- "removals": []
+ "removals": [
+  {
+   "id": "4fd9db50b186be2f",
+   "title": "PYRAMIDO at SAGA Fridays 🔥🌴",
+   "date": "2026-12-04",
+   "endDate": "2026-12-05",
+   "start": "22:00",
+   "venue": null,
+   "urls": [
+    "https://www.instagram.com/reel/DgJ0aCFhEW-/"
+   ],
+   "scope": "date",
+   "reason": "duplicate",
+   "note": null,
+   "added": "2026-12-01",
+   "evidence": null
+  }
+ ]
 }
