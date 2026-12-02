@@ -1,11 +1,11 @@
 {
  "id": "venues",
  "name": "Venue websites",
- "lastAttempt": "2026-12-01T05:56:30.067Z",
- "lastSuccess": "2026-12-01T05:56:30.067Z",
+ "lastAttempt": "2026-12-02T08:01:23.329Z",
+ "lastSuccess": "2026-12-02T08:01:23.329Z",
  "status": "ok",
- "count": 928,
- "message": "Vogue Theatre 59, Biltmore Cabaret 25, Hollywood Theatre 49, Fox Cabaret 41, The Cobalt 1, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 61, Vancouver Civic Theatres 93, VIFF 114, The Cinematheque 70, Roundhouse 33, Evergreen Cultural Centre 115, The Dirty Apron 56, Vancouver Farmers Markets 26, MakerLabs 104, Baaad Anna's 36; 1 listing(s) left out (not events or no date): closure 1",
+ "count": 932,
+ "message": "Vogue Theatre 61, Biltmore Cabaret 26, Hollywood Theatre 49, Fox Cabaret 42, The Cobalt 0, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 60, Vancouver Civic Theatres 93, VIFF 112, The Cinematheque 70, Roundhouse 33, Evergreen Cultural Centre 118, The Dirty Apron 57, Vancouver Farmers Markets 26, MakerLabs 100, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
  "skipped": {
   "closure": 1
  },
@@ -27,7 +27,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "LUCID Live Music, AIVN, Tempoflow Present\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6044144/conversions/stjkHw4JClXZcUbQ-thumb.jpg",
    "sources": [
@@ -61,7 +61,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "Queen of Crows presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/4473360/conversions/v2cYKzlRfq4iPl01-thumb.jpg",
    "sources": [
@@ -95,7 +95,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/4891597/conversions/G03NGfGIWKp1vXVZ-thumb.jpg",
    "sources": [
@@ -130,7 +130,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5035140/conversions/fQTrSbDpAUYI8JBH-thumb.jpg",
    "sources": [
@@ -165,7 +165,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5283094/conversions/X57YAnbnZ3STitxI-thumb.jpg",
    "sources": [
@@ -200,7 +200,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5225849/conversions/S26CPOov2k1PIKgW-thumb.jpg",
    "sources": [
@@ -235,7 +235,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "17:00",
+   "doors": null,
    "description": "MRG Live presents\n19+\nSold out",
    "image": "https://assets.nuwebgroup.com/public/media/production/5723676/conversions/E0IsoOS7k5urZwll-thumb.jpg",
    "sources": [
@@ -270,7 +270,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "20:30",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5723896/conversions/E0IsoOS7k5urZwll-thumb.jpg",
    "sources": [
@@ -305,7 +305,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "MRG Live presents\n16+",
    "image": "https://assets.nuwebgroup.com/public/media/production/4905662/conversions/AO559GYGjla3NYSJ-thumb.jpg",
    "sources": [
@@ -340,7 +340,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "21:00",
+   "doors": null,
    "description": "MRG Live presents\n16+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5973625/conversions/J1vUbFpqLCFqEeHv-thumb.jpg",
    "sources": [
@@ -375,7 +375,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "MRG Live presents\n16+\nSold out",
    "image": "https://assets.nuwebgroup.com/public/media/production/4596483/conversions/GYwpshLNOptznWi8-thumb.jpg",
    "sources": [
@@ -410,7 +410,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "21:00",
+   "doors": null,
    "description": "MRG Live presents\n16+\nSold out",
    "image": "https://assets.nuwebgroup.com/public/media/production/4644058/conversions/GYwpshLNOptznWi8-thumb.jpg",
    "sources": [
@@ -445,7 +445,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "15:00",
+   "doors": null,
    "description": "Creative AF Productions presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6072357/conversions/eUJQ41TYnVngC6Wf-thumb.jpg",
    "sources": [
@@ -479,7 +479,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:30",
+   "doors": null,
    "description": "Creative AF Productions presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6072396/conversions/bsDEl1NeR01GZDOJ-thumb.jpg",
    "sources": [
@@ -513,7 +513,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:30",
+   "doors": null,
    "description": "STARRY LIVE ENTERTAINMENT presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6549364/conversions/cV5tJjLtVzQenoW1-thumb.jpg",
    "sources": [
@@ -547,9 +547,9 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
-   "image": "https://assets.nuwebgroup.com/public/media/production/6489841/conversions/tyJVeHkEUVF4C2a5-thumb.jpg",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6709764/conversions/ufe0JOz5vgD63Nvt-thumb.jpg",
    "sources": [
     {
      "name": "Vogue Theatre",
@@ -582,7 +582,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6127056/conversions/GpjHRpxS3WDVGQgn-thumb.jpg",
    "sources": [
@@ -617,7 +617,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6240263/conversions/4uJb0LHsLf7DENGl-thumb.jpg",
    "sources": [
@@ -652,7 +652,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:30",
+   "doors": null,
    "description": "Humour Me presents\nAll ages",
    "image": "https://cdn.admitone.com/live/cba165f1b53a4ce4b4811e2fae30c599",
    "sources": [
@@ -686,7 +686,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live, STAMINA present\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6234265/conversions/A6WxIyLesjWWsSWH-thumb.jpg",
    "sources": [
@@ -721,7 +721,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6044213/conversions/mzSWYW33h9t8ukju-thumb.jpg",
    "sources": [
@@ -756,7 +756,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "17:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6544303/conversions/GYuDJAORB3ZYNEhx-thumb.jpg",
    "sources": [
@@ -791,7 +791,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6625091/conversions/VV63JgGZFPzVigp3-thumb.jpg",
    "sources": [
@@ -826,7 +826,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6625087/conversions/eYq2a59GbxvtOTJQ-thumb.jpg",
    "sources": [
@@ -860,7 +860,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "21:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6625084/conversions/KSM4t3PD1XY6YQWL-thumb.jpg",
    "sources": [
@@ -894,7 +894,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5524710/conversions/Vm2qi9F8iJvZCVqZ-thumb.jpg",
    "sources": [
@@ -929,7 +929,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Live Nation presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6413351/conversions/zhcfDV60OW37RJxL-thumb.jpg",
    "sources": [
@@ -963,7 +963,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618319/conversions/QbATpUjxJkMgQpeC-thumb.jpg",
    "sources": [
@@ -997,7 +997,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618321/conversions/IToTNe5XeDtLatUZ-thumb.jpg",
    "sources": [
@@ -1031,7 +1031,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "17:30",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6625607/conversions/a0S5OYZAoQ0vxeFa-thumb.jpg",
    "sources": [
@@ -1065,7 +1065,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "20:30",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618323/conversions/8EnshfPPFucWMo3a-thumb.jpg",
    "sources": [
@@ -1099,7 +1099,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:30",
+   "doors": null,
    "description": "Blueprint, MRG Live present\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5150124/conversions/yLv8COc56i5y38ta-thumb.jpg",
    "sources": [
@@ -1134,7 +1134,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Live Nation presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5785218/conversions/810jbRcg7ujjvfeO-thumb.jpg",
    "sources": [
@@ -1168,7 +1168,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "20:45",
+   "doors": null,
    "description": "Live Nation presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5916830/conversions/1DvXZt3yREDGWmDg-thumb.jpg",
    "sources": [
@@ -1202,7 +1202,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5680780/conversions/GcFF05hrsibY1XXV-thumb.jpg",
    "sources": [
@@ -1237,7 +1237,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live, Timbre present\nAll ages\nSold out",
    "image": "https://assets.nuwebgroup.com/public/media/production/6271688/conversions/JslvqjeNDq7FH4c8-thumb.jpg",
    "sources": [
@@ -1272,7 +1272,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "Cube-A Sound presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6451233/conversions/9fBhvXp5nE1GmJU1-thumb.jpg",
    "sources": [
@@ -1307,7 +1307,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:30",
+   "doors": null,
    "description": "MRG Live presents\n16+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6034939/conversions/UB0fHFtMbAL3or34-thumb.jpg",
    "sources": [
@@ -1342,7 +1342,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6544285/conversions/iuzOe8ne84huMEPN-thumb.jpg",
    "sources": [
@@ -1377,7 +1377,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "MRG Live, Show and Tell present\n18+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6265821/conversions/G5zZHWl31c0YUdJ7-thumb.jpg",
    "sources": [
@@ -1412,7 +1412,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "Live Nation presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6422959/conversions/HrUOka1W403f2B30-thumb.jpg",
    "sources": [
@@ -1446,13 +1446,48 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "AEG, MRG Live present\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6480400/conversions/0AQalXOBWgFxwcLT-thumb.jpg",
    "sources": [
     {
      "name": "Vogue Theatre",
      "url": "https://admitone.com/events/noga-erez-vancouver-183975"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music",
+    "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "d623d9b0842b1e7a",
+   "title": "Nish Kumar",
+   "type": "concert",
+   "date": "2027-03-25",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live, Show And Tell present\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6643172/conversions/ykmIqvndgexHRYXG-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/nish-kumar-vancouver-185372"
     }
    ],
    "lat": null,
@@ -1481,7 +1516,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5959365/conversions/AAYiQX1nl1P6QwpV-thumb.jpg",
    "sources": [
@@ -1516,7 +1551,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5783976/conversions/J0g5qhdVcfbwcJdQ-thumb.jpg",
    "sources": [
@@ -1551,7 +1586,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "Live Nation presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6669919/conversions/KOchLBPf4V8fCyjb-thumb.jpg",
    "sources": [
@@ -1585,7 +1620,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:30",
+   "doors": null,
    "description": "Reality Entertainment presents\n16+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5900464/conversions/NPYYCx829jvtoS02-thumb.jpg",
    "sources": [
@@ -1619,7 +1654,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n16+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5386336/conversions/vOtFZ2t5D7SdeP14-thumb.jpg",
    "sources": [
@@ -1654,7 +1689,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live, THINKABLE present\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6367338/conversions/EdVCtW69YlSi7pk6-thumb.jpg",
    "sources": [
@@ -1689,7 +1724,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "RAPSEASON, MRG Live present\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6293544/conversions/KrLr4jeF0DJHaFLf-thumb.jpg",
    "sources": [
@@ -1723,7 +1758,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6426296/conversions/2IV7K4zcjnyNwhtW-thumb.jpg",
    "sources": [
@@ -1758,7 +1793,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "21:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6561913/conversions/Gl6XqpDXMRDVMVTY-thumb.jpg",
    "sources": [
@@ -1793,7 +1828,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "Live Nation presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5889901/conversions/MEPmiWhGzRE16UXQ-thumb.jpg",
    "sources": [
@@ -1827,7 +1862,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6240580/conversions/cuja7kTjv8OlTM6h-thumb.jpg",
    "sources": [
@@ -1862,7 +1897,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6407769/conversions/yQPOGgDZeWAxSNan-thumb.jpg",
    "sources": [
@@ -1876,6 +1911,40 @@
    "_hints": [
     "live music",
     "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "3f8441547013d0ed",
+   "title": "Cavetown",
+   "type": "concert",
+   "date": "2027-05-07",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Live Nation presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6709562/conversions/jc40SKRNDhyscyuP-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/cavetown-vancouver-185379"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -1897,7 +1966,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "Live Nation presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6424472/conversions/kCwhNAsqo4pB9LRh-thumb.jpg",
    "sources": [
@@ -1932,7 +2001,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6519672/conversions/RtI1LADvCSqY0iuE-thumb.jpg",
    "sources": [
@@ -1967,7 +2036,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "Live Nation presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/6504480/conversions/ykbnSnCW1uOIJKTj-thumb.jpg",
    "sources": [
@@ -2002,7 +2071,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/4913128/conversions/JwFKb2Y7W9honvYI-thumb.jpg",
    "sources": [
@@ -2037,7 +2106,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:30",
+   "doors": null,
    "description": "LMS Entertainment & Charles Stone Entertainment Group present\nAll ages",
    "image": "https://assets.nuwebgroup.com/public/media/production/5098295/conversions/RMgnGLRmqRx1XLGP-thumb.jpg",
    "sources": [
@@ -2071,7 +2140,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5297722/conversions/G3fp5uiIBlhlaGsR-thumb.jpg",
    "sources": [
@@ -2106,7 +2175,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "Rat Bastard Comedy presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5719038/conversions/O4tbKR8PBdNBP1iL-thumb.jpg",
    "sources": [
@@ -2140,7 +2209,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6603416/conversions/gm847OcK7DhA2c2Y-thumb.jpg",
    "sources": [
@@ -2175,7 +2244,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6196179/conversions/SwzfUKbbrsUWLoCw-thumb.jpg",
    "sources": [
@@ -2210,7 +2279,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5937143/conversions/efXMX3HqUj3Lpm80-thumb.jpg",
    "sources": [
@@ -2245,7 +2314,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618302/conversions/uhI2k2Z9qH31XsUV-thumb.jpg",
    "sources": [
@@ -2279,7 +2348,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618303/conversions/2TC2zabH1qdq5DYi-thumb.jpg",
    "sources": [
@@ -2313,7 +2382,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618306/conversions/wD3jTGWdGUoqpDdA-thumb.jpg",
    "sources": [
@@ -2348,7 +2417,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "20:30",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618307/conversions/3Sb4apkTKMgztt1p-thumb.jpg",
    "sources": [
@@ -2383,7 +2452,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618308/conversions/zRVDMawE6T7eWL29-thumb.jpg",
    "sources": [
@@ -2418,7 +2487,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "Just For Laughs VANCOUVER presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618309/conversions/s2jxoDwSCvuBxofq-thumb.jpg",
    "sources": [
@@ -2452,7 +2521,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5745571/conversions/oWRs33v5FiFbv1hc-thumb.jpg",
    "sources": [
@@ -2487,7 +2556,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6086782/conversions/peMB03Psf36E2YrM-thumb.jpg",
    "sources": [
@@ -2522,7 +2591,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6264890/conversions/P8QoN3hq2eiQOfW7-thumb.jpg",
    "sources": [
@@ -2557,7 +2626,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6618162/conversions/pP85rVm5V6X6xrOS-thumb.jpg",
    "sources": [
@@ -2592,7 +2661,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6551541/conversions/Oe03xmFtRyU7ug8i-thumb.jpg",
    "sources": [
@@ -2627,7 +2696,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6232543/conversions/fMPCVfVltNcwWDQ3-thumb.jpg",
    "sources": [
@@ -2662,7 +2731,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "18:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6615076/conversions/DhSYiwGnCK1WN3LT-thumb.jpg",
    "sources": [
@@ -2697,7 +2766,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6544161/conversions/nMGxYbCGgH6jaN4R-thumb.jpg",
    "sources": [
@@ -2732,7 +2801,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5698780/conversions/YDEoTy109a0Psn7Q-thumb.jpg",
    "sources": [
@@ -2767,7 +2836,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6010753/conversions/1Va9aSYfAcGo78sF-thumb.jpg",
    "sources": [
@@ -2802,7 +2871,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5467671/conversions/8Mr1wz7OsFSzKdFu-thumb.jpg",
    "sources": [
@@ -2837,7 +2906,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5438134/conversions/7xoJkM7Bd2HmlItH-thumb.jpg",
    "sources": [
@@ -2872,7 +2941,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/6053563/conversions/g9L2pReXhaj79IBy-thumb.jpg",
    "sources": [
@@ -2885,6 +2954,41 @@
    "lon": null,
    "_hints": [
     "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "70ce3101096adf59",
+   "title": "NATANYA",
+   "type": "concert",
+   "date": "2027-06-26",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Biltmore Cabaret",
+   "address": "2755 Prince Edward St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "RAPSEASON, MRG Live present\n19+",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6699403/conversions/Im4hVFUF8cM6xyIb-thumb.jpg",
+   "sources": [
+    {
+     "name": "Biltmore Cabaret",
+     "url": "https://admitone.com/events/natanya-vancouver-185323"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music",
+    "concert"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -2906,7 +3010,7 @@
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": "19:00",
+   "doors": null,
    "description": "MRG Live presents\n19+",
    "image": "https://assets.nuwebgroup.com/public/media/production/5746734/conversions/cpLRzweSztJWCmEP-thumb.jpg",
    "sources": [
@@ -2920,40 +3024,6 @@
    "_hints": [
     "live music",
     "concert"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "b423eb7868a3f002",
-   "title": "DJ Raphi",
-   "type": "rave",
-   "date": "2026-11-30",
-   "start": "17:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "17:00",
-   "description": "Live Nation Presents\nDJ Raphi - HYPE TOUR 2.0",
-   "image": null,
-   "sources": [
-    {
-     "name": "Hollywood Theatre",
-     "url": "https://www.hollywoodtheatre.ca/events/dj-raphi"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -3469,74 +3539,6 @@
    "_src": "venues"
   },
   {
-   "id": "7ce9aa4e98d942fd",
-   "title": "Dune Part One",
-   "type": "film",
-   "date": "2026-12-17",
-   "start": "16:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "16:00",
-   "description": "Dune Part One\nExperience Denis Villeneuve’s sci-fi saga on the big screen with a special double feature screening of Dune: Part One and Dune: Part Two at the Hollywood Theatre on December 17th.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Hollywood Theatre",
-     "url": "https://www.hollywoodtheatre.ca/events/dune-part-one"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "6787cf21560ace4a",
-   "title": "Dune Part Two",
-   "type": "film",
-   "date": "2026-12-17",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:30",
-   "description": "Dune Part Two\nExperience Denis Villeneuve’s sci-fi saga on the big screen with a special double feature screening of Dune: Part One and Dune: Part Two at the Hollywood Theatre on December 17th.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Hollywood Theatre",
-     "url": "https://www.hollywoodtheatre.ca/events/dune-part-two"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
    "id": "dae49825c1471684",
    "title": "Working Royals + Friends Holiday Revue",
    "type": "concert",
@@ -3945,6 +3947,40 @@
    "_src": "venues"
   },
   {
+   "id": "631b7693121a8f3a",
+   "title": "VINCEN GARCÍA",
+   "type": "concert",
+   "date": "2027-02-14",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "MODO-LIVE, The Infidels Jazz present...\nVINCEN GARCÍA\nVincen García is one of the most exciting contemporary bass players on the international funk and jazz scene. Having performed alongside artists such as Cory Wong, Steve Vai, Nuno Bettencourt and Candy Dulfer, he has built a strong international following through extensive touring across Europe, North America, Latin America and Asia, including appearances at Montreux Jazz Festival, North Sea Jazz and Jazz in Marciac.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/vincen-garcia"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "135235a2a08acd78",
    "title": "SUNGAZER With Button Masher",
    "type": "concert",
@@ -4183,6 +4219,40 @@
    "_src": "venues"
   },
   {
+   "id": "8cddc945244a865c",
+   "title": "‍SNAIL MAIL (SOLO)",
+   "type": "concert",
+   "date": "2027-03-18",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Timbre Concerts Presents\nSNAIL MAIL (SOLO)",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/snail-mail-solo"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "ea41ebcf449dae70",
    "title": "Bealby Point",
    "type": "concert",
@@ -4206,6 +4276,40 @@
     {
      "name": "Hollywood Theatre",
      "url": "https://www.hollywoodtheatre.ca/events/bealby-point"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "821d3676ff74f0cb",
+   "title": "Yoke Lore",
+   "type": "concert",
+   "date": "2027-03-21",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Presents\nYoke Lore",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/yoke-lore-i25o9"
     }
    ],
    "lat": null,
@@ -5327,6 +5431,38 @@
    "_src": "venues"
   },
   {
+   "id": "23fd9e488083f3f0",
+   "title": "Nat & Alex Wolff",
+   "type": "concert",
+   "date": "2027-01-30",
+   "start": "18:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fox Cabaret",
+   "address": "2321 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Live Nation Concerts presents Nat & Alex Wolff with guests.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Fox Cabaret",
+     "url": "https://www.foxcabaret.com/monthly-calendar-list/2027/natandalexwolff"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "6d4cff20d9dd9266",
    "title": "ROMARE (LIVE)",
    "type": "concert",
@@ -5903,40 +6039,6 @@
    "_src": "venues"
   },
   {
-   "id": "003d5eed8a630fc1",
-   "title": "Rock & Roll FLEA MARKET & Bingo",
-   "type": "concert",
-   "date": "2026-11-30",
-   "start": "19:00",
-   "end": "23:59",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Cobalt",
-   "address": "917 Main St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:00",
-   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
-   "image": null,
-   "sources": [
-    {
-     "name": "The Cobalt",
-     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "c8adf8efd1a7f492",
    "title": "Saint Levant",
    "type": "concert",
@@ -6062,74 +6164,6 @@
     {
      "name": "Malkin Bowl",
      "url": "https://www.malkinbowl.com/upcoming/2027/09/23-tds"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "2dcf0d2ff7c46c2f",
-   "title": "Insomnium & Amorphis",
-   "type": "concert",
-   "date": "2026-11-30",
-   "start": "18:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rickshaw Theatre",
-   "address": "254 E Hastings St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "18:30",
-   "description": "MRG presents\n\nWith Hinayana\n\n$30 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nInsomnium & Amorphis play the Rickshaw this November with support from Hinayana!",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rickshaw Theatre",
-     "url": "https://rickshawtheatre.com/show_listings/insomnium-amorphis/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "8c74f0b37467f85e",
-   "title": "The Meteors",
-   "type": "concert",
-   "date": "2026-12-03",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rickshaw Theatre",
-   "address": "254 E Hastings St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:00",
-   "description": "The Rickshaw presents\n\nWith Billy and The Parole Models, Cryptyds\n\n$28 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nUK Psychobilly rippers, The Meteors take the Rickshaw stage this December with support from Billy and The Parole Models and CRYPTYDS.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rickshaw Theatre",
-     "url": "https://rickshawtheatre.com/show_listings/the-meteors/"
     }
    ],
    "lat": null,
@@ -7229,6 +7263,40 @@
    "_src": "venues"
   },
   {
+   "id": "7393e413629b17cd",
+   "title": "Anna Ash",
+   "type": "concert",
+   "date": "2027-04-14",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:30",
+   "description": "The Rickshaw presents\n\n$20 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nWith her new record ‘Baby Blue' out in the new year; L.A. based singer-songwriter Anna Ash performs live at The Wise Hall this coming April 14th.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rickshaw Theatre",
+     "url": "https://rickshawtheatre.com/show_listings/anna-ash/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "022bb243cddd7231",
    "title": "WAAX - Angel's Mess Tour",
    "type": "concert",
@@ -7320,6 +7388,40 @@
     {
      "name": "Rickshaw Theatre",
      "url": "https://rickshawtheatre.com/show_listings/zegema-beach-records-fest-2027-night-two/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "03753ffc4afc3b8f",
+   "title": "The Meteors",
+   "type": "concert",
+   "date": "2027-05-19",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "The Rickshaw presents\n\nWith Billy and The Parole Models, Cryptyds\n\n$28 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nNEW DATE: Please note that, due to illness, this show has been rescheduled to May 19th, 2027\n\nUK Psychobilly rippers, The Meteors take the Rickshaw stage this May with support from Billy and The Parole Models and CRYPTYDS.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rickshaw Theatre",
+     "url": "https://rickshawtheatre.com/show_listings/the-meteors/"
     }
    ],
    "lat": null,
@@ -7498,142 +7600,6 @@
     "live music"
    ],
    "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "26892c580630c219",
-   "title": "Lunar Sway (Filmmakers in Attendance for Q&A)",
-   "type": "film",
-   "date": "2026-11-30",
-   "start": "18:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Cliff is an eccentric young man looking for love in all the wrong places. When his estranged birth mother, Marg, shows up unexpectedly, they quickly bond, but she has her share of secrets and ulterior motives and is being followed into town by vengeful figure from her past. With Noah Parker, Liza Weil, Douglas Swift, Grace Glowicki, Kaden Connors.\n\nFilmmakers including Nick Butler, Liza Weil, Kaden Connors, Andy Yu, and Aryn Mott in attendance for post-show Q&A.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/lunar-sway/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "d089ea52819d2aa1",
-   "title": "Primetime",
-   "type": "film",
-   "date": "2026-11-30",
-   "start": "21:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Turning the camera's scrutinizing eye back onto \"To Catch a Predator‘s\" journalistic legacy, director Lance Oppenheim‘s (YOU CAN SEE EVERYTHING) PRIMETIME interrogates the slippery boundary between justice and lurid spectacle with crackling style, and an outstanding (if not career-best) performance from Robert Pattinson as the show's legendary host, Chris Hansen. With Merritt Weaver, Skylar Gisondo, Alex Winter, Anna Faris, Phoebe Bridgers.\n\nPRIMETIME (Lance Oppenheim, 2026 / 109 mins / 14A) In 2006, \"To Catch a Predator\" host Chris Hansen sets out to make television history.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/primetime/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "03074791642211f9",
-   "title": "Wicker",
-   "type": "film",
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "When a basket maker constructs a wicker husband for a local fisherwoman, he proves more spectacular than she ever could have imagined. His soulful spirit and unique prowess soon awakens something inside her, setting off a wave of jealousy, fascination and upheaval that threatens the very fabric of her village. With Olivia Colman, Alexander Skarsgård, Peter Dinklage, Elizabeth Debicki, Richard E. Grant.\n\nWICKER (Alex Huston Fischer & Eleanor Wilson, 2026 / 14A / 105 mins) An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/wicker/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "c0755abfd9c83541",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-01",
-   "start": "20:15",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Intrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (LOVELESS, LEVIATHAN), Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times.\n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence. A pressure cooker in cinematic form, MINOTAUR uncovers and indicts the heart of societal darkness with searing clarity. Uniting intimately-drawn performances and stark visual power, this is peerless work from an indisputable master.\n\nMINOTAUR (Andrey Zvyagintsev, 2026 / 145 mins / 14A / Russian w.EST) A high-powered executive's meticulously controlled existence unravels when professional crises, global chaos, and marital betrayal converge, pushing him toward a dangerous breaking point.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/minotaur/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
    "_src": "venues"
   },
   {
@@ -8020,6 +7986,40 @@
     {
      "name": "Rio Theatre",
      "url": "https://riotheatre.ca/movie/9to5-the-story-of-a-movement-special-screening/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
+   "id": "d3db06c5bfdec17f",
+   "title": "Digger",
+   "type": "film",
+   "date": "2026-12-08",
+   "start": "21:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre",
+   "address": "1660 E Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Academy Award-winning filmmaker Alejandro G. Iñárritu (THE REVENANT, BIRDMAN, AMORES PERROS) takes one of the year's \"biggest swings\" with his latest film, DIGGER. An almost unrecognizable Tom Cruise stars as eccentric, wealthy oil tycoon Digger Rockwell (who may be the most powerful man in the world). When his reckless drilling causes a massive environmental disaster—triggering a catastrophic Arctic ice-shelf break that threatens a global tsunami—he embarks on a frantic mission to save the world and convince people he is their savior. With Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg, and Jesse Plemons.\n\nDIGGER (Alejandro G. Iñárritu, 2026 / 128 mins / 14A) The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rio Theatre",
+     "url": "https://riotheatre.ca/movie/digger/"
     }
    ],
    "lat": null,
@@ -8857,6 +8857,38 @@
    "_src": "venues"
   },
   {
+   "id": "22253cbdfa05191c",
+   "title": "Jordan Jensen - The Wet Hug Tour",
+   "type": "stage",
+   "date": "2027-01-08",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre",
+   "address": "1660 E Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "18:00",
+   "description": "Jordan Jensen is a stand-up comedian and actor whose critically acclaimed hour long comedy special, TAKE ME WITH YOU, debuted on Netflix and was praised by Decider as “a winning comedy debut that takes on femininity standards”.\n\nJordan is currently on tour, selling out venues and adding shows by popular demand. She has amassed nearly 2 million followers across her social media platforms and has over 2.5 million views on her YouTube special. Jordan has built a strong digital following alongside her podcasts — co-hosting “Bein’ Ian with Jordan” and hosting her own, \"RIP Jordan Jensen.\"\n\nJordan can be seen in Bradley Cooper's feature IS THIS THING ON? for Searchlight starring Will Arnett and was recently a staff writer on Season 2 of Tom Segura’s Netflix series BAD THOUGHTS. In 2025, Jordan was spotlighted in Deadline's \"The Future Of Funny: 15 Comedians Ready To Break Out In 2025\", following her earlier recognition in Vulture’s “Comedians You Should and Will Know”. She has appeared on The Late Late Show with James Corden, Comedy Central Features, Don’t Tell Comedy, Vice’s Super Maximum Retro Show with Chris Distefano and voiced the lead character in Adult Swim's \"The Elephant\". In 2021, she became the first female comic to win NY’s Funniest Stand-Up Award at the New York Comedy Festival\n\nThursday, January 8\n\nDoors 6:00 pm | Show 7:00 pm *Start times are subject to change. Please arrive on time.\n\nTickets HERE",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rio Theatre",
+     "url": "https://riotheatre.ca/event/jordan-jensen-the-wet-hug-tour/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "ed6db6772f2c5680",
    "title": "Travis Holp: Life After Life Live",
    "type": "other",
@@ -9014,6 +9046,40 @@
    "lon": null,
    "_hints": [],
    "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "efa7c0178dc282ef",
+   "title": "Just Our Heart",
+   "type": "film",
+   "date": "2027-02-04",
+   "start": "18:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre",
+   "address": "1660 E Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "17:15",
+   "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nDoors 5:15 pm l Movie 6:00 pm *Start times subject to change. Please arrive on time\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rio Theatre",
+     "url": "https://riotheatre.ca/movie/just-our-heart-presented-with-maps-canada/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": true,
    "_src": "venues"
   },
   {
@@ -9495,75 +9561,6 @@
    "_hints": [
     "VCT Presents",
     "Film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "08aec0902aee566d",
-   "title": "VSO School of Music Winter Serenade",
-   "type": "concert",
-   "date": "2026-11-30",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver Playhouse",
-   "address": "600 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "18:00",
-   "description": "From Vivaldi and Bach to Miles Davis and John Coltrane, don’t miss out on this community event of powerful and contemplative music, come and celebrate the winter season together!",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/vso-school-of-music-string-ensembles-winter-serenade-nov-30-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Popular Music",
-    "Community"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "6d88995344a13227",
-   "title": "FCM: Escher String Quartet",
-   "type": "concert",
-   "date": "2026-12-01",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver Playhouse",
-   "address": "600 Hamilton St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "18:30",
-   "description": "The Escher String Quartet has received acclaim for its profound musical insight and rare tonal beauty.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/friends-of-chamber-music-escher-string-quartet-dec-1-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Classical"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -10558,6 +10555,7 @@
    "lat": null,
    "lon": null,
    "_hints": [
+    "Children/Family Entertainment",
     "Variety"
    ],
    "_typeFixed": false,
@@ -11674,8 +11672,8 @@
    "_src": "venues"
   },
   {
-   "id": "85b69b4046eab633",
-   "title": "VRS: Lukas Sternath",
+   "id": "102ce9af6bfd697c",
+   "title": "VRS: Arielle Beck",
    "type": "concert",
    "date": "2027-01-24",
    "start": "15:00",
@@ -11691,12 +11689,12 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Audiences have marveled at the freshness of pianists Lukas Sternath’s artistry and his “uncanny gift of communicating through the piano.",
+   "description": "Seventeen-year old Paris-born pianist Arielle Beck is already lauded for her unique sensitivity and artistic maturity.",
    "image": null,
    "sources": [
     {
      "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/vrs-lukas-sternath-jan-24-2027/"
+     "url": "https://vancouvercivictheatres.com/events/vrs-arielle-beck-jan-24-2027/"
     }
    ],
    "lat": null,
@@ -12663,69 +12661,69 @@
    "_src": "venues"
   },
   {
-   "id": "8c24af9790a0bc12",
-   "title": "The Yellow Tie",
-   "type": "film",
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "20:25",
+   "id": "ecb82cf5a8e8ab01",
+   "title": "FCM: Sitkovetsky Trio",
+   "type": "concert",
+   "date": "2027-03-02",
+   "start": "19:30",
+   "end": null,
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
+   "venue": "Vancouver Playhouse",
+   "address": "600 Hamilton St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": null,
-   "description": "Dir. Serge Ioan Celebidachi · 145 min\n\nSeries: Romanian Film Festival\n\nKicking off a mini-festival of Romanian (and Romanian-Canadian) films, all screening for free, this impressive biopic of the renowned (but never recorded — at his insistence) Romanian conductor Sergiu Celibidache was directed by his son.",
+   "doors": "18:30",
+   "description": "Few could fail to be moved by the Sitkovetsky Trio’s tenderness and concentrated intensity.",
    "image": null,
    "sources": [
     {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-yellow-tie/"
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/friends-of-chamber-music-sitkovetsky-trio-mar-2-2027/"
     }
    ],
    "lat": null,
    "lon": null,
    "_hints": [
-    "film"
+    "Classical"
    ],
    "_typeFixed": false,
    "_src": "venues"
   },
   {
-   "id": "9274b87fba1bc739",
-   "title": "The Law School Gang",
-   "type": "film",
-   "date": "2026-12-01",
-   "start": "20:45",
-   "end": "21:59",
+   "id": "a7e94a657dc21b74",
+   "title": "Letterkenny Live",
+   "type": "stage",
+   "date": "2027-03-02",
+   "start": "19:00",
+   "end": null,
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
+   "venue": "Orpheum",
+   "address": "601 Smithe St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Mihaela Aniței · 74 min\n\nSeries: Romanian Film Festival\n\nSeven law students, bound by a strong friendship, face life-changing challenges as they unite to help a colleague's sick daughter, discovering sacrifice, loyalty, and the true meaning of solidarity.",
+   "description": "Letterkenny Live is an all-new original show with never-before-seen sketches and material featuring fan-favorite cast members from the hit series.",
    "image": null,
    "sources": [
     {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-law-school-gang/"
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/letterkenny-live-mar-2-2027/"
     }
    ],
    "lat": null,
    "lon": null,
    "_hints": [
-    "film"
+    "Comedy"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -12952,7 +12950,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Alfred Hitchcock · 105 min\n\nSeries: FRAMEWORK\n\nOne of Hitchcock's most underrated films, The Wrong Man returns to one of his most common themes, the innocent man falsely accused, but the treatment here is stark and soul-searching. Intro by Michael van den Bos (Monday only).",
+   "description": "Dir. Alfred Hitchcock · 105 min\n\nOne of Hitchcock's most underrated films, The Wrong Man returns to one of his most common themes, the innocent man falsely accused, but the treatment here is stark and soul-searching. Intro by Michael van den Bos (Monday only).",
    "image": null,
    "sources": [
     {
@@ -13462,7 +13460,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Andrzej Wajda · 169 min\n\nSeries: Andrzej Wajda 100\n\nThe Promised Land is a furous, dynamic, richly paradoxical epic of the Industrial Revolution and rampaging capitalism worthy of Zola or Dickens, a movie about three young entrepreneurs determined to get rich at any cost.",
+   "description": "Dir. Andrzej Wajda · 169 min\n\nSeries: Andrzej Wajda 100\n\nThe Promised Land is a furious, dynamic, richly paradoxical epic of the Industrial Revolution and rampaging capitalism worthy of Zola or Dickens, a movie about three young entrepreneurs determined to get rich at any cost.",
    "image": null,
    "sources": [
     {
@@ -13496,7 +13494,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Andrzej Wajda · 169 min\n\nSeries: Andrzej Wajda 100\n\nThe Promised Land is a furous, dynamic, richly paradoxical epic of the Industrial Revolution and rampaging capitalism worthy of Zola or Dickens, a movie about three young entrepreneurs determined to get rich at any cost.",
+   "description": "Dir. Andrzej Wajda · 169 min\n\nSeries: Andrzej Wajda 100\n\nThe Promised Land is a furious, dynamic, richly paradoxical epic of the Industrial Revolution and rampaging capitalism worthy of Zola or Dickens, a movie about three young entrepreneurs determined to get rich at any cost.",
    "image": null,
    "sources": [
     {
@@ -13649,7 +13647,7 @@
    "_src": "venues"
   },
   {
-   "id": "b0f90534122f130a",
+   "id": "10005bdc7003dff3",
    "title": "ReFrame: Nuisance Bear",
    "type": "film",
    "date": "2026-12-06",
@@ -20213,74 +20211,6 @@
    "_src": "venues"
   },
   {
-   "id": "4856ffe2913eb68b",
-   "title": "Life Drawing Artist Sessions 2026",
-   "type": "arts",
-   "date": "2026-11-30",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Studio D",
-   "address": "1205 Pinetree Way, Coquitlam",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "LIFE DRAWING ARTIST SESSIONS\n\nNon-Instructional Studio Sessions\n\nLife Drawing at Evergreen Arts are non-instructional sessions intended for artists of all skill levels. We provide the studio space, easels, drawing boards, and undraped models for each session. Focused on the observation and rendering of the human figure, drawing live models in various poses will help hone your eye, enhancing your understanding of proportions and anatomy.\n\nPose schedule and model subject to change per session.\n\nPlease note, art materials & supplies are not supplied for these sessions.\n\nCLASS INFORMATION\n\nMonday Evenings | 6 – 9PM\n\n$15/session suggested donation\n\nAge 18+\n\n**Model schedule available upon request – Please email info@evergreenarts.ca\n\nLIFE DRAWING CODE OF CONDUCT\n\nOur interactions and conduct towards one another hold great significance. As we gather in a shared environment, our aim is to foster an inclusive community that encourages the collective exchange of knowledge, creativity, and artistic expression.\n\nIt is essential to approach ourselves, fellow participants, visitors, and staff with respect, openness, and acceptance, regardless of factors such as ethnicity, gender, gender identity and expression, economic status, sexual orientation, disability, physical appearance, age, national origin, race, and religious identity and/or beliefs. Any form of inappropriate or harassing comments or behaviour, whether in person during a workshop or studio session, or online within Evergreen Cultural Centre, will not be tolerated.\n\nWe must also honour personal boundaries and personal space. It is important to seek consent before touching individuals, their work, or their assistive devices/equipment/animals. Let us practice common courtesy and remain mindful of those around us.\n\nIf you are found to be in violation of the above Code of Conduct, Evergreen Cultural Centre reserves the right to refuse entry or have you leave the workshop with no refunds of entrance fees, booth fees, membership fees, parking fees, rental fees, or any other expenses/payments.\n\nREGISTER ONLINE OR AT THE BOX OFFICE:\n\n604.927.6555 | Open Monday – Saturday, 12 – 5PM",
-   "image": "https://evergreenarts.ca/wp-content/uploads/2026/04/Life-Drawing-Artist-Sessions-small-image_KvcE1gD2-1.tmp",
-   "sources": [
-    {
-     "name": "Evergreen Cultural Centre",
-     "url": "https://evergreenarts.ca/event/life-drawing-artist-sessions/2026-11-30/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Adult Art Program"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "37c11e872e876441",
-   "title": "Voice Over Acting: Intro to Announcing and Acting",
-   "type": "arts",
-   "date": "2026-11-30",
-   "start": "18:15",
-   "end": "21:15",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Evergreen Cultural Centre",
-   "address": "1205 Pinetree Way, Coquitlam",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "INTRO TO VOICE OVER ANNOUNCING AND ACTING\n\nwith Pamela Hammond\n\nThis course is meant for those with little or no experience in the Voice Over Industry.\n\nYou will learn about various Voice Over career paths including TV & Radio Commercials, E-Learning, On Hold Messaging, Creating Characters and Audio Books. Learn requirements for Voice Over Demos, Where To Look For Work, How To Contact Clients, Script Editing & Using the appropriate emotions, Invoicing and Pay Rates and Requirements for setting up a home recording studio. This course includes both lecture and hands on so you must be able to work outside of your comfort zone on the mic. 2 Person voice acting will be included in the 5th class. Microphone and breathing techniques will also be covered as well as how to sound more conversational and personable\n\nCLASS INFORMATION\n\n6-Three Hour Sessions\n\nMonday Evenings, November 02 – December 07\n\nTime: 6:15 – 9:15PM\n\n$170/person\n\nAge 18+\n\nABOUT OUR EDUCATOR\n\nIn 1998 Pamela got her start in voice acting by chance, voicing a short commercial for Global TV. Since then, she has voiced Internationally for TV & Radio Commercials, Animation & Gaming, Jingles, Narration & Documentaries, Corporate Presentations, E-Learning, Social Media Ads and On Hold Messaging. In addition to voice acting, she has also produced spots with a few co-writing credits.\n\nREGISTER ONLINE OR AT THE BOX OFFICE:\n\n604.927.6555 | Open Monday – Saturday, 12 – 5PM",
-   "image": "https://evergreenarts.ca/wp-content/uploads/2026/07/Voice-Over-Acting-small-image_NU38oQtv-1.tmp",
-   "sources": [
-    {
-     "name": "Evergreen Cultural Centre",
-     "url": "https://evergreenarts.ca/event/voice-over-acting/2026-11-30/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Adult Art Program"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "d24e9ced296913d6",
    "title": "Music Series: Sultans of String",
    "type": "rave",
@@ -23037,40 +22967,6 @@
    "_src": "venues"
   },
   {
-   "id": "c38a2b57b7f5d5b4",
-   "title": "Music Series: John Wort Hannam Trio",
-   "type": "concert",
-   "date": "2027-02-06",
-   "start": "19:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Evergreen Cultural Centre",
-   "address": "1205 Pinetree Way, Coquitlam",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "18:30",
-   "description": "JOHN WORT HANNAM TRIO\n\nDoors 6:30PM | Concert 7:30PM\n\nABOUT THE SHOW\n\nJohn Wort Hannam has been on a roots-fueled troubadour journey for over two decades, spinning songwriting gold from the chaff of the lives he encounters and those within his fertile imagination. After twenty plus years, he shows no sign of slowing down, winning the 2023 Canadian Folk Music Award for both Solo Artist and Contemporary Album of the Year. Audiences and critics alike hear something special in his narrative, lyrically driven songs.\n\nJohn Wort Hannam will be joined by upright bass and fiddle players Jason Valleau & Denis Dufresne.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $48 | Seniors: $44 | Students: $19\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
-   "image": "https://evergreenarts.ca/wp-content/uploads/2026/05/Music-Series-John-Wort-Hannam-Duo-small-image_lc3mtoqe.jpg",
-   "sources": [
-    {
-     "name": "Evergreen Cultural Centre",
-     "url": "https://evergreenarts.ca/event/music-series-john-wort-hannam-duo/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Music Series"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "8e4949e3a94142b6",
    "title": "Family Series: Missy D: 1, 2, 3 On y va!",
    "type": "other",
@@ -23940,7 +23836,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Jackson\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT FIRST THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Johnston\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
    "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/The-Lightning-Thief-The-Percy-Jackson-Musical-small-image_avXMC8Gu.jpg",
    "sources": [
     {
@@ -23957,7 +23853,7 @@
    "_src": "venues"
   },
   {
-   "id": "ebb407f25df25ed8",
+   "id": "dfe7ac77fa4ca196",
    "title": "The Lightning Thief: The Percy Jackson Musical",
    "type": "stage",
    "date": "2027-02-26",
@@ -23974,12 +23870,46 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Jackson\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT FIRST THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Johnston\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
    "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/The-Lightning-Thief-The-Percy-Jackson-Musical-small-image_avXMC8Gu.jpg",
    "sources": [
     {
      "name": "Evergreen Cultural Centre",
-     "url": "https://evergreenarts.ca/event/the-lightning-thief-the-percy-jackson-musical/2027-02-26/"
+     "url": "https://evergreenarts.ca/event/the-lightning-thief-the-percy-jackson-musical/2027-02-26/1/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Rental Event"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "ccffefc7308da093",
+   "title": "The Lightning Thief: The Percy Jackson Musical",
+   "type": "stage",
+   "date": "2027-02-26",
+   "start": "20:00",
+   "end": "22:15",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Johnston\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/The-Lightning-Thief-The-Percy-Jackson-Musical-small-image_avXMC8Gu.jpg",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/the-lightning-thief-the-percy-jackson-musical/2027-02-26/2/"
     }
    ],
    "lat": null,
@@ -24008,12 +23938,46 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Jackson\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT FIRST THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Johnston\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
    "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/The-Lightning-Thief-The-Percy-Jackson-Musical-small-image_avXMC8Gu.jpg",
    "sources": [
     {
      "name": "Evergreen Cultural Centre",
      "url": "https://evergreenarts.ca/event/the-lightning-thief-the-percy-jackson-musical/2027-02-27/3/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Rental Event"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "0b1f033e7fa02b80",
+   "title": "The Lightning Thief: The Percy Jackson Musical",
+   "type": "stage",
+   "date": "2027-02-27",
+   "start": "15:00",
+   "end": "17:15",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Johnston\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/The-Lightning-Thief-The-Percy-Jackson-Musical-small-image_avXMC8Gu.jpg",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/the-lightning-thief-the-percy-jackson-musical/2027-02-27/1/"
     }
    ],
    "lat": null,
@@ -24042,7 +24006,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Jackson\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT FIRST THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Johnston\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
    "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/The-Lightning-Thief-The-Percy-Jackson-Musical-small-image_avXMC8Gu.jpg",
    "sources": [
     {
@@ -24093,6 +24057,40 @@
    "_src": "venues"
   },
   {
+   "id": "00e71f9595116906",
+   "title": "The Lightning Thief: The Percy Jackson Musical",
+   "type": "stage",
+   "date": "2027-02-27",
+   "start": "20:00",
+   "end": "22:15",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "THE LIGHTNING THIEF: THE PERCY JACKSON MUSICAL\n\nPresented by Theatrix Youtheatre Society\n\nBook by Joe Tracz\n\nMusic & Lyrics by Rob Rokicki\n\nAdapted from the book The Lightning Thief by Rick Riordan\n\nABOUT THE SHOW\n\nAs the half-blood son of a Greek god, Percy Jackson has newly discovered powers he can’t control, a destiny he doesn’t want, and a mythology textbook’s worth of monsters on his trail. When Zeus’s master lightning bolt is stolen and Percy becomes the prime suspect, he must embark on an epic quest to find the real thief, prevent a war among the gods, and discover what it truly means to be a hero.\n\nFeaturing an electrifying rock score, The Lightning Thief: The Percy Jackson Musical is an action-packed mythical adventure inspired by the best-selling books by Rick Riordan.\n\nDirected by Lauren Hillman\n\nChoreography by Denisa Doftoreanu\n\nMusic Direction by Jayda Grant\n\nStage Management and Technical Design by Emily Martin\n\nSee Who’s Performing:\n\nCast Peter Johnston\n\nCast Nico di Angelo\n\nTHE LIGHTNING THIEF is presented by arrangement with Concord Theatricals.\n\nwww.concordtheatricals.com\n\nABOUT THEATRIX YOUTHEATRE SOCIETY\n\nTheatrix Youtheatre Society is a nonprofit youth theatre company serving the Tri-Cities through classes, school programs, and live productions. The Lightning Thief: The Percy Jackson Musical is the company’s first production of 2027, marking the start of its 36th year.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $28 | Seniors: $23 | Children 12 and Under: $18\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/The-Lightning-Thief-The-Percy-Jackson-Musical-small-image_avXMC8Gu.jpg",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/the-lightning-thief-the-percy-jackson-musical/2027-02-27/2/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Rental Event"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "d4117302c68f50a1",
    "title": "PSWE: Galaxies",
    "type": "concert",
@@ -24122,6 +24120,108 @@
    "lon": null,
    "_hints": [
     "Co-Presentations"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "81848860650420b1",
+   "title": "Life Drawing Artist Sessions",
+   "type": "arts",
+   "date": "2027-03-01",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "LIFE DRAWING ARTIST SESSIONS\n\nNon-Instructional Studio Sessions\n\nLife Drawing at Evergreen Arts are non-instructional sessions intended for artists of all skill levels. We provide the studio space, easels, drawing boards, and undraped models for each session. Focused on the observation and rendering of the human figure, drawing live models in various poses will help hone your eye, enhancing your understanding of proportions and anatomy.\n\nModels and pose formats may vary by session. The last Monday of each month features a long-pose session.\n\nPlease note, art materials & supplies are not supplied for these sessions.\n\nCLASS INFORMATION\n\nMonday Evenings | 6 – 9PM\n\n$18/session suggested donation\n\nAge 18+\n\n**Model schedule available upon request – Please email info@evergreenarts.ca\n\nLIFE DRAWING CODE OF CONDUCT\n\nOur interactions and conduct towards one another hold great significance. As we gather in a shared environment, our aim is to foster an inclusive community that encourages the collective exchange of knowledge, creativity, and artistic expression.\n\nIt is essential to approach ourselves, fellow participants, visitors, and staff with respect, openness, and acceptance, regardless of factors such as ethnicity, gender, gender identity and expression, economic status, sexual orientation, disability, physical appearance, age, national origin, race, and religious identity and/or beliefs. Any form of inappropriate or harassing comments or behaviour, whether in person during a workshop or studio session, or online within Evergreen Cultural Centre, will not be tolerated.\n\nWe must also honour personal boundaries and personal space. It is important to seek consent before touching individuals, their work, or their assistive devices/equipment/animals. Let us practice common courtesy and remain mindful of those around us.\n\nIf you are found to be in violation of the above Code of Conduct, Evergreen Cultural Centre reserves the right to refuse entry or have you leave the workshop with no refunds of entrance fees, booth fees, membership fees, parking fees, rental fees, or any other expenses/payments.\n\nREGISTER ONLINE OR AT THE BOX OFFICE:\n\n604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/Life-Drawing-Artist-Sessions-small-image_LOQ2lsNm-1.tmp",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/life-drawing-artist-sessions-2/2027-03-01/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Adult Art Program"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "b069b926fa603835",
+   "title": "Reimagine & Reinvent: Upcycled Fashion Workshop for Kids",
+   "type": "arts",
+   "date": "2027-03-02",
+   "start": "16:00",
+   "end": "18:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "REIMAGINE & REINVENT: UPCYCLED FASHION FOR KIDS\n\nwith Educator Cyd Eva\n\nGive old clothes a bold new life in this hands-on upcycle fashion workshop for young makers. Participants will learn how to transform pre-loved garments into one-of-a-kind wearable pieces using sewing, hand stitching, embroidery, fabric painting, embellishing, surface design, and creative styling.\n\nGuided by artist and fashion designer Cyd Eva, students will explore colour, pattern, texture, and personal expression while building practical skills in sustainable design and creative reuse. Clothing will be provided, and participants are encouraged to bring a few items of their own to reinvent. With access to sewing machines, a serger, and plenty of support, each student will leave with personalized fashion pieces—and fresh inspiration to keep repairing, remixing, and reimagining their wardrobe.\n\nCLASS INFORMATION | Two Sessions Available!\n\n8 Weeks\n\nTuesday Evenings, January 12 – March 09 | 4 – 6PM\n\n$280/person, includes supplies\n\nAge 9 – 16\n\n8 Weeks\n\nTuesday Evenings, April 13th – June 1st | 4 – 6PM\n\n$280/person, includes supplies\n\nAge 9 – 16\n\nABOUT OUR EDUCATOR\n\nCyd Eva is a queer visual artist, fashion designer, face painter, teacher, dancer, and installation artist based in Coquitlam, BC. She holds a BFA in Visual Art from Simon Fraser University, a Fashion Design degree from Cape Town College of Fashion Design, and has trained in surface pattern design, creative entrepreneurship, and pattern drafting.\n\nREGISTER ONLINE OR AT THE BOX OFFICE:\n\n604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/07/Reimagine-Reinvent-Upcycled-Fashion-Workshop-for-Kids-small-image_xWx2s88I-1.tmp",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/reimagine-reinvent-upcycled-fashion-workshop-for-kids-2/2027-03-02/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Youth Arts Program"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "adcf9eaf737d59d9",
+   "title": "Improv & Acting for Adults | Narrative",
+   "type": "stage",
+   "date": "2027-03-02",
+   "start": "18:30",
+   "end": "20:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "IMPROV: NARRATIVE\n\nwith Michael Charrois\n\nJoin Arts Educator, Michael Charrois, for an evening of improv & acting. This course will take you through the fundamental techniques of Narrative Improv, which essentially involves spontaneous storytelling in a play format. It is commonly presented in a specific style and delves into both comedic and emotional aspects. Narrative improv performances typically have a longer duration compared to short-form or long-form improv, allowing for a more extensive exploration of various feelings and themes.\n\nCLASS INFORMATION\n\nCost: $90\n\nDates (2 sessions):\n\nTuesdays, March 2, 9, 16\n\nTuesdays, June 1, 8, 15\n\nTime: 6:30pm-8:30pm\n\nAges: 18+\n\nLocation: Studio A\n\nABOUT OUR EDUCATOR\n\nMichael Charrois is a professional actor (UBCP/Actra and Equity) with over 30 years of teaching experience. He currently teaches Drama classes for Evergreen Arts, Burnaby’s Shadbolt Centre Community Programs and has taught Continuing Education classes for the Vancouver School Board.\n\nREGISTER ONLINE OR AT THE BOX OFFICE:\n\n604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/11/Improv-Acting-for-Adults-Narrative-small-image_6kc6ZAAq-1.tmp",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/improv-acting-for-adults-narrative-2/2027-03-02/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Adult Art Program"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -24415,6 +24515,38 @@
    "_src": "venues"
   },
   {
+   "id": "299573d45f7707db",
+   "title": "Seafood Adventure: Flavour-Forward Feel-Good Dishes From The Sea (cooking class)",
+   "type": "tours",
+   "date": "2027-03-02",
+   "start": "17:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Dirty Apron",
+   "address": "540 Beatty St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "In this class we seek to help you create that perfect bite that marries the best of texture, flavour and spice - all at once.\n\nLearn to tackle different cooking techniques, textures, and spices with dishes such as our famous Prawn & Scallop Seafood Motoyaki (think Japanese-style Rockefeller), where students will be making a creamy Ponzu Aioli and gratinating right inside a Scallop shell. More textures and spices await when students take on robust Vietnamese flavours with a perfectly roasted Ling Cod and a crispy Vietnamese-style Banh Xeo pancake. And for the finish, Hawaiian Macadamia Nut-crusted Mahi Mahi, Chili Coconut Sauce and Fennel Papaya Salad.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Dirty Apron",
+     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/Adventure-by-the-sea-2026/5.30pm-tue-02-mar-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
    "id": "8d0085552f6452af",
    "title": "Seafood Adventure: Flavour-Forward Feel-Good Dishes From The Sea (cooking class)",
    "type": "tours",
@@ -24534,6 +24666,38 @@
     {
      "name": "The Dirty Apron",
      "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/cincin-2026/5.30pm-mon-01-feb-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
+   "id": "8070cabdd965bf4e",
+   "title": "Sear Sizzle and Flambé: A Bold Three Course Cooking Experience (cooking class)",
+   "type": "tours",
+   "date": "2027-03-01",
+   "start": "17:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Dirty Apron",
+   "address": "540 Beatty St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Roll up your sleeves and get ready for a hands-on cooking class where bold flavours meet harmony and finesse across a stunning three-course menu designed to excite your senses and elevate your kitchen confidence:\nTogarashi Tuna Tataki on an Asian-Style Ponzu Salad, along with Crispy Rice Cakes; followed by a main course of Thai Beef Flat Iron Steak and Drunken Thai Red Chilli Noodle Stir-fry. And for the sweet yet exciting finish, you'll be preparing an Orange & Espelette Chili Cake with Pineapple Flambé.\nWhether you're a curious beginner or a confident home cook, this class will teach you important techniques, surprising flavour combinations, and dishes you’ll crave long after the last bite. Come hungry — leave inspired.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Dirty Apron",
+     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/sear-sizzle-2026/5.30pm-mon-01-mar-2027/"
     }
    ],
    "lat": null,
@@ -24886,38 +25050,6 @@
     {
      "name": "The Dirty Apron",
      "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/catchandchar-2026/5.30pm-thu-18-feb-2027/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "06d499b1c099f108",
-   "title": "Catch and Char! Seafood, Steak - Then Something Sweet (cooking class)",
-   "type": "tours",
-   "date": "2027-01-13",
-   "start": "17:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Dirty Apron",
-   "address": "540 Beatty St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Whether you love to host and entertain guests, or simply love to cook with bold and beautiful flavours - this cooking class is a great way to learn new kitchen tricks and techniques, experience exciting flavour profiles, and most importantly, indulge in a delicious three-course meal that features everything from delicious seafood and juicy meat to a lovely sweet finish: start with perfectly pan-roasted Lingcod with Mushrooms, Miso Ginger Coconut Broth & Fresh Thai Basil , followed by a flavourful Gochujang BBQ Flat-Iron Steak with Sesame-Grilled Kale, Squash and Savoy-Charred Green Onion and Korean-Style Quick Pickles & Daikon. Finally, to top it all off: Our famous Coffee and Bailey's Sticky Toffee Pudding.",
-   "image": null,
-   "sources": [
-    {
-     "name": "The Dirty Apron",
-     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/catchandchar-2026/5.30pm-wed-13-jan-2027/"
     }
    ],
    "lat": null,
@@ -26878,142 +27010,6 @@
    "lon": null,
    "_hints": [],
    "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "3532aab7844f6bfd",
-   "title": "Introduction to Woodworking with Epoxy: Charcuterie Board (Class 2 of 3)",
-   "type": "arts",
-   "date": "2026-11-30",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "This course is for beginners who wish to learn basic woodworking and epoxy usage skills. The knowledge and steps covered in this course can be applied to any future projects of varying scales that combine wood and epoxy.\n\nDuring the process, each student will create their own epoxy and wood combination charcuterie board.\nThis course takes places once a week over three weeks. Each week, students will be guided by our instructor John on the use of numerous woodworking tools, the process in which to prep and pour epoxy, and the finishing stages of the project.\n\nWeek 1 - 6:00pm to 9:00pm\nIntroduction to Woodworking\nStudents will learn how to use the table saw, mitre saw, and brad nailer to create a jig for their epoxy board.\n\nWeek 2 - 6:00pm to 9:00pm\nIntroduction to Epoxy Pouring\nStudents will learn how to mix and pour epoxy, and use the jigs they built in the previous week to start to create their board.\n\nWeek 3 - 6:00pm to 9:00pm\nIntroduction to Finishing\nStudents will cut their block of wood / epoxy into their board and learn how to sand and finish it.\nBy the end of the course, each student will have a functional charcuterie board to take home.\n\nDuration: 9 hours\nProject: 1 wood / epoxy Charcuterie Board\nAll materials are included in the class cost.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6659301"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "2ddc93258674b4d4",
-   "title": "Bandsaw Box Workshop",
-   "type": "arts",
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Learn how to make your own bandsaw box. We will provide the tools, wood and template to help guide you through the process. Once you get the hang of it, you will want to create your own templates and continue to hone your creative bandsaw skills. It is a simple and satisfying project with endless design possibilities. No experience necessary, but WoodLab 102 experience would be an asset.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7312914"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "d31ef8af9054f3ac",
-   "title": "Ceramics Lab Orientation",
-   "type": "arts",
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "18:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "This orientation is designed for individuals who already have ceramics experience and are familiar with the processes and techniques involved in working with clay.\nAs an experienced potter, you are already aware of the importance of cleanliness, organization, and respect for shared studio space. We will go over specific guidelines for maintaining a tidy work area, proper storage of materials, and cleaning up after your session.\nThe orientation will also provide an overview of our studio policies and procedures. We will discuss studio hours, studio access protocols, and any additional rules specific to our ceramics studio.\nUnderstanding these policies will ensure that everyone enjoys fair and equal access to our resources.\nLastly, we will briefly cover any additional resources available to you, such as access to specialized tools, equipment, or kiln firing schedules.\nAfter this orientation, you can either sign up for membership to use the space as many time as you like in the month, or access it on a drop-in basis. Non-members will have the option of working in the studio on the same evening immediately following the orientation.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327769"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "ec269b06bbc7a47d",
-   "title": "3D Modeling 101 with Fusion 360",
-   "type": "arts",
-   "date": "2026-12-01",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "3D modelling is an essential tool for product design, ideation and design communication. When partnered with digital fabrication tools like 3D Printing and CNC machining, it can be used to rapidly transform a computer model into the real thing.\n\nLearn the basics of 3D modeling using Autodesks Fusion360. Hands-on project based exercises will provide the skills necessary to develop basic knowledge of environment management, 3D modeling, assembly connections and other Fusion 360 skills.\n\nDesign a desktop lamp, attach a canvas of the lampshade profile, create a parametric solid model of the lampshade and stem, create a sculpted free form body of the stand, assemble the lamp, create orthographic drawings, and export an STL file of a component which can be 3D printed.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327739"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
    "_src": "venues"
   },
   {
@@ -30451,6 +30447,40 @@
    "_src": "venues"
   },
   {
+   "id": "870658b6a212ab20",
+   "title": "Next-Step Tablet Inkle Weaving Workshop",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": "09:30",
+   "end": "13:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Baaad Anna's",
+   "address": "2667 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "Baaad Anna's",
+     "url": "https://baaadannas.com/classes/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "4b244311b9cb962f",
    "title": "First Raglan Sweater Class 5/5",
    "type": "arts",
@@ -31613,6 +31643,108 @@
    "date": "2027-02-27",
    "start": "09:30",
    "end": "12:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Baaad Anna's",
+   "address": "2667 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "Baaad Anna's",
+     "url": "https://baaadannas.com/classes/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "207c99d58d508a57",
+   "title": "Beginner Crochet 1/1",
+   "type": "arts",
+   "date": "2027-02-28",
+   "start": "10:00",
+   "end": "12:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Baaad Anna's",
+   "address": "2667 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "Baaad Anna's",
+     "url": "https://baaadannas.com/classes/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "4b1e291283ab1619",
+   "title": "Beginner Hat On the C Train 1/2",
+   "type": "arts",
+   "date": "2027-02-28",
+   "start": "14:00",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Baaad Anna's",
+   "address": "2667 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "Baaad Anna's",
+     "url": "https://baaadannas.com/classes/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "16b509b4bfbdfd80",
+   "title": "Top Down Adult Sock Class 1/3",
+   "type": "arts",
+   "date": "2027-03-01",
+   "start": "18:00",
+   "end": "20:00",
    "endDate": null,
    "overnight": false,
    "multiDay": false,

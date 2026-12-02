@@ -372,11 +372,11 @@
  },
  "https://rickshawtheatre.com/show_listings/the-meteors/": {
   "v": 1,
-  "at": "2026-11-30T06:12:47.222Z",
-  "date": "2026-12-03",
+  "at": "2026-12-02T08:01:35.863Z",
+  "date": "2027-05-19",
   "start": "19:00",
   "doors": "19:00",
-  "description": "UK Psychobilly rippers, The Meteors take the Rickshaw stage this December with support from Billy and The Parole Models and CRYPTYDS.",
+  "description": "NEW DATE: Please note that, due to illness, this show has been rescheduled to May 19th, 2027\n\nUK Psychobilly rippers, The Meteors take the Rickshaw stage this May with support from Billy and The Parole Models and CRYPTYDS.",
   "price": "$28 +S/C adv",
   "ages": "+19 (with 2 pieces of govt issued ID)",
   "presenter": "The Rickshaw presents"
@@ -3599,5 +3599,76 @@
    "closed": [],
    "address": "Olympic Village Square Milton Wong Plaza"
   }
+ },
+ "https://www.hollywoodtheatre.ca/events/vincen-garcia": {
+  "v": 2,
+  "at": "2026-12-02T08:01:28.199Z",
+  "date": "2027-02-14",
+  "start": "20:00",
+  "doors": "19:00",
+  "description": "MODO-LIVE, The Infidels Jazz present...\nVINCEN GARCÍA\nVincen García is one of the most exciting contemporary bass players on the international funk and jazz scene. Having performed alongside artists such as Cory Wong, Steve Vai, Nuno Bettencourt and Candy Dulfer, he has built a strong international following through extensive touring across Europe, North America, Latin America and Asia, including appearances at Montreux Jazz Festival, North Sea Jazz and Jazz in Marciac."
+ },
+ "https://www.hollywoodtheatre.ca/events/snail-mail-solo": {
+  "v": 2,
+  "at": "2026-12-02T08:01:28.199Z",
+  "date": "2027-03-18",
+  "start": "20:00",
+  "doors": "19:00",
+  "description": "Timbre Concerts Presents\nSNAIL MAIL (SOLO)"
+ },
+ "https://www.hollywoodtheatre.ca/events/yoke-lore-i25o9": {
+  "v": 2,
+  "at": "2026-12-02T08:01:28.199Z",
+  "date": "2027-03-21",
+  "start": null,
+  "doors": null,
+  "description": "MRG Presents\nYoke Lore"
+ },
+ "https://rickshawtheatre.com/show_listings/anna-ash/": {
+  "v": 1,
+  "at": "2026-12-02T08:01:35.863Z",
+  "date": "2027-04-14",
+  "start": "19:30",
+  "doors": "19:30",
+  "description": "With her new record ‘Baby Blue' out in the new year; L.A. based singer-songwriter Anna Ash performs live at The Wise Hall this coming April 14th.",
+  "price": "$20 +S/C adv",
+  "ages": "+19 (with 2 pieces of govt issued ID)",
+  "presenter": "The Rickshaw presents"
+ },
+ "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351189": {
+  "v": 1,
+  "at": "2026-12-02T08:01:39.115Z",
+  "description": "Academy Award-winning filmmaker Alejandro G. Iñárritu (THE REVENANT, BIRDMAN, AMORES PERROS) takes one of the year's \"biggest swings\"  with his latest film, DIGGER. An almost unrecognizable Tom Cruise stars as eccentric, wealthy oil tycoon Digger Rockwell (who may be the most powerful man in the world). When his reckless drilling causes a massive environmental disaster—triggering a catastrophic Arctic ice-shelf break that threatens a global tsunami—he embarks on a frantic mission to save the world and convince people he is their savior. With Riz Ahmed, John Goodman, Sandra Hüller, Michael Stuhlbarg, and Jesse Plemons.\n\nDIGGER (Alejandro G. Iñárritu, 2026 / 128 mins / 14A) The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything."
+ },
+ "https://riotheatre.ca/wp-json/wp/v2/barker_event/351458": {
+  "v": 1,
+  "at": "2026-12-02T08:01:39.115Z",
+  "description": "Jordan Jensen is a stand-up comedian and actor whose critically acclaimed hour long comedy special, TAKE ME WITH YOU, debuted on Netflix and was praised by Decider as “a winning comedy debut that takes on femininity standards”.\n\nJordan is currently on tour, selling out venues and adding shows by popular demand. She has amassed nearly 2 million followers across her social media platforms and has over 2.5 million views on her YouTube special. Jordan has built a strong digital following alongside her podcasts — co-hosting “Bein’ Ian with Jordan” and hosting her own, \"RIP Jordan Jensen.\"\n\nJordan can be seen in Bradley Cooper's feature IS THIS THING ON? for Searchlight starring Will Arnett and was recently a staff writer on Season 2 of Tom Segura’s Netflix series BAD THOUGHTS. In 2025, Jordan was spotlighted in Deadline's \"The Future Of Funny: 15 Comedians Ready To Break Out In 2025\", following her earlier recognition in Vulture’s “Comedians You Should and Will Know”. She has appeared on The Late Late Show with James Corden, Comedy Central Features, Don’t Tell Comedy, Vice’s Super Maximum Retro Show with Chris Distefano and voiced the lead character in Adult Swim's \"The Elephant\". In 2021, she became the first female comic to win NY’s Funniest Stand-Up Award at the New York Comedy Festival\n\nThursday, January 8\n\nDoors 6:00 pm | Show 7:00 pm *Start times are subject to change. Please arrive on time.\n\nTickets HERE"
+ },
+ "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351509": {
+  "v": 1,
+  "at": "2026-12-02T08:01:39.115Z",
+  "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nDoors 5:15 pm l Movie 6:00 pm *Start times subject to change. Please arrive on time\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance."
+ },
+ "https://vancouvercivictheatres.com/events/vrs-arielle-beck-jan-24-2027/": {
+  "v": 1,
+  "at": "2026-12-02T08:01:51.182Z",
+  "start": "15:00",
+  "doors": null,
+  "performances": []
+ },
+ "https://vancouvercivictheatres.com/events/friends-of-chamber-music-sitkovetsky-trio-mar-2-2027/": {
+  "v": 1,
+  "at": "2026-12-02T08:01:51.182Z",
+  "start": "19:30",
+  "doors": "18:30",
+  "performances": []
+ },
+ "https://vancouvercivictheatres.com/events/letterkenny-live-mar-2-2027/": {
+  "v": 1,
+  "at": "2026-12-02T08:01:51.182Z",
+  "start": "19:00",
+  "doors": null,
+  "performances": []
  }
 }

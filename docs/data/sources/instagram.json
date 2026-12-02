@@ -1,12 +1,46 @@
 {
  "id": "instagram",
  "name": "Instagram",
- "lastAttempt": "2026-12-01T05:57:07.341Z",
- "lastSuccess": "2026-12-01T05:57:07.341Z",
+ "lastAttempt": "2026-12-02T08:02:21.797Z",
+ "lastSuccess": "2026-12-02T08:02:21.797Z",
  "status": "ok",
  "count": 944,
- "message": "OCR: 51 recent slide(s); 0 read now, 51 from earlier runs; 25 recent post(s) without a clear date: listed under \"Check post for details\"",
+ "message": "OCR: 50 recent slide(s); 0 read now, 50 from earlier runs; 24 recent post(s) without a clear date: listed under \"Check post for details\"",
  "events": [
+  {
+   "id": "fc90822fe9a8abbc",
+   "title": "3 DAYS LEFT FOR ONE OF THE BEST NIGHTS AT SAGA FRIDAYS 🌙",
+   "type": "other",
+   "date": "2026-12-04",
+   "start": "22:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "aura.granville · 1180 Granville St",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "3 DAYS LEFT FOR ONE OF THE BEST NIGHTS AT SAGA FRIDAYS 🌙\npyramido_music comes in for 1 night only to make this Friday something special. Are you gonna miss it?\n\n🎧 Resident sound: pimozz.oficial (pitz_98 & fabiandemoss11)\n\n🤫 And he’s only surprise #1. The rest you’ll see on Friday.\n\n🕺 FRI DEC 4 · 10:30 PM · 19+\n📍 aura.granville · 1180 Granville St\n🎟️ Tickets → link in bio · vancom.events\n\nSee you at SAGA FRIDAYS ❤️‍🔥🌴\n\n#sagafridays #afrolatinhouse #afrohouse #vancouvernightlife yvrnightlife",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vancom.events",
+     "url": "https://www.instagram.com/p/DgbK4JHAAeb/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:vancom.events"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
   {
    "id": "05f6d98ac67c7ca9",
    "title": "This week’s lineup comes with a special guest: JOESTAR. ❤️‍🔥",
@@ -280,40 +314,6 @@
    "_src": "instagram"
   },
   {
-   "id": "cc4d15101a316a1b",
-   "title": "BAILA O MUERE, BICHOTA 💀🔥",
-   "type": "rave",
-   "date": "2026-10-31",
-   "start": "21:00",
-   "end": "04:00",
-   "endDate": "2026-11-01",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "BAILA O MUERE, BICHOTA 💀🔥\nEl reggaetón no perdona… ni en Halloween 👹🎃\n\nVancouver’s sexiest Latin Halloween at Aura Nightclub💃🏻🔥🕷\n\n🕸 AURA · 1180 Granville St\n📅 SAT OCT 31 · ⏰ 9PM–4AM\n\nCome dressed to dance… and leave with someone 😈\nDon’t WAIT, tickets won’t last ⏳\n🎫 TICKETS & GUESTLIST 🔗 LINK IN BIO\n.\n.\n.\n.\n💸 GET PAID TO PARTY! 🥳🔥\n🤑 Get paid for every friend check-in\n🍾 Earn FREE drinks + bottle rewards\n🎉 Help organize & promote our events\n\n📲 READY TO JOIN?\n👉 APPLY IN BIO — vancom.events 🔗",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vancom.events",
-     "url": "https://www.instagram.com/p/DeLMlv2gZvb/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "instagram:vancom.events"
-   ],
-   "_typeFixed": false,
-   "_src": "instagram"
-  },
-  {
    "id": "e685989f154fbd05",
    "title": "VRC PRESENTS: Nightfall 🌙🥀",
    "type": "rave",
@@ -556,6 +556,74 @@
     "usually:rave"
    ],
    "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "960b9c3921613996",
+   "title": "EDGAR CAL",
+   "type": "rave",
+   "date": "2026-12-26",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "EDGAR CAL\nVANTEK — 7 YEAR ANNIVERSARY\n\nEdgar Cal has brought much more than his musical experience to the collective. His dedication, generosity and constant support have made him an invaluable part of Vantek, both on and off the dancefloor.\n\nDecember 26 · 3 Stages\n7 YEAR ANNIVERSARY 🖤",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/DgbOLElmMog/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:vantekgroup"
+   ],
+   "_typeFixed": true,
+   "_src": "instagram"
+  },
+  {
+   "id": "c912855d74fdd3e8",
+   "title": "VANTEK × LULLABY",
+   "type": "rave",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "VANTEK × LULLABY\nDECEMBER 5\n\nThis Saturday, we return to Lullaby to curate a room as part of TAKE ME TO THE UNDERGROUND 002.\n\nFor this edition, we bring together four artists whose selections reflect our approach to techno and our commitment to underground electronic music culture.\n\nMARIST · PØPU · DAVID ALCANIZ · DEVONN\n\nDecember 5 · Secret Downtown Location\n\n🎟️ Secure your tickets before the next price increase. Link in bio.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/Dga7CjxEhrW/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:vantekgroup"
+   ],
+   "_typeFixed": true,
    "_src": "instagram"
   },
   {
@@ -1126,74 +1194,6 @@
     {
      "name": "Instagram @vantekgroup",
      "url": "https://www.instagram.com/p/DfDx2DTGV76/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "instagram:vantekgroup"
-   ],
-   "_typeFixed": true,
-   "_src": "instagram"
-  },
-  {
-   "id": "893607e5480e1005",
-   "title": "CHRIS LIEBING",
-   "type": "rave",
-   "date": "2026-11-07",
-   "start": null,
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "CHRIS LIEBING\nNOVEMBER 7\n\nChris Liebing returns to Vancouver this November for a 3-hour extended set.\n\nWith more than three decades behind the decks, Liebing has built a lasting presence in techno through his DJing, production and CLR label.\n\nJoining him are Son Of Magnus and Night Format.\n\nChris Liebing · Son Of Magnus · Night Format\n\n🎟 Tickets on RA\n\n🎥 nube.filmmaking",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vantekgroup",
-     "url": "https://www.instagram.com/reel/DfBawrDBKLA/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "instagram:vantekgroup"
-   ],
-   "_typeFixed": true,
-   "_src": "instagram"
-  },
-  {
-   "id": "944186569731ff0d",
-   "title": "VANTEK × FOG × LIVID — MAIN ROOM",
-   "type": "rave",
-   "date": "2026-10-31",
-   "start": "22:00",
-   "end": "10:00",
-   "endDate": "2026-11-01",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "VANTEK × FOG × LIVID — MAIN ROOM\nHALLOWEEN • OCTOBER 31\n\nVANTEK × FOG × LIVID take over the MAIN ROOM this Saturday for Halloween.\n\nLIVID starts the night with driving techno, groove and high-energy sounds before handing it over to VANTEK × FOG for a deeper late-night direction.\n\nOlga Korol closing the weekend with a special vinyl set.\n\nJokesonyou • Polka • Rorganic • Job Salazar • Carmen • Fizch • Olga Korol\n\nLIVID → VANTEK × FOG\nONE MAIN ROOM. 10 PM – 10 AM.\n\n🎟 Tickets on RA",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vantekgroup",
-     "url": "https://www.instagram.com/p/DfAksbMEi2v/"
     }
    ],
    "lat": null,
@@ -32113,6 +32113,15 @@
  ],
  "posts": [
   {
+   "id": "18113487512201180",
+   "account": "yvrunderground",
+   "url": "https://www.instagram.com/p/Dgbb4Mym4Lx/",
+   "posted": "2026-12-01",
+   "text": "spacecrashechoes at greenautomusic . . 01/11/2026 . . #yvrunderground #yvrmusic #vancouvermusicscene #localmusicscene #yvrshows",
+   "caption": "spacecrashechoes at greenautomusic\n.\n.\n01/11/2026\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
+   "reason": "no date written"
+  },
+  {
    "id": "18123626210068854",
    "account": "vantekgroup",
    "url": "https://www.instagram.com/p/DgYXdYRBnWK/",
@@ -32126,8 +32135,8 @@
    "account": "vancouverislame",
    "url": "https://www.instagram.com/p/DgY78adFVJe/",
    "posted": "2026-11-30",
-   "text": "I know, the design is obnoxious, but gotta start getting into the festive spirit 🎄🎄🎅 . . . . . #vancouverevents #vancouveractivities #thingstodoinvancouver #vancouverliving",
-   "caption": "I know, the design is obnoxious, but gotta start getting into the festive spirit 🎄🎄🎅\n.\n.\n.\n.\n.\n#vancouverevents #vancouveractivities #thingstodoinvancouver #vancouverliving",
+   "text": "Somehow its already December. Enjoy your last concerts of 2026!🎄🎄🎅 . . . . . #vancouverevents #vancouveractivities #thingstodoinvancouver #vancouverliving",
+   "caption": "Somehow its already December. Enjoy your last concerts of 2026!🎄🎄🎅\n.\n.\n.\n.\n.\n#vancouverevents #vancouveractivities #thingstodoinvancouver #vancouverliving",
    "reason": "no date written"
   },
   {
@@ -32254,7 +32263,7 @@
    "posted": "2026-11-20",
    "text": "Join us for an unforgettable night of scintillating fun, festive flair, and hot performances. Burlyesque brings you the best all-male revue, sizzling brighter than Rudolph's nose and packed tighter than Santa's sack. Mov",
    "caption": "Join us for an unforgettable night of scintillating fun, festive flair, and hot performances. Burlyesque brings you the best all-male revue, sizzling brighter than Rudolph's nose and packed tighter than Santa's sack. Move over, ladies—it's your night to sit back, relax, and enjoy the view.\n______\nWant your poster here? Use our submission form! Link in bio.\n\nThe provided caption is submitted and does not necessarily represent TWIV.\n\nAll posters have been declared to be human made upon submission.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
-   "reason": "no clear date heading on the slides"
+   "reason": "no date written"
   },
   {
    "id": "18122884333763119",
@@ -32317,24 +32326,6 @@
    "posted": "2026-11-18",
    "text": "lonelycrowdband at victorysquarestudios . . 23/10/2026 . . #yvrunderground #yvrmusic #vancouvermusicscene #localmusicscene #yvrshows",
    "caption": "lonelycrowdband at victorysquarestudios\n.\n.\n23/10/2026\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
-   "reason": "no date written"
-  },
-  {
-   "id": "18116680834852163",
-   "account": "vantekgroup",
-   "url": "https://www.instagram.com/p/Df3KyqGmt3H/",
-   "posted": "2026-11-17",
-   "text": "30K FOLLOWERS. 🖤 30,000 people choosing to follow, show up, dance, share and be part of Vantek. To celebrate, we want to give something back. → Follow vantekgroup → Like this post → Tag a friend + share your favourite V",
-   "caption": "30K FOLLOWERS. 🖤\n\n30,000 people choosing to follow, show up, dance, share and be part of Vantek.\n\nTo celebrate, we want to give something back.\n\n→ Follow vantekgroup \n→ Like this post\n→ Tag a friend + share your favourite Vantek memory in the comments\n→ Share this post to your Story\n\nEach comment = 1 entry. Tag a different friend and share a different memory for another entry.\n\nWe’ll choose 10 winners, and each will receive:\n\n1 Vantek T-shirt + 1 FREE TICKET to see John 00 Fleming on November 28.\n\n10 T-shirts. 10 tickets.\n\nWinners announced November 24.\n\nThank you for being part of Vantek and for helping us reach 30K. 🖤",
-   "reason": "more than one date"
-  },
-  {
-   "id": "18418281379082080",
-   "account": "thisweekinvan",
-   "url": "https://www.instagram.com/p/Df3VbuNIyDc/",
-   "posted": "2026-11-17",
-   "text": "Your calendar is here! 🎵Chronic Fatigue - Steroids🎵 chronic.fatigue.band _______ For events with \"Location TBA\" or \"Secret Location\" please check the event organizer’s social media channels and ticket page for details.",
-   "caption": "Your calendar is here! \n\n🎵Chronic Fatigue - Steroids🎵 chronic.fatigue.band\n_______\nFor events with \"Location TBA\" or \"Secret Location\" please check the event organizer’s social media channels and ticket page for details. As always, respect the organizer's requests for privacy.\n\nSee a pink event? These are a perk of our promotions and partnerships. They're a lil' pop of colour to let their events stand out.\n\nPaid promotions help us maintain this free calendar. If you'd like to get your poster on our feed, visit twiv.ca/promotewithus.\nLink in bio!\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
    "reason": "no date written"
   }
  ]
