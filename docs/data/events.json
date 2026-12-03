@@ -9528,7 +9528,7 @@
   {
    "id": "a183736fe98aad4c",
    "title": "Legacy @ Celebrities",
-   "type": "other",
+   "type": "concert",
    "date": "2026-12-03",
    "start": "21:00",
    "end": null,
@@ -9553,7 +9553,8 @@
    ],
    "lat": 49.27942,
    "lon": -123.12994,
-   "priceLabel": null
+   "priceLabel": null,
+   "typeCorrected": true
   },
   {
    "id": "9828341fa9421b46",
