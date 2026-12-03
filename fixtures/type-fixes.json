@@ -137,6 +137,16 @@
    "url": "https://www.songkick.com/concerts/43539316-legacy-at-celebrities?utm_medium=organic&utm_source=microformat",
    "expected": "concert",
    "added": "2026-12-03"
+  },
+  {
+   "title": "Paint Nite: Winter Visitors Birch Forest",
+   "description": null,
+   "hints": [],
+   "venue": "Canadian Brewhouse",
+   "source": "tavily",
+   "url": "https://www.paintnite.com/events/10371637",
+   "expected": "arts",
+   "added": "2026-12-03"
   }
  ]
 }

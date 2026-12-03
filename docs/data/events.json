@@ -15738,7 +15738,7 @@
   {
    "id": "ea1153a1c45f63c1",
    "title": "Paint Nite: Winter Visitors Birch Forest",
-   "type": "other",
+   "type": "arts",
    "date": "2026-12-05",
    "start": "13:00",
    "end": "15:00",
@@ -15768,7 +15768,8 @@
    ],
    "lat": 49.17762,
    "lon": -123.12371,
-   "priceLabel": "$45"
+   "priceLabel": "$45",
+   "typeCorrected": true
   },
   {
    "id": "a024c18dc3b24373",
