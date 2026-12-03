@@ -11804,7 +11804,7 @@
   {
    "id": "812ca4c8e742c202",
    "title": "Vietnamese Street Food: Rolls and Lemongrass Chicken",
-   "type": "other",
+   "type": "tours",
    "date": "2026-12-04",
    "start": "18:00",
    "end": "20:00",
@@ -11834,7 +11834,8 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$159.99"
+   "priceLabel": "$159.99",
+   "typeCorrected": true
   },
   {
    "id": "1e6a705c08c903a1",
