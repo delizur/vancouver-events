@@ -1,12 +1,46 @@
 {
  "id": "instagram",
  "name": "Instagram",
- "lastAttempt": "2026-12-02T08:02:21.797Z",
- "lastSuccess": "2026-12-02T08:02:21.797Z",
+ "lastAttempt": "2026-12-03T12:45:15.518Z",
+ "lastSuccess": "2026-12-03T12:45:15.518Z",
  "status": "ok",
- "count": 944,
- "message": "OCR: 50 recent slide(s); 0 read now, 50 from earlier runs; 24 recent post(s) without a clear date: listed under \"Check post for details\"",
+ "count": 943,
+ "message": "OCR: 49 recent slide(s); 0 read now, 49 from earlier runs; 24 recent post(s) without a clear date: listed under \"Check post for details\"",
  "events": [
+  {
+   "id": "469fb4ea1acb1661",
+   "title": "Direct from LA. pyramido_music lands at SAGA FRIDAYS. ☀️🔥",
+   "type": "other",
+   "date": "2026-12-04",
+   "start": "22:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "aura.granville · 1180 Granville St",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Direct from LA. pyramido_music lands at SAGA FRIDAYS. ☀️🔥\nSave your Friday. Pyramido takes saga.yvr for 1 night only.\n\n🎧pimozz.oficial pitz_98 fabiandemoss11\nAnd that’s not everything... A few more surprises waiting 🔥\n\n🕺 FRI DEC 4 · 10:30 PM · 19+\n📍 aura.granville · 1180 Granville St\n🎫 Tickets → link in bio · vancom.events\n\nSecure your ticket today. Friday’s gonna be fire. ❤️‍🔥\n\n#pyramido #afrolatinhouse #afrohouse #vancouvernightlife #yvrnightlife",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vancom.events",
+     "url": "https://www.instagram.com/reel/Dgdtk-fgmzn/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:vancom.events"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
   {
    "id": "fc90822fe9a8abbc",
    "title": "3 DAYS LEFT FOR ONE OF THE BEST NIGHTS AT SAGA FRIDAYS 🌙",
@@ -280,40 +314,6 @@
    "_src": "instagram"
   },
   {
-   "id": "3df2317e5de86b8d",
-   "title": "Fridays at AURA just found their sound ✨",
-   "type": "rave",
-   "date": "2026-10-16",
-   "start": "22:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "AURA aura.granville · 1180 Granville St, Vancouver",
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "22:30",
-   "description": "Fridays at AURA just found their sound ✨\n\nSAGA FRIDAYS — Afro-Latin House, all night long. Deep, warm grooves, Latin percussion and drops that keep the floor moving till close. Paradise every Friday, right on Granville St. 🌴🌙\n\n🎧 RESIDENT DJs: PIMOZZ pimozz.oficial — fabiandemoss11 & pitz_98\n\n📅 LAUNCH NIGHT · FRIDAY OCT 16 — then every Friday\n📍 AURA aura.granville · 1180 Granville St, Vancouver\n🕙 Doors 10:30 PM · 19+\n🍹 $5 drink specials all night\n🎟️ Guestlist: link in bio · Promoter: freddy_0007\n\n#SAGAFridays #AfroLatinHouse #AfroHouse #LatinHouse #HouseMusic #VancouverNightlife #YVRNightlife #VancouverEvents #GranvilleStreet #FridayNightVancouver",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vancom.events",
-     "url": "https://www.instagram.com/p/DeNyupLFAIY/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "instagram:vancom.events"
-   ],
-   "_typeFixed": false,
-   "_src": "instagram"
-  },
-  {
    "id": "e685989f154fbd05",
    "title": "VRC PRESENTS: Nightfall 🌙🥀",
    "type": "rave",
@@ -556,6 +556,74 @@
     "usually:rave"
    ],
    "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "772b0db33c031533",
+   "title": "KISH",
+   "type": "rave",
+   "date": "2026-12-26",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "KISH\nVANTEK — 7 YEAR ANNIVERSARY\n\nKish is one of the most talented artists in Vancouver’s scene today, bringing a distinct musical perspective to the dancefloor with a sound rooted in hypnotic and deep techno. We’re excited to have him join us for this celebration.\n\nDecember 26 · 3 Stages\n7 YEAR ANNIVERSARY 🖤",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/DgdyxcbkhML/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:vantekgroup"
+   ],
+   "_typeFixed": true,
+   "_src": "instagram"
+  },
+  {
+   "id": "929c14e5b02d24e1",
+   "title": "CLØCKED IN [LIVE]",
+   "type": "rave",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "CLØCKED IN [LIVE]\nDECEMBER 5\nVANTEK’s first all-live, improvised night curated by Carmen, inviting pillars of Vancouver’s underground: ephemeral objects, IHA, Laine, and $40 Lawn Chair. For 6 hours, they will be improvising together on hardware, traversing tempos and genres. The set is built in real time from instinct and chance.\n\n$40 Lawn Chair is making their a/v debut, and will be improvising with live analog visuals. This will also be Carmen’s last show at VANTEK. Lovers of textural, deep techno and hardware aficionados , do not miss this rare opportunity.\n\n🔊 Powered by synesthesia_sound_system\n\n🎟️ Tickets on RA\n\n🎥 agimat.iha",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/reel/DgdTf8DTCG-/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:vantekgroup"
+   ],
+   "_typeFixed": true,
    "_src": "instagram"
   },
   {
@@ -1092,108 +1160,6 @@
     {
      "name": "Instagram @vantekgroup",
      "url": "https://www.instagram.com/p/DfQcM75mkZh/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "instagram:vantekgroup"
-   ],
-   "_typeFixed": true,
-   "_src": "instagram"
-  },
-  {
-   "id": "ddff0bfe9b793db2",
-   "title": "DJ SWISHA",
-   "type": "rave",
-   "date": "2026-11-13",
-   "start": null,
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "DJ SWISHA\nNOVEMBER 13\n\nDJ Swisha brings his fast-paced mix of footwork, juke, jungle and club music to Vancouver this November.\n\nDJ Swisha · Deluge · Kraang · Mozya · Star Girl\n\nNovember 13 · Vancouver\n🎟 Tickets on RA\n\n🎥 nube.filmmaking",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vantekgroup",
-     "url": "https://www.instagram.com/reel/DfGWkQthAVv/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "instagram:vantekgroup"
-   ],
-   "_typeFixed": true,
-   "_src": "instagram"
-  },
-  {
-   "id": "056927cc5a373e22",
-   "title": "HALLOWEEN 2026",
-   "type": "rave",
-   "date": "2026-10-30",
-   "start": null,
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "HALLOWEEN 2026\nOCTOBER 30 + 31\n\nThe full timetable is here.\n\nSave this post, plan your night and get ready for Halloween. 🎃\n\n🎟 Tickets on RA - ALMOST GONE",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vantekgroup",
-     "url": "https://www.instagram.com/p/DfF0Mpnkspc/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "instagram:vantekgroup"
-   ],
-   "_typeFixed": true,
-   "_src": "instagram"
-  },
-  {
-   "id": "a7f5c026897332fb",
-   "title": "DJ STINGRAY 313",
-   "type": "rave",
-   "date": "2026-11-14",
-   "start": null,
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "DJ STINGRAY 313\nNOVEMBER 14\n\nDJ Stingray 313 returns to Vancouver this November, bringing his fast-paced blend of electro and techno.\n\nA night built around sharp electro, raw techno and high-energy sounds, with DJ Hockey, Njoki Njoki and NOTEVENDOWN joining the lineup.\n\nDJ Stingray 313 · DJ Hockey · Njoki Njoki · NOTEVENDOWN\n\n🎟 Tickets on RA",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vantekgroup",
-     "url": "https://www.instagram.com/p/DfDx2DTGV76/"
     }
    ],
    "lat": null,
@@ -32113,6 +32079,15 @@
  ],
  "posts": [
   {
+   "id": "18134819881699713",
+   "account": "vantekgroup",
+   "url": "https://www.instagram.com/p/DgdDxNhmuU-/",
+   "posted": "2026-12-02",
+   "text": "TUNNEL RAVES — THROUGH THE WINTER? Last summer, we had some unforgettable nights in the tunnel. Now we’re thinking about bringing them back through the colder months. Should we keep going? Let us know below. 👇",
+   "caption": "TUNNEL RAVES — THROUGH THE WINTER?\n\nLast summer, we had some unforgettable nights in the tunnel. Now we’re thinking about bringing them back through the colder months.\n\nShould we keep going?\n\nLet us know below. 👇",
+   "reason": "no date written"
+  },
+  {
    "id": "18113487512201180",
    "account": "yvrunderground",
    "url": "https://www.instagram.com/p/Dgbb4Mym4Lx/",
@@ -32127,7 +32102,7 @@
    "url": "https://www.instagram.com/p/DgYXdYRBnWK/",
    "posted": "2026-11-30",
    "text": "COUNTDOWN 2027 DECEMBER 31 As 2026 comes to a close, we come together to welcome 2027. Join us for a 12-hour celebration across four stages as we step into the new year. 🖤 GIVEAWAY 🚨 We’re giving away 3 PAIRS OF TICKET",
-   "caption": "COUNTDOWN 2027\nDECEMBER 31 \n\nAs 2026 comes to a close, we come together to welcome 2027. Join us for a 12-hour celebration across four stages as we step into the new year. 🖤\n\nGIVEAWAY 🚨\n\nWe’re giving away 3 PAIRS OF TICKETS for December 31.\n\n▶ HOW TO ENTER:\n→ Follow vantekgroup \n→ Like this post\n→ Share this post to your story\n→ Tag a friend in the comments (multiple entries allowed)\n\n▶ 3 WINNERS · 2 TICKETS EACH ◀\nWinners announced December 10th. \n\n🎟 TICKETS ON SALE TOMORROW · 12 PM",
+   "caption": "COUNTDOWN 2027\nDECEMBER 31 \n\nAs 2026 comes to a close, we come together to welcome 2027. Join us for a 12-hour celebration across four stages as we step into the new year. 🖤\n\nGIVEAWAY 🚨\n\nWe’re giving away 3 PAIRS OF TICKETS for December 31.\n\n▶ HOW TO ENTER:\n→ Follow vantekgroup \n→ Like this post\n→ Share this post to your story\n→ Tag a friend in the comments (multiple entries allowed)\n\n▶ 3 WINNERS · 2 TICKETS EACH ◀\nWinners announced December 10th. \n\n🎟 TICKETS ON SALE TOMORROW · 12 PM\n\n🎨 oddflaw",
    "reason": "more than one date"
   },
   {
@@ -32245,7 +32220,7 @@
    "posted": "2026-11-22",
    "text": "Buds and Suds is a monthly showcase produced by Bradley Fung and Bryn Evans. Located at Main St. Brewing in the heart of Mt. Pleasant, we've featured the hottest local comics, national talent, and touring pros since 2023",
    "caption": "Buds and Suds is a monthly showcase produced by Bradley Fung and Bryn Evans. Located at Main St. Brewing in the heart of Mt. Pleasant, we've featured the hottest local comics, national talent, and touring pros since 2023.\n\nKick back with your friends, grab a drink and enjoy lineups filled to the brim with our favourite comics.\n______\nWant your poster here? Use our submission form! Link in bio.\n\nThe provided caption is submitted and does not necessarily represent TWIV.\n\nAll posters have been declared to be human made upon submission.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
-   "reason": "no clear date heading on the slides"
+   "reason": "no date written"
   },
   {
    "id": "18030020795871069",
@@ -32318,15 +32293,6 @@
    "text": "Just Announced! Greylan James is coming to The Pearl on February 10th 2027 for his “Wedding Season Tour”! Tickets go on sale Friday November 20th at 10am PT Link in bio 🔗",
    "caption": "Just Announced! Greylan James is coming to The Pearl on February 10th 2027 for his “Wedding Season Tour”!\n\nTickets go on sale Friday November 20th at 10am PT\n\nLink in bio 🔗",
    "reason": "more than one date"
-  },
-  {
-   "id": "17929183503196379",
-   "account": "yvrunderground",
-   "url": "https://www.instagram.com/p/Df6WPsjFjUN/",
-   "posted": "2026-11-18",
-   "text": "lonelycrowdband at victorysquarestudios . . 23/10/2026 . . #yvrunderground #yvrmusic #vancouvermusicscene #localmusicscene #yvrshows",
-   "caption": "lonelycrowdband at victorysquarestudios\n.\n.\n23/10/2026\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
-   "reason": "no date written"
   }
  ]
 }

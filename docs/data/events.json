@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-02T08:04:01.246Z",
+ "generatedAt": "2026-12-03T12:47:08.054Z",
  "timezone": "America/Vancouver",
  "window": {
-  "from": "2026-12-02",
-  "to": "2027-03-02",
-  "pastFrom": "2026-11-02"
+  "from": "2026-12-03",
+  "to": "2027-03-03",
+  "pastFrom": "2026-11-03"
  },
  "types": [
   {
@@ -67,7 +67,7 @@
   {
    "id": "ticketmaster",
    "name": "Ticketmaster",
-   "lastAttempt": "2026-12-02T08:00:52.130Z",
+   "lastAttempt": "2026-12-03T12:40:05.353Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -76,23 +76,23 @@
   {
    "id": "showpass",
    "name": "Showpass",
-   "lastAttempt": "2026-12-02T08:00:52.141Z",
-   "lastSuccess": "2026-12-02T08:00:52.141Z",
+   "lastAttempt": "2026-12-03T12:40:05.360Z",
+   "lastSuccess": "2026-12-03T12:40:05.360Z",
    "status": "ok",
-   "count": 418,
-   "message": "139 listing(s) left out (not events or no date): membership 105, pass 15, no date 4, admission 2, package 2, program 2, fee 2, merchandise 2, subscription 1, test listing 1, trial 1, rental 1, registration 1",
+   "count": 419,
+   "message": "140 listing(s) left out (not events or no date): membership 104, pass 15, no date 4, program 3, merchandise 3, admission 2, package 2, fee 2, subscription 1, test listing 1, trial 1, rental 1, registration 1",
    "skipped": {
     "admission": 2,
     "no date": 4,
-    "membership": 105,
-    "package": 2,
-    "program": 2,
+    "membership": 104,
+    "program": 3,
     "pass": 15,
     "subscription": 1,
     "test listing": 1,
+    "package": 2,
     "fee": 2,
+    "merchandise": 3,
     "trial": 1,
-    "merchandise": 2,
     "rental": 1,
     "registration": 1
    }
@@ -100,20 +100,20 @@
   {
    "id": "cityofvancouver",
    "name": "City of Vancouver",
-   "lastAttempt": "2026-12-02T08:01:22.800Z",
-   "lastSuccess": "2026-12-02T08:01:22.800Z",
+   "lastAttempt": "2026-12-03T12:40:31.328Z",
+   "lastSuccess": "2026-12-03T12:40:31.328Z",
    "status": "ok",
-   "count": 46,
+   "count": 45,
    "message": null
   },
   {
    "id": "venues",
    "name": "Venue websites",
-   "lastAttempt": "2026-12-02T08:01:23.329Z",
-   "lastSuccess": "2026-12-02T08:01:23.329Z",
+   "lastAttempt": "2026-12-03T12:40:31.523Z",
+   "lastSuccess": "2026-12-03T12:40:31.523Z",
    "status": "ok",
-   "count": 932,
-   "message": "Vogue Theatre 61, Biltmore Cabaret 26, Hollywood Theatre 49, Fox Cabaret 42, The Cobalt 0, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 60, Vancouver Civic Theatres 93, VIFF 112, The Cinematheque 70, Roundhouse 33, Evergreen Cultural Centre 118, The Dirty Apron 57, Vancouver Farmers Markets 26, MakerLabs 100, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
+   "count": 937,
+   "message": "Vogue Theatre 65, Biltmore Cabaret 27, Hollywood Theatre 51, Fox Cabaret 42, The Cobalt 0, Malkin Bowl 4, Rickshaw Theatre 43, Rio Theatre 58, Vancouver Civic Theatres 94, VIFF 108, The Cinematheque 72, Evergreen Cultural Centre 118, The Dirty Apron 58, Vancouver Farmers Markets 25, MakerLabs 101, Baaad Anna's 40; Roundhouse: Response from https://www.roundhouse.ca/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-03&end_date=2027-03-03 wasn't valid JSON (kept 32 from before); 1 listing(s) left out (not events or no date): closure 1",
    "skipped": {
     "closure": 1
    }
@@ -121,16 +121,16 @@
   {
    "id": "guides",
    "name": "Event guides",
-   "lastAttempt": "2026-12-02T08:02:17.175Z",
-   "lastSuccess": "2026-12-02T08:02:17.175Z",
+   "lastAttempt": "2026-12-03T12:44:53.501Z",
+   "lastSuccess": "2026-12-03T12:44:53.501Z",
    "status": "ok",
-   "count": 247,
-   "message": "BC Ale Trail 193, Discover Surrey 51, Visit Richmond 3"
+   "count": 259,
+   "message": "BC Ale Trail 192, Discover Surrey 64, Visit Richmond 3"
   },
   {
    "id": "ical",
    "name": "Venue calendars",
-   "lastAttempt": "2026-12-02T08:02:21.791Z",
+   "lastAttempt": "2026-12-03T12:45:15.514Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -139,20 +139,20 @@
   {
    "id": "instagram",
    "name": "Instagram",
-   "lastAttempt": "2026-12-02T08:02:21.797Z",
-   "lastSuccess": "2026-12-02T08:02:21.797Z",
+   "lastAttempt": "2026-12-03T12:45:15.518Z",
+   "lastSuccess": "2026-12-03T12:45:15.518Z",
    "status": "ok",
-   "count": 944,
-   "message": "OCR: 50 recent slide(s); 0 read now, 50 from earlier runs; 24 recent post(s) without a clear date: listed under \"Check post for details\"; 2 unclear post(s) matched to events already listed"
+   "count": 943,
+   "message": "OCR: 49 recent slide(s); 0 read now, 49 from earlier runs; 24 recent post(s) without a clear date: listed under \"Check post for details\"; 2 unclear post(s) matched to events already listed"
   },
   {
    "id": "tavily",
    "name": "Web search",
-   "lastAttempt": "2026-12-02T08:02:33.716Z",
-   "lastSuccess": "2026-12-02T08:02:33.716Z",
+   "lastAttempt": "2026-12-03T12:45:32.463Z",
+   "lastSuccess": "2026-12-03T12:45:32.463Z",
    "status": "ok",
-   "count": 214,
-   "message": "91 found today, 123 still coming up from earlier searches; 15 searches (15 credits); 34 pages read, 3 not allowed by robots.txt, 0 on blocked sites, 5 failed"
+   "count": 216,
+   "message": "76 found today, 140 still coming up from earlier searches; 15 searches (15 credits); 49 pages read, 3 not allowed by robots.txt, 0 on blocked sites, 8 failed"
   }
  ],
  "events": [
@@ -6025,36 +6025,6 @@
    "priceLabel": "Free"
   },
   {
-   "id": "ac472db5f30f83de",
-   "title": "Noel Surrey with the Magic of Bright Nights",
-   "type": "other",
-   "date": "2026-12-02",
-   "start": "15:00",
-   "end": "20:30",
-   "endDate": "2026-12-29",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Noël Holiday Light Festival",
-   "address": "17905 62 Ave, Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": null,
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/noel-surrey/img-banner/fb632142-86f.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/noel-surrey-bn/"
-    }
-   ],
-   "lat": 49.11586,
-   "lon": -122.7267,
-   "priceLabel": null
-  },
-  {
    "id": "78494f29dd05e7de",
    "title": "Strala Yoga Class (Wednesdays)",
    "type": "sports",
@@ -6090,41 +6060,6 @@
    "priceLabel": "$7"
   },
   {
-   "id": "fa384e9abcb8c0f0",
-   "title": "Vancouver Christmas Market 2026",
-   "type": "market",
-   "date": "2026-12-02",
-   "start": "16:00",
-   "end": "20:00",
-   "endDate": "2026-12-24",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Vancouver Christmas Market",
-   "address": "1055 Canada Pl, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 22.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Please arrive on your chosen time within your 30-minute timeslot and stay as long as you like!\n* Please note doors close 30 minutes prior to event end time\n* Last call for alcohol is 30 minutes prior to event end time\nTicket Policy\nAll purchases are final sale.\nFor Carousel rides, children must meet the following criteria:\nChildren must be at least two years old, taller than 36 inches, and accompanied by an adult\nIf riding alone, they must be 42 inches or taller.\nOutside food or beverages are not permitted into the Market.\nService animals are welcome within the premises. However, in compliance with food and service licensing regulations, dogs of any size and other pets are not permitted in the Market area.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/28753897-19f.png",
-   "sources": [
-    {
-     "name": "tickets.vancouverchristmasmarket.com",
-     "url": "https://tickets.vancouverchristmasmarket.com/"
-    }
-   ],
-   "lat": 49.2883921,
-   "lon": -123.115542,
-   "priceLabel": "Free–$22.99"
-  },
-  {
    "id": "a85bbd20841033f0",
    "title": "VanDusen Festival of lights",
    "type": "festival",
@@ -6156,71 +6091,6 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "cf6ee45fcafcfca7",
-   "title": "VANDUSEN FESTIVAL OF LIGHTS",
-   "type": "festival",
-   "date": "2026-12-02",
-   "start": "16:00",
-   "end": "21:00",
-   "endDate": "2027-01-03",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "VanDusen Botanical Garden",
-   "address": "5251 Oak St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "See vandusenfestivaloflights.ca for more details on the event. We welcome neurodiverse individuals, their families, and caretakers to join us for a sensory-friendly evening on December 1!\n📅 November 27 to January 3🕙 4 PM TO 10 PM (half hour entry times - Last entry at 9pm)*Closed December 25\n\nParking & Transportation\n\nParking is FREE in our lot off West 37th avenue but spaces are limited. Free street parking is also available in the surrounding area (where street signs permit). Please respect our neighbourhood and driveways of our neighbours.\nParking can get quite busy, so we recommend taking public transit, walking, or biking. We’re located on the #17 Oak bus route and a 15-minute walk from the Oakridge Canada Line station.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/festival-of-lights/img-banner/3e41ddc4-07b.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
-    }
-   ],
-   "lat": 49.2385564,
-   "lon": -123.1287215,
-   "coveredDates": [
-    "2026-12-02",
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
    "priceLabel": null
   },
   {
@@ -8458,6 +8328,36 @@
    "priceLabel": null
   },
   {
+   "id": "6aed23539bb6b2a2",
+   "title": "Noel Surrey with the Magic of Bright Nights",
+   "type": "other",
+   "date": "2026-12-03",
+   "start": "15:00",
+   "end": "20:30",
+   "endDate": "2026-12-29",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Noël Holiday Light Festival",
+   "address": "17905 62 Ave, Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/noel-surrey/img-banner/fb632142-86f.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/noel-surrey-bn/"
+    }
+   ],
+   "lat": 49.11586,
+   "lon": -122.7267,
+   "priceLabel": null
+  },
+  {
    "id": "869519bd2ae0316b",
    "title": "Hen",
    "type": "film",
@@ -8523,6 +8423,41 @@
    "priceLabel": "Free"
   },
   {
+   "id": "4019ee7c5695c25d",
+   "title": "Vancouver Christmas Market 2026",
+   "type": "market",
+   "date": "2026-12-03",
+   "start": "16:00",
+   "end": "20:00",
+   "endDate": "2026-12-24",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Vancouver Christmas Market",
+   "address": "1055 Canada Pl, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 22.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Please arrive on your chosen time within your 30-minute timeslot and stay as long as you like!\n* Please note doors close 30 minutes prior to event end time\n* Last call for alcohol is 30 minutes prior to event end time\nTicket Policy\nAll purchases are final sale.\nFor Carousel rides, children must meet the following criteria:\nChildren must be at least two years old, taller than 36 inches, and accompanied by an adult\nIf riding alone, they must be 42 inches or taller.\nOutside food or beverages are not permitted into the Market.\nService animals are welcome within the premises. However, in compliance with food and service licensing regulations, dogs of any size and other pets are not permitted in the Market area.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/28753897-19f.png",
+   "sources": [
+    {
+     "name": "tickets.vancouverchristmasmarket.com",
+     "url": "https://tickets.vancouverchristmasmarket.com/"
+    }
+   ],
+   "lat": 49.2883921,
+   "lon": -123.115542,
+   "priceLabel": "Free–$22.99"
+  },
+  {
    "id": "724b1c004b2e8648",
    "title": "VanDusen Festival of lights",
    "type": "festival",
@@ -8554,6 +8489,70 @@
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "4527589d34dc947f",
+   "title": "VANDUSEN FESTIVAL OF LIGHTS",
+   "type": "festival",
+   "date": "2026-12-03",
+   "start": "16:00",
+   "end": "21:00",
+   "endDate": "2027-01-03",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": "5251 Oak St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "See vandusenfestivaloflights.ca for more details on the event. We welcome neurodiverse individuals, their families, and caretakers to join us for a sensory-friendly evening on December 1!\n📅 November 27 to January 3🕙 4 PM TO 10 PM (half hour entry times - Last entry at 9pm)*Closed December 25\n\nParking & Transportation\n\nParking is FREE in our lot off West 37th avenue but spaces are limited. Free street parking is also available in the surrounding area (where street signs permit). Please respect our neighbourhood and driveways of our neighbours.\nParking can get quite busy, so we recommend taking public transit, walking, or biking. We’re located on the #17 Oak bus route and a 15-minute walk from the Oakridge Canada Line station.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/festival-of-lights/img-banner/3e41ddc4-07b.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
+    }
+   ],
+   "lat": 49.2385564,
+   "lon": -123.1287215,
+   "coveredDates": [
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
    "priceLabel": null
   },
   {
@@ -9112,6 +9111,36 @@
    "priceLabel": null
   },
   {
+   "id": "809cc9dbf9e8fd5a",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-03",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": "2026-12-04",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "bf2345e4bdaed95e",
    "title": "SISU x UBC Cooking Club: Cookie Workshop",
    "type": "arts",
@@ -9162,14 +9191,14 @@
    "address": "6133 University Blvd, Vancouver",
    "price": {
     "min": 10,
-    "max": 25,
+    "max": 45,
     "currency": "CAD",
     "text": null
    },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Thursday, December 3 · Birmingham · 19+So good last year, we had to deal you in again. Poker Night is back, and it’s our biggest night of the year.$1000CAD worth of prizesFood and beverages included!People with TG memberships also have to buy a ticket. This event is not included.6:00–7:30 PM: Learn to play (optional) New to poker? Come early and we’ll teach you the basics before the tournament starts.7:30–10:30 PM: The tournament Take your seat, read the table and play your hand. Prizes will be announced soon.Only 120 seats are available this year, so grab yours early.Before you go This is a 19+ event, so please bring valid government ID. All attendees must also complete a registration form that will be sent to your email after purchase.",
+   "description": "Thursday, December 3 · Birmingham · 19+So good last year, we had to deal you in again. Poker Night is back, and it’s our biggest night of the year.$1000CAD worth of raffle prizes: you do not have to win your table to be eligible to enter into the raffle for prizesFood and beverages included!1 free Teadot free drink per entryLimited spots!People with TG memberships also have to buy a ticket. This event is not included.6:00–7:30 PM: Learn to play (optional)New to poker? Come early and we’ll teach you the basics before the tournament starts.7:30–10:30 PM: The tournamentTake your seat, read the table and play your hand. Before you goThis is a 19+ event, so please bring valid government ID. All attendees must also complete a registration form that will be sent to your email after purchase.",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-trading-group/img-banner/64760b68-5cb.png",
    "sources": [
     {
@@ -9179,7 +9208,7 @@
    ],
    "lat": 49.26647790000001,
    "lon": -123.2498647,
-   "priceLabel": "$10–$25"
+   "priceLabel": "$10–$45"
   },
   {
    "id": "1aa0afec9a4dcbb8",
@@ -9307,12 +9336,7 @@
    "multipleDates": false,
    "venue": "West End",
    "address": "West End, Vancouver",
-   "price": {
-    "min": 27,
-    "max": 27,
-    "currency": "CAD",
-    "text": null
-   },
+   "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
@@ -9330,7 +9354,7 @@
    ],
    "lat": 49.2900541,
    "lon": -123.1376044,
-   "priceLabel": "$27"
+   "priceLabel": null
   },
   {
    "id": "7f3f4106f54cc75b",
@@ -11314,7 +11338,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.",
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
    "image": null,
    "sources": [
     {
@@ -11360,6 +11384,36 @@
    "lat": 49.267471,
    "lon": -123.2499748,
    "priceLabel": "Free–$10"
+  },
+  {
+   "id": "945dca931b5ac4c6",
+   "title": "Hen",
+   "type": "film",
+   "date": "2026-12-04",
+   "start": "16:00",
+   "end": "17:37",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/hen/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "7146d02648460ea3",
@@ -11890,7 +11944,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.",
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
    "image": null,
    "sources": [
     {
@@ -12197,12 +12251,7 @@
    "multipleDates": false,
    "venue": "Centennial Theatre",
    "address": "2300 Lonsdale Ave, North Vancouver",
-   "price": {
-    "min": 20,
-    "max": 30,
-    "currency": "CAD",
-    "text": null
-   },
+   "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
@@ -12216,7 +12265,7 @@
    ],
    "lat": 49.33063139999999,
    "lon": -123.0716548,
-   "priceLabel": "$20–$30"
+   "priceLabel": null
   },
   {
    "id": "e9cc29b04de4d5ee",
@@ -12857,15 +12906,15 @@
    "venue": "Monarca",
    "address": "181 Carrall St, Vancouver",
    "price": {
-    "min": 35,
-    "max": 35,
+    "min": 40,
+    "max": 40,
     "currency": "CAD",
     "text": null
    },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "FRIDAY, December 4 — SIAAH AT MONARCA 🌿1 Water St19+ w/ valid ID only\n\n------------------------------------------------------------------------------------------------------------------------\n\nMusic:\nA night dedicated strictly to house music.\nMonarca welcomes SIAAH, the Berlin-based DJ and music producer known for blending Persian musical heritage with hypnotic electronic grooves, for an intimate night in the jungle.\n\n------------------------------------------------------------------------------------------------------------------------\n\nArtist Bio:\n\nSIAAH: SIAAH is a Berlin-based DJ, music producer, and audio engineer, originally from Tehran. Inspired by Persian folk music, he blends traditional elements with Melodic House & Techno, Electronica/Downtempo, and more recently, Indie Dance & Disco. His journey began in 2010 when he studied audio engineering in Tehran. Learning instruments like the piano and setar deepened his passion for music production. In 2021, he completed his studies at SAE Berlin, refining his skills in sound design and experimental production techniques. For SIAAH, music is a reflection of emotions and daily experiences. By incorporating ambient textures and deep, rhythmic grooves, he creates immersive soundscapes that transport listeners between past and present.\n\nInstagram:\nhttps://www.instagram.com/siaahmusic\n\nMusic\nSoundcloud: https://soundcloud.com/siaahmusic\nSpotify: Spotify Siaah Music\nBeatport: https://www.beatport.com/artist/siaah\n\nLabels:\nCafé de AnatoliaMenar JonboonPipe & PochetChakra RecordsLUT Project\n------------------------------------------------------------------------------------------------------------------------\n\nLocal Support:\n\nAli Fard\nhttps://www.instagram.com/alifard\nArash\nhttps://www.instagram.com/arashvoramusic\nPooya\nhttps://www.instagram.com/pooyaba\n------------------------------------------------------------------------------------------------------------------------\n\nTickets:\nCategory 1: $30 (Sold out)Category 2: $35\nNO REFUND\nVIP Inquiries:\nMo: +1-778-389-6777 (WhatsApp ONLY)",
+   "description": "FRIDAY, December 4 — SIAAH AT MONARCA 🌿1 Water St19+ w/ valid ID only ------------------------------------------------------------------------------------------------------------------------ Music:A night dedicated strictly to house music.Monarca welcomes SIAAH, the Berlin-based DJ and music producer known for blending Persian musical heritage with hypnotic electronic grooves, for an intimate night in the jungle. ------------------------------------------------------------------------------------------------------------------------ Artist Bio: SIAAH: SIAAH is a Berlin-based DJ, music producer, and audio engineer, originally from Tehran. Inspired by Persian folk music, he blends traditional elements with Melodic House & Techno, Electronica/Downtempo, and more recently, Indie Dance & Disco. His journey began in 2010 when he studied audio engineering in Tehran. Learning instruments like the piano and setar deepened his passion for music production. In 2021, he completed his studies at SAE Berlin, refining his skills in sound design and experimental production techniques. For SIAAH, music is a reflection of emotions and daily experiences. By incorporating ambient textures and deep, rhythmic grooves, he creates immersive soundscapes that transport listeners between past and present. Instagram:https://www.instagram.com/siaahmusic MusicSoundcloud: https://soundcloud.com/siaahmusicSpotify: Spotify Siaah MusicBeatport: https://www.beatport.com/artist/siaah Labels:Café de AnatoliaMenar JonboonPipe & PochetChakra RecordsLUT Project ------------------------------------------------------------------------------------------------------------------------ Local Support: Ali Fard https://www.instagram.com/alifard Arash https://www.instagram.com/arashvoramusicPooya https://www.instagram.com/pooyaba------------------------------------------------------------------------------------------------------------------------ Tickets:Category 1: $30 (Sold out)Category 2: $35 (Sold out)Category 3: $40 NO REFUND VIP Inquiries:Mo: +1-778-389-6777 (WhatsApp ONLY)",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/boro-berim/img-banner/6b62c43b-57e.png",
    "sources": [
     {
@@ -12875,7 +12924,7 @@
    ],
    "lat": 49.2838488,
    "lon": -123.1044528,
-   "priceLabel": "$35"
+   "priceLabel": "$40"
   },
   {
    "id": "12100bdb4faf83ce",
@@ -12975,6 +13024,10 @@
     {
      "name": "Showpass",
      "url": "https://www.showpass.com/pyramido-at-aura-nightclub-dec-4/"
+    },
+    {
+     "name": "Instagram @vancom.events",
+     "url": "https://www.instagram.com/reel/Dgdtk-fgmzn/"
     },
     {
      "name": "Instagram @vancom.events",
@@ -13482,7 +13535,7 @@
    "priceLabel": null
   },
   {
-   "id": "20798bb4403fc544",
+   "id": "929c14e5b02d24e1",
    "title": "CLØCKED IN [LIVE]",
    "type": "rave",
    "date": "2026-12-05",
@@ -13499,9 +13552,13 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "CLØCKED IN [LIVE]\nDECEMBER 5\n\nMinds and hardware, moving as one.\n\nConspired within studio walls, Cløcked In emerges as a collective jam, where machines become instruments of conversation, rhythms collide and sounds unfold in unexpected directions.\n\nCarmen · Ephemeral Objects · Iha · Laine\n\nAn all night improvised dialogue between human and machine, instinct and chance. Constantly shifting, existing only in the moment.\n\nWith live visuals by fortydollarlawnchair\n\nDecember 5 · Vancouver\nLocation TBA\n\n🎟 Tickets on RA",
+   "description": "CLØCKED IN [LIVE]\nDECEMBER 5\nVANTEK’s first all-live, improvised night curated by Carmen, inviting pillars of Vancouver’s underground: ephemeral objects, IHA, Laine, and $40 Lawn Chair. For 6 hours, they will be improvising together on hardware, traversing tempos and genres. The set is built in real time from instinct and chance.\n\n$40 Lawn Chair is making their a/v debut, and will be improvising with live analog visuals. This will also be Carmen’s last show at VANTEK. Lovers of textural, deep techno and hardware aficionados , do not miss this rare opportunity.\n\n🔊 Powered by synesthesia_sound_system\n\n🎟️ Tickets on RA\n\n🎥 agimat.iha",
    "image": null,
    "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/reel/DgdTf8DTCG-/"
+    },
     {
      "name": "Instagram @vantekgroup",
      "url": "https://www.instagram.com/p/Df-Tx17ScOI/"
@@ -15453,6 +15510,36 @@
    "priceLabel": null
   },
   {
+   "id": "852e1bbd6eef9abc",
+   "title": "Winter Community Social",
+   "type": "festival",
+   "date": "2026-12-05",
+   "start": "10:00",
+   "end": "14:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free festive family fun with crafts, music and games in Clayton.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/winter-community-social/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "f33928a7165634af",
    "title": "ON THE BONE - BRAISE ROAST AND GRILL (cooking class)",
    "type": "tours",
@@ -15481,6 +15568,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "c86425c35234c026",
+   "title": "Rudolph Run",
+   "type": "sports",
+   "date": "2026-12-05",
+   "start": "11:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rocky Point Park, Murray Street, Port Moody, BC, Canada",
+   "address": "2800 Murray St, Port Moody, BC, V3H 1X2, CA",
+   "price": {
+    "min": 66.7,
+    "max": 66.7,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Run the Rudolph Run 5K and Kids 1K at Rocky Point Park, Port Moody, on Dec. 5, 2026. Enjoy festive fun, chip timing, medals, warm drinks and prizes!",
+   "image": null,
+   "sources": [
+    {
+     "name": "findarace.com",
+     "url": "https://findarace.com/ca/events/rudolph-run"
+    }
+   ],
+   "lat": 49.27951,
+   "lon": -122.84906,
+   "priceLabel": "$66.70"
   },
   {
    "id": "8df2a7f8af393231",
@@ -15903,6 +16025,66 @@
    "priceLabel": null
   },
   {
+   "id": "3a18346d3dba79e9",
+   "title": "Minotaur",
+   "type": "film",
+   "date": "2026-12-05",
+   "start": "14:15",
+   "end": "16:36",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/minotaur/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "3f06cf12dcc999ec",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-05",
+   "start": "14:30",
+   "end": "16:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "540b3a7ac079af45",
    "title": "Vancouver Youth Choir presents All is Bright - 2:30pm show",
    "type": "concert",
@@ -15925,7 +16107,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Break through the short days of winter with luminous, joyful song.\nThe Vancouver Youth Choir’s annual holiday tradition comes to the Queen Elizabeth Theatre, filling the hall with music that lifts spirits, sparks wonder, and brightens the dark days of winter. All is Bright brings together hundreds of voices from across the VYC family in a program that spans cultures and generations, capturing the spirit of the season in all its light and colour.\n\nChoose your performance: The matinee and evening performances feature different VYC ensembles. Please check the choir listings below before purchasing tickets.\nMatinee\nFeaturing VYC's youngest singers, from Kindergarten to Grade 8, together with the flagship Vancouver Youth Choir.\nVYC Tiny 1 • VYC Tiny 2 • VYC Kids • VYC Treble 1 • VYC Treble 2 • Vancouver Youth Choir\nEvening\nFeaturing VYC's older singers, from Grade 7 to age 24, together with the flagship Vancouver Youth Choir.\nVYC Treble 2 • VYC Junior • VYC Voices • Vancouver Youth Choir",
+   "description": "Break through the short days of winter with luminous, joyful song. The Vancouver Youth Choir’s annual holiday tradition comes to the Queen Elizabeth Theatre, filling the hall with music that lifts spirits, sparks wonder, and brightens the dark days of winter. All is Bright brings together hundreds of voices from across the VYC family in a program that spans cultures and generations, capturing the spirit of the season in all its light and colour. Choose your performance: The matinee and evening performances feature different VYC ensembles. Please check the choir listings below before purchasing tickets.MatineeFeaturing VYC's youngest singers, from Kindergarten to Grade 8, together with the flagship Vancouver Youth Choir.VYC Tiny 1 • VYC Tiny 2 • VYC Kids • VYC Treble 1 • VYC Treble 2 • Vancouver Youth ChoirEveningFeaturing VYC's older singers, from Grade 7 to age 24, together with the flagship Vancouver Youth Choir.VYC Treble 2 • VYC Junior • VYC Voices • Vancouver Youth Choir",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-youth-choir/img-banner/260f53f0-ca6.png",
    "sources": [
     {
@@ -15952,8 +16134,8 @@
    "venue": "D Lounge Kitchen and Bar",
    "address": "Surrey",
    "price": {
-    "min": 35,
-    "max": 35,
+    "min": 45,
+    "max": 45,
     "currency": "CAD",
     "text": null
    },
@@ -15970,7 +16152,7 @@
    ],
    "lat": 49.1369158,
    "lon": -122.8450953,
-   "priceLabel": "$35"
+   "priceLabel": "$45"
   },
   {
    "id": "8b2064cc600f52a7",
@@ -16119,7 +16301,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.",
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
    "image": null,
    "sources": [
     {
@@ -16832,6 +17014,36 @@
    "priceLabel": "$29–$38"
   },
   {
+   "id": "609ba370796becf8",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-05",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "91e76150b80bc94f",
    "title": "Rudolf Komorous and the Aesthetic of the Wonderful",
    "type": "concert",
@@ -16893,7 +17105,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Break through the short days of winter with luminous, joyful song.\nThe Vancouver Youth Choir’s annual holiday tradition comes to the Queen Elizabeth Theatre, filling the hall with music that lifts spirits, sparks wonder, and brightens the dark days of winter. All is Bright brings together hundreds of voices from across the VYC family in a program that spans cultures and generations, capturing the spirit of the season in all its light and colour.\n\nChoose your performance: The matinee and evening performances feature different VYC ensembles. Please check the choir listings below before purchasing tickets.Matinee\nFeaturing VYC's youngest singers, from Kindergarten to Grade 8, together with the flagship Vancouver Youth Choir.\nVYC Tiny 1 • VYC Tiny 2 • VYC Kids • VYC Treble 1 • VYC Treble 2 • Vancouver Youth Choir\nEvening\nFeaturing VYC's older singers, from Grade 7 to age 24, together with the flagship Vancouver Youth Choir.\nVYC Treble 2 • VYC Junior • VYC Voices • Vancouver Youth Choir",
+   "description": "Break through the short days of winter with luminous, joyful song. The Vancouver Youth Choir’s annual holiday tradition comes to the Queen Elizabeth Theatre, filling the hall with music that lifts spirits, sparks wonder, and brightens the dark days of winter. All is Bright brings together hundreds of voices from across the VYC family in a program that spans cultures and generations, capturing the spirit of the season in all its light and colour. Choose your performance: The matinee and evening performances feature different VYC ensembles. Please check the choir listings below before purchasing tickets.MatineeFeaturing VYC's youngest singers, from Kindergarten to Grade 8, together with the flagship Vancouver Youth Choir.VYC Tiny 1 • VYC Tiny 2 • VYC Kids • VYC Treble 1 • VYC Treble 2 • Vancouver Youth ChoirEveningFeaturing VYC's older singers, from Grade 7 to age 24, together with the flagship Vancouver Youth Choir.VYC Treble 2 • VYC Junior • VYC Voices • Vancouver Youth Choir",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-youth-choir/img-banner/260f53f0-ca6.png",
    "sources": [
     {
@@ -16919,7 +17131,7 @@
      "start": "19:30",
      "end": "22:30",
      "doors": null,
-     "description": "Break through the short days of winter with luminous, joyful song.\nThe Vancouver Youth Choir’s annual holiday tradition comes to the Queen Elizabeth Theatre, filling the hall with music that lifts spirits, sparks wonder, and brightens the dark days of winter. All is Bright brings together hundreds of voices from across the VYC family in a program that spans cultures and generations, capturing the spirit of the season in all its light and colour.\n\nChoose your performance: The matinee and evening performances feature different VYC ensembles. Please check the choir listings below before purchasing tickets.Matinee\nFeaturing VYC's youngest singers, from Kindergarten to Grade 8, together with the ",
+     "description": "Break through the short days of winter with luminous, joyful song. The Vancouver Youth Choir’s annual holiday tradition comes to the Queen Elizabeth Theatre, filling the hall with music that lifts spirits, sparks wonder, and brightens the dark days of winter. All is Bright brings together hundreds of voices from across the VYC family in a program that spans cultures and generations, capturing the spirit of the season in all its light and colour. Choose your performance: The matinee and evening performances feature different VYC ensembles. Please check the choir listings below before purchasing tickets.MatineeFeaturing VYC's youngest singers, from Kindergarten to Grade 8, together with the fl",
      "priceLabel": "$25–$52"
     },
     {
@@ -16993,7 +17205,7 @@
    "address": "5495 Chancellor Blvd, Vancouver",
    "price": {
     "min": 8,
-    "max": 8,
+    "max": 10,
     "currency": "CAD",
     "text": null
    },
@@ -17010,7 +17222,7 @@
    ],
    "lat": 49.2742003,
    "lon": -123.2404155,
-   "priceLabel": "$8"
+   "priceLabel": "$8–$10"
   },
   {
    "id": "6729da2540dcfd1a",
@@ -19135,6 +19347,36 @@
    "priceLabel": "Free"
   },
   {
+   "id": "71109223aee35cd1",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-06",
+   "start": "14:30",
+   "end": "16:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "25aa9132423dfbcd",
    "title": "Rudolf Komorous and the Aesthetic of the Wonderful",
    "type": "concert",
@@ -19297,6 +19539,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "eb684ffb07d0b443",
+   "title": "Paint Nite: Build a Snowman",
+   "type": "other",
+   "date": "2026-12-06",
+   "start": "17:30",
+   "end": "19:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Night Owl - DELTA",
+   "address": "Delta",
+   "price": {
+    "min": 45,
+    "max": 45,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "paintnite.com",
+     "url": "https://www.paintnite.com/events/10377379"
+    }
+   ],
+   "lat": 49.155045,
+   "lon": -122.913403,
+   "priceLabel": "$45"
   },
   {
    "id": "36f57db621506f2f",
@@ -19654,8 +19931,8 @@
    "venue": "Rio Theatre",
    "address": "1660 E Broadway, Vancouver",
    "price": {
-    "min": 129,
-    "max": 129,
+    "min": 86,
+    "max": 86,
     "currency": "USD",
     "text": null
    },
@@ -19684,7 +19961,7 @@
    ],
    "lat": 49.26233,
    "lon": -123.0706,
-   "priceLabel": "$129"
+   "priceLabel": "$86"
   },
   {
    "id": "64ed50507c476d5a",
@@ -20140,6 +20417,41 @@
    "priceLabel": null
   },
   {
+   "id": "7d07ca5f456d1267",
+   "title": "Paint Nite: Winter Glimmer",
+   "type": "other",
+   "date": "2026-12-07",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The King's Head Public House",
+   "address": "Vancouver",
+   "price": {
+    "min": 45,
+    "max": 45,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "paintnite.com",
+     "url": "https://www.paintnite.com/events/10371668"
+    }
+   ],
+   "lat": 49.271314399999994,
+   "lon": -123.1548439,
+   "priceLabel": "$45"
+  },
+  {
    "id": "3002aced8eabc6f6",
    "title": "Voice Over Acting: Intro to Announcing and Acting",
    "type": "arts",
@@ -20491,7 +20803,7 @@
    "status": null,
    "timeNote": null,
    "doors": "19:00",
-   "description": "Timbre Concerts Presents\nUNKLE / UNKLE SOUNDS North America Tour 2026\nFor the past 30 years, James Lavelle has been at the forefront of global club culture. A polymath known as much for his eclectic DJ sets as his production work with UNKLE, Lavelle has been lauded as a highly influential tastemaker and musical curator.",
+   "description": "Timbre Concerts Presents\nUNKLE / UNKLE SOUNDS North America Tour 2026\nwith Hubbz\nFor the past 30 years, James Lavelle has been at the forefront of global club culture. A polymath known as much for his eclectic DJ sets as his production work with UNKLE, Lavelle has been lauded as a highly influential tastemaker and musical curator.",
    "image": null,
    "sources": [
     {
@@ -21243,8 +21555,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "600 Block Hamilton St, Vancouver",
    "price": {
-    "min": 81,
-    "max": 81,
+    "min": 89,
+    "max": 89,
     "currency": "USD",
     "text": null
    },
@@ -21268,7 +21580,7 @@
     "2026-12-12",
     "2026-12-13"
    ],
-   "priceLabel": "$81"
+   "priceLabel": "$89"
   },
   {
    "id": "f32a4583b50d4a02",
@@ -21599,8 +21911,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 81,
-    "max": 81,
+    "min": 89,
+    "max": 89,
     "currency": "USD",
     "text": null
    },
@@ -21621,7 +21933,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$81"
+   "priceLabel": "$89"
   },
   {
    "id": "ade303f6c7de8d21",
@@ -21908,7 +22220,7 @@
     "currency": "CAD",
     "text": null
    },
-   "status": null,
+   "status": "sold out",
    "timeNote": null,
    "doors": null,
    "description": "A beloved tradition returns for three nights of energizing sounds\nAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.\nThis year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.\nPerforming together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.\nWorld-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.\nMusic for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.\nChoose from three nights of gorgeous music that fills your soul. Book your ticket today!\nThis concert is generously sponsored by Eileen Mate.\nGrand piano provided by Showcase Pianos.\nPhoto by Jamie Kronick",
@@ -22339,7 +22651,7 @@
    "status": null,
    "timeNote": null,
    "doors": "17:00",
-   "description": "Be careful what you wish for.\n\nJoin us at the Rio Theatre on Thursday, December 10 for a very special one-night-only double feature, with Golden Globe-winning X-Files creator and writer-director Chris Carter giving a live Q&A together with the lead actress Erin Boyes of his latest feature, QUEENS FOR A DAY before a screening of his director's cut of THE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN.\n\nQUEENS FOR A DAY\n\nA right-wing newscaster finds herself catapulted back into 1950s Queens, New York, forced to live her own mother's life. The America she finds, and the cramped existence she can't escape, are a horror fable odyssey – especially since she is now raising herself as a child she doesn't particularly like.\n\nDirected by Chris Carter and written by Dori Carter, shot in Vancouver. Starring Erin Boyes, Andres Joseph, Kelli Ogmundson and Greyston Holt.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN\n\nChris Carter‘s 2026 director's cut of the 2008 film restores the horror cut from the original. Mulder (David Duchovny) and Scully (Gillian Anderson) are pulled back in by the FBI to help find a missing agent. They're aided by a disgraced ex-priest (Billy Connolly) who claims visions of the case, and the investigation leads into an organ-harvesting ring. This cut is the Frankenstein story Carter set out to make, with the romance trimmed and the horror dialed up. Also stars Amanda Peet and Xzibit.\n\nStick around between films for a Q&A with writer, director and X-Files creator Chris Carter and Queens for a Day lead actress, Erin Boyes!\n\nThursday, December 10\n\nDoors: 5:00 PM | Intro: 6:00 PM\n\nQueens for a Day: approx. 6:15 PM\n\nShort break: approx. 8:30 PM\n\nQ&A with Chris Carter & Erin Boyes: approx. 8:50 PM (approx. 30 mins)\n\nThe X-Files: I Want to Believe – Vrach Frankenshteyn: to follow the Q&A\n\n*Start times are approximate and subject to change. Please arrive on time.\n\nDouble Feature Tickets $25 + s/c available HERE\n\nQUEENS FOR A DAY (Chris Carter, 2026 / NR / 130 mins) A right-wing newscaster is catapulted back to 1950s Queens, forced to live her own mother's life and raise herself as a child she doesn't particularly like.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN (Chris Carter, 2026 Director's Cut / NR / 98 mins) Mulder and Scully are pulled back in by the FBI to find a missing agent, in a gorier, scarier cut of Carter's Frankenstein story.",
+   "description": "Be careful what you wish for.\n\nJoin us at the Rio Theatre on Thursday, December 10 for a very special one-night-only double feature, with Golden Globe-winning X-Files creator and writer-director Chris Carter giving a live Q&A together with the lead actress Erin Boyes of his latest feature, QUEENS FOR A DAY before a screening of his director's cut of THE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN.\n\nQUEENS FOR A DAY\n\nA right-wing newscaster finds herself catapulted back into 1950s Queens, New York, forced to live her own mother's life. The America she finds, and the cramped existence she can't escape, are a horror fable odyssey – especially since she is now raising herself as a child she doesn't particularly like.\n\nDirected by Chris Carter and written by Dori Carter, shot in Vancouver. Starring Erin Boyes, Andres Joseph, Kelli Ogmundson and Greyston Holt.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN\n\nChris Carter‘s 2026 director's cut of the 2008 film restores the horror cut from the original. Mulder (David Duchovny) and Scully (Gillian Anderson) are pulled back in by the FBI to help find a missing agent. They're aided by a disgraced ex-priest (Billy Connolly) who claims visions of the case, and the investigation leads into an organ-harvesting ring. This cut is the Frankenstein story Carter set out to make, with the romance trimmed and the horror dialed up. Also stars Amanda Peet and Xzibit.\n\nStick around between films for a Q&A with writer, director and X-Files creator Chris Carter and Queens for a Day lead actress, Erin Boyes!\n\nThursday, December 10\n\nDoors: 5:00 PM | Intro: 6:00 PM\n\nQueens for a Day: approx. 6:15 PM\n\nShort break: approx. 8:30 PM\n\nQ&A with Chris Carter & Erin Boyes: approx. 8:50 PM (approx. 30 mins)\n\nThe X-Files: I Want to Believe – Vrach Frankenshteyn: to follow the Q&A\n\n*Start times are approximate and subject to change. Please arrive on time.\n\nDouble Feature Tickets: $25 + s/c available HERE Doors: 5:00 PM | Intro: 6:00 PM *Start times are approximate and subject to change. Please arrive on time.\n\nQUEENS FOR A DAY (Chris Carter, 2026 / NR / 130 mins) A right-wing newscaster is catapulted back to 1950s Queens, forced to live her own mother's life and raise herself as a child she doesn't particularly like.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN (Chris Carter, 2026 Director's Cut / NR / 98 mins) Mulder and Scully are pulled back in by the FBI to find a missing agent, in a gorier, scarier cut of Carter's Frankenstein story.",
    "image": null,
    "sources": [
     {
@@ -22401,8 +22713,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 81,
-    "max": 81,
+    "min": 89,
+    "max": 89,
     "currency": "USD",
     "text": null
    },
@@ -22423,7 +22735,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$81"
+   "priceLabel": "$89"
   },
   {
    "id": "2d13b168819ea252",
@@ -23042,6 +23354,36 @@
    "priceLabel": null
   },
   {
+   "id": "06947ae8dfbb38e4",
+   "title": "The Sylvia Platters @ Green Auto",
+   "type": "concert",
+   "date": "2026-12-11",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Green Auto",
+   "address": "1822 Pandora St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "The Sylvia Platters, Alex Little, Sleep Country, and Rainbows End at Green Auto at 2026-12-11",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43516845-sylvia-platters-at-green-auto?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "03b7b84383f93c0b",
    "title": "Michael Nicoll Yahgulanaas: Between the Pages Exhibition Tours",
    "type": "arts",
@@ -23132,6 +23474,36 @@
    "priceLabel": null
   },
   {
+   "id": "7539dffb87617942",
+   "title": "Strawberry Hill Winter Market",
+   "type": "market",
+   "date": "2026-12-11",
+   "start": "16:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free family holiday market with 35 vendors, rides and games in Newton",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/strawberry-hill-winter-market/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "18b29ad66263df4a",
    "title": "VanDusen Festival of lights",
    "type": "festival",
@@ -23196,6 +23568,36 @@
    "priceLabel": null
   },
   {
+   "id": "4032ea9a27f51607",
+   "title": "doom loops @ Rickshaw Theatre",
+   "type": "stage",
+   "date": "2026-12-11",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "doom loops at Rickshaw Theatre at 2026-12-11T18:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43502684-doom-loops-at-rickshaw-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28102,
+   "lon": -123.09853,
+   "priceLabel": null
+  },
+  {
    "id": "ac07b5822db2f696",
    "title": "Adieu Bonaparte",
    "type": "film",
@@ -23240,8 +23642,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 81,
-    "max": 81,
+    "min": 89,
+    "max": 89,
     "currency": "USD",
     "text": null
    },
@@ -23262,7 +23664,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$81"
+   "priceLabel": "$89"
   },
   {
    "id": "159ccf26cd1d8143",
@@ -23454,10 +23856,14 @@
     {
      "name": "Fox Cabaret",
      "url": "https://www.foxcabaret.com/monthly-calendar-list/2026/rubyhaunt"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43325010-ruby-haunt-at-fox-cabaret?utm_medium=organic&utm_source=microformat"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26426,
+   "lon": -123.10118,
    "priceLabel": null
   },
   {
@@ -23526,6 +23932,70 @@
    "priceLabel": null
   },
   {
+   "id": "4643cb747cf34db1",
+   "title": "Chilliwack @ Massey Theatre",
+   "type": "stage",
+   "date": "2026-12-11",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Massey Theatre",
+   "address": "735 Eighth Avenue, New Westminster",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Chilliwack at Massey Theatre at 2026-12-11T19:30:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43451295-chilliwack-at-massey-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.21396,
+   "lon": -122.92777,
+   "priceLabel": null
+  },
+  {
+   "id": "028b47dfab5af5a9",
+   "title": "Cory Henry @ The Pearl",
+   "type": "other",
+   "date": "2026-12-11",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Pearl",
+   "address": "881 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cory Henry and Dawn Pemberton at The Pearl at 2026-12-11T19:30:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43510271-cory-henry-at-pearl?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43513976-cory-henry-and-the-funk-apostles-at-pearl?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28071,
+   "lon": -123.12143,
+   "priceLabel": null
+  },
+  {
    "id": "16512c4956262c64",
    "title": "Music for the Winter Solstice 2026",
    "type": "concert",
@@ -23545,7 +24015,7 @@
     "currency": "CAD",
     "text": null
    },
-   "status": null,
+   "status": "sold out",
    "timeNote": null,
    "doors": null,
    "description": "A beloved tradition returns for three nights of energizing sounds\nAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.\nThis year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.\nPerforming together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.\nWorld-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.\nMusic for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.\nChoose from three nights of gorgeous music that fills your soul. Book your ticket today!\nThis concert is generously sponsored by Eileen Mate.\nGrand piano provided by Showcase Pianos.\nPhoto by Jamie Kronick",
@@ -23779,10 +24249,14 @@
     {
      "name": "Vogue Theatre",
      "url": "https://admitone.com/events/yaelokre-vancouver-168570"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43281748-yaelokre-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.27981,
+   "lon": -123.12164,
    "priceLabel": null
   },
   {
@@ -23954,6 +24428,36 @@
    "lat": 49.2837602,
    "lon": -123.1069523,
    "priceLabel": "$20"
+  },
+  {
+   "id": "a501efb9ca651735",
+   "title": "Alex Wann @ Harbour Events Centre",
+   "type": "other",
+   "date": "2026-12-11",
+   "start": "22:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Harbour Events Centre",
+   "address": "Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Alex Wann at Harbour Events Centre at 2026-12-11T22:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43383083-alex-wann-at-harbour-events-centre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26123,
+   "lon": -123.11393,
+   "priceLabel": null
   },
   {
    "id": "eb26a7ba76d35579",
@@ -24411,6 +24915,41 @@
    "priceLabel": null
   },
   {
+   "id": "a97c8aedbaa79d1c",
+   "title": "Riverbender",
+   "type": "sports",
+   "date": "2026-12-12",
+   "start": "11:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Burnaby Fraser Foreshore Park, Fraser Park Drive, Burnaby, BC, Canada",
+   "address": "7751 Fraser Park Dr, Burnaby, BC, V5J 5L8, CA",
+   "price": {
+    "min": 0,
+    "max": 77.49,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Run Riverbender on Dec. 12, 2026 in Burnaby, BC! Choose a fast, flat 5K or 10K through Foreshore Park and enjoy river views, winter wildlife and a finisher medal.",
+   "image": null,
+   "sources": [
+    {
+     "name": "findarace.com",
+     "url": "https://findarace.com/ca/events/riverbender"
+    }
+   ],
+   "lat": 49.18678,
+   "lon": -122.99223,
+   "priceLabel": "Free–$77.49"
+  },
+  {
    "id": "78b8bdfdd7249b5c",
    "title": "Breakfast or Brunch with Santa",
    "type": "tours",
@@ -24476,6 +25015,36 @@
    "priceLabel": null
   },
   {
+   "id": "e0f282ad0cf5923c",
+   "title": "Strawberry Hill Winter Market",
+   "type": "market",
+   "date": "2026-12-12",
+   "start": "12:00",
+   "end": "19:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free family holiday market with 35 vendors, rides and games in Newton",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/strawberry-hill-winter-market/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "2f112b903cd46f73",
    "title": "CAG Shorts: The Canadian Animation Guild Film Festival",
    "type": "film",
@@ -24520,8 +25089,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 81,
-    "max": 81,
+    "min": 89,
+    "max": 89,
     "currency": "USD",
     "text": null
    },
@@ -24536,13 +25105,17 @@
      "url": "https://vancouvercivictheatres.com/events/royal-winnipeg-ballet-nutcracker-dec-9-13-2026/"
     },
     {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/the-nutcracker-royal-city-youth-ballet/"
+    },
+    {
      "name": "vancouver-theatre.com",
      "url": "https://www.vancouver-theatre.com/shows/queen-elizabeth-theatre/royal-winnipeg-ballet-the-nutcracker"
     }
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$81"
+   "priceLabel": "$89"
   },
   {
    "id": "239d6463cebe2a86",
@@ -24558,7 +25131,12 @@
    "multipleDates": false,
    "venue": "Centennial Theatre",
    "address": "2300 Lonsdale Ave, North Vancouver",
-   "price": null,
+   "price": {
+    "min": 27,
+    "max": 38,
+    "currency": "CAD",
+    "text": null
+   },
    "status": null,
    "timeNote": null,
    "doors": null,
@@ -24572,7 +25150,7 @@
    ],
    "lat": 49.33063139999999,
    "lon": -123.0716548,
-   "priceLabel": null
+   "priceLabel": "$27–$38"
   },
   {
    "id": "d669dd3f4743986c",
@@ -24697,6 +25275,36 @@
     {
      "name": "The Cinematheque",
      "url": "https://thecinematheque.ca/films/2026/kieslowski-documentaries"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "82505ad4996e7e97",
+   "title": "The Nutcracker",
+   "type": "stage",
+   "date": "2026-12-12",
+   "start": "16:30",
+   "end": "18:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Toy soldiers, a Mouse King and a Christmas tree full of magic. Catch The Nutcracker at Surrey Arts Centre on December 12.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/the-nutcracker-royal-city-youth-ballet/"
     }
    ],
    "lat": null,
@@ -24843,8 +25451,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 81,
-    "max": 81,
+    "min": 89,
+    "max": 89,
     "currency": "USD",
     "text": null
    },
@@ -24865,7 +25473,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$81"
+   "priceLabel": "$89"
   },
   {
    "id": "a89e0eabe2172f62",
@@ -24961,6 +25569,10 @@
     {
      "name": "jambase.com",
      "url": "https://www.jambase.com/show/missio-the-pearl-20261212"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43365601-missio-at-pearl?utm_medium=organic&utm_source=microformat"
     }
    ],
    "lat": 49.2808,
@@ -25000,6 +25612,10 @@
     {
      "name": "jambase.com",
      "url": "https://www.jambase.com/show/pokey-lafarge-hollywood-theatre-20261212"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43209119-pokey-lafarge-at-hollywood-theatre?utm_medium=organic&utm_source=microformat"
     }
    ],
    "lat": 49.2643,
@@ -25356,6 +25972,10 @@
     {
      "name": "jambase.com",
      "url": "https://www.jambase.com/show/victoria-monet-doug-mitchell-thunderbird-sports-centre-20261212"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43409639-victoria-monet-at-doug-mitchell-thunderbird-sports-centre?utm_medium=organic&utm_source=microformat"
     }
    ],
    "lat": 49.2603,
@@ -25496,6 +26116,36 @@
    "lat": 49.28690400000001,
    "lon": -123.1240714,
    "priceLabel": "Free"
+  },
+  {
+   "id": "cf90ebd8b0c20f39",
+   "title": "Audien @ Harbour Event & Convention Centre",
+   "type": "other",
+   "date": "2026-12-12",
+   "start": "22:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Harbour Event & Convention Centre",
+   "address": "760 Pacific Blvd, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Audien at Harbour Event & Convention Centre at 2026-12-12T22:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43448068-audien-at-harbour-event-and-convention-centre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2749,
+   "lon": -123.10887,
+   "priceLabel": null
   },
   {
    "id": "e0f824f12119456e",
@@ -25893,6 +26543,36 @@
    "priceLabel": "Free"
   },
   {
+   "id": "a6da838d3b08f2f7",
+   "title": "CNC Router 101",
+   "type": "arts",
+   "date": "2026-12-13",
+   "start": "12:00",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Learn the basics of our CNC (computer numerical control) router. This robotic cutting tool can create parts with complex curves and surfaces out of wood, plastic, soft metal (including aluminum), foam, and other composites.\n\nThis orientation will present the whole CNC process, from CAD (computer aided design) to CAM (computer aided machining) to CUT (cutting your part), and each student will get hands-on experience operating the CNC router. You will prepare a simple 2D design, and then use VCarve software to convert your design to a toolpath for the CNC router. This tool allows its user to make intricate signs, custom furniture pieces, and an infinite variety of flat parts which can be assembled to create complex 3D creations.\n\nIncluded in the class fee is a 30 minute consultation with a MakerLabs staff member, to be scheduled within 30 days of taking class.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327748"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "9817594cd4f9a186",
    "title": "MAN U VIEWING PARTY - Sunday, December 13th",
    "type": "sports",
@@ -25926,6 +26606,36 @@
    "lat": 49.28277199999999,
    "lon": -123.1039827,
    "priceLabel": "Free"
+  },
+  {
+   "id": "3722bcaa6e367a1e",
+   "title": "Strawberry Hill Winter Market",
+   "type": "market",
+   "date": "2026-12-13",
+   "start": "12:00",
+   "end": "18:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free family holiday market with 35 vendors, rides and games in Newton",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/strawberry-hill-winter-market/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "4eb61fad267a46c1",
@@ -26011,8 +26721,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 81,
-    "max": 81,
+    "min": 89,
+    "max": 89,
     "currency": "USD",
     "text": null
    },
@@ -26033,7 +26743,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$81"
+   "priceLabel": "$89"
   },
   {
    "id": "801411d133036dfb",
@@ -26498,8 +27208,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 81,
-    "max": 81,
+    "min": 89,
+    "max": 89,
     "currency": "USD",
     "text": null
    },
@@ -26520,7 +27230,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$81"
+   "priceLabel": "$89"
   },
   {
    "id": "bdff42701f401223",
@@ -29134,6 +29844,36 @@
    "priceLabel": null
   },
   {
+   "id": "7ce9aa4e98d942fd",
+   "title": "Dune Part One",
+   "type": "film",
+   "date": "2026-12-17",
+   "start": "16:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "16:00",
+   "description": "Dune Part One\nExperience Denis Villeneuve’s sci-fi saga on the big screen with a special double feature screening of Dune: Part One and Dune: Part Two at the Hollywood Theatre on December 17th.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/dune-part-one"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "7256f19b412fb368",
    "title": "VanDusen Festival of lights",
    "type": "festival",
@@ -29571,6 +30311,36 @@
    "lat": 49.3269928,
    "lon": -122.9501699,
    "priceLabel": "$22"
+  },
+  {
+   "id": "6787cf21560ace4a",
+   "title": "Dune Part Two",
+   "type": "film",
+   "date": "2026-12-17",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:30",
+   "description": "Dune Part Two\nExperience Denis Villeneuve’s sci-fi saga on the big screen with a special double feature screening of Dune: Part One and Dune: Part Two at the Hollywood Theatre on December 17th.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/dune-part-two"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "fafb2241f75c8d03",
@@ -31079,7 +31849,7 @@
     "currency": "CAD",
     "text": null
    },
-   "status": null,
+   "status": "sold out",
    "timeNote": null,
    "doors": null,
    "description": "Adapted by Philip Grecian\nDirected by Karen Hamm and Maryth Gilroy\nHumorist Jean Shepherd's memoir of growing up in the midwest in the 1940s follows 9-year-old Ralphie Parker in his quest to get a genuine Red Ryder BB gun under the tree for Christmas. Ralphie pleads his case before his mother, his teacher and even Santa Claus himself at Higbee's Department Store. The consistent response: \"You'll shoot your eye out!\" All the elements from the beloved motion picture are here, including the family's temperamental exploding furnace; Scut Farkas, the school bully; the boys' experiment with a wet tongue on a cold lamppost; the Little Orphan Annie decoder pin; Ralphie's father winning a lamp shaped like a woman's leg in a net stocking; Ralphie's fantasy scenarios and more. A Christmas Story is destined to become a theatrical holiday perennial.\nDates:\nDecember 16th to 18th, 22nd to 23rd, 27th, 29th to 31st, 2026 @ 7:30 pmMatinees December 19th, 20th, 26th and 27th, 2026 @ 2:00 pm\n\nDigital Program",
@@ -31153,6 +31923,36 @@
     {
      "name": "VIFF",
      "url": "https://viff.org/whats-on/dean-thiessen-peanuts-movie-live/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "ab83eea95a16185f",
+   "title": "The Gingerbread Men: A Holiday Cabaret",
+   "type": "stage",
+   "date": "2026-12-19",
+   "start": "14:00",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Step back to a 1950s Christmas with The Gingerbread Men! Experience timeless holiday classics in doo-wop, jazz, Broadway, and a cappella, wrapped in nostalgic charm and festive cheer. A heartwarming, vintage-style concert perfect for the whole family.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/the-gingerbread-men-a-holiday-cabaret/"
     }
    ],
    "lat": null,
@@ -31744,6 +32544,36 @@
    "priceLabel": "Free–$35"
   },
   {
+   "id": "42f41151a0377c20",
+   "title": "The Gingerbread Men: A Holiday Cabaret",
+   "type": "stage",
+   "date": "2026-12-19",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Step back to a 1950s Christmas with The Gingerbread Men! Experience timeless holiday classics in doo-wop, jazz, Broadway, and a cappella, wrapped in nostalgic charm and festive cheer. A heartwarming, vintage-style concert perfect for the whole family.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/the-gingerbread-men-a-holiday-cabaret/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "1acdec81c2f20625",
    "title": "The Next Top Comedy Line Up",
    "type": "stage",
@@ -31879,11 +32709,11 @@
     },
     {
      "name": "Showpass",
-     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/"
+     "url": "https://www.showpass.com/corporate-christmas-party-vancouver-holiday-boat-party-2026/"
     },
     {
      "name": "Showpass",
-     "url": "https://www.showpass.com/corporate-christmas-party-vancouver-holiday-boat-party-2026/"
+     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/"
     },
     {
      "name": "Showpass",
@@ -31909,22 +32739,22 @@
     },
     {
      "name": "Showpass",
-     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/",
-     "title": "Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise",
-     "start": "20:00",
-     "end": "00:00",
-     "doors": null,
-     "description": "🎅 UGLY SWEATERS. CHRISTMAS MUSIC. BOAT PARTY!\nVancouver, It's Time to Get Festive!\nDust off that ridiculous Christmas sweater.\nFind your Santa hat.\nGather the friends who are always ready for a holiday party.\nBecause this December, we're taking the festive fun onto the water!\nJoin the Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise on Saturday, December 19, for a Christmas celebration packed with holiday outfits, music, dancing, and Vancouver skyline views.\nWhether your sweater has flashing lights, reindeer, snowmen, Christmas trees, or questionable fashion choices, this is the perfect excuse to wear it!\nAnd if ugly sweaters aren't your style? No problem. Festive dresses, spa",
-     "priceLabel": "$40–$65"
-    },
-    {
-     "name": "Showpass",
      "url": "https://www.showpass.com/corporate-christmas-party-vancouver-holiday-boat-party-2026/",
      "title": "Corporate Christmas Party Vancouver | Holiday Boat Party 2026",
      "start": "20:00",
      "end": "00:00",
      "doors": null,
      "description": "🎄 Vancouver's Ultimate Corporate Christmas & Holiday Boat Party 2026!\nLooking for something different for your office Christmas party this year?\nSkip the traditional restaurant dinner and celebrate the holiday season with your coworkers aboard Vancouver's Christmas Boat Party!\nJoin us on Saturday, December 19, 2026, for an unforgettable evening of music, dancing, holiday cheer, and spectacular waterfront views aboard the Burrard Queen.\nWhether you're organizing a Christmas outing for your small business, celebrating another successful year with your colleagues, or simply looking for a fun holiday experience with friends, this festive cruise offers a unique way to celebrate.\nImagine dancing ",
+     "priceLabel": "$40–$65"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/",
+     "title": "Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise",
+     "start": "20:00",
+     "end": "00:00",
+     "doors": null,
+     "description": "🎅 UGLY SWEATERS. CHRISTMAS MUSIC. BOAT PARTY!\nVancouver, It's Time to Get Festive!\nDust off that ridiculous Christmas sweater.\nFind your Santa hat.\nGather the friends who are always ready for a holiday party.\nBecause this December, we're taking the festive fun onto the water!\nJoin the Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise on Saturday, December 19, for a Christmas celebration packed with holiday outfits, music, dancing, and Vancouver skyline views.\nWhether your sweater has flashing lights, reindeer, snowmen, Christmas trees, or questionable fashion choices, this is the perfect excuse to wear it!\nAnd if ugly sweaters aren't your style? No problem. Festive dresses, spa",
      "priceLabel": "$40–$65"
     },
     {
@@ -32079,6 +32909,41 @@
    "lat": 49.2663869,
    "lon": -123.1114615,
    "priceLabel": "$40–$50"
+  },
+  {
+   "id": "ad8b0adbdfe3f0d8",
+   "title": "Merry Litmas Party",
+   "type": "rave",
+   "date": "2026-12-19",
+   "start": "21:00",
+   "end": "06:00",
+   "endDate": "2026-12-20",
+   "overnight": true,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Secret Location (will be sent out via email on day of the event to direct ticket holders only)",
+   "address": "319 Carrall Street, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 35,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Undgrnd Rebirth Presents:Merry Litmas PartyStyles of Music: Bass House, UKG + Bassline, Breaks, Dubstep + morePre-show opener will battle it out live @ the venue location this Friday Dec 4th (sign-up sheet)Judges will be venue owners & event organizer.*Free RSVP event/message us or our promoters for details*Open decks will run after main event (sign-up sheet)LINEUP FOR MAIN EVENT:*PRE-SHOW OPENER*KYROSSORCHIIDFANTOM FREQ B2B RIHANNON ROZE (LA)JENNAY BADGER (VICTORIA)+ MORE Location: At a secret warehouse venue (if you know, you know)...Security, Harm Reduction/Medical staff will be on-site monitoring the crowd.There is a bar available for alcoholic/non-alcoholic purchases.All attendees must purchase a ticket or pay @ the door in order to gain access to the event!We've been so excited to host this event & hope to see you there.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/undrgrnd-rebirth-2/images/d9611845-397.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/merry-litmas-party/"
+    }
+   ],
+   "lat": 49.28207,
+   "lon": -123.1044716,
+   "priceLabel": "Free–$35"
   },
   {
    "id": "00f453df214f8d84",
@@ -32314,36 +33179,6 @@
    "lat": 49.28277199999999,
    "lon": -123.1039827,
    "priceLabel": "Free"
-  },
-  {
-   "id": "54f50a3e41dc650f",
-   "title": "CNC Router 101",
-   "type": "arts",
-   "date": "2026-12-20",
-   "start": "10:00",
-   "end": "14:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Learn the basics of our CNC (computer numerical control) router. This robotic cutting tool can create parts with complex curves and surfaces out of wood, plastic, soft metal (including aluminum), foam, and other composites.\n\nThis orientation will present the whole CNC process, from CAD (computer aided design) to CAM (computer aided machining) to CUT (cutting your part), and each student will get hands-on experience operating the CNC router. You will prepare a simple 2D design, and then use VCarve software to convert your design to a toolpath for the CNC router. This tool allows its user to make intricate signs, custom furniture pieces, and an infinite variety of flat parts which can be assembled to create complex 3D creations.\n\nIncluded in the class fee is a 30 minute consultation with a MakerLabs staff member, to be scheduled within 30 days of taking class.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327748"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
   },
   {
    "id": "68776f9239f4f9fa",
@@ -34712,6 +35547,36 @@
    "priceLabel": null
   },
   {
+   "id": "772b0db33c031533",
+   "title": "KISH",
+   "type": "rave",
+   "date": "2026-12-26",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "KISH\nVANTEK — 7 YEAR ANNIVERSARY\n\nKish is one of the most talented artists in Vancouver’s scene today, bringing a distinct musical perspective to the dancefloor with a sound rooted in hypnotic and deep techno. We’re excited to have him join us for this celebration.\n\nDecember 26 · 3 Stages\n7 YEAR ANNIVERSARY 🖤",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/DgdyxcbkhML/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "3b26fb6b4b64b77a",
    "title": "MARIO DV",
    "type": "rave",
@@ -37027,7 +37892,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "JM6 is the newest fully original jazz project by violinist Jaiden Christie and drummer Milan Stanga. Christie draws from the jazz violin tradition while Stanga is inspired by Nordic jazz. Both composing styles integrate cinematic melodies, free improvisation and rhythmic vamps. Each piece creates its own musical atmosphere while simultaneously maintaining groove as the heart of the work. Christie draws compositional influence from Cole Schmidt and Jean-Luc Ponty, while Stanga is influenced by Brian Blade and Jan Garbarek to name a few. For this project they have curated a set of individual and co-composed pieces arranged specifically for this band. This concert marks a decade of performing together, and they have assembled a showcase sextet of up and coming jazz artists to realize their musical vision.\nDate: Wednesday, December 30thDoors: 7:30PMShow: 8:00-9:45PMVenue: KW Studios (111 West Hastings Street Vancouver)Tickets: $15\nThis event is 19+\n\nKW Studios location: 111 West Hastings Street Vancouver. Look for the KW sign off Hastings Street for the entrance.\nKW Studios events are NOTAFLOF: (No one turn away for lack of funds). NOTAFLOF tickets are of limited capacity. Please consider your financial need relative to folks in the DTES community where we reside before asking to pay less. We practice the policy NOTAFLOF specifically to allow access to folks negatively impacted by gentrification projects within the DTES community. If you are a student or low income worker, please consider saving up for the next show as the artists and KW staff are also low income workers.\nKW Studios Accessibility: Our staff can assist those who need elevator access and our washrooms are fully accessible and gender neutral. KW events are both auditory and visual. Sound can be loud, but earplugs can be provided free of charge. Lighting is generally lower but can be adjusted and raised to accommodate people who need brighter venues.\nKW Studios Land Acknowledgement: This event takes place on the unceded and occupied homelands of the Coast Salish peoples of xʷməθkʷəy̓əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh) Nations. We are immensely grateful for being allowed to continue to live, work, and play on these lands.",
+   "description": "JM6 is the newest fully original jazz project by violinist Jaiden Christie and drummer Milan Stanga. Christie draws from the jazz violin tradition while Stanga is inspired by Nordic jazz. Both composing styles integrate cinematic melodies, free improvisation and rhythmic vamps. Each piece creates its own musical atmosphere while simultaneously maintaining groove as the heart of the work. Christie draws compositional influence from Cole Schmidt and Jean-Luc Ponty, while Stanga is influenced by Brian Blade and Jan Garbarek to name a few. For this project they have curated a set of individual and co-composed pieces arranged specifically for this band. This concert marks a decade of performing together, and they have assembled a showcase sextet of up and coming jazz artists to realize their musical vision.Date: Wednesday, December 30thDoors: 7:30PMShow: 8:00-9:45PMVenue: KW Studios (111 West Hastings Street Vancouver)Tickets: $15 This event is all ages KW Studios location: 111 West Hastings Street Vancouver. Look for the KW sign off Hastings Street for the entrance. KW Studios events are NOTAFLOF: (No one turn away for lack of funds). NOTAFLOF tickets are of limited capacity. Please consider your financial need relative to folks in the DTES community where we reside before asking to pay less. We practice the policy NOTAFLOF specifically to allow access to folks negatively impacted by gentrification projects within the DTES community. If you are a student or low income worker, please consider saving up for the next show as the artists and KW staff are also low income workers.KW Studios Accessibility: Our staff can assist those who need elevator access and our washrooms are fully accessible and gender neutral. KW events are both auditory and visual. Sound can be loud, but earplugs can be provided free of charge. Lighting is generally lower but can be adjusted and raised to accommodate people who need brighter venues.KW Studios Land Acknowledgement: This event takes place on the unceded and occupied homelands of the Coast Salish peoples of xʷməθkʷəy̓əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh) Nations. We are immensely grateful for being allowed to continue to live, work, and play on these lands.",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/kw-studios-kokoro-dance-theatre-society/img-banner/d4795e6e-645.png",
    "sources": [
     {
@@ -37476,8 +38341,8 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "New Years is just around the corner, don't miss celebrating this magical evening at one of Vancouver's most iconic Irish pubs!Featuring Live Music by The Shenanigans and DJ Zeus on the decks! 8PM-3AMComplimentary Champagne Cheers at Midnight, and all the bells and whistles to make ringing in 2026 a total blast!Choose from 4 ticket tiers:Before 8pm Arrival: $35 includes dancing & a complimentary champagne cheers at midnight *must arrive before 8pmBefore 9pm Arrival: $40 includes dancing & a complimentary champagne cheers at midnight. *must arrive before 9pmVIP Package Before 9:30pm: $600 Includes VIP front door access for 6 guests, table for 6, a round of Guinness and a bottle of Bubbly. - Only 4 available!After 12:30AM: $25 Join us after your own NYE Celebration with a late night dance party - entry only valid after 12:30AMWe sell out every year, get your tickets today & join the party!NO REFUNDS",
-   "image": null,
+   "description": "New Years is just around the corner, don't miss celebrating this magical evening at Vancouver's most iconic Irish Party Pubs!Featuring Live Music by The Shenanigans and DJ Zeus on the decks! 8PM-3AMComplimentary Champagne Cheers at Midnight, and all the bells and whistles to make ringing in 2027 a total blast!Choose from 4 ticket tiers:Before 8pm Arrival: $35 includes dancing & a complimentary champagne cheers at midnight *must arrive before 8pmBefore 9pm Arrival: $40 includes dancing & a complimentary champagne cheers at midnight. *must arrive before 9pmVIP Package Before 9:30pm: $600 Includes VIP front door access for 6 guests, table for 6, a round of Guinness and a bottle of Bubbly. - Only 4 available! must arrive before 930pm After 12:30AM: $25 Join us after your own NYE Celebration with a late night dance party - entry only valid after 12:30AMWe sell out every year, get your tickets today & join the party!NO REFUNDS",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-blarney-stone/img-banner/3707e59e-b8d.png",
    "sources": [
     {
      "name": "Showpass",
@@ -37522,6 +38387,76 @@
    "lat": 49.282282,
    "lon": -123.1072742,
    "priceLabel": "$25"
+  },
+  {
+   "id": "9a39db44d63b3a7a",
+   "title": "Nautical New Years Party",
+   "type": "concert",
+   "date": "2026-12-31",
+   "start": "20:00",
+   "end": "03:00",
+   "endDate": "2027-01-01",
+   "overnight": true,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Portside Pub",
+   "address": "7 Alexander St, Vancouver",
+   "price": {
+    "min": 25,
+    "max": 300,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Ring in 2027 Nautical Style Below Deck!Featuring GOOD MUSIC DJs 10pm-3am & a complimentary champagne cheers at midnightTicket Tiers:East Coast Kitchen Dinner Package (only 10 packages available): ADMIT 4 GUESTS, 4 KEITHS BEER, APPIES FOR 4, TABLE RESERVED, DINNER SERVED AT 730PM SHARP - $300BEFORE 8PM - $35- ENTRY BEFORE 8PMBEFORE 9PM - $40 - ENTRY BEFORE 9PMAFTER MIDNIGHT - $25 - ENTRY AFTER 1215AMWe sell out every year, get your tickets today and celebrate with us ;)NO REFUNDS",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-portside-pub/img-banner/8c1ddbfe-680.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/nautical-new-years-party-2/"
+    }
+   ],
+   "lat": 49.2836465,
+   "lon": -123.10394940000003,
+   "priceLabel": "$25–$300"
+  },
+  {
+   "id": "1eca519e0be23c3d",
+   "title": "New Years Eve 2027- At The Roxy",
+   "type": "concert",
+   "date": "2026-12-31",
+   "start": "20:00",
+   "end": "04:00",
+   "endDate": "2027-01-01",
+   "overnight": true,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Roxy Cabaret",
+   "address": "932 Granville St, Vancouver",
+   "price": {
+    "min": 40,
+    "max": 120,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "🎉 Ring in the New Year at The Roxy! 🎉Thursday, December 31st | 8 PM – 4 AMStep into 2027 the only way we know how to do it—loud, legendary, and late. Join us for The Roxy’s biggest party of the year as we count down with live music, DJs, ice-cold drinks, and that unmistakable Roxy energy that keeps the dance floor packed until the lights come on.✨ Early Bird Tickets$40 each4-Pack Bundle: $120Available now until Christmas Day — snag them while they last. **ALL GUEST MUST ARRIVE TOGETHER**✨ Regular Tickets$50 eachOn sale December 26-31.🎆 Your Ticket Includes a complimentary bubbly toast at midnightDress up, show up, and let’s send off 2026 in true Roxy fashion.Let’s Get It On - NYE Edition. All entry subject to capacity | 19+| 2 pieces of valid ID required for entry",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-roxy-cabaret/img-banner/d115fec4-843.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/roxynye27/"
+    }
+   ],
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
+   "priceLabel": "$40–$120"
   },
   {
    "id": "b2d16dd2a3c6bf45",
@@ -40174,6 +41109,76 @@
    "priceLabel": null
   },
   {
+   "id": "7bb115cde085e710",
+   "title": "Ash Grunwald (Australia) LIVE",
+   "type": "stage",
+   "date": "2027-01-08",
+   "start": "20:00",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Centennial Theatre",
+   "address": "2300 Lonsdale Ave, North Vancouver",
+   "price": {
+    "min": 29,
+    "max": 49,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free admission for children under 5 years. Please contact the box office at 604-984-4484 to reserve a ticket.This event is GENERAL SEATING.Your ticket does not refer to a specific seat, and all seating is on a first-come first-served basis.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/centennial-theatre/img-banner/1c851095-cc0.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/ash-grunwald-australia-live/"
+    }
+   ],
+   "lat": 49.33063139999999,
+   "lon": -123.0716548,
+   "priceLabel": "$29–$49"
+  },
+  {
+   "id": "53d6501e8a0bffdd",
+   "title": "ROCK THE NIGHT AWAY ....It's T.G.I.F.",
+   "type": "concert",
+   "date": "2027-01-08",
+   "start": "21:00",
+   "end": "00:00",
+   "endDate": "2027-01-09",
+   "overnight": true,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "LanaLou's Rock & Roll Eatery Restaurant",
+   "address": "362 Powell St, Vancouver",
+   "price": {
+    "min": 10,
+    "max": 10,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Doors: 8 pmCover $ 15.00 / Advance Tickets Showpass $ 10.00 no added fees Music starts at 9 pm and ends around Midnight.19 + No Minors ~~~AboutLanaLou’s Rock & Roll Eatery is a community based venue and restaurant established in 2010 by Lana Ryma and Louise (Lou) Porter. Lana and Lou, veteran musicians themselves, focused on creating a space for performers and artists of all kinds. From cheap drinks and great food to awesome entertainment and a wicked atmosphere, LanaLou’s is the perfect destination for a great night out or a change from your usual lunch spot.Order of performance 1. Jet Set Fret This is your Captain speaking. Vancouver original rock n' roll band. Instantly catchy classic rock. Laid back cool and infectious energy? They said it could never work. Gabe vocals Alex guitar Ian drums Chris guitar Jonny bass.Jet Set Fret is a rock/punk-adjacent band active in Vancouver, BC, with Facebook posts and event listings at the Princeton Pub.FB: https://www.facebook.com/jet.set.fretMusic samples : htts://www.facebook.com/100008810766290/videos/pcb.3888344808135840/932602812946281https://www.facebook.com/100008810766290/videos/pcb.3888344808135840/2434963196970741https://www.faceBook.com/100008810766290/videos/pcb.3888344808135840/793626910223658~~~~~~~2. Amber Ablaze ... Rock N Roll and Livin FreeThe Amber Ablaze band is a 3-piece female fronted straight up Rock n Roll band, From Vancouver BC.Catching fire across Canada, with plans to reach the USA and beyond. Fronting the band is Amber Ablaze, Who's Powerful memorable Vocals and Guitar riffs ignite stages wherever they go. Bringing high energy performances to crowds of all ages.Website: New Album dropped: https://amberablazeband.bandcamp.com/album/freedomFB: https://www.facebook.com/amberablazeband~~~~~~~~~3. The Here and Now ... The Here and Now are a Vancouver, BC, Canada based band creating soulful, bluesy indie rock.The Here and Now are a Vancouver, BC, Canada based band creating soulful, bluesy indie rock.Paul Talbot - Vocals, Guitars - Paul Maxi Theophile Talbot is our lead singer.Don Brent - Bass, Backing VocalsDrums - Mitch MehleFB: https://www.facebook.com/hereandnowyvr/Bandcamp: https://here-and-now-yvr.bandcamp.com/album/demo~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~Sponsors: Long and McQuade White Rock BC.5 Feet Under Recording Studio WhIte Rock BC ~~~",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/johninthelightmusic-management/img-banner/375441cb-9ac.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/rock-the-night-away-its-tgif/"
+    }
+   ],
+   "lat": 49.2830167,
+   "lon": -123.096257,
+   "priceLabel": "$10"
+  },
+  {
    "id": "7124709732f2fab2",
    "title": "Character Sketch Lab: Sketch Comedy",
    "type": "stage",
@@ -40302,6 +41307,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "090dcb32aa26e23a",
+   "title": "2-Day Introduction to Life Drawing - 18+",
+   "type": "arts",
+   "date": "2027-01-09",
+   "start": "10:00",
+   "end": "13:00",
+   "endDate": "2027-01-10",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Maplewood House",
+   "address": "399 Seymour River Pl, North Vancouver",
+   "price": {
+    "min": 100,
+    "max": 100,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "2-Day Introduction to Life DrawingInstructor: Catherine Schechter(This event is 18+)Dates: Saturday, January 9 & Sunday, January 10, 2027Time: 10:00 AM – 1:00 PMCost: $100Location: Maplewood House, 399 Seymour River Pl, North Vancouver BCAge: 18+What to Expect Explore the fundamentals of life drawing in this welcoming two-day introductory course led by Catherine Schechter. Perfect for those who have been curious about drawing from a live model but may feel intimidated by the experience. All skill levels are welcome, though some basic drawing or sketching experience is ideal. Build confidence, develop your observational skills, and discover the joy of drawing the human form in a supportive environment.About CatherineCanadian artist Catherine Schechter creates richly layered, gestural works that explore memory, nature, the human figure, and our search for permanence. Influenced by the expressive depth of Gordon Smith, her paintings balance observation with emotion, inviting viewers into landscapes and figures that feel both immediate and remembered. A lifelong engagement with art, architecture, and the natural world continues to shape her visual language. Her ongoing life drawing practice and work with dancers in motion have further expanded her sensitivity to movement, rhythm, and the expressive possibilities of the human form. Skills You’ll Learn:Observational drawing techniquesUnderstanding human anatomy, form, and proportionCapturing gesture, movement, and postureExploring line, shape, shading, and valueDeveloping confidence drawing from a live modelPractising quick sketches and longer posesBuilding foundational life drawing skills Who Should Attend:Beginners curious about exploring life drawingThose with some basic drawing or sketching experienceArtists looking to build confidence drawing from a live modelAnyone interested in developing their observational drawing skillsThose who may feel intimidated by traditional life drawing classes and want a welcoming introductionAll skill levels welcome! What You Need to Bring:We provide chairs and easels. Please bring:Your own drawing materials, paper, and drawing board (Artists typically use pencils, charcoal, ink, pastels, or watercolour. Poses are too short for acrylic or oil painting).Your own drinks and snacksRegistration closes on Monday before the weekend workshop begins15% discount for North Van Arts Members.Become a member and unlock a world of benefits! As part of your membership, you'll enjoy a 15% discount on select Arts Education Adult & Youth classes and workshops.Here's how to get started:Membership: Become a member of North Van Arts to access exclusive perks.Discount Code: Call us at 604-988-6844 to receive your unique discount code.Redeem Discount: Remember, you must be a member before receiving the discount. Once you have your membership, call us for the discount code, follow these steps to apply the 15% off:Browse the available Adult & Youth classes and workshops.During the checkout process, you'll find a field to enter your coupon code. Enter the code and apply it.Your 15% discount will be automatically calculated and reflected in your total purchase amount.Ready to enhance your artistic journey? Join today and take advantage of this incredible offer.Become a member now",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/north-van-arts/img-banner/33e327d3-2e9.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/2-day-introduction-to-life-drawing-18/"
+    }
+   ],
+   "lat": 49.3082743,
+   "lon": -123.0186354,
+   "priceLabel": "$100"
   },
   {
    "id": "fbdeec788d24dcdd",
@@ -41093,6 +42133,41 @@
    "priceLabel": null
   },
   {
+   "id": "afc46440a1c8a6a3",
+   "title": "Mario Kart Tournament",
+   "type": "sports",
+   "date": "2027-01-11",
+   "start": "16:00",
+   "end": "19:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "IRC 3",
+   "address": "2194 Health Sciences Mall, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Science Week brings students together for an exciting Mario Kart tournament! Players will go head-to-head in a friendly yet competitive battle, racing against fellow students for the chance to claim victory. Strategy, skill, and a little bit of luck will be key to securing a spot on the podium. There will be prizes for 1st, 2nd, and 3rd place, with 1st place winning a Nintendo Switch Lite! In addition, participants will have the chance to enter a raffle for even more exciting prizes. Whether you're racing to win or simply joining for fun, come out and put your Mario Kart skills to the test!If you have a Nitendo Switch, we advise you to bring your own!",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/science-undergraduate-society/images/4e7d4a3d-0f1.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/mario-kart-tournament/"
+    }
+   ],
+   "lat": 49.2647801,
+   "lon": -123.2467318,
+   "priceLabel": "Free"
+  },
+  {
    "id": "84010dd082156ed3",
    "title": "Life Drawing Artist Sessions",
    "type": "arts",
@@ -41300,7 +42375,7 @@
    "status": null,
    "timeNote": null,
    "doors": "18:00",
-   "description": "SHAWN CHIDIAC is the man behind @myparents_are_divorced and all the voices that come with him. Lebanese, born in Canada. Raised in Dubai by a single mum. Followed by over 1.1 million people across social media who watch him turn into other people, the accents, the characters, the impressions that feel like someone from your own family. With his mass of online success it has allowed him to sell out venues such as Dubai Opera.\n\nLive, he does it right in front of you. He writes every word himself. The characters come out, the accents land, and stories from his own mixed-up childhood turn into jokes that feel like they're about yours. That's the whole idea.\n\nSunday, January 11\n\nDoors 6:00 pm | Show 7:00 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nG/A Premium (first 2 full rows) – 42 seats at $59 + venue fee\n\nG/A Floor – 259 seats at $45 + venue fee\n\nG/A Balcony – 108 seats at $35 + venue fee\n\nFollow Shawn:\n\nInstagram\n\nWeb\n\nYT",
+   "description": "SHAWN CHIDIAC is the man behind @myparents_are_divorced and all the voices that come with him. Lebanese, born in Canada. Raised in Dubai by a single mum. Followed by over 1.1 million people across social media who watch him turn into other people, the accents, the characters, the impressions that feel like someone from your own family. With his mass of online success it has allowed him to sell out venues such as Dubai Opera.\n\nLive, he does it right in front of you. He writes every word himself. The characters come out, the accents land, and stories from his own mixed-up childhood turn into jokes that feel like they're about yours. That's the whole idea.\n\nMonday, January 11\n\nDoors 6:00 pm | Show 7:00 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nG/A Premium (first 2 full rows) – 42 seats at $59 + fees\n\nG/A Floor – 259 seats at $45 + fees\n\nG/A Balcony – 108 seats at $35 + fees\n\nFollow Shawn:\n\nInstagram\n\nWeb\n\nYT",
    "image": null,
    "sources": [
     {
@@ -41441,6 +42516,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "c75f575fddb92b09",
+   "title": "Wick and Whisk",
+   "type": "stage",
+   "date": "2027-01-12",
+   "start": "17:00",
+   "end": "19:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Science Undergraduate Society",
+   "address": "East Mall, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "An opportunity to unwind and let student’s creativity flow at Wick & Whisk custom dessert candle workshop! Students will be able to mix and match signature scents and vibrant colours to fill a classic glass jar, with adorable wax food molds like strawberries, macarons, & flowers to take home. Students will also get the opportunity to sip on refreshing drinks while they design the ultimate stress-melting vibe from scratch! There will be two one-hour time slots and a raffle at the end of each slot for a chance to win some cute prizes!",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/science-undergraduate-society/images/06e75527-577.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/wick-and-whisk/"
+    }
+   ],
+   "lat": 49.2672332,
+   "lon": -123.2517125,
+   "priceLabel": "Free"
   },
   {
    "id": "403c9adc76edd630",
@@ -41628,34 +42738,39 @@
    "priceLabel": null
   },
   {
-   "id": "d320e8651e639ccc",
-   "title": "Home Learners | Arts Programs",
-   "type": "arts",
+   "id": "c80b250f928bb4b5",
+   "title": "Bunny Cafe",
+   "type": "other",
    "date": "2027-01-13",
-   "start": "13:30",
-   "end": "15:30",
+   "start": "12:00",
+   "end": "15:00",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "Evergreen Cultural Centre",
-   "address": "1205 Pinetree Way, Coquitlam",
-   "price": null,
+   "venue": "Abdul Ladha Science Student Centre",
+   "address": "Abdul Ladha Science Student Centre, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Welcome to our Home Learners Art Workshop — a creative space designed for young artists to explore, experiment, and express themselves! This hands-on art experience invites home learners to unleash their imagination in a flexible, artist-led environment where creativity and curiosity take the lead.\n\nEach session is guided by a professional artist and encourages students to explore new materials, discover their unique artistic style, and create projects they’ll be proud to share. With a focus on individualized learning, participants can work at their own pace, experimenting with a variety of mediums and techniques that spark inspiration and build confidence.",
-   "image": "https://evergreenarts.ca/wp-content/uploads/2026/07/Home-Learners-Arts-Programs-small-image_nc4UHgQg-1.tmp",
+   "description": "A one-day student run cafe designed to provide science students a space to destress from school to have a relaxing and heartwarming break featuring live bunnies to pet and interact with. This is the perfect opportunity to unwind, take a mental breather, and recharge with some furry friends. During this event, it is the perfect time for students on campus to forget about the stress of school with friends. This event will include 6 time slots, each 20 minutes long.Make sure to come 5 minutes before your slot time for check in!",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/science-undergraduate-society/images/a3bd2c8e-bae.png",
    "sources": [
     {
-     "name": "Evergreen Cultural Centre",
-     "url": "https://evergreenarts.ca/event/home-learners-program-2026/2027-01-13/"
+     "name": "Showpass",
+     "url": "https://www.showpass.com/bunny-cafe/"
     }
    ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
+   "lat": 49.2660521,
+   "lon": -123.2513838,
+   "priceLabel": "Free"
   },
   {
    "id": "2f888a9f306dc1ac",
@@ -41781,6 +42896,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "8e7883aa52cf225e",
+   "title": "Beat the Dean!",
+   "type": "trivia",
+   "date": "2027-01-14",
+   "start": "17:00",
+   "end": "20:00",
+   "endDate": "2027-01-15",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "IRC 1",
+   "address": "2194 Health Sciences Mall, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A fun science, pop-culture and general knowledge trivia night that pits students from different majors against the Dean of Science, Associate Deans, and other faculty members in a Jeopardy-style trivia game. There will be teams of six participants. There will be an interactive question and answer component for around an hour, where students can connect with the Dean’s office and faculty members. This event gives both the Dean and participating students the opportunity to network while enjoying a friendly yet competitive feud. There will be prizes for 1st, 2nd, and 3rd placing teams.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/science-undergraduate-society/images/9d770c4a-12f.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/beat-the-dean/"
+    }
+   ],
+   "lat": 49.2647801,
+   "lon": -123.2467318,
+   "priceLabel": "Free"
   },
   {
    "id": "21e8cc598c48c6f7",
@@ -43725,8 +44875,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "600 Block Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -43751,7 +44901,7 @@
     "2027-01-23",
     "2027-01-24"
    ],
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "6855cb05e60cb5d2",
@@ -44087,8 +45237,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -44109,7 +45259,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "57661803e21902d5",
@@ -44401,8 +45551,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -44423,7 +45573,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "17b180167f2568b0",
@@ -44715,8 +45865,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -44737,7 +45887,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "103933f44b088cbd",
@@ -45014,8 +46164,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -45036,7 +46186,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "fbeb9a5a882e0962",
@@ -45576,8 +46726,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -45598,7 +46748,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "e0abe394d05bce73",
@@ -45701,6 +46851,36 @@
    "priceLabel": "$5"
   },
   {
+   "id": "fa439be20d036dfe",
+   "title": "Fifi Howls from Happiness",
+   "type": "film",
+   "date": "2027-01-23",
+   "start": "18:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cinematheque",
+   "address": "1131 Howe St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Mitra Farahani · Iran 2013 · 96 min\n\nMitra Farahani’s lyrical documentary explores the enigma of provocative artist Bahman Mohassess (1931–2010), the so-called “Persian Picasso,” whose acclaimed paintings and sculptures dominated pre-revolutionary Iran.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cinematheque",
+     "url": "https://thecinematheque.ca/films/2026/fifi-howls-happiness"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "e2ae2c3d59d4fe8b",
    "title": "Abbas Wahab Live in Vancouver",
    "type": "stage",
@@ -45789,8 +46969,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -45811,7 +46991,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "a557fbef60c1ad8e",
@@ -45896,7 +47076,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Graphic Notation (def.): a rogue representation of music using liberated symbols; a form of freedom; a visual work of art with transformative aural potential.\nVNM’s popular One-Page Score Project returns! This dynamic workshop series invites community members to create their own scores using graphic notation, which will then be interpreted and performed by Plastic Acid Orchestra. This chamber performance showcases inventive new works that blur the boundaries between notation, improvisation, and collective interpretation.\nThe One-Page Score Project series is a community-based artistic initiative that introduces participants to the creative practice of graphic notation—a form of musical composition that uses images, symbols, shapes, colours, and visual patterns instead of traditional musical notation. The project demonstrates that anyone can create music, regardless of their formal musical training, by transforming visual ideas into sound. Through a multi-day workshop, participants experiment with sound, composition, gesture, texture, and imagination to create a single-page graphic score. These visual scores are then interpreted and performed by professional musicians, each bringing their own artistic perspective to the work. As a result, the same score can produce multiple unique musical interpretations, highlighting the open-ended nature of graphic notation.\n\nBanner credits:Plastic Acid Orchestra",
+   "description": "Winter sale! Save 30% off of tickets to One-Page Score Project with code VNM_WINTER at checkout. Offer valid until December 31.Graphic Notation (def.): a rogue representation of music using liberated symbols; a form of freedom; a visual work of art with transformative aural potential. VNM’s popular One-Page Score Project returns! This dynamic workshop series invites community members to create their own scores using graphic notation, which will then be interpreted and performed by Plastic Acid Orchestra. This chamber performance showcases inventive new works that blur the boundaries between notation, improvisation, and collective interpretation. The One-Page Score Project series is a community-based artistic initiative that introduces participants to the creative practice of graphic notation—a form of musical composition that uses images, symbols, shapes, colours, and visual patterns instead of traditional musical notation. The project demonstrates that anyone can create music, regardless of their formal musical training, by transforming visual ideas into sound. Through a multi-day workshop, participants experiment with sound, composition, gesture, texture, and imagination to create a single-page graphic score. These visual scores are then interpreted and performed by professional musicians, each bringing their own artistic perspective to the work. As a result, the same score can produce multiple unique musical interpretations, highlighting the open-ended nature of graphic notation. Banner credits:Plastic Acid Orchestra",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-new-music/img-banner/e41030db-19b.png",
    "sources": [
     {
@@ -46258,8 +47438,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -46280,7 +47460,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "f8bc9baa4e4c1f58",
@@ -46597,8 +47777,8 @@
    "venue": "Queen Elizabeth Theatre",
    "address": "630 Hamilton St, Vancouver",
    "price": {
-    "min": 96,
-    "max": 96,
+    "min": 95,
+    "max": 95,
     "currency": "USD",
     "text": null
    },
@@ -46619,7 +47799,7 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": "$96"
+   "priceLabel": "$95"
   },
   {
    "id": "0d751f7c4f14824d",
@@ -47562,6 +48742,41 @@
    "priceLabel": null
   },
   {
+   "id": "34a14650d304ee34",
+   "title": "Dance//Novella x The Polygon: Eclosion Night 1",
+   "type": "stage",
+   "date": "2027-01-27",
+   "start": "19:30",
+   "end": "20:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Polygon Gallery",
+   "address": "101 Carrie Cates Ct, North Vancouver",
+   "price": {
+    "min": 15,
+    "max": 15,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Join us at 7:00pm on Wednesday, January 27 for the culmination of Dance/Novella's month-long residency at The Polygon Gallery.Spatial activation at 7:00pmPerformance at 7:30pmThis January, Dance//Novella marks five years in residence at The Polygon Gallery with an ambitious program that brings together movement, costume design, light, and theatricality. Throughout the residency, audiences are invited to witness the creative process of the 2027 Emerging Artist Program through daily open rehearsals in the Seaspan Pavilion. The anniversary celebrations culminate in two evenings of contemporary dance featuring three new works.Over the past five years, this partnership has expanded the possibilities of Dance//Novella’s artistic practice and deepened the company’s commitment to supporting the wider dance community. In celebration of this milestone, Dance//Novella brings together new and longstanding collaborators to create three distinct works shaped by the unique architecture of the Gallery.Among these collaborations is a newly commissioned costume design by Victoria Parpette and Robyn Clarke, brought to life through a performance by Crystal Costa. Departing from Dance//Novella’s usual creative process, the scale and imagination of the costume become the starting point for the choreography. Alongside this collaboration, Dance//Novella co-director Brandon Lee Alley and frequent collaborator Will Jessup will present VICE VERSA, a new duet exploring reciprocity, reversal, and shifting perspectives.Entering its third year, the Emerging Artist Program welcomes ten artists from around the world, moving beyond the 2025-2026 landscape of Chrysalis and into a new creation titled Eclosion. Drawing inspiration from the enigmatic characteristics of butterflies and their caterpillar counterparts, the work examines transformation, the coexistence of seemingly contradictory identities, and the relationship between what we once were and what we are becoming.About Dance/NovellaFounded in 2019 by Brandon Lee Alley and Racheal Prince, Dance//Novella (D//N) is a Vancouver-based contemporary dance-theatre company creating original works through cross-disciplinary collaboration. Drawing inspiration from the human experience and the shifting social landscape, D//N brings together movement, sound, design, and theatricality to explore new approaches to storytelling. With a commitment to artistic experimentation, accessibility, and nurturing the next generation of dance artists, the company continues to create meaningful opportunities for connection between artists and audiences.www.dancenovella.comThis project is made possible through funding from Deux Mille Foundation, North Vancouver Recreation and Culture, Y.P. Heung Foundation, Hamber Foundation, The Richmond Academy of Dance, Province of British Columbia.Photos by David Cooper",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-polygon-gallery/img-banner/f39e58e7-ee2.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/dancenovella-x-the-polygon-eclosion/"
+    }
+   ],
+   "lat": 49.3101664,
+   "lon": -123.080736,
+   "priceLabel": "$15"
+  },
+  {
    "id": "cf55e73034516bf6",
    "title": "Summer, 1976",
    "type": "stage",
@@ -47870,6 +49085,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "c81744444978e0f2",
+   "title": "Dance//Novella x The Polygon: Eclosion Night 2",
+   "type": "stage",
+   "date": "2027-01-28",
+   "start": "19:30",
+   "end": "20:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Polygon Gallery",
+   "address": "101 Carrie Cates Ct, North Vancouver",
+   "price": {
+    "min": 15,
+    "max": 15,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Join us at 7:00pm on Thursday, January 28 for the culmination of Dance/Novella's month-long residency at The Polygon Gallery.Spatial activation at 7:00pmPerformance at 7:30pmFollowed by a receptionThis January, Dance//Novella marks five years in residence at The Polygon Gallery with an ambitious program that brings together movement, costume design, light, and theatricality. Throughout the residency, audiences are invited to witness the creative process of the 2027 Emerging Artist Program through daily open rehearsals in the Seaspan Pavilion. The anniversary celebrations culminate in two evenings of contemporary dance featuring three new works.Over the past five years, this partnership has expanded the possibilities of Dance//Novella’s artistic practice and deepened the company’s commitment to supporting the wider dance community. In celebration of this milestone, Dance//Novella brings together new and longstanding collaborators to create three distinct works shaped by the unique architecture of the Gallery.Among these collaborations is a newly commissioned costume design by Victoria Parpette and Robyn Clarke, brought to life through a performance by Crystal Costa. Departing from Dance//Novella’s usual creative process, the scale and imagination of the costume become the starting point for the choreography. Alongside this collaboration, Dance//Novella co-director Brandon Lee Alley and frequent collaborator Will Jessup will present VICE VERSA, a new duet exploring reciprocity, reversal, and shifting perspectives.Entering its third year, the Emerging Artist Program welcomes ten artists from around the world, moving beyond the 2025-2026 landscape of Chrysalis and into a new creation titled Eclosion. Drawing inspiration from the enigmatic characteristics of butterflies and their caterpillar counterparts, the work examines transformation, the coexistence of seemingly contradictory identities, and the relationship between what we once were and what we are becoming.About Dance/NovellaFounded in 2019 by Brandon Lee Alley and Racheal Prince, Dance//Novella (D//N) is a Vancouver-based contemporary dance-theatre company creating original works through cross-disciplinary collaboration. Drawing inspiration from the human experience and the shifting social landscape, D//N brings together movement, sound, design, and theatricality to explore new approaches to storytelling. With a commitment to artistic experimentation, accessibility, and nurturing the next generation of dance artists, the company continues to create meaningful opportunities for connection between artists and audiences.www.dancenovella.comThis project is made possible through funding from Deux Mille Foundation, North Vancouver Recreation and Culture, Y.P. Heung Foundation, Hamber Foundation, The Richmond Academy of Dance, Province of British Columbia.Photos by David Cooper",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-polygon-gallery/img-banner/f39e58e7-ee2.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/dancenovella-x-the-polygon-eclosion-night-2/"
+    }
+   ],
+   "lat": 49.3101664,
+   "lon": -123.080736,
+   "priceLabel": "$15"
   },
   {
    "id": "7a4b5466c60d8609",
@@ -48560,6 +49810,36 @@
     {
      "name": "The Dirty Apron",
      "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/flavour-bombs-2026/11.00am-sat-30-jan-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "8f590d8ec0ec944e",
+   "title": "Her Preloved Market",
+   "type": "market",
+   "date": "2027-01-30",
+   "start": "11:00",
+   "end": "15:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A curated secondhand market where style meets sustainability, XS–3XL",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/her-preloved-market/"
     }
    ],
    "lat": null,
@@ -50260,7 +51540,7 @@
     "currency": "CAD",
     "text": null
    },
-   "status": "sold out",
+   "status": null,
    "timeNote": null,
    "doors": null,
    "description": "Photo Credit: Josh Reynolds Featuring: Synthia Yusuf and Jacob Leonard\n~ There are corpses in the cargo ~\nOne of Henrik Ibsen's most influential dramas, Ghosts examines family secrets, inherited trauma, social hypocrisy, class, privilege, and the ways our past continues to shape our present. Reimagined for contemporary audiences, The Ecstasy's adaptation relocates the story to Canada's West Coast, exploring urgent questions about the burdens we inherit from previous generations.\n\nAdapted and Directed by: Moya O'ConnellStarring: Craig Erickson, Jacob Leonard, Jeff Meadows, Colleen Wheeler, and Synthia YusufProduction Design : Megan LeitchMusical Composition: Thule van den DamProduced by: The Ecstasy (Colleen Wheeler, Moya O'Connell and Megan Leitch)\nPWYC DECEMBER 13\nTHE PRODUCTION TAKES PLACE IN EAST VANCOUVER AND YOU WILL RECEIVE THE VENUE ADDRESS WHEN YOU PURCHASE YOUR TICKETS.",
@@ -50334,6 +51614,36 @@
     {
      "name": "Vancouver Civic Theatres",
      "url": "https://vancouvercivictheatres.com/events/push-festival-hamlet-feb-4-6-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "839ccc244f1a1dca",
+   "title": "Just Our Heart",
+   "type": "film",
+   "date": "2027-02-04",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre",
+   "address": "1660 E Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "17:15",
+   "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nDoors 5:15 pm l Movie 6:00 pm *Start times subject to change. Please arrive on time\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rio Theatre",
+     "url": "https://riotheatre.ca/movie/just-our-heart-presented-with-maps-canada/"
     }
    ],
    "lat": null,
@@ -50434,36 +51744,6 @@
    "lat": 49.3139656,
    "lon": -123.0768006,
    "priceLabel": "$40"
-  },
-  {
-   "id": "efa7c0178dc282ef",
-   "title": "Just Our Heart",
-   "type": "film",
-   "date": "2027-02-04",
-   "start": "18:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "17:15",
-   "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nDoors 5:15 pm l Movie 6:00 pm *Start times subject to change. Please arrive on time\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/just-our-heart-presented-with-maps-canada/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
   },
   {
    "id": "2c364c7a0dd5793b",
@@ -50920,7 +52200,7 @@
     "currency": "CAD",
     "text": null
    },
-   "status": "sold out",
+   "status": null,
    "timeNote": null,
    "doors": null,
    "description": "Photo Credit: Josh Reynolds Featuring: Synthia Yusuf and Jacob Leonard\n~ There are corpses in the cargo ~\nOne of Henrik Ibsen's most influential dramas, Ghosts examines family secrets, inherited trauma, social hypocrisy, class, privilege, and the ways our past continues to shape our present. Reimagined for contemporary audiences, The Ecstasy's adaptation relocates the story to Canada's West Coast, exploring urgent questions about the burdens we inherit from previous generations.\n\nAdapted and Directed by: Moya O'ConnellStarring: Craig Erickson, Jacob Leonard, Jeff Meadows, Colleen Wheeler, and Synthia YusufProduction Design : Megan LeitchMusical Composition: Thule van den DamProduced by: The Ecstasy (Colleen Wheeler, Moya O'Connell and Megan Leitch)\nPWYC DECEMBER 13\nTHE PRODUCTION TAKES PLACE IN EAST VANCOUVER AND YOU WILL RECEIVE THE VENUE ADDRESS WHEN YOU PURCHASE YOUR TICKETS.",
@@ -51794,6 +53074,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "a6dae20d078e40fa",
+   "title": "Juliet: A Revenge Comedy",
+   "type": "stage",
+   "date": "2027-02-07",
+   "start": "15:00",
+   "end": "16:15",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Centennial Theatre",
+   "address": "2300 Lonsdale Ave, North Vancouver",
+   "price": {
+    "min": 49.65,
+    "max": 69.55,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "WHAT IF JULIET DOESN’T KILL HERSELF?New York’s highest rated Off-Broadway show,* Juliet: A Revenge Comedy, brings its fast-paced hilarity to BC stages!Stuck in an endless loop of turning a dagger on herself night after night, Juliet breaks out of her tragedy in search of a reason for her fated demise. She rounds up a cadre of Shakespeare's most famous femme fatales, and together they confront the Bard himself to find out why they've been forced to die - and to determine if the pen really is mightier than the sword. Ahem, dagger!Can they alter their fate, or are they doomed to play out the same tragic tales for the rest of eternity?\"A hoot, a holler, and a romp of farcical proportions that will keep your head, your heart, and your funny bone active from beginning to end.” ★★★★★ Front Row Center, NYC“A mind-bending comedic confection… A gem.”★★★★★ CBC\"It's smart, subversive and silly all at the same time.\"Orlando Sentinel\"A delightful tale that's equal parts feminist critique, Renaissance romp and bravura acting display… not to be missed.\"NNNN (out of 4), NOW TorontoMonster Theatre performances have captivated audiences and garnered 5-Star reviews, Best-of-Fest and Critics’ Choice awards coast-to-coast. At its Vancouver debut, Juliet: A Revenge Comedy was awarded the Jessie Richardson Theatre Award for Outstanding Performance, Vancouver’s highest honour for theatre. “Monster Theatre is money in the bank!” - CBCWritten by Pippa Mackie and Ryan Gladstone, Directed by Ryan Gladstone.Run time 75 minutes *Highest-rated Off-Broadway show on Show-Score, New York's leading theatre-review aggregator, during its run. Audience Advisories:This event is recommended for ages 13+ and contains sexual content, mature language, cartoonish violence, and depictions of suicide. This event is RESERVED SEATING.If you would like to book accessible seating, please contact the box office at 604-984-4484.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/centennial-theatre/img-banner/d4fa34df-d4f.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/juliet-a-revenge-comedy/"
+    }
+   ],
+   "lat": 49.33063139999999,
+   "lon": -123.0716548,
+   "priceLabel": "$49.65–$69.55"
   },
   {
    "id": "72fcb972e3a825d0",
@@ -53356,6 +54671,36 @@
    "lat": 49.2803149,
    "lon": -123.0636642,
    "priceLabel": "$50"
+  },
+  {
+   "id": "7873a531b5c06f8e",
+   "title": "WrestleCore - BattleWorld Ultra",
+   "type": "concert",
+   "date": "2027-02-12",
+   "start": "21:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "20:00",
+   "description": "WrestleCore presents\n\n$32 +S/C adv - General Admission $37 +S/C adv - Ringside Reserved $47 +S/C adv - Front Row Reserved $50 + S/C adv - VIP Scared Sh$tless · +19 (with 2 pieces of govt issued ID)\n\nSHOW: 9:00PM\n\nChoose your fighter. Change the story.\n\nWrestleCore is turning the Rickshaw into the kind of arcade your parents warned you about. BattleWorld: Ultra is a choose-your-own-adventure live pro wrestling show inspired by retro video games, and you sick little freaks get to decide what happens next:\n\nFeaturing Jody Threat, Joe King, Malik Melo, Kobra Kai, Calamity Kate and more!\n\nYou came to watch. That was your first mistake.\n\nWhen the story hits a crossroads, the crowd makes the call and the wrestlers play it out live in the ring. Go with your gut. Give in to peer pressure. Pick the option that makes the person next to you whisper, “Can they actually do that?”\n\nGrab the joystick. Make it weird.\n\nBring someone you want to impress. Leave with someone who saw what you voted for and is somehow more into you.\n\nYou can tell your friends what happened…\n\n…but they’ll never believe you.\n\nProduced by Kobra Kai, Calamity Kate and the Rickshaw Theatre.\n\nOriginal Artwork by Combination 13\n\nSponsored by Unity Tattoo and WrestleReel",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rickshaw Theatre",
+     "url": "https://rickshawtheatre.com/show_listings/wrestlecore-battleworld-ultra/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "11e46bc1f2668fa5",
@@ -55598,7 +56943,7 @@
    "status": null,
    "timeNote": null,
    "doors": "19:00",
-   "description": "The Rickshaw presents\n\nWith 40 Years of Music For The Masses\n\n$35 + Facility Fee and S/C adv - General Admission $45 + Facility Fee and S/C adv - Reserved Seating · +19 (with 2 pieces of govt issued ID)\n\nForty years after Depeche Mode released Music for the Masses, Strangelove-The Depeche Mode Experience announces its most ambitious touring celebration yet: the 2027 “40 Years of Music for the Masses” World Tour, launching in January on the East Coast before continuing across the United States throughout the winter and spring, followed by a European tour in summer and fall.\n\nThis will be more than a celebration of an album. It will be a journey back to the moment when Depeche Mode changed the scale, ambition and cultural perception of electronic music in America.\n\nTHE TOUR THAT BECAME A FILM\n\nThe 1987–88 tour was immortalized in D.A. Pennebaker and Chris Hegedus’ 101, one of the most distinctive concert documentaries ever made.\n\nRather than simply documenting a rock concert, 101 captured an entire cultural phenomenon in motion. The film follows Depeche Mode and a group of fans traveling across America toward the band’s final performance at the Rose Bowl, weaving backstage footage, performances and candid encounters with the fans into a portrait of a band and its audience at a pivotal moment in their history.\n\nThe film has endured because it captures something that cannot be recreated: the precise moment when a devoted alternative audience realized that its music had become massive without becoming mainstream in the conventional sense. That tension remains central to Depeche Mode’s legacy and to Strangelove’s mission.\n\nForty years after the music was made for the masses, the masses\n\nare still listening.\n\n2027 STRANGELOVE: THE DEPECHE MODE EXPERIENCE\n\n40 YEARS OF MUSIC FOR THE MASSES\n\nTickets, VIP packages and complete tour information:\n\nwww.depechetribute.com",
+   "description": "The Rickshaw presents\n\nWith 40 Years of Music For The Masses\n\nJoin Waitlist Next Show > · +19 (with 2 pieces of govt issued ID)\n\nForty years after Depeche Mode released Music for the Masses, Strangelove-The Depeche Mode Experience announces its most ambitious touring celebration yet: the 2027 “40 Years of Music for the Masses” World Tour, launching in January on the East Coast before continuing across the United States throughout the winter and spring, followed by a European tour in summer and fall.\n\nThis will be more than a celebration of an album. It will be a journey back to the moment when Depeche Mode changed the scale, ambition and cultural perception of electronic music in America.\n\nTHE TOUR THAT BECAME A FILM\n\nThe 1987–88 tour was immortalized in D.A. Pennebaker and Chris Hegedus’ 101, one of the most distinctive concert documentaries ever made.\n\nRather than simply documenting a rock concert, 101 captured an entire cultural phenomenon in motion. The film follows Depeche Mode and a group of fans traveling across America toward the band’s final performance at the Rose Bowl, weaving backstage footage, performances and candid encounters with the fans into a portrait of a band and its audience at a pivotal moment in their history.\n\nThe film has endured because it captures something that cannot be recreated: the precise moment when a devoted alternative audience realized that its music had become massive without becoming mainstream in the conventional sense. That tension remains central to Depeche Mode’s legacy and to Strangelove’s mission.\n\nForty years after the music was made for the masses, the masses\n\nare still listening.\n\n2027 STRANGELOVE: THE DEPECHE MODE EXPERIENCE\n\n40 YEARS OF MUSIC FOR THE MASSES\n\nTickets, VIP packages and complete tour information:\n\nwww.depechetribute.com",
    "image": null,
    "sources": [
     {
@@ -56655,6 +58000,36 @@
    "lat": 49.284252047728074,
    "lon": -123.11128182296142,
    "priceLabel": "$25–$150"
+  },
+  {
+   "id": "0ee9328bcd21124d",
+   "title": "The Jazz Room: Marvin Gaye in a night of Soul",
+   "type": "concert",
+   "date": "2027-02-21",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Step into a tribute to Marvin Gaye, whose silky, hypnotic vocals and emotional depth defined a generation. In this tribute, his music comes alive again through his rich and heartfelt songs.\nProgramA Glimpse of Tonight's Music\nLet's Get It On\nI Heard It Through the Grapevine\nSexual Healing\nWhat's Going On\nHow Sweet It Is (To Be Loved by You)\nand many more!",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/the-jazz-room-marvin-gaye-in-a-night-of-soul"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "4f2fe0c8ba4e65ca",
@@ -58793,6 +60168,36 @@
    "priceLabel": null
   },
   {
+   "id": "f897584010f18fd8",
+   "title": "Behjat Sadr: Time Suspended",
+   "type": "film",
+   "date": "2027-02-27",
+   "start": "18:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cinematheque",
+   "address": "1131 Howe St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Mitra Farahani · Iran 2006 · 46 min\n\nTime Suspended introduces viewers to Behjat Sadr (1924–2009), one of the most distinctive voices in Iranian modern painting.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cinematheque",
+     "url": "https://thecinematheque.ca/films/2026/behjat-sadr-time-suspended"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "a89df8cf5fc840d1",
    "title": "Ivan Decker",
    "type": "stage",
@@ -59833,6 +61238,96 @@
    "priceLabel": null
   },
   {
+   "id": "4d52b38faa3deef6",
+   "title": "3D Modeling 101",
+   "type": "arts",
+   "date": "2027-03-02",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "3D modelling is an essential tool for product design, ideation and design communication. When partnered with digital fabrication tools like 3D Printing and CNC machining, it can be used to rapidly transform a computer model into the real thing.\nLearn the basics of 3D modeling using Autodesks Fusion360. Hands-on project based exercises will provide the skills necessary to develop basic knowledge of environment management, 3D modeling, assembly connections and other Fusion 360 skills.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389510"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "686085d3bdefdd4f",
+   "title": "Beginner Knitting with Jackie Blackmore 1/4",
+   "type": "arts",
+   "date": "2027-03-02",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Baaad Anna's",
+   "address": "2667 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "Baaad Anna's",
+     "url": "https://baaadannas.com/classes/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "afb873fef104d184",
+   "title": "Ceramics Lab Orientation",
+   "type": "arts",
+   "date": "2027-03-02",
+   "start": "18:00",
+   "end": "18:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "This orientation is designed for individuals who already have ceramics experience and are familiar with the processes and techniques involved in working with clay.\nAs an experienced potter, you are already aware of the importance of cleanliness, organization, and respect for shared studio space. We will go over specific guidelines for maintaining a tidy work area, proper storage of materials, and cleaning up after your session.\nThe orientation will also provide an overview of our studio policies and procedures. We will discuss studio hours, studio access protocols, and any additional rules specific to our ceramics studio.\nUnderstanding these policies will ensure that everyone enjoys fair and equal access to our resources.\nLastly, we will briefly cover any additional resources available to you, such as access to specialized tools, equipment, or kiln firing schedules.\n\nAfter this orientation, you can either sign up for membership to use the space as many time as you like in the month, or access it on a drop-in basis. Non-members will have the option of working in the studio on the same evening immediately following the orientation.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389539"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "683187f38ce860d5",
    "title": "Paint Night",
    "type": "arts",
@@ -60016,6 +61511,126 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "c02414032b972f64",
+   "title": "Home Learners | Arts Programs",
+   "type": "arts",
+   "date": "2027-03-03",
+   "start": "13:30",
+   "end": "15:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Welcome to our Home Learners Art Workshop — a creative space designed for young artists to explore, experiment, and express themselves! This hands-on art experience invites home learners to unleash their imagination in a flexible, artist-led environment where creativity and curiosity take the lead.\n\nEach session is guided by a professional artist and encourages students to explore new materials, discover their unique artistic style, and create projects they’ll be proud to share. With a focus on individualized learning, participants can work at their own pace, experimenting with a variety of mediums and techniques that spark inspiration and build confidence.",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/07/Home-Learners-Arts-Programs-small-image_nc4UHgQg-1.tmp",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/home-learners-program-2026/2027-03-03/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "4f7771408aab33bf",
+   "title": "Musical Matinées: A Songbook Through Time",
+   "type": "stage",
+   "date": "2027-03-03",
+   "start": "14:30",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A SONGBOOK THROUGH TIME\n\nThe Bergmann Piano Duo and guest bassist, Jodi Proznick\n\nBack by popular demand, jazz bassist extraordinaire will join the Bergmann's in a programme featuring beloved songs spanning decades including, Cole Porter, Gershwin, Sting and Peter Gabriel juxtaposed with some of the most poetic and treasured melodies of Mozart, Brahms and Tchaikovsky.\n\nJoin us for a pre-show reception with complimentary coffee, tea, and treats in our lake-side lobby at 1:30PM!\n\nABOUT THE ARTISTS\n\nThe Bergmann Piano Duo’s dynamic and energetic performances of uniquely eclectic programmes have inspired audiences internationally. Their recitals and concerts with orchestra have taken them to many parts of the world, including the United States, Italy, Germany, The Netherlands, Spain, Portugal, France, Macedonia, Greece, China and Canada. The duo has appeared at international festivals including: Festival of the Sound, Ottawa International Chamber Music Festival, Vancouver Opera Festival, San Francisco International Music Festival, MusicFest Vancouver, Gilmore International Keyboard Festival, the Banff Arts Festival, the Royal Bank Calgary International Organ Festival and Competition, Festival Miami, Tage für Neue Musik, Darmstadt, Braunschweiger Kammermusik Podium, and EXPO 2000, Hannover.\n\nThe duo has made recordings for the CBC, for several stations of the ARD in Germany and for National Public Radio and has recorded several CDs, which appear on the CordAria, Arktos, Koch International Classics, Naxos, ARS and Brilliant Classics labels. Their most recent recording, American Stories on the ARS label, features exclusively Marcel’s arrangements.\n\nThey are both Artistic Directors of White Rock Concerts and Elizabeth is Artistic Director of Concerts at the Langley Community Music School. Marcel held a position as Professor of Music at Mohawk College in Hamilton and both Elizabeth and Marcel have been on faculty at Mount Royal University and University of Calgary as well as being involved in various musical projects at The Banff Centre for the Arts.\n\nSINGLE TICKETS ON SALE:\n\nAdult $39 | Senior: $34 | Student: $16\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/05/Musical-Matinees-A-Songbook-Through-Time-small-image_C0ccRAki.jpg",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/musical-matinees-a-songbook-through-time/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "46a83ab942b23aa7",
+   "title": "BON APPÉTIT - A Class Inspired by Julia Child's 'Mastering the Art of French Cooking (cooking class)",
+   "type": "tours",
+   "date": "2027-03-03",
+   "start": "17:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Dirty Apron",
+   "address": "540 Beatty St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Channel your inner Julia Child as you learn to conquer a selection of classical French recipes as featured in Child's legendary cookbook \"Mastering the Art of French Cooking'.\n\nGet ready for the ultimate culinary seduction as you cook and eat decadent Lobster Thermidor, a hearty Boeuf Bourguignon, and a Chocolate Soufflé that will you will want to prepare over and over again. Bon Appetit indeed!",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Dirty Apron",
+     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/bon-julia-childs-2026/5.30pm-wed-03-mar-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "c2af367ae77850de",
+   "title": "Gerry Dee",
+   "type": "stage",
+   "date": "2027-03-03",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum",
+   "address": "601 Smithe St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Actor, comedian and TV host Gerry Dee brings his The New Stuff Tour to Vancouver.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/gerry-dee-the-new-stuff-tour-mar-3-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   }
  ],
  "removals": [
@@ -60044,6 +61659,16 @@
  ],
  "posts": [
   {
+   "id": "18134819881699713",
+   "account": "vantekgroup",
+   "url": "https://www.instagram.com/p/DgdDxNhmuU-/",
+   "posted": "2026-12-02",
+   "text": "TUNNEL RAVES — THROUGH THE WINTER? Last summer, we had some unforgettable nights in the tunnel. Now we’re thinking about bringing them back through the colder months. Should we keep going? Let us know below. 👇",
+   "caption": "TUNNEL RAVES — THROUGH THE WINTER?\n\nLast summer, we had some unforgettable nights in the tunnel. Now we’re thinking about bringing them back through the colder months.\n\nShould we keep going?\n\nLet us know below. 👇",
+   "reason": "no date written",
+   "source": "Instagram"
+  },
+  {
    "id": "18113487512201180",
    "account": "yvrunderground",
    "url": "https://www.instagram.com/p/Dgbb4Mym4Lx/",
@@ -60059,7 +61684,7 @@
    "url": "https://www.instagram.com/p/DgYXdYRBnWK/",
    "posted": "2026-11-30",
    "text": "COUNTDOWN 2027 DECEMBER 31 As 2026 comes to a close, we come together to welcome 2027. Join us for a 12-hour celebration across four stages as we step into the new year. 🖤 GIVEAWAY 🚨 We’re giving away 3 PAIRS OF TICKET",
-   "caption": "COUNTDOWN 2027\nDECEMBER 31 \n\nAs 2026 comes to a close, we come together to welcome 2027. Join us for a 12-hour celebration across four stages as we step into the new year. 🖤\n\nGIVEAWAY 🚨\n\nWe’re giving away 3 PAIRS OF TICKETS for December 31.\n\n▶ HOW TO ENTER:\n→ Follow vantekgroup \n→ Like this post\n→ Share this post to your story\n→ Tag a friend in the comments (multiple entries allowed)\n\n▶ 3 WINNERS · 2 TICKETS EACH ◀\nWinners announced December 10th. \n\n🎟 TICKETS ON SALE TOMORROW · 12 PM",
+   "caption": "COUNTDOWN 2027\nDECEMBER 31 \n\nAs 2026 comes to a close, we come together to welcome 2027. Join us for a 12-hour celebration across four stages as we step into the new year. 🖤\n\nGIVEAWAY 🚨\n\nWe’re giving away 3 PAIRS OF TICKETS for December 31.\n\n▶ HOW TO ENTER:\n→ Follow vantekgroup \n→ Like this post\n→ Share this post to your story\n→ Tag a friend in the comments (multiple entries allowed)\n\n▶ 3 WINNERS · 2 TICKETS EACH ◀\nWinners announced December 10th. \n\n🎟 TICKETS ON SALE TOMORROW · 12 PM\n\n🎨 oddflaw",
    "reason": "more than one date",
    "source": "Instagram"
   },
@@ -60251,16 +61876,6 @@
    "text": "Just Announced! Greylan James is coming to The Pearl on February 10th 2027 for his “Wedding Season Tour”! Tickets go on sale Friday November 20th at 10am PT Link in bio 🔗",
    "caption": "Just Announced! Greylan James is coming to The Pearl on February 10th 2027 for his “Wedding Season Tour”!\n\nTickets go on sale Friday November 20th at 10am PT\n\nLink in bio 🔗",
    "reason": "more than one date",
-   "source": "Instagram"
-  },
-  {
-   "id": "17929183503196379",
-   "account": "yvrunderground",
-   "url": "https://www.instagram.com/p/Df6WPsjFjUN/",
-   "posted": "2026-11-18",
-   "text": "lonelycrowdband at victorysquarestudios . . 23/10/2026 . . #yvrunderground #yvrmusic #vancouvermusicscene #localmusicscene #yvrshows",
-   "caption": "lonelycrowdband at victorysquarestudios\n.\n.\n23/10/2026\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
-   "reason": "no date written",
    "source": "Instagram"
   }
  ]

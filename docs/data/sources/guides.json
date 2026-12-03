@@ -1,11 +1,11 @@
 {
  "id": "guides",
  "name": "Event guides",
- "lastAttempt": "2026-12-02T08:02:17.175Z",
- "lastSuccess": "2026-12-02T08:02:17.175Z",
+ "lastAttempt": "2026-12-03T12:44:53.501Z",
+ "lastSuccess": "2026-12-03T12:44:53.501Z",
  "status": "ok",
- "count": 247,
- "message": "BC Ale Trail 193, Discover Surrey 51, Visit Richmond 3",
+ "count": 259,
+ "message": "BC Ale Trail 192, Discover Surrey 64, Visit Richmond 3",
  "events": [
   {
    "id": "e7a04e2ec87ee670",
@@ -77,154 +77,6 @@
    ],
    "lat": 49.26476211911075,
    "lon": -123.09932419649148,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
-   "id": "53dd514bcf4784b7",
-   "title": "Holiday Movies & Casks at Parkside!",
-   "type": "film",
-   "date": "2026-12-01",
-   "start": "19:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Parkside Brewery",
-   "address": "2731 Murray St, Port Moody",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "At a craft brewery (BC Ale Trail).",
-   "image": null,
-   "sources": [
-    {
-     "name": "BC Ale Trail",
-     "url": "https://bcaletrail.ca/event/holiday-movies-casks-at-parkside/"
-    }
-   ],
-   "lat": 49.27862456231025,
-   "lon": -122.85106797202671,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
-   "id": "b1e9c30368d1dcb1",
-   "title": "Holiday Movies & Casks at Parkside!",
-   "type": "film",
-   "date": "2026-12-08",
-   "start": "19:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Parkside Brewery",
-   "address": "2731 Murray St, Port Moody",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "At a craft brewery (BC Ale Trail).",
-   "image": null,
-   "sources": [
-    {
-     "name": "BC Ale Trail",
-     "url": "https://bcaletrail.ca/event/holiday-movies-casks-at-parkside/"
-    }
-   ],
-   "lat": 49.27862456231025,
-   "lon": -122.85106797202671,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
-   "id": "d2cfee38a29c7295",
-   "title": "Holiday Movies & Casks at Parkside!",
-   "type": "film",
-   "date": "2026-12-15",
-   "start": "19:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Parkside Brewery",
-   "address": "2731 Murray St, Port Moody",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "At a craft brewery (BC Ale Trail).",
-   "image": null,
-   "sources": [
-    {
-     "name": "BC Ale Trail",
-     "url": "https://bcaletrail.ca/event/holiday-movies-casks-at-parkside/"
-    }
-   ],
-   "lat": 49.27862456231025,
-   "lon": -122.85106797202671,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
-   "id": "bb438f219818a4f2",
-   "title": "Holiday Movies & Casks at Parkside!",
-   "type": "film",
-   "date": "2026-12-22",
-   "start": "19:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Parkside Brewery",
-   "address": "2731 Murray St, Port Moody",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "At a craft brewery (BC Ale Trail).",
-   "image": null,
-   "sources": [
-    {
-     "name": "BC Ale Trail",
-     "url": "https://bcaletrail.ca/event/holiday-movies-casks-at-parkside/"
-    }
-   ],
-   "lat": 49.27862456231025,
-   "lon": -122.85106797202671,
    "_hints": [],
    "_typeFixed": false,
    "_src": "guides"
@@ -6927,6 +6779,117 @@
    "_src": "guides"
   },
   {
+   "id": "b1e9c30368d1dcb1",
+   "title": "Holiday Movies & Casks at Parkside!",
+   "type": "film",
+   "date": "2026-12-08",
+   "start": "19:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Parkside Brewery",
+   "address": "2731 Murray St, Port Moody",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "At a craft brewery (BC Ale Trail).",
+   "image": null,
+   "sources": [
+    {
+     "name": "BC Ale Trail",
+     "url": "https://bcaletrail.ca/event/holiday-movies-casks-at-parkside/"
+    }
+   ],
+   "lat": 49.27862456231025,
+   "lon": -122.85106797202671,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "d2cfee38a29c7295",
+   "title": "Holiday Movies & Casks at Parkside!",
+   "type": "film",
+   "date": "2026-12-15",
+   "start": "19:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Parkside Brewery",
+   "address": "2731 Murray St, Port Moody",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "At a craft brewery (BC Ale Trail).",
+   "image": null,
+   "sources": [
+    {
+     "name": "BC Ale Trail",
+     "url": "https://bcaletrail.ca/event/holiday-movies-casks-at-parkside/"
+    }
+   ],
+   "lat": 49.27862456231025,
+   "lon": -122.85106797202671,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "bb438f219818a4f2",
+   "title": "Holiday Movies & Casks at Parkside!",
+   "type": "film",
+   "date": "2026-12-22",
+   "start": "19:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Parkside Brewery",
+   "address": "2731 Murray St, Port Moody",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "At a craft brewery (BC Ale Trail).",
+   "image": null,
+   "sources": [
+    {
+     "name": "BC Ale Trail",
+     "url": "https://bcaletrail.ca/event/holiday-movies-casks-at-parkside/"
+    }
+   ],
+   "lat": 49.27862456231025,
+   "lon": -122.85106797202671,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
    "id": "04440379a0dc8afa",
    "title": "Ladies Social: Cookie Decorating at Five Roads",
    "type": "arts",
@@ -7629,6 +7592,134 @@
    "_src": "guides"
   },
   {
+   "id": "809cc9dbf9e8fd5a",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-03",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": "2026-12-04",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "3f06cf12dcc999ec",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-05",
+   "start": "14:30",
+   "end": "16:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "609ba370796becf8",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-05",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "71109223aee35cd1",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-06",
+   "start": "14:30",
+   "end": "16:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
    "id": "df06921dca88f4a9",
    "title": "WinterFest",
    "type": "market",
@@ -7684,6 +7775,38 @@
     {
      "name": "Discover Surrey",
      "url": "https://discoversurreybc.com/events/cloverdale-christmas-tree-fest/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "852e1bbd6eef9abc",
+   "title": "Winter Community Social",
+   "type": "festival",
+   "date": "2026-12-05",
+   "start": "10:00",
+   "end": "14:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free festive family fun with crafts, music and games in Clayton.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/winter-community-social/"
     }
    ],
    "lat": null,
@@ -7789,6 +7912,102 @@
    "_src": "guides"
   },
   {
+   "id": "7539dffb87617942",
+   "title": "Strawberry Hill Winter Market",
+   "type": "market",
+   "date": "2026-12-11",
+   "start": "16:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free family holiday market with 35 vendors, rides and games in Newton",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/strawberry-hill-winter-market/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "e0f282ad0cf5923c",
+   "title": "Strawberry Hill Winter Market",
+   "type": "market",
+   "date": "2026-12-12",
+   "start": "12:00",
+   "end": "19:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free family holiday market with 35 vendors, rides and games in Newton",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/strawberry-hill-winter-market/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "3722bcaa6e367a1e",
+   "title": "Strawberry Hill Winter Market",
+   "type": "market",
+   "date": "2026-12-13",
+   "start": "12:00",
+   "end": "18:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Free family holiday market with 35 vendors, rides and games in Newton",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/strawberry-hill-winter-market/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
    "id": "d62e438b1577024a",
    "title": "Spectral Stories: A Christmas Carol at Historic Stewart Farm",
    "type": "concert",
@@ -7844,6 +8063,70 @@
     {
      "name": "Discover Surrey",
      "url": "https://discoversurreybc.com/events/spectral-stories-a-christmas-carol/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "bf7e6814e41cd54b",
+   "title": "The Nutcracker",
+   "type": "stage",
+   "date": "2026-12-12",
+   "start": "13:00",
+   "end": "15:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Toy soldiers, a Mouse King and a Christmas tree full of magic. Catch The Nutcracker at Surrey Arts Centre on December 12.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/the-nutcracker-royal-city-youth-ballet/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "82505ad4996e7e97",
+   "title": "The Nutcracker",
+   "type": "stage",
+   "date": "2026-12-12",
+   "start": "16:30",
+   "end": "18:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Toy soldiers, a Mouse King and a Christmas tree full of magic. Catch The Nutcracker at Surrey Arts Centre on December 12.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/the-nutcracker-royal-city-youth-ballet/"
     }
    ],
    "lat": null,
@@ -8173,6 +8456,70 @@
    "_src": "guides"
   },
   {
+   "id": "ab83eea95a16185f",
+   "title": "The Gingerbread Men: A Holiday Cabaret",
+   "type": "stage",
+   "date": "2026-12-19",
+   "start": "14:00",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Step back to a 1950s Christmas with The Gingerbread Men! Experience timeless holiday classics in doo-wop, jazz, Broadway, and a cappella, wrapped in nostalgic charm and festive cheer. A heartwarming, vintage-style concert perfect for the whole family.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/the-gingerbread-men-a-holiday-cabaret/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "42f41151a0377c20",
+   "title": "The Gingerbread Men: A Holiday Cabaret",
+   "type": "stage",
+   "date": "2026-12-19",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Step back to a 1950s Christmas with The Gingerbread Men! Experience timeless holiday classics in doo-wop, jazz, Broadway, and a cappella, wrapped in nostalgic charm and festive cheer. A heartwarming, vintage-style concert perfect for the whole family.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/the-gingerbread-men-a-holiday-cabaret/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
    "id": "54489610d2b8f10b",
    "title": "Wickenheiser World Female Hockey Festival",
    "type": "sports",
@@ -8196,6 +8543,38 @@
     {
      "name": "Discover Surrey",
      "url": "https://discoversurreybc.com/events/wickenheiser-world-female-hockey-festival/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "8f590d8ec0ec944e",
+   "title": "Her Preloved Market",
+   "type": "market",
+   "date": "2027-01-30",
+   "start": "11:00",
+   "end": "15:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A curated secondhand market where style meets sustainability, XS–3XL",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/her-preloved-market/"
     }
    ],
    "lat": null,

@@ -1,49 +1,15 @@
 {
  "id": "venues",
  "name": "Venue websites",
- "lastAttempt": "2026-12-02T08:01:23.329Z",
- "lastSuccess": "2026-12-02T08:01:23.329Z",
+ "lastAttempt": "2026-12-03T12:40:31.523Z",
+ "lastSuccess": "2026-12-03T12:40:31.523Z",
  "status": "ok",
- "count": 932,
- "message": "Vogue Theatre 61, Biltmore Cabaret 26, Hollywood Theatre 49, Fox Cabaret 42, The Cobalt 0, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 60, Vancouver Civic Theatres 93, VIFF 112, The Cinematheque 70, Roundhouse 33, Evergreen Cultural Centre 118, The Dirty Apron 57, Vancouver Farmers Markets 26, MakerLabs 100, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
+ "count": 937,
+ "message": "Vogue Theatre 65, Biltmore Cabaret 27, Hollywood Theatre 51, Fox Cabaret 42, The Cobalt 0, Malkin Bowl 4, Rickshaw Theatre 43, Rio Theatre 58, Vancouver Civic Theatres 94, VIFF 108, The Cinematheque 72, Evergreen Cultural Centre 118, The Dirty Apron 58, Vancouver Farmers Markets 25, MakerLabs 101, Baaad Anna's 40; Roundhouse: Response from https://www.roundhouse.ca/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-03&end_date=2027-03-03 wasn't valid JSON (kept 32 from before); 1 listing(s) left out (not events or no date): closure 1",
  "skipped": {
   "closure": 1
  },
  "events": [
-  {
-   "id": "7e860bb20473a8d2",
-   "title": "Song Dongye",
-   "type": "concert",
-   "date": "2026-12-02",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vogue Theatre",
-   "address": "918 Granville St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "LUCID Live Music, AIVN, Tempoflow Present\nAll ages",
-   "image": "https://assets.nuwebgroup.com/public/media/production/6044144/conversions/stjkHw4JClXZcUbQ-thumb.jpg",
-   "sources": [
-    {
-     "name": "Vogue Theatre",
-     "url": "https://admitone.com/events/song-dongye-vancouver-179378"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
   {
    "id": "540e833836375a80",
    "title": "Storytelling Championship",
@@ -1361,6 +1327,41 @@
    "_src": "venues"
   },
   {
+   "id": "4e1a89555f188031",
+   "title": "Brian Henson's Puppet Up!",
+   "type": "concert",
+   "date": "2027-03-19",
+   "start": "19:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "WestBeth, MRG Live present\n16+",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6699116/conversions/G0akxqfT9F4vP4pq-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/brian-henson-vancouver-185371"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music",
+    "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "9c15e7798958e884",
    "title": "Bob The Drag Queen’s on Tour.",
    "type": "stage",
@@ -1604,6 +1605,40 @@
    "_src": "venues"
   },
   {
+   "id": "4eb438ad6391d7d3",
+   "title": "Ty Myers",
+   "type": "concert",
+   "date": "2027-04-04",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Live Nation presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6700794/conversions/KOchLBPf4V8fCyjb-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/ty-myers-vancouver-186024"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "e71ee92b284d5e99",
    "title": "Harsh 'O' Ullas - A Standup Solo By Harsh Gujral",
    "type": "stage",
@@ -1835,6 +1870,40 @@
     {
      "name": "Vogue Theatre",
      "url": "https://admitone.com/events/the-warning-vancouver-177521"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "9feb5af903b5a000",
+   "title": "WANKERNOMICS",
+   "type": "concert",
+   "date": "2027-04-28",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Century presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6668697/conversions/CCvqDr4wa3zTLpNG-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/wankernomics-vancouver-185765"
     }
    ],
    "lat": null,
@@ -2090,6 +2159,41 @@
    "_src": "venues"
   },
   {
+   "id": "fd9ea822e301797f",
+   "title": "Joshua Slone",
+   "type": "concert",
+   "date": "2027-07-21",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "AEG, MRG Live present\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6709495/conversions/7P4Y0aAX40yu1WWk-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/joshua-slone-vancouver-185373"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music",
+    "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "8f1415c1b4084309",
    "title": "Elvis Forever",
    "type": "concert",
@@ -2113,6 +2217,40 @@
     {
      "name": "Vogue Theatre",
      "url": "https://admitone.com/events/elvis-forever-vancouver-167074"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "450363c9ea74db0d",
+   "title": "Storytelling Championship",
+   "type": "stage",
+   "date": "2027-12-02",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Queen of Crows presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6626527/conversions/QGwI95fs0vmZamIH-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/storytelling-championship-vancouver-185338"
     }
    ],
    "lat": null,
@@ -2959,6 +3097,41 @@
    "_src": "venues"
   },
   {
+   "id": "7226759439655b6e",
+   "title": "Meldrop",
+   "type": "concert",
+   "date": "2027-05-19",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Biltmore Cabaret",
+   "address": "2755 Prince Edward St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live presents\n19+",
+   "image": "https://cdn.admitone.com/live/ca7b98724aeb4d40a2832717e210fa61",
+   "sources": [
+    {
+     "name": "Biltmore Cabaret",
+     "url": "https://admitone.com/events/meldrop-vancouver-186019"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music",
+    "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "70ce3101096adf59",
    "title": "NATANYA",
    "type": "concert",
@@ -3024,40 +3197,6 @@
    "_hints": [
     "live music",
     "concert"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "8348640007c1e7a1",
-   "title": "The Jayhawks",
-   "type": "concert",
-   "date": "2026-12-02",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:00",
-   "description": "MRG Live presents\nThe Jayhawks\nSanctuary Park Tour: Celebrating 40 Years of The Jayhawks",
-   "image": null,
-   "sources": [
-    {
-     "name": "Hollywood Theatre",
-     "url": "https://www.hollywoodtheatre.ca/events/the-jayhawks"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -3250,7 +3389,7 @@
    "status": null,
    "timeNote": null,
    "doors": "19:00",
-   "description": "Timbre Concerts Presents\nUNKLE / UNKLE SOUNDS North America Tour 2026\nFor the past 30 years, James Lavelle has been at the forefront of global club culture. A polymath known as much for his eclectic DJ sets as his production work with UNKLE, Lavelle has been lauded as a highly influential tastemaker and musical curator.",
+   "description": "Timbre Concerts Presents\nUNKLE / UNKLE SOUNDS North America Tour 2026\nwith Hubbz\nFor the past 30 years, James Lavelle has been at the forefront of global club culture. A polymath known as much for his eclectic DJ sets as his production work with UNKLE, Lavelle has been lauded as a highly influential tastemaker and musical curator.",
    "image": null,
    "sources": [
     {
@@ -3528,6 +3667,74 @@
     {
      "name": "Hollywood Theatre",
      "url": "https://www.hollywoodtheatre.ca/events/the-royal-tenenbaums"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
+   "id": "7ce9aa4e98d942fd",
+   "title": "Dune Part One",
+   "type": "film",
+   "date": "2026-12-17",
+   "start": "16:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "16:00",
+   "description": "Dune Part One\nExperience Denis Villeneuve’s sci-fi saga on the big screen with a special double feature screening of Dune: Part One and Dune: Part Two at the Hollywood Theatre on December 17th.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/dune-part-one"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
+   "id": "6787cf21560ace4a",
+   "title": "Dune Part Two",
+   "type": "film",
+   "date": "2026-12-17",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:30",
+   "description": "Dune Part Two\nExperience Denis Villeneuve’s sci-fi saga on the big screen with a special double feature screening of Dune: Part One and Dune: Part Two at the Hollywood Theatre on December 17th.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/dune-part-two"
     }
    ],
    "lat": null,
@@ -3970,6 +4177,40 @@
     {
      "name": "Hollywood Theatre",
      "url": "https://www.hollywoodtheatre.ca/events/vincen-garcia"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "0ee9328bcd21124d",
+   "title": "The Jazz Room: Marvin Gaye in a night of Soul",
+   "type": "concert",
+   "date": "2027-02-21",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Step into a tribute to Marvin Gaye, whose silky, hypnotic vocals and emotional depth defined a generation. In this tribute, his music comes alive again through his rich and heartfelt songs.\nProgramA Glimpse of Tonight's Music\nLet's Get It On\nI Heard It Through the Grapevine\nSexual Healing\nWhat's Going On\nHow Sweet It Is (To Be Loved by You)\nand many more!",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/the-jazz-room-marvin-gaye-in-a-night-of-soul"
     }
    ],
    "lat": null,
@@ -6821,6 +7062,40 @@
    "_src": "venues"
   },
   {
+   "id": "7873a531b5c06f8e",
+   "title": "WrestleCore - BattleWorld Ultra",
+   "type": "concert",
+   "date": "2027-02-12",
+   "start": "21:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "20:00",
+   "description": "WrestleCore presents\n\n$32 +S/C adv - General Admission $37 +S/C adv - Ringside Reserved $47 +S/C adv - Front Row Reserved $50 + S/C adv - VIP Scared Sh$tless · +19 (with 2 pieces of govt issued ID)\n\nSHOW: 9:00PM\n\nChoose your fighter. Change the story.\n\nWrestleCore is turning the Rickshaw into the kind of arcade your parents warned you about. BattleWorld: Ultra is a choose-your-own-adventure live pro wrestling show inspired by retro video games, and you sick little freaks get to decide what happens next:\n\nFeaturing Jody Threat, Joe King, Malik Melo, Kobra Kai, Calamity Kate and more!\n\nYou came to watch. That was your first mistake.\n\nWhen the story hits a crossroads, the crowd makes the call and the wrestlers play it out live in the ring. Go with your gut. Give in to peer pressure. Pick the option that makes the person next to you whisper, “Can they actually do that?”\n\nGrab the joystick. Make it weird.\n\nBring someone you want to impress. Leave with someone who saw what you voted for and is somehow more into you.\n\nYou can tell your friends what happened…\n\n…but they’ll never believe you.\n\nProduced by Kobra Kai, Calamity Kate and the Rickshaw Theatre.\n\nOriginal Artwork by Combination 13\n\nSponsored by Unity Tattoo and WrestleReel",
+   "image": null,
+   "sources": [
+    {
+     "name": "Rickshaw Theatre",
+     "url": "https://rickshawtheatre.com/show_listings/wrestlecore-battleworld-ultra/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "326e52b2cd0df017",
    "title": "Beyond Creation - \"The Aura\" 15th Anniversary Tour",
    "type": "concert",
@@ -6906,7 +7181,7 @@
    "status": null,
    "timeNote": null,
    "doors": "19:00",
-   "description": "The Rickshaw presents\n\nWith 40 Years of Music For The Masses\n\n$35 + Facility Fee and S/C adv - General Admission $45 + Facility Fee and S/C adv - Reserved Seating · +19 (with 2 pieces of govt issued ID)\n\nForty years after Depeche Mode released Music for the Masses, Strangelove-The Depeche Mode Experience announces its most ambitious touring celebration yet: the 2027 “40 Years of Music for the Masses” World Tour, launching in January on the East Coast before continuing across the United States throughout the winter and spring, followed by a European tour in summer and fall.\n\nThis will be more than a celebration of an album. It will be a journey back to the moment when Depeche Mode changed the scale, ambition and cultural perception of electronic music in America.\n\nTHE TOUR THAT BECAME A FILM\n\nThe 1987–88 tour was immortalized in D.A. Pennebaker and Chris Hegedus’ 101, one of the most distinctive concert documentaries ever made.\n\nRather than simply documenting a rock concert, 101 captured an entire cultural phenomenon in motion. The film follows Depeche Mode and a group of fans traveling across America toward the band’s final performance at the Rose Bowl, weaving backstage footage, performances and candid encounters with the fans into a portrait of a band and its audience at a pivotal moment in their history.\n\nThe film has endured because it captures something that cannot be recreated: the precise moment when a devoted alternative audience realized that its music had become massive without becoming mainstream in the conventional sense. That tension remains central to Depeche Mode’s legacy and to Strangelove’s mission.\n\nForty years after the music was made for the masses, the masses\n\nare still listening.\n\n2027 STRANGELOVE: THE DEPECHE MODE EXPERIENCE\n\n40 YEARS OF MUSIC FOR THE MASSES\n\nTickets, VIP packages and complete tour information:\n\nwww.depechetribute.com",
+   "description": "The Rickshaw presents\n\nWith 40 Years of Music For The Masses\n\nJoin Waitlist Next Show > · +19 (with 2 pieces of govt issued ID)\n\nForty years after Depeche Mode released Music for the Masses, Strangelove-The Depeche Mode Experience announces its most ambitious touring celebration yet: the 2027 “40 Years of Music for the Masses” World Tour, launching in January on the East Coast before continuing across the United States throughout the winter and spring, followed by a European tour in summer and fall.\n\nThis will be more than a celebration of an album. It will be a journey back to the moment when Depeche Mode changed the scale, ambition and cultural perception of electronic music in America.\n\nTHE TOUR THAT BECAME A FILM\n\nThe 1987–88 tour was immortalized in D.A. Pennebaker and Chris Hegedus’ 101, one of the most distinctive concert documentaries ever made.\n\nRather than simply documenting a rock concert, 101 captured an entire cultural phenomenon in motion. The film follows Depeche Mode and a group of fans traveling across America toward the band’s final performance at the Rose Bowl, weaving backstage footage, performances and candid encounters with the fans into a portrait of a band and its audience at a pivotal moment in their history.\n\nThe film has endured because it captures something that cannot be recreated: the precise moment when a devoted alternative audience realized that its music had become massive without becoming mainstream in the conventional sense. That tension remains central to Depeche Mode’s legacy and to Strangelove’s mission.\n\nForty years after the music was made for the masses, the masses\n\nare still listening.\n\n2027 STRANGELOVE: THE DEPECHE MODE EXPERIENCE\n\n40 YEARS OF MUSIC FOR THE MASSES\n\nTickets, VIP packages and complete tour information:\n\nwww.depechetribute.com",
    "image": null,
    "sources": [
     {
@@ -7603,74 +7878,6 @@
    "_src": "venues"
   },
   {
-   "id": "546d84bc6902f464",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-02",
-   "start": "18:20",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Intrigue, corruption, betrayal, survival: the walls of the maze are closing in. The latest from Academy Award® nominated writer-director Andrey Zvyagintsev (LOVELESS, LEVIATHAN), Cannes Grand Prix winner MINOTAUR is a twist-laden parable for our times.\n\nRussia, 2022. Amidst the comfortable trappings of affluence and domesticity, corporate executive Gleb (Dmitriy Mazurov) finds himself under siege on all fronts. At home, he is haunted by suspicions that his increasingly distant wife Galina (Iris Lebedeva) is unfaithful. At work, he contends with a demand from local authorities to draft a quota of employees for the war in Ukraine. Desperate to keep his hands clean, Gleb struggles to reassert control even as the collapse of his carefully ordered life seems fated to accelerate toward violence. A pressure cooker in cinematic form, MINOTAUR uncovers and indicts the heart of societal darkness with searing clarity. Uniting intimately-drawn performances and stark visual power, this is peerless work from an indisputable master.\n\nMINOTAUR (Andrey Zvyagintsev, 2026 / 145 mins / 14A / Russian w.EST) A high-powered executive's meticulously controlled existence unravels when professional crises, global chaos, and marital betrayal converge, pushing him toward a dangerous breaking point.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/minotaur/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "2e6e55bb5458aeeb",
-   "title": "Wicker",
-   "type": "film",
-   "date": "2026-12-02",
-   "start": "21:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "When a basket maker constructs a wicker husband for a local fisherwoman, he proves more spectacular than she ever could have imagined. His soulful spirit and unique prowess soon awakens something inside her, setting off a wave of jealousy, fascination and upheaval that threatens the very fabric of her village. With Olivia Colman, Alexander Skarsgård, Peter Dinklage, Elizabeth Debicki, Richard E. Grant.\n\nWICKER (Alex Huston Fischer & Eleanor Wilson, 2026 / 14A / 105 mins) An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/wicker/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
    "id": "cb2f1ced457dad1f",
    "title": "HUB Cycling Presents: The Bicycle Film Festival 2026",
    "type": "film",
@@ -8080,7 +8287,7 @@
    "status": null,
    "timeNote": null,
    "doors": "17:00",
-   "description": "Be careful what you wish for.\n\nJoin us at the Rio Theatre on Thursday, December 10 for a very special one-night-only double feature, with Golden Globe-winning X-Files creator and writer-director Chris Carter giving a live Q&A together with the lead actress Erin Boyes of his latest feature, QUEENS FOR A DAY before a screening of his director's cut of THE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN.\n\nQUEENS FOR A DAY\n\nA right-wing newscaster finds herself catapulted back into 1950s Queens, New York, forced to live her own mother's life. The America she finds, and the cramped existence she can't escape, are a horror fable odyssey – especially since she is now raising herself as a child she doesn't particularly like.\n\nDirected by Chris Carter and written by Dori Carter, shot in Vancouver. Starring Erin Boyes, Andres Joseph, Kelli Ogmundson and Greyston Holt.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN\n\nChris Carter‘s 2026 director's cut of the 2008 film restores the horror cut from the original. Mulder (David Duchovny) and Scully (Gillian Anderson) are pulled back in by the FBI to help find a missing agent. They're aided by a disgraced ex-priest (Billy Connolly) who claims visions of the case, and the investigation leads into an organ-harvesting ring. This cut is the Frankenstein story Carter set out to make, with the romance trimmed and the horror dialed up. Also stars Amanda Peet and Xzibit.\n\nStick around between films for a Q&A with writer, director and X-Files creator Chris Carter and Queens for a Day lead actress, Erin Boyes!\n\nThursday, December 10\n\nDoors: 5:00 PM | Intro: 6:00 PM\n\nQueens for a Day: approx. 6:15 PM\n\nShort break: approx. 8:30 PM\n\nQ&A with Chris Carter & Erin Boyes: approx. 8:50 PM (approx. 30 mins)\n\nThe X-Files: I Want to Believe – Vrach Frankenshteyn: to follow the Q&A\n\n*Start times are approximate and subject to change. Please arrive on time.\n\nDouble Feature Tickets $25 + s/c available HERE\n\nQUEENS FOR A DAY (Chris Carter, 2026 / NR / 130 mins) A right-wing newscaster is catapulted back to 1950s Queens, forced to live her own mother's life and raise herself as a child she doesn't particularly like.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN (Chris Carter, 2026 Director's Cut / NR / 98 mins) Mulder and Scully are pulled back in by the FBI to find a missing agent, in a gorier, scarier cut of Carter's Frankenstein story.",
+   "description": "Be careful what you wish for.\n\nJoin us at the Rio Theatre on Thursday, December 10 for a very special one-night-only double feature, with Golden Globe-winning X-Files creator and writer-director Chris Carter giving a live Q&A together with the lead actress Erin Boyes of his latest feature, QUEENS FOR A DAY before a screening of his director's cut of THE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN.\n\nQUEENS FOR A DAY\n\nA right-wing newscaster finds herself catapulted back into 1950s Queens, New York, forced to live her own mother's life. The America she finds, and the cramped existence she can't escape, are a horror fable odyssey – especially since she is now raising herself as a child she doesn't particularly like.\n\nDirected by Chris Carter and written by Dori Carter, shot in Vancouver. Starring Erin Boyes, Andres Joseph, Kelli Ogmundson and Greyston Holt.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN\n\nChris Carter‘s 2026 director's cut of the 2008 film restores the horror cut from the original. Mulder (David Duchovny) and Scully (Gillian Anderson) are pulled back in by the FBI to help find a missing agent. They're aided by a disgraced ex-priest (Billy Connolly) who claims visions of the case, and the investigation leads into an organ-harvesting ring. This cut is the Frankenstein story Carter set out to make, with the romance trimmed and the horror dialed up. Also stars Amanda Peet and Xzibit.\n\nStick around between films for a Q&A with writer, director and X-Files creator Chris Carter and Queens for a Day lead actress, Erin Boyes!\n\nThursday, December 10\n\nDoors: 5:00 PM | Intro: 6:00 PM\n\nQueens for a Day: approx. 6:15 PM\n\nShort break: approx. 8:30 PM\n\nQ&A with Chris Carter & Erin Boyes: approx. 8:50 PM (approx. 30 mins)\n\nThe X-Files: I Want to Believe – Vrach Frankenshteyn: to follow the Q&A\n\n*Start times are approximate and subject to change. Please arrive on time.\n\nDouble Feature Tickets: $25 + s/c available HERE Doors: 5:00 PM | Intro: 6:00 PM *Start times are approximate and subject to change. Please arrive on time.\n\nQUEENS FOR A DAY (Chris Carter, 2026 / NR / 130 mins) A right-wing newscaster is catapulted back to 1950s Queens, forced to live her own mother's life and raise herself as a child she doesn't particularly like.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN (Chris Carter, 2026 Director's Cut / NR / 98 mins) Mulder and Scully are pulled back in by the FBI to find a missing agent, in a gorier, scarier cut of Carter's Frankenstein story.",
    "image": null,
    "sources": [
     {
@@ -8938,7 +9145,7 @@
    "status": null,
    "timeNote": null,
    "doors": "18:00",
-   "description": "SHAWN CHIDIAC is the man behind @myparents_are_divorced and all the voices that come with him. Lebanese, born in Canada. Raised in Dubai by a single mum. Followed by over 1.1 million people across social media who watch him turn into other people, the accents, the characters, the impressions that feel like someone from your own family. With his mass of online success it has allowed him to sell out venues such as Dubai Opera.\n\nLive, he does it right in front of you. He writes every word himself. The characters come out, the accents land, and stories from his own mixed-up childhood turn into jokes that feel like they're about yours. That's the whole idea.\n\nSunday, January 11\n\nDoors 6:00 pm | Show 7:00 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nG/A Premium (first 2 full rows) – 42 seats at $59 + venue fee\n\nG/A Floor – 259 seats at $45 + venue fee\n\nG/A Balcony – 108 seats at $35 + venue fee\n\nFollow Shawn:\n\nInstagram\n\nWeb\n\nYT",
+   "description": "SHAWN CHIDIAC is the man behind @myparents_are_divorced and all the voices that come with him. Lebanese, born in Canada. Raised in Dubai by a single mum. Followed by over 1.1 million people across social media who watch him turn into other people, the accents, the characters, the impressions that feel like someone from your own family. With his mass of online success it has allowed him to sell out venues such as Dubai Opera.\n\nLive, he does it right in front of you. He writes every word himself. The characters come out, the accents land, and stories from his own mixed-up childhood turn into jokes that feel like they're about yours. That's the whole idea.\n\nMonday, January 11\n\nDoors 6:00 pm | Show 7:00 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nG/A Premium (first 2 full rows) – 42 seats at $59 + fees\n\nG/A Floor – 259 seats at $45 + fees\n\nG/A Balcony – 108 seats at $35 + fees\n\nFollow Shawn:\n\nInstagram\n\nWeb\n\nYT",
    "image": null,
    "sources": [
     {
@@ -9049,11 +9256,11 @@
    "_src": "venues"
   },
   {
-   "id": "efa7c0178dc282ef",
+   "id": "839ccc244f1a1dca",
    "title": "Just Our Heart",
    "type": "film",
    "date": "2027-02-04",
-   "start": "18:30",
+   "start": "18:00",
    "end": null,
    "endDate": null,
    "overnight": false,
@@ -12729,35 +12936,35 @@
    "_src": "venues"
   },
   {
-   "id": "b9c84305752423d5",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-02",
-   "start": "13:00",
-   "end": "15:21",
+   "id": "c2af367ae77850de",
+   "title": "Gerry Dee",
+   "type": "stage",
+   "date": "2027-03-03",
+   "start": "20:00",
+   "end": null,
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
+   "venue": "Orpheum",
+   "address": "601 Smithe St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "doors": "19:00",
+   "description": "Actor, comedian and TV host Gerry Dee brings his The New Stuff Tour to Vancouver.",
    "image": null,
    "sources": [
     {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/minotaur/"
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/gerry-dee-the-new-stuff-tour-mar-3-2027/"
     }
    ],
    "lat": null,
    "lon": null,
    "_hints": [
-    "film"
+    "Comedy"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -12831,12 +13038,12 @@
    "_src": "venues"
   },
   {
-   "id": "9151527609358538",
-   "title": "Hen",
+   "id": "3a18346d3dba79e9",
+   "title": "Minotaur",
    "type": "film",
-   "date": "2026-12-02",
-   "start": "13:30",
-   "end": "15:07",
+   "date": "2026-12-05",
+   "start": "14:15",
+   "end": "16:36",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
@@ -12848,12 +13055,12 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
    "image": null,
    "sources": [
     {
      "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
+     "url": "https://viff.org/whats-on/minotaur/"
     }
    ],
    "lat": null,
@@ -12933,12 +13140,12 @@
    "_src": "venues"
   },
   {
-   "id": "35819c05c5e8dde8",
-   "title": "The Wrong Man",
+   "id": "945dca931b5ac4c6",
+   "title": "Hen",
    "type": "film",
-   "date": "2026-12-02",
-   "start": "17:50",
-   "end": "19:35",
+   "date": "2026-12-04",
+   "start": "16:00",
+   "end": "17:37",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
@@ -12950,12 +13157,12 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Alfred Hitchcock · 105 min\n\nOne of Hitchcock's most underrated films, The Wrong Man returns to one of his most common themes, the innocent man falsely accused, but the treatment here is stark and soul-searching. Intro by Michael van den Bos (Monday only).",
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
    "image": null,
    "sources": [
     {
      "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-wrong-man/"
+     "url": "https://viff.org/whats-on/hen/"
     }
    ],
    "lat": null,
@@ -12967,12 +13174,12 @@
    "_src": "venues"
   },
   {
-   "id": "36f8fd194d897e3d",
-   "title": "The World is My Arena",
+   "id": "3af2eaaa4454779e",
+   "title": "Horia",
    "type": "film",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "start": "18:30",
-   "end": "19:57",
+   "end": "20:19",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
@@ -12984,80 +13191,12 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Tedy Necula · 87 min\n\nSeries: Romanian Film Festival\n\nThis is the true story of George Balta, a rugby player paralyzed in an accident, who reinvents himself as a wheelchair marathoner and motivational speaker, and who plays himself in the film.",
+   "description": "Dir. Ana Maria Comănescu · 109 min\n\nSeries: Romanian Film Festival\n\nRestless teenager Horia takes off on his father's old motorbike in a cross-country journey to reunite with his love. On the road, he is joined by Stela, a sassy 13-year-old, and an unlikely friendship blooms.",
    "image": null,
    "sources": [
     {
      "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-world-is-my-arena/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "7a5f86c7e7de8888",
-   "title": "The Birch Wood",
-   "type": "film",
-   "date": "2026-12-02",
-   "start": "20:20",
-   "end": "21:59",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 99 min\n\nSeries: Andrzej Wajda 100\n\nA different side of Wajda: this is a romantic, sensual, bittersweet work. Stanislaw (Olgierd Łukaszewicz) is an ebullient artist who comes to visit his forester brother, Boleslaw (Daniel Olbrychski), a gloomy widower.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-birch-wood/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "e18497ecfccffb7f",
-   "title": "Mihnea",
-   "type": "film",
-   "date": "2026-12-02",
-   "start": "20:45",
-   "end": "21:58",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Mike Doagă · 73 min\n\nSeries: Romanian Film Festival\n\nMike Doaga wrote, directed and edited this independent Canadian film, and also plays the central character, Mike (or Mihnea, as he was christened). Mike is studying neuroscience while driving a party bus for his overbearing Romanian-born dad's business.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/mihnea/"
+     "url": "https://viff.org/whats-on/horia/"
     }
    ],
    "lat": null,
@@ -13137,40 +13276,6 @@
    "_src": "venues"
   },
   {
-   "id": "3af2eaaa4454779e",
-   "title": "Horia",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "18:30",
-   "end": "20:19",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Ana Maria Comănescu · 109 min\n\nSeries: Romanian Film Festival\n\nRestless teenager Horia takes off on his father's old motorbike in a cross-country journey to reunite with his love. On the road, he is joined by Stela, a sassy 13-year-old, and an unlikely friendship blooms.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/horia/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "0f39e65537bde19f",
    "title": "Virgins by Choice",
    "type": "film",
@@ -13222,7 +13327,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.",
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
    "image": null,
    "sources": [
     {
@@ -13256,7 +13361,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.",
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
    "image": null,
    "sources": [
     {
@@ -13290,7 +13395,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.",
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
    "image": null,
    "sources": [
     {
@@ -18917,43 +19022,71 @@
    "_src": "venues"
   },
   {
-   "id": "216c368522ae8992",
-   "title": "COMIC MAKER MEET-UP",
-   "type": "arts",
-   "date": "2026-12-02",
-   "start": "19:00",
-   "end": "21:30",
+   "id": "fa439be20d036dfe",
+   "title": "Fifi Howls from Happiness",
+   "type": "film",
+   "date": "2027-01-23",
+   "start": "18:30",
+   "end": null,
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "Roundhouse Arts & Recreation Centre",
-   "address": "181 Roundhouse Mews, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
+   "venue": "The Cinematheque",
+   "address": "1131 Howe St, Vancouver",
+   "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "@\n\nA Roundhouse partnership with Cloudscape Comics\nEvery Wed, Jan 8-Aug 22, 7-9:30pm\nRoom varies, please check at front desk\nINFO cloudscapecomics.com, jeffrey@cloudscapecomics.com\n\nContinues into Fall Season!\n\nEvery Wed, Sep 2-Dec 16\n7-9:30PM, Free Drop-in!\nRoom varies, please check at front desk\nINFO cloudscapecomics.com, jeffrey@cloudscapecomics.com\n\nFor over fifteen years, Cloudscape has been connecting cartoonists in the city of Vancouver. Come on down and join our in-person meet-up. There will be a short announcement and introduction period followed by free discussion and drawing. This event is open to all, however, we reserve the right to refuse people who are not supporting our mandate of an inclusive space for cartoonists of all levels.\n\nAdd to calendar\n\nGoogle Calendar\n\niCalendar\n\nOutlook 365\n\nOutlook Live",
-   "image": "https://www.roundhouse.ca/wp-content/uploads/2024/11/1920x1005-Comic-Maker-Meet-Up.jpg",
+   "description": "Dir. Mitra Farahani · Iran 2013 · 96 min\n\nMitra Farahani’s lyrical documentary explores the enigma of provocative artist Bahman Mohassess (1931–2010), the so-called “Persian Picasso,” whose acclaimed paintings and sculptures dominated pre-revolutionary Iran.",
+   "image": null,
    "sources": [
     {
-     "name": "Roundhouse",
-     "url": "https://www.roundhouse.ca/event/comic-maker-meet-up/2026-12-02/"
+     "name": "The Cinematheque",
+     "url": "https://thecinematheque.ca/films/2026/fifi-howls-happiness"
     }
    ],
    "lat": null,
    "lon": null,
    "_hints": [
-    "Cartooning",
-    "Community"
+    "film"
    ],
-   "_typeFixed": false,
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
+   "id": "f897584010f18fd8",
+   "title": "Behjat Sadr: Time Suspended",
+   "type": "film",
+   "date": "2027-02-27",
+   "start": "18:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cinematheque",
+   "address": "1131 Howe St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Mitra Farahani · Iran 2006 · 46 min\n\nTime Suspended introduces viewers to Behjat Sadr (1924–2009), one of the most distinctive voices in Iranian modern painting.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cinematheque",
+     "url": "https://thecinematheque.ca/films/2026/behjat-sadr-time-suspended"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": true,
    "_src": "venues"
   },
   {
@@ -20206,40 +20339,6 @@
     "Dance",
     "PuSh Theatre Festival",
     "Theatre"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "d24e9ced296913d6",
-   "title": "Music Series: Sultans of String",
-   "type": "rave",
-   "date": "2026-12-02",
-   "start": "19:30",
-   "end": "22:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Evergreen Cultural Centre",
-   "address": "1205 Pinetree Way, Coquitlam",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "SULTANS OF STRING: CHRISTMAS CARAVAN\n\nABOUT THE SHOW\n\n3x JUNO nominees and 7x CFMA winners Sultans of String are an “energetic and exciting band with talent to burn!” (Maverick Magazine UK). Thrilling their audiences with their genre-hopping passport of Celtic reels, flamenco, Django-jazz, Arabic and Cuban rhythms, Sultans of String celebrate musical fusion and human creativity with warmth and virtuosity. Fiery violin dances with rumba-flamenco guitar, while bass and nyckelharpa lay down unstoppable grooves. Together acoustic strings meet electronic wizardry to create layers and depth of sound.\n\nABOUT THE ARTIST\n\nBandleader and Queen's Diamond Jubilee Medal recipient Chris McKhool (Jesse Cook, Pavlo) comes by global roots music through deep ties to his ancestry – his father’s name would have been pronounced Makhoul in ancestral Kfirmishki Lebanon, and his Egyptian-born mother happened to play piano, teach classical theory and feed her young son as much music instruction as she did Middle Eastern cuisine. From there, the powerful violinist developed a taste for multi-genre string sounds and found a like-minded crew of all-world enthusiasts. When McKhool first heard the rumba rhythm of founding guitarist Kevin Laliberté (Jesse Cook), their musical synergy created Sultans of String’s signature sound – the intimate and playful relationship between violin and guitar. From this rich foundation, the dynamic duo grew, featuring such amazing musical friends as in the pocket bass master Drew Birston (Chantal Kreviazuk), singer to the stars Rebecca Campbell (Jane Siberry, Parachute Club), and the virtuosic nyckelharpa playing of Saskia Tomkins (Celtic music consultant for the Broadway hit Come From Away).\n\nEqually at home in a concert hall, music festival, folk or jazz club, the Sultans have gigged at JUNOfest, the legendary club Birdland in New York, Celtic Connections Festival (Glasgow) and London’s Trafalgar Square. Sultans of String have also collaborated with such diverse luminaries as Paddy Moloney & The Chieftains, Sweet Honey in The Rock, Richard Bona (Paul Simon), Alex Cuba, Béla Fleck, Crystal Shawanda and Ken Whiteley.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $50 | Seniors: $46 | Students: $19\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
-   "image": "https://evergreenarts.ca/wp-content/uploads/2026/05/Music-Series-Sultans-of-String-small-image_2lJi9Qwm.jpg",
-   "sources": [
-    {
-     "name": "Evergreen Cultural Centre",
-     "url": "https://evergreenarts.ca/event/music-series-sultans-of-string/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Music Series"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -21567,40 +21666,6 @@
    "lon": null,
    "_hints": [
     "Adult Art Program"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "d320e8651e639ccc",
-   "title": "Home Learners | Arts Programs",
-   "type": "arts",
-   "date": "2027-01-13",
-   "start": "13:30",
-   "end": "15:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Evergreen Cultural Centre",
-   "address": "1205 Pinetree Way, Coquitlam",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Welcome to our Home Learners Art Workshop — a creative space designed for young artists to explore, experiment, and express themselves! This hands-on art experience invites home learners to unleash their imagination in a flexible, artist-led environment where creativity and curiosity take the lead.\n\nEach session is guided by a professional artist and encourages students to explore new materials, discover their unique artistic style, and create projects they’ll be proud to share. With a focus on individualized learning, participants can work at their own pace, experimenting with a variety of mediums and techniques that spark inspiration and build confidence.",
-   "image": "https://evergreenarts.ca/wp-content/uploads/2026/07/Home-Learners-Arts-Programs-small-image_nc4UHgQg-1.tmp",
-   "sources": [
-    {
-     "name": "Evergreen Cultural Centre",
-     "url": "https://evergreenarts.ca/event/home-learners-program-2026/2027-01-13/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Youth Arts Program"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -24227,6 +24292,74 @@
    "_src": "venues"
   },
   {
+   "id": "c02414032b972f64",
+   "title": "Home Learners | Arts Programs",
+   "type": "arts",
+   "date": "2027-03-03",
+   "start": "13:30",
+   "end": "15:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Welcome to our Home Learners Art Workshop — a creative space designed for young artists to explore, experiment, and express themselves! This hands-on art experience invites home learners to unleash their imagination in a flexible, artist-led environment where creativity and curiosity take the lead.\n\nEach session is guided by a professional artist and encourages students to explore new materials, discover their unique artistic style, and create projects they’ll be proud to share. With a focus on individualized learning, participants can work at their own pace, experimenting with a variety of mediums and techniques that spark inspiration and build confidence.",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/07/Home-Learners-Arts-Programs-small-image_nc4UHgQg-1.tmp",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/home-learners-program-2026/2027-03-03/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Youth Arts Program"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "4f7771408aab33bf",
+   "title": "Musical Matinées: A Songbook Through Time",
+   "type": "stage",
+   "date": "2027-03-03",
+   "start": "14:30",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A SONGBOOK THROUGH TIME\n\nThe Bergmann Piano Duo and guest bassist, Jodi Proznick\n\nBack by popular demand, jazz bassist extraordinaire will join the Bergmann's in a programme featuring beloved songs spanning decades including, Cole Porter, Gershwin, Sting and Peter Gabriel juxtaposed with some of the most poetic and treasured melodies of Mozart, Brahms and Tchaikovsky.\n\nJoin us for a pre-show reception with complimentary coffee, tea, and treats in our lake-side lobby at 1:30PM!\n\nABOUT THE ARTISTS\n\nThe Bergmann Piano Duo’s dynamic and energetic performances of uniquely eclectic programmes have inspired audiences internationally. Their recitals and concerts with orchestra have taken them to many parts of the world, including the United States, Italy, Germany, The Netherlands, Spain, Portugal, France, Macedonia, Greece, China and Canada. The duo has appeared at international festivals including: Festival of the Sound, Ottawa International Chamber Music Festival, Vancouver Opera Festival, San Francisco International Music Festival, MusicFest Vancouver, Gilmore International Keyboard Festival, the Banff Arts Festival, the Royal Bank Calgary International Organ Festival and Competition, Festival Miami, Tage für Neue Musik, Darmstadt, Braunschweiger Kammermusik Podium, and EXPO 2000, Hannover.\n\nThe duo has made recordings for the CBC, for several stations of the ARD in Germany and for National Public Radio and has recorded several CDs, which appear on the CordAria, Arktos, Koch International Classics, Naxos, ARS and Brilliant Classics labels. Their most recent recording, American Stories on the ARS label, features exclusively Marcel’s arrangements.\n\nThey are both Artistic Directors of White Rock Concerts and Elizabeth is Artistic Director of Concerts at the Langley Community Music School. Marcel held a position as Professor of Music at Mohawk College in Hamilton and both Elizabeth and Marcel have been on faculty at Mount Royal University and University of Calgary as well as being involved in various musical projects at The Banff Centre for the Arts.\n\nSINGLE TICKETS ON SALE:\n\nAdult $39 | Senior: $34 | Student: $16\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/05/Musical-Matinees-A-Songbook-Through-Time-small-image_C0ccRAki.jpg",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/musical-matinees-a-songbook-through-time/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Musical Matinées"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "ab5e71569ca1d3fe",
    "title": "MAMMA MIA - THE ORIGINAL ITALIAN CLASS (cooking class)",
    "type": "tours",
@@ -24282,6 +24415,38 @@
     {
      "name": "The Dirty Apron",
      "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/mamma-mia-2026/11.00am-sat-19-dec-2026/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
+   "id": "46a83ab942b23aa7",
+   "title": "BON APPÉTIT - A Class Inspired by Julia Child's 'Mastering the Art of French Cooking (cooking class)",
+   "type": "tours",
+   "date": "2027-03-03",
+   "start": "17:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Dirty Apron",
+   "address": "540 Beatty St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Channel your inner Julia Child as you learn to conquer a selection of classical French recipes as featured in Child's legendary cookbook \"Mastering the Art of French Cooking'.\n\nGet ready for the ultimate culinary seduction as you cook and eat decadent Lobster Thermidor, a hearty Boeuf Bourguignon, and a Chocolate Soufflé that will you will want to prepare over and over again. Bon Appetit indeed!",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Dirty Apron",
+     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/bon-julia-childs-2026/5.30pm-wed-03-mar-2027/"
     }
    ],
    "lat": null,
@@ -26865,43 +27030,6 @@
    "_src": "venues"
   },
   {
-   "id": "4913cc1df24678e2",
-   "title": "Downtown Farmers Market",
-   "type": "market",
-   "date": "2026-12-02",
-   "start": "14:00",
-   "end": "18:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Downtown Farmers Market",
-   "address": "Hornby St & W Georgia St, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Farms, producers, food and coffee trucks (Vancouver Farmers Markets). Free entry.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Farmers Markets",
-     "url": "https://eatlocal.org/markets/downtown/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
    "id": "64cc7f0a22d74632",
    "title": "Downtown Farmers Market",
    "type": "market",
@@ -27010,40 +27138,6 @@
    "lon": null,
    "_hints": [],
    "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "1781be6ecca4bf38",
-   "title": "Soldering & Electronics 101",
-   "type": "arts",
-   "date": "2026-12-02",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "A beginner-friendly introduction to electronics prototyping. Includes practical theory, tools, and techniques for working with circuits including an in depth tutorial session on soldering.\n\nThis class takes you through the process of rapid prototyping from concept to prototype. Topics include electronics theory, breadboard based wiring, schematic diagrams, and an introduction to hardware components. This class will also touch on how to integrate electronics with other forms of fabrication like woodworking.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327743"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
    "_src": "venues"
   },
   {
@@ -27659,6 +27753,40 @@
    "_src": "venues"
   },
   {
+   "id": "a6da838d3b08f2f7",
+   "title": "CNC Router 101",
+   "type": "arts",
+   "date": "2026-12-13",
+   "start": "12:00",
+   "end": "16:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Learn the basics of our CNC (computer numerical control) router. This robotic cutting tool can create parts with complex curves and surfaces out of wood, plastic, soft metal (including aluminum), foam, and other composites.\n\nThis orientation will present the whole CNC process, from CAD (computer aided design) to CAM (computer aided machining) to CUT (cutting your part), and each student will get hands-on experience operating the CNC router. You will prepare a simple 2D design, and then use VCarve software to convert your design to a toolpath for the CNC router. This tool allows its user to make intricate signs, custom furniture pieces, and an infinite variety of flat parts which can be assembled to create complex 3D creations.\n\nIncluded in the class fee is a 30 minute consultation with a MakerLabs staff member, to be scheduled within 30 days of taking class.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327748"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "cf2ecefe3f560842",
    "title": "Paint Your Perfect Mug",
    "type": "arts",
@@ -28124,40 +28252,6 @@
     {
      "name": "MakerLabs",
      "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7207656"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "54f50a3e41dc650f",
-   "title": "CNC Router 101",
-   "type": "arts",
-   "date": "2026-12-20",
-   "start": "10:00",
-   "end": "14:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Learn the basics of our CNC (computer numerical control) router. This robotic cutting tool can create parts with complex curves and surfaces out of wood, plastic, soft metal (including aluminum), foam, and other composites.\n\nThis orientation will present the whole CNC process, from CAD (computer aided design) to CAM (computer aided machining) to CUT (cutting your part), and each student will get hands-on experience operating the CNC router. You will prepare a simple 2D design, and then use VCarve software to convert your design to a toolpath for the CNC router. This tool allows its user to make intricate signs, custom furniture pieces, and an infinite variety of flat parts which can be assembled to create complex 3D creations.\n\nIncluded in the class fee is a 30 minute consultation with a MakerLabs staff member, to be scheduled within 30 days of taking class.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327748"
     }
    ],
    "lat": null,
@@ -30413,29 +30507,63 @@
    "_src": "venues"
   },
   {
-   "id": "eaf6f8fb6281f956",
-   "title": "Beginner Knitting Class 4/4",
+   "id": "4d52b38faa3deef6",
+   "title": "3D Modeling 101",
    "type": "arts",
-   "date": "2026-12-02",
+   "date": "2027-03-02",
    "start": "18:00",
-   "end": "20:00",
+   "end": "21:00",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "Baaad Anna's",
-   "address": "2667 E Hastings St, Vancouver",
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": null,
+   "description": "3D modelling is an essential tool for product design, ideation and design communication. When partnered with digital fabrication tools like 3D Printing and CNC machining, it can be used to rapidly transform a computer model into the real thing.\nLearn the basics of 3D modeling using Autodesks Fusion360. Hands-on project based exercises will provide the skills necessary to develop basic knowledge of environment management, 3D modeling, assembly connections and other Fusion 360 skills.",
    "image": null,
    "sources": [
     {
-     "name": "Baaad Anna's",
-     "url": "https://baaadannas.com/classes/"
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389510"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "afb873fef104d184",
+   "title": "Ceramics Lab Orientation",
+   "type": "arts",
+   "date": "2027-03-02",
+   "start": "18:00",
+   "end": "18:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "This orientation is designed for individuals who already have ceramics experience and are familiar with the processes and techniques involved in working with clay.\nAs an experienced potter, you are already aware of the importance of cleanliness, organization, and respect for shared studio space. We will go over specific guidelines for maintaining a tidy work area, proper storage of materials, and cleaning up after your session.\nThe orientation will also provide an overview of our studio policies and procedures. We will discuss studio hours, studio access protocols, and any additional rules specific to our ceramics studio.\nUnderstanding these policies will ensure that everyone enjoys fair and equal access to our resources.\nLastly, we will briefly cover any additional resources available to you, such as access to specialized tools, equipment, or kiln firing schedules.\n\nAfter this orientation, you can either sign up for membership to use the space as many time as you like in the month, or access it on a drop-in basis. Non-members will have the option of working in the studio on the same evening immediately following the orientation.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389539"
     }
    ],
    "lat": null,
@@ -31743,6 +31871,40 @@
    "title": "Top Down Adult Sock Class 1/3",
    "type": "arts",
    "date": "2027-03-01",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Baaad Anna's",
+   "address": "2667 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "Baaad Anna's",
+     "url": "https://baaadannas.com/classes/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "686085d3bdefdd4f",
+   "title": "Beginner Knitting with Jackie Blackmore 1/4",
+   "type": "arts",
+   "date": "2027-03-02",
    "start": "18:00",
    "end": "20:00",
    "endDate": null,
