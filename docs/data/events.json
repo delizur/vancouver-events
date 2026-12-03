@@ -16192,36 +16192,6 @@
    "priceLabel": null
   },
   {
-   "id": "1ddf71d3e05dc814",
-   "title": "IMPORTANT UPDATE**",
-   "type": "concert",
-   "date": "2026-12-05",
-   "start": "18:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "**IMPORTANT UPDATE**\nPlease be advised door and show times have been updated for the Frost Children concert on December 5th at The Pearl to 6PM and 6:30PM respectively.\nLIMITED VIP tickets have just been released as well. Scoop them up while you can!",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @the.pearl.vancouver",
-     "url": "https://www.instagram.com/p/DgGGyeVx6QB/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
    "id": "7503aa621da783bc",
    "title": "John Craigie",
    "type": "concert",
@@ -60059,6 +60029,17 @@
    "scope": "date",
    "reason": "duplicate",
    "added": "2026-12-01"
+  },
+  {
+   "id": "1ddf71d3e05dc814",
+   "title": "IMPORTANT UPDATE**",
+   "date": "2026-12-05",
+   "endDate": null,
+   "start": "18:00",
+   "venue": null,
+   "scope": "date",
+   "reason": "not-event",
+   "added": "2026-12-03"
   }
  ],
  "posts": [
