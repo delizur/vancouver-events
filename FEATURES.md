@@ -22,6 +22,11 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-12-03 | **This Week in Van: featured slides.** The "events that'll brighten your week" slides (one event each) become events with the venue, a description and, when the slide gives it on the same line as the date, the time (2 of 10 so far). "DEC 4 & 5" is one event a day. |
+| 2026-12-03 | **This Week in Van: a heading with the wrong weekday** ("FRIDAY, DEC 5", a Saturday) is no longer dropped: its events go on the date other sources confirm (at least 3 matches and twice as many as the other date), or are left out if that isn't clear. Dec 5: 27 events, 7 confirmed. |
+| 2026-12-03 | **Addresses for venues named without one** (This Week in Van, Instagram), taken from another listing at the same venue when all of them agree on the building: about 90 events, which also gives them a map link and a neighbourhood. |
+| 2026-12-03 | **"Ongoing" is only for drop-in runs:** festivals, fairs, markets, exhibitions, light shows, rinks. A theatre run, a concert residency or a competition is listed under "Multiple dates – see link" instead (15 moved: 42nd Street, Elf, Jack and the Beanstalk…). |
+| 2026-12-03 | **Area fixes for every device:** "Wrong area?" → "Save and send fix" opens a GitHub issue ("Area fix: …"); the workflow saves it in `areas.json` and the collector publishes it. |
 | 2026-11-30 | **Likes on Showpass events last.** Showpass's own id for a listing changes on every request, so about 315 events got a new id with each collection and lost their likes, removals and type changes on this device. They now use its permanent number; the app re-attaches likes when exactly one event fits. |
 | 2026-11-30 | **MakerLabs (104) and Baaad Anna's (36)** through Google's official Calendar API: woodworking, laser cutting, ceramics, sewing, knitting, weaving. "Register Here" in an entry becomes the event's link. |
 | 2026-11-30 | **A site that fails for a night keeps its events,** instead of all of them disappearing until it works again. |
@@ -62,6 +67,11 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-12-03 | **Area on every event**, with **Wrong area?**: pick the right one (for every event at that venue). Save on this device, or send it to GitHub for every device. |
+| 2026-12-03 | **Price filter** in the menu's Types tab: Free, $10 or less, $10–25, $25–50, $50–100, over $100, not listed (the cheapest ticket; "free" in the name or "admission is free" counts as free). |
+| 2026-12-03 | **Suggest a feature or change** in the menu: opens a GitHub issue titled "Idea: …" with your text (nothing reads it automatically). |
+| 2026-12-03 | **Back from an event to its "+N" list** returns to where you had scrolled. |
+| 2026-12-03 | **The all-day row starts folded** every time the app opens (it no longer remembers being opened). |
 | 2026-11-30 | **Month view on a phone:** tapping a day of the previous or next month turns to that month with the day picked. The "Also ongoing: …" line under the day's list is gone (they're in the Ongoing strip). |
 | 2026-11-30 | **Venues and Areas tabs** in the menu. Venues with 5 or more upcoming events first, a search, and the rest folded; areas are the City's 22 official neighbourhoods (a few borders moved to match everyday use: the Rio is Commercial Drive) plus Stanley Park, UBC and the surrounding cities. Open one to see its events, or show only it on the calendar. An event with no location of its own gets its neighbourhood from another listing at the same venue or a short hand-written list (docs/js/places.js); about 110 of 1,795 stay "Not known". |
 | 2026-11-30 | **Trivia / Games is its own type** (trivia, quizzes, bingo, board games, poker, chess). Karaoke stays in Other; "Comedy Bingo" stays comedy. |

@@ -4,7 +4,7 @@
 
 import { vancouverNow, fmtDate, fmtTime, timeText, shortTime, whenText, sourceLinks, moreText, addDays, previewText } from './format.js';
 import * as cal from './calendar.js';
-import { locate, groupVenues, groupAreas, UNKNOWN_AREA } from './places.js';
+import { locate, venueKey, groupVenues, groupAreas, UNKNOWN_AREA, AREA_CHOICES } from './places.js';
 import { createPager, wireSwipe } from './pager.js';
 import { icon } from './icons.js';
 import { googleCalendarUrl, buildIcs, importIcs } from './gcal.js';
@@ -25,14 +25,13 @@ const safeUrl = (u) => {
 };
 
 const VIEWS = ['month', 'week', 'day'];
-const ALLDAY_KEY = 've.alldayOpen.v1';
-const savedFlag = (k) => { try { return localStorage.getItem(k) === '1'; } catch { return false; } };
 
 const state = {
-  alldayOpen: savedFlag(ALLDAY_KEY), // the all-day row shows everything
+  alldayOpen: false, // the all-day row shows everything (folded each time the app opens)
   data: null,
   types: FALLBACK_TYPES,
   selected: store.getTypes(), // null until chosen on first launch
+  prices: store.getPrices(), // price bands shown (null: all)
   mine: store.getMine(),
   view: 'month',
   date: vancouverNow().date,
@@ -99,7 +98,7 @@ function indexEvents() {
     state.byKey.set(key, e);
     state.all.push(e);
   }
-  state.where = locate(state.all);
+  state.where = locate(state.all, areaFixes());
 }
 
 function savePrefs(p) {
@@ -108,6 +107,18 @@ function savePrefs(p) {
   render();
 
 }
+
+/** Area corrections: sent ones (in events.json), then this device's. */
+function areaFixes() {
+  const mineHere = Object.entries(state.prefs.areaFix || {}).map(([k, area]) => (k.startsWith('v:') ? { venueKey: k.slice(2), area } : { id: k.slice(2), area }));
+  return [...(state.data?.areaFixes || []), ...mineHere];
+}
+
+/** What a "wrong area" fix is keyed by: the venue (every event there), or the event. */
+const areaPlace = (e) => (venueKey(e.venue) ? `v:${venueKey(e.venue)}` : `e:${e.id}`);
+
+/** Is its cheapest ticket in a price band you chose? */
+const priceOk = (e) => !state.prices || state.prices.includes(cal.priceBand(e));
 
 /** Is it at the venue or in the area being shown (always true when none is)? */
 function atPlace(e) {
@@ -119,7 +130,7 @@ function atPlace(e) {
 /** Events to show: collected ones of the chosen types (not hidden), plus all of your own. */
 function visibleEvents() {
   const chosen = state.selected ?? state.types.map((t) => t.id);
-  const collected = cal.filterTypes(state.all.filter((e) => !e.mine && !e._hidden), chosen);
+  const collected = cal.filterTypes(state.all.filter((e) => !e.mine && !e._hidden && priceOk(e)), chosen);
   const list = [...collected, ...state.all.filter((e) => e.mine)].filter(atPlace);
   return state.onlyLiked ? list.filter((e) => e._liked || e.mine) : list;
 }
@@ -363,7 +374,7 @@ function timeGrid(days, evs, { day = false } = {}) {
   });
   html += '</div>';
   const empty = per.every((p) => !p.timed.length && !p.allday.length);
-  if (empty && day) html += `<p class="empty">Nothing on this day${state.selected && state.selected.length < state.types.length ? ' for the types you chose' : ''}.</p>`;
+  if (empty && day) html += `<p class="empty">Nothing on this day${(state.selected && state.selected.length < state.types.length) || state.prices ? ' for the types and prices you chose' : ''}.</p>`;
   return `${html}</div>`;
 }
 
@@ -448,6 +459,11 @@ function openDetail(e) {
     const m = mapsUrl(e);
     facts.push(fact('map', `${e.venue ? `<strong>${esc(e.venue)}</strong>` : ''}${e.venue && e.address ? '<br>' : ''}${esc(e.address || '')}${m ? `<br><a href="${esc(m)}" target="_blank" rel="noopener">Open in maps</a>` : ''}`));
   }
+  if (!e.mine) {
+    const area = state.where.get(state.byKey.get(keyOf(e)) || e)?.area || UNKNOWN_AREA;
+    const mineFix = state.prefs.areaFix?.[areaPlace(e)];
+    facts.push(fact('pin', `${esc(area === UNKNOWN_AREA ? 'Area not known' : area)}${mineFix ? ' <span class="muted small">(set by you) <button class="link" data-undo-area>Undo</button></span>' : ''} · <button class="link" data-panel-open="area" aria-expanded="false">Wrong area?</button>`));
+  }
   facts.push(fact('ticket', esc(e.priceLabel || 'Price not listed')));
 
   const listings = (e.listings || []).filter((l) => safeUrl(l.url));
@@ -494,6 +510,11 @@ function openDetail(e) {
       <label>Details (optional) <input data-rm-note maxlength="200" autocomplete="off" placeholder="What’s wrong, or which event it repeats"></label>
       <p class="small muted" data-rm-help></p>
       <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-rm="here">Remove on this device</button><button class="primary" data-rm="send">Remove and send to GitHub</button></div>
+    </div>
+    <div class="act-panel remove" data-panel="area" hidden>
+      <label>${e.venue ? `Which area is ${esc(e.venue)} in?` : 'Which area is it in?'} <select data-area>${areaOptions(e)}</select></label>
+      <p class="small muted">${e.venue ? `For every event at ${esc(e.venue)}. ` : ''}<strong>Save</strong> changes it on this device. <strong>Save and send fix</strong> fixes it for every device: it opens GitHub with the fix filled in; tap <strong>Submit new issue</strong> there.</p>
+      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-savearea>Save</button><button class="primary" data-sendarea>Save and send fix</button></div>
     </div>
     <div class="act-panel" data-panel="type" hidden>
       <label>What type is it really? <select data-typefix>${typeOptions}</select></label>
@@ -603,6 +624,26 @@ function curate(ev, dlg) {
     toast(send ? `${what}. Finish sending it on GitHub.` : `${what} on this device. Undo in Menu → Removed.`);
     return true;
   }
+  if (btn('[data-undo-area]')) {
+    savePrefs(store.setAreaFix(areaPlace(e), null));
+    openDetail(state.byKey.get(key));
+    return true;
+  }
+  const saveArea = btn('[data-savearea]');
+  const sendArea = btn('[data-sendarea]');
+  if (saveArea || sendArea) {
+    const area = $('[data-area]', dlg).value;
+    if (!area) {
+      toast('Choose an area first.');
+      return true;
+    }
+    const was = state.where.get(e)?.area;
+    savePrefs(store.setAreaFix(areaPlace(e), area));
+    if (sendArea) window.open(areaIssueUrl(e, area, was), '_blank', 'noopener');
+    openDetail(state.byKey.get(key));
+    toast(sendArea ? 'Saved. Finish sending the fix on GitHub.' : 'Area changed on this device.');
+    return true;
+  }
   if (btn('[data-undo-type]')) {
     savePrefs(store.setTypeFix(key, null));
     openDetail(state.byKey.get(key));
@@ -659,6 +700,27 @@ function removeIssueUrl(e, { scope, reason, note = '' }, restore = false) {
   return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(`${body}\n\n\`\`\`json\n${JSON.stringify(data, null, 1)}\n\`\`\`\n`)}`;
 }
 
+function areaOptions(e) {
+  const now = state.where.get(state.byKey.get(keyOf(e)) || e)?.area;
+  const opt = (a) => `<option${a === now ? ' selected' : ''}>${esc(a)}</option>`;
+  return `${now === UNKNOWN_AREA || !now ? '<option value="" selected disabled>Choose…</option>' : ''}<optgroup label="Vancouver">${AREA_CHOICES.vancouver.map(opt).join('')}</optgroup><optgroup label="Around Vancouver">${AREA_CHOICES.around.map(opt).join('')}</optgroup>`;
+}
+
+/** A pre-filled GitHub issue that saves a neighbourhood correction (areas.json). */
+function areaIssueUrl(e, area, was) {
+  const fix = { venue: e.venue || null, title: e.title, date: e.date, area, was: was || null };
+  const where = e.venue ? `everything at **${quiet(e.venue)}**` : `**${quiet(e.title)}** (${e.date})`;
+  const body = `Sent from the Vancouver Events app. Tap **Submit new issue**; it's saved automatically and this issue closes itself.\n\nThe area of ${where} should be **${area}**${was && was !== UNKNOWN_AREA ? `, not ${was}` : ''}.\n\n\`\`\`json\n${JSON.stringify(fix, null, 1)}\n\`\`\`\n`;
+  return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(`Area fix: ${quiet((e.venue || e.title).slice(0, 80))} → ${area}`)}&body=${encodeURIComponent(body)}`;
+}
+
+/** A GitHub issue with your idea (nothing reads it automatically). */
+function ideaIssueUrl(text) {
+  const first = text.split('\n')[0].replace(/\s+/g, ' ').trim();
+  const title = `Idea: ${first.length > 70 ? `${first.slice(0, 69)}…` : first}`;
+  return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(`${text.trim()}\n\n_Sent from the Vancouver Events app._\n`)}`;
+}
+
 /** A pre-filled GitHub issue that the "Save fixes" workflow turns into a correction. */
 function fixIssueUrl(e, type) {
   const fix = { title: e.title, url: e.sources?.[0]?.url || null, type, was: e._origType, date: e.date };
@@ -687,7 +749,7 @@ function toast(msg) {
  * The events behind a "+N" block, as a list to pick from. An event opened
  * from it gets a back arrow to this list (until the sheet is closed).
  */
-function openList(list) {
+function openList(list, scroll = 0) {
   if (!list) return;
   state.detailBack = list;
   const t = today();
@@ -699,7 +761,7 @@ function openList(list) {
   </div>`;
   delete dlg.dataset.ev; // a list, not one event
   if (!dlg.open) dlg.showModal();
-  dlg.scrollTop = 0;
+  dlg.scrollTop = scroll;
 }
 
 // --- type filters -----------------------------------------------------------------
@@ -709,6 +771,10 @@ function openFilters({ first = false, tab = 'types' } = {}) {
   for (const e of state.data?.events || []) counts[typeOf(e)] = (counts[typeOf(e)] || 0) + 1;
   const chosen = new Set(state.selected ?? state.types.map((t) => t.id));
   $('#type-list').innerHTML = state.types.map((t) => `<label class="type-opt type-${t.id}">${icon(t.icon)}<span>${esc(t.label)} <span class="n">${counts[t.id] || 0}</span></span><input type="checkbox" name="type" value="${esc(t.id)}"${chosen.has(t.id) ? ' checked' : ''}></label>`).join('');
+  const bands = {};
+  for (const e of state.data?.events || []) bands[cal.priceBand(e)] = (bands[cal.priceBand(e)] || 0) + 1;
+  const prices = new Set(state.prices ?? cal.PRICE_BANDS.map((b) => b.id));
+  $('#price-list').innerHTML = cal.PRICE_BANDS.map((b) => `<label class="price-opt"><span>${esc(b.label)} <span class="n">${bands[b.id] || 0}</span></span><input type="checkbox" name="price" value="${b.id}"${prices.has(b.id) ? ' checked' : ''}></label>`).join('');
   $('#filters-intro').hidden = !first;
   $('#curate-opts').hidden = first;
   $('#menu-tabs').hidden = first;
@@ -750,7 +816,7 @@ const PLACE_EVENTS = 40; // listed at once under one place
 /** Upcoming events of the chosen types (what the Venues and Areas tabs count). */
 function placeEvents() {
   const chosen = state.selected ?? state.types.map((t) => t.id);
-  return cal.filterTypes(state.all.filter((e) => !e._hidden && !isPast(e)), chosen);
+  return cal.filterTypes(state.all.filter((e) => !e._hidden && !isPast(e) && priceOk(e)), chosen);
 }
 
 const placeId = (kind, key) => `${kind}:${key}`;
@@ -904,6 +970,19 @@ function filterAction(ev) {
     setPlace(null);
     return true;
   }
+  if (ev.target.closest('[data-idea]')) {
+    const box = $('#idea-text');
+    const text = box.value.trim();
+    if (!text) {
+      toast('Write your idea first.');
+      box.focus();
+      return true;
+    }
+    window.open(ideaIssueUrl(text), '_blank', 'noopener');
+    box.value = '';
+    toast('Finish sending it on GitHub.');
+    return true;
+  }
   if (ev.target.closest('[data-add-mine]')) {
     openAdd();
     return true;
@@ -1011,6 +1090,9 @@ function saveFilters() {
   const ids = $$('#type-list input:checked').map((i) => i.value);
   state.selected = ids;
   store.setTypes(ids, state.types.map((t) => t.id));
+  const bands = $$('#price-list input:checked').map((i) => i.value);
+  state.prices = bands.length === cal.PRICE_BANDS.length ? null : bands;
+  store.setPrices(state.prices);
   render();
 }
 
@@ -1149,7 +1231,6 @@ function wire() {
     if (m) return openList(state.moreLists[Number(m.dataset.more)]);
     if (ev.target.closest('[data-allday]')) {
       state.alldayOpen = !state.alldayOpen;
-      try { localStorage.setItem(ALLDAY_KEY, state.alldayOpen ? '1' : '0'); } catch { /* private mode */ }
       render();
       if (!state.alldayOpen) $('.tg-allday')?.scrollIntoView({ block: 'nearest' });
       return undefined;
@@ -1190,12 +1271,13 @@ function wire() {
         return;
       }
       if (dlg.id === 'detail' && ev.target.closest('[data-back]')) {
-        openList(state.detailBack);
+        openList(state.detailBack, state.listScroll || 0);
         return;
       }
       if (dlg.id === 'detail' && curate(ev, dlg)) return;
       if (dlg.id === 'filters' && filterAction(ev)) return;
       const k = ev.target.closest('[data-key]');
+      if (k && dlg.id === 'detail' && !dlg.dataset.ev) state.listScroll = dlg.scrollTop; // for the back arrow
       if (k) openDetail(state.byKey.get(k.dataset.key));
       const edit = ev.target.closest('[data-edit]');
       if (edit) {

@@ -1,8 +1,10 @@
 name: Save fixes from the app
 
 # The app's "Wrong type?" opens a GitHub issue titled "Type fix: ...", and
-# "Remove…" one titled "Remove event: ..." ("Restore event: ..." to undo).
-# This saves it in corrections.json / removals.json, replies and closes it.
+# "Remove…" one titled "Remove event: ..." ("Restore event: ..." to undo),
+# "Wrong area?" one titled "Area fix: ...". This saves it in corrections.json /
+# removals.json / areas.json, replies and closes it. Ideas ("Idea: ...") are
+# left for you to read.
 # Only issues opened by the repository owner are used.
 
 on:
@@ -23,7 +25,8 @@ jobs:
       github.event.issue.user.login == github.repository_owner &&
       (startsWith(github.event.issue.title, 'Type fix:') ||
       startsWith(github.event.issue.title, 'Remove event:') ||
-      startsWith(github.event.issue.title, 'Restore event:'))
+      startsWith(github.event.issue.title, 'Restore event:') ||
+      startsWith(github.event.issue.title, 'Area fix:'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
@@ -43,6 +46,7 @@ jobs:
           set +e
           case "$ISSUE_TITLE" in
             "Type fix:"*) node scripts/add-correction.mjs > result.txt ;;
+            "Area fix:"*) node scripts/add-area-fix.mjs > result.txt ;;
             *) node scripts/add-removal.mjs > result.txt ;;
           esac
           code=$?
@@ -54,7 +58,7 @@ jobs:
         run: |
           git config user.name "events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add corrections.json removals.json docs/data fixtures/type-fixes.json
+          git add corrections.json removals.json areas.json docs/data fixtures/type-fixes.json
           if ! git diff --cached --quiet; then
             git commit -m "Fix from issue #${{ github.event.issue.number }}"
             git pull --rebase --autostash

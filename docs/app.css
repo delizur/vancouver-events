@@ -367,6 +367,13 @@ button.link-btn { border: 0; cursor: pointer; font: inherit; }
 .past summary { cursor: pointer; color: var(--muted); font-weight: 600; font-size: 14px; padding: 8px 0; }
 .past .list-item { opacity: .7; margin-bottom: 6px; }
 
+/* --- menu: prices and ideas --- */
+.price-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
+.price-opt { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: var(--radius); background: var(--surface-2); cursor: pointer; min-height: 44px; }
+.price-opt .n { color: var(--muted); font-size: 13px; }
+.price-opt input { width: 20px; height: 20px; accent-color: var(--accent); margin: 0 0 0 auto; }
+#idea-text { width: 100%; font: inherit; font-size: 16px; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; resize: vertical; }
+
 /* --- menu: venues and areas --- */
 #venue-search { width: 100%; min-height: 44px; }
 .place { border: 1px solid var(--line); border-radius: 8px; }

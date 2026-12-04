@@ -4,7 +4,7 @@
 
 import { addDays } from './format.js';
 
-const KEYS = { types: 've.types.v1', known: 've.typesKnown.v1', mine: 've.myEvents.v1', cache: 've.lastData.v1' };
+const KEYS = { prices: 've.prices.v1', types: 've.types.v1', known: 've.typesKnown.v1', mine: 've.myEvents.v1', cache: 've.lastData.v1' };
 
 const memory = new Map();
 const storage = {
@@ -166,11 +166,12 @@ export function deleteMine(id) {
 //   liked:   [eventKey],            // ♥
 //   hidden:  { events: [eventKey], titles: [normTitle], venues: [normVenue] },
 //   typeFix: { eventKey: typeId },  // "wrong type?" corrections on this device
+//   areaFix: { 'v:venuekey' | 'e:id': area }, // "wrong area?" on this device
 //   likedInfo: { eventKey: { title, venue, type, date, start } } // to spot similar events, and the same one under a new id
 // }
 
 const PREFS = 've.prefs.v1';
-const emptyPrefs = () => ({ liked: [], hidden: { events: [], titles: [], venues: [] }, typeFix: {}, likedInfo: {} });
+const emptyPrefs = () => ({ liked: [], hidden: { events: [], titles: [], venues: [] }, typeFix: {}, areaFix: {}, likedInfo: {} });
 
 /** Lower-case, no punctuation or years: "Candlelight: Coldplay 2026" -> "candlelight coldplay". */
 export const norm = (s) => String(s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase()
@@ -188,6 +189,7 @@ export function getPrefs() {
       venues: Array.isArray(p.hidden?.venues) ? p.hidden.venues : [],
     },
     typeFix: p.typeFix && typeof p.typeFix === 'object' ? p.typeFix : {},
+    areaFix: p.areaFix && typeof p.areaFix === 'object' ? p.areaFix : {},
     likedInfo: p.likedInfo && typeof p.likedInfo === 'object' ? p.likedInfo : {},
   };
 }
@@ -263,6 +265,24 @@ export function isHidden(p, key, e) {
   return p.hidden.events.includes(key)
     || (e.title && p.hidden.titles.some((t) => t === titleKey(e) || t === norm(e.title))) // a bare name: hidden before places counted
     || (e.venue && p.hidden.venues.includes(norm(e.venue)));
+}
+
+/** place: 'v:<venue key>' (every event there) or 'e:<event id>'. */
+export function setAreaFix(place, area) {
+  const p = getPrefs();
+  if (area) p.areaFix[place] = area;
+  else delete p.areaFix[place];
+  return setPrefs(p);
+}
+
+/** Chosen price bands, or null for all of them. */
+export function getPrices() {
+  const v = readJson(KEYS.prices, null);
+  return Array.isArray(v) ? v : null;
+}
+
+export function setPrices(ids) {
+  storage.set(KEYS.prices, JSON.stringify(ids));
 }
 
 export function setTypeFix(key, type) {

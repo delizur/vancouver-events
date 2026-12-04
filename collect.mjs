@@ -14,7 +14,9 @@ import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 
-import { makeEvent, priceLabel } from './lib/event.mjs';
+import { makeEvent, priceLabel, isContinuous } from './lib/event.mjs';
+import { resolveDateOptions } from './lib/twiv.mjs';
+import { borrowLocations } from './lib/location.mjs';
 import { nonEventReason } from './lib/nonevent.mjs';
 import { applyCorrections } from './lib/corrections.mjs';
 import { applyRemovals, publicList } from './lib/removals.mjs';
@@ -197,10 +199,10 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
       all.push(copy);
     }
   }
-  const merged = dedupe(all)
+  const merged = dedupe(resolveDateOptions(all))
     .filter((e) => (e.endDate || e.date) >= ctx.from && e.date <= ctx.to)
     .map((e) => {
-      const { _hints, _typeFixed, _src, _found, ...rest } = e;
+      const { _hints, _typeFixed, _src, _found, _dateOptions, _slide, ...rest } = e;
       rest.priceLabel = priceLabel(rest.price);
       if (rest.listings) rest.listings = rest.listings.map(({ price, ...l }) => ({ ...l, priceLabel: priceLabel(price) }));
       return rest;
@@ -211,6 +213,12 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
       || a.title.localeCompare(b.title));
   // Your "wrong type" fixes from the app (corrections.json) have the last word.
   applyCorrections(events, ctx.corrections);
+  // Long runs that aren't drop-in-any-day (a theatre run): "Multiple dates".
+  for (const e of events) {
+    if (e.longRunning && !isContinuous(e)) Object.assign(e, { longRunning: false, multipleDates: true, start: null, end: null });
+  }
+  // A venue's address from its other listings.
+  borrowLocations(events);
   // Events you removed for every device (removals.json).
   const left = applyRemovals(events, ctx.removals).events;
 
@@ -223,6 +231,8 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
     sources: perSource.map((p) => p.status),
     events: left,
     removals: publicList(ctx.removals),
+    // Neighbourhoods you corrected (areas.json), for the app's Areas tab.
+    areaFixes: (ctx.areaFixes?.fixes || []).map(({ venue, title, area }) => ({ venue, title, area })),
     // Recent posts with no clear date ("Check post for details").
     posts: perSource.flatMap((p) => (p.posts || []).map((post) => ({ ...post, source: p.status.name }))),
   };
@@ -271,6 +281,7 @@ export async function main(argv = process.argv.slice(2), env = process.env, over
     ua: userAgent(config),
     corrections: await readJson(path.join(ROOT, 'corrections.json'), { corrections: [] }),
     removals: a.offline ? { removals: [] } : await readJson(path.join(ROOT, 'removals.json'), { removals: [] }),
+    areaFixes: await readJson(path.join(ROOT, 'areas.json'), { fixes: [] }),
   };
 
   await mkdir(path.join(outDir, 'sources'), { recursive: true });

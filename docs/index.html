@@ -76,6 +76,8 @@
         <button type="button" class="text-btn" id="types-all">Select all</button>
         <button type="button" class="text-btn" id="types-none">Clear</button>
       </div>
+      <h3 class="list-h">Price <span class="muted small">(the cheapest ticket)</span></h3>
+      <div class="price-list" id="price-list"></div>
       <div id="curate-opts">
         <label class="type-opt liked-opt"><span id="liked-label">Only show events I liked</span><input type="checkbox" id="only-liked"></label>
         <button type="button" class="text-btn" id="lock-device" hidden>Lock this device (ask for the password again)</button>
@@ -87,6 +89,12 @@
             <input type="file" id="restore-file" accept="application/json,.json" hidden>
             <input type="file" id="import-file" accept=".ics,text/calendar" hidden>
           </div>
+        </div></details>
+        <details class="strip"><summary>Suggest a feature or change</summary><div class="strip-body">
+          <p class="small muted">Opens a GitHub issue with your text filled in; tap <strong>Submit new issue</strong> there (it’s public). Nothing is changed automatically.</p>
+          <label class="sr-only" for="idea-text">Your idea</label>
+          <textarea id="idea-text" rows="4" maxlength="2000" placeholder="What would you like added or changed?"></textarea>
+          <div class="row gap"><span class="spacer"></span><button type="button" class="primary" data-idea>Open on GitHub</button></div>
         </div></details>
       </div>
     </section>

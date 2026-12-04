@@ -13,7 +13,7 @@
 import { fetchJson, sleep, redact } from '../lib/http.mjs';
 import { toLocal, daysBetween } from '../lib/time.mjs';
 import { readCaption, captionTitle } from '../lib/captions.mjs';
-import { parseSlide } from '../lib/twiv.mjs';
+import { parseSlide, parseFeature } from '../lib/twiv.mjs';
 import { ocrAvailable, ocrImage, readOcrCache, writeOcrCache } from '../lib/ocr.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -152,13 +152,29 @@ function slideEvents(m, handle, posted, ocr, ctx) {
     const text = ocr?.[sl.id];
     if (text == null) continue;
     read++;
-    const { date, events } = parseSlide(text, posted.date);
-    if (!date) continue;
+    const { date, options, events } = parseSlide(text, posted.date);
     const url = sl.index > 1 ? `${m.permalink}${m.permalink.includes('?') ? '&' : '?'}img_index=${sl.index}` : m.permalink;
+    if (!date && !options) {
+      // A slide featuring one event, with its time when the slide gives it.
+      parseFeature(text, posted.date).forEach((f, i) => out.push({
+        sourceId: `${sl.id}|f${i}`,
+        title: f.title,
+        date: f.date,
+        start: f.start,
+        venue: f.venue,
+        description: [f.description, `Featured by @${handle} (read from the post's image).`].filter(Boolean).join('\n\n'),
+        hints: [`instagram:${handle}`],
+        sources: [{ name: `Instagram @${handle}`, url }],
+        test: ctx.test || undefined,
+      }));
+      continue;
+    }
     events.forEach((e, i) => out.push({
       sourceId: `${sl.id}|${i}`,
+      // The heading's weekday and date disagree: settled against other sources.
+      ...(options ? { dateOptions: options, slide: sl.id } : {}),
       title: e.title,
-      date,
+      date: date || options[0],
       start: null,
       venue: e.venue,
       type: e.type,

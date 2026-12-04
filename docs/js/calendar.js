@@ -223,3 +223,37 @@ export function filterTypes(events, selected) {
   const set = new Set(selected);
   return events.filter((e) => set.has(e.type || 'other'));
 }
+
+// --- price bands (the menu's price filter) ---------------------------------------
+
+export const PRICE_BANDS = [
+  { id: 'free', label: 'Free' },
+  { id: '10', label: '$10 or less' },
+  { id: '25', label: '$10 – $25' },
+  { id: '50', label: '$25 – $50' },
+  { id: '100', label: '$50 – $100' },
+  { id: 'more', label: 'Over $100' },
+  { id: 'none', label: 'Price not listed' },
+];
+const FREE_WORD = /(?<![\w-])free(?![\w-])/i;
+const FREE_TEXT = /\b(?:free admission|admission is free|free entry|entry is free|free to attend|free event|free of charge|no cover)\b/i;
+
+/** The cheapest ticket's band: 'free', '10', '25', '50', '100', 'more' or 'none'. */
+export function priceBand(e) {
+  const p = e.price;
+  let min = Number.isFinite(p?.min) ? p.min : null;
+  if (min == null && p?.text) {
+    if (FREE_WORD.test(p.text)) min = 0;
+    else {
+      const m = p.text.match(/\$\s*(\d+(?:\.\d+)?)/);
+      if (m) min = Number(m[1]);
+    }
+  }
+  if (min == null) return FREE_WORD.test(e.title || '') || FREE_TEXT.test(e.description || '') ? 'free' : 'none';
+  if (min <= 0) return 'free';
+  if (min <= 10) return '10';
+  if (min <= 25) return '25';
+  if (min <= 50) return '50';
+  if (min <= 100) return '100';
+  return 'more';
+}

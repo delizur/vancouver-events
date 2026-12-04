@@ -23,7 +23,12 @@ same thing, and shown in an installable web app:
   button changes it.
 - **Venues and Areas** (in the menu): upcoming events by venue (the busy ones
   first, with a search) or by neighbourhood. **Show only this on the calendar**
-  filters every view until you tap **Show all**.
+  filters every view until you tap **Show all**. Each event shows its area;
+  **Wrong area?** corrects it on this device or, through a GitHub issue
+  ("Area fix: …", saved in `areas.json`), on every device.
+- **Price filter** (menu → Types): free, $10 or less, $10–25, $25–50, $50–100,
+  over $100, price not listed.
+- **Suggest a feature or change** (menu): opens a GitHub issue "Idea: …".
 - **Curate:** on any event, **♥ Like** it, **Remove…** it (just this event,
   every date of it, or everything at that venue), or say it has the **wrong
   type**. Events similar to ones you liked (same series or venue) get a ✦.

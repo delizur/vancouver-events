@@ -142,7 +142,19 @@ export function streetKey(address) {
  * Where each event is: Map(event -> { venue: key or null, area }). Events at
  * a place some other source locates get its neighbourhood.
  */
-export function locate(events) {
+export function locate(events, fixes = []) {
+  // Your corrections first: { venue | venueKey | id | title, area }.
+  const fixV = new Map();
+  const fixId = new Map();
+  const fixT = new Map();
+  for (const f of fixes || []) {
+    if (!AREA_NAMES.has(f?.area)) continue;
+    const vk = f.venueKey || venueKey(f.venue);
+    if (vk) fixV.set(vk, f.area);
+    else if (f.id) fixId.set(f.id, f.area);
+    else if (f.title) fixT.set(plain(f.title), f.area);
+  }
+  const fixed = (e, venue) => fixId.get(e.id) || (venue ? fixV.get(venue) : fixT.get(plain(e.title))) || null;
   const byVenue = new Map();
   const byStreet = new Map();
   const vote = (m, k, area) => {
@@ -174,7 +186,7 @@ export function locate(events) {
     const venue = venueKey(e.venue);
     const street = streetKey(e.address) || streetKey(e.venue);
     // A venue is in one neighbourhood, even when one listing's pin is across the street.
-    const area = cityIn(e.address) || sure(byVenue, venue) || knownVenue.get(venue) || own(e) || sure(byStreet, street) || KNOWN_STREETS[street] || nameCity(e.venue) || UNKNOWN_AREA;
+    const area = fixed(e, venue) || cityIn(e.address) || sure(byVenue, venue) || knownVenue.get(venue) || own(e) || sure(byStreet, street) || KNOWN_STREETS[street] || nameCity(e.venue) || UNKNOWN_AREA;
     out.set(e, { venue, area });
   }
   return out;
@@ -201,6 +213,13 @@ export function groupVenues(events, where) {
 }
 
 const IN_VANCOUVER = new Set([...AREAS.map((a) => RENAMED[a.name] || a.name), ...BOXES.map(([n]) => n)]);
+
+/** Every area you can choose when correcting one. */
+export const AREA_CHOICES = {
+  vancouver: [...IN_VANCOUVER].sort((a, b) => a.localeCompare(b)),
+  around: [...new Set(CITIES.map((c) => PART_OF[c] || c))].sort((a, b) => a.localeCompare(b)),
+};
+export const AREA_NAMES = new Set([...AREA_CHOICES.vancouver, ...AREA_CHOICES.around]);
 
 /** { vancouver, around, unknown }: areas with their events, by name. */
 export function groupAreas(events, where) {
