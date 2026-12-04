@@ -1,50 +1,12 @@
 {
  "id": "tavily",
  "name": "Web search",
- "lastAttempt": "2026-12-03T12:45:32.463Z",
- "lastSuccess": "2026-12-03T12:45:32.463Z",
+ "lastAttempt": "2026-12-04T19:09:55.088Z",
+ "lastSuccess": "2026-12-04T19:09:55.088Z",
  "status": "ok",
- "count": 216,
- "message": "76 found today, 140 still coming up from earlier searches; 15 searches (15 credits); 49 pages read, 3 not allowed by robots.txt, 0 on blocked sites, 8 failed",
+ "count": 211,
+ "message": "18 found today, 193 still coming up from earlier searches; 15 searches (15 credits); 40 pages read, 3 not allowed by robots.txt, 0 on blocked sites, 9 failed",
  "events": [
-  {
-   "id": "828e6f806b2dcb03",
-   "title": "Paint Nite: Succulent Terrarium in Glass or Wood Container. Pick Your Planter.",
-   "type": "other",
-   "date": "2026-12-05",
-   "start": "14:00",
-   "end": "15:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "London Pub",
-   "address": "Vancouver",
-   "price": {
-    "min": 50,
-    "max": 50,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": null,
-   "image": null,
-   "sources": [
-    {
-     "name": "paintnite.com",
-     "url": "https://www.paintnite.com/events/10373675"
-    }
-   ],
-   "lat": 49.2784656,
-   "lon": -123.0995788,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-03"
-  },
   {
    "id": "ea1153a1c45f63c1",
    "title": "Paint Nite: Winter Visitors Birch Forest",
@@ -81,7 +43,7 @@
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",
-   "_found": "2026-12-03"
+   "_found": "2026-12-04"
   },
   {
    "id": "cf4f728b9d2e79c8",
@@ -119,7 +81,7 @@
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",
-   "_found": "2026-12-03"
+   "_found": "2026-12-04"
   },
   {
    "id": "f1132b14a496e82a",
@@ -157,7 +119,7 @@
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",
-   "_found": "2026-12-03"
+   "_found": "2026-12-04"
   },
   {
    "id": "eb684ffb07d0b443",
@@ -195,7 +157,7 @@
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",
-   "_found": "2026-12-03"
+   "_found": "2026-12-04"
   },
   {
    "id": "7d07ca5f456d1267",
@@ -233,98 +195,75 @@
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",
-   "_found": "2026-12-03"
+   "_found": "2026-12-04"
   },
   {
-   "id": "7f3f4106f54cc75b",
-   "title": "Protest the Hero @ The Pearl",
+   "id": "7c103b24ba9370fa",
+   "title": "Paint Nite: Hootin around the Christmas Tree",
    "type": "other",
-   "date": "2026-12-03",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Pearl",
-   "address": "881 Granville St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Protest the Hero at The Pearl at 2026-12-03T20:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43363726-protest-the-hero-at-pearl?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28071,
-   "lon": -123.12143,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-03"
-  },
-  {
-   "id": "8021857c34052576",
-   "title": "Buck Meek @ Hollywood Theatre",
-   "type": "stage",
-   "date": "2026-12-03",
+   "date": "2026-12-08",
    "start": "19:00",
-   "end": null,
+   "end": "21:30",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
+   "venue": "Wings Port Moody",
+   "address": "Port Moody",
+   "price": {
+    "min": 45,
+    "max": 45,
+    "currency": "CAD",
+    "text": null
+   },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Buck Meek at Hollywood Theatre at 2026-12-03T19:00:00-0800",
+   "description": null,
    "image": null,
    "sources": [
     {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43065750-buck-meek-at-hollywood-theatre?utm_medium=organic&utm_source=microformat"
+     "name": "paintnite.com",
+     "url": "https://www.paintnite.com/events/10376133"
     }
    ],
-   "lat": 49.26444,
-   "lon": -123.17453,
+   "lat": 49.2769761,
+   "lon": -122.8575218,
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",
-   "_found": "2026-12-03"
+   "_found": "2026-12-04"
   },
   {
-   "id": "786493c8aee8b2f8",
-   "title": "DJ Shub @ Vancouver",
-   "type": "rave",
-   "date": "2026-12-03",
-   "start": null,
-   "end": null,
+   "id": "0f7dc527dc6ee63f",
+   "title": "Craft Persian Delights",
+   "type": "tours",
+   "date": "2026-12-05",
+   "start": "18:00",
+   "end": "20:00",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
    "venue": "Vancouver",
-   "address": "Vancouver",
-   "price": null,
+   "address": "BC",
+   "price": {
+    "min": 133.99,
+    "max": 133.99,
+    "currency": "CAD",
+    "text": null
+   },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "DJ Shub and Handsome Tiger at Vancouver at 2026-12-03",
+   "description": "Experience the secrets behind Persian cuisine with Chef Sarah. In this cooking class, experience the secrets behind Persian cuisine with Chef Sarah. During t...",
    "image": null,
    "sources": [
     {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43393434-dj-shub-at-unknown-venue?utm_medium=organic&utm_source=microformat"
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/68574/craft-persian-delights"
     }
    ],
    "lat": null,
@@ -332,36 +271,459 @@
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",
-   "_found": "2026-12-03"
+   "_found": "2026-12-04"
   },
   {
-   "id": "a183736fe98aad4c",
-   "title": "Legacy @ Celebrities",
-   "type": "other",
-   "date": "2026-12-03",
-   "start": "21:00",
-   "end": null,
+   "id": "23847a63875fdbcb",
+   "title": "Hands-On Italy on a Plate",
+   "type": "tours",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": "21:00",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "Celebrities",
-   "address": "1022 Davie Street, Vancouver",
-   "price": null,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 153.99,
+    "max": 153.99,
+    "currency": "CAD",
+    "text": null
+   },
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Legacy at Celebrities at 2026-12-03T21:00:00-0800",
+   "description": "Master authentic Italian techniques with a simple and seasonal menu. This hands-on cooking class with Chef Hamzeh invites guests to explore classic Italian c...",
    "image": null,
    "sources": [
     {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43539316-legacy-at-celebrities?utm_medium=organic&utm_source=microformat"
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/63194/hands-on-italy-on-a-plate"
     }
    ],
-   "lat": 49.27942,
-   "lon": -123.12994,
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "4cc910e3c34b68b2",
+   "title": "Authentic Italian Kitchen Classics From Scratch",
+   "type": "other",
+   "date": "2026-12-07",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 99.99,
+    "max": 99.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A hands-on Italian session covering quail egg arancini, lamb ragù linguine and chocolate panna cotta. Dive into the rich, satisfying world of Italian cookin...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/70893/authentic-italian-kitchen-classics-from-scratch"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "75b31a83eb7e7643",
+   "title": "Five-Star French Cuisine",
+   "type": "tours",
+   "date": "2026-12-09",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 129.99,
+    "max": 129.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "An enlightening exploration of exceptional French dining is the order of the day. Bring a refined spread of fine French cooking to your dinner table in this ...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/19180/five-star-french-cuisine"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "4ec26a94d9031b2e",
+   "title": "Traditional Spanish Tapas",
+   "type": "arts",
+   "date": "2026-12-10",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 139.99,
+    "max": 139.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Learn how to bring the flavors and spirit of authentic Spanish tapas to the table. In this hands-on class with Chef John, you will learn how to prepare an authe...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/12271/traditional-spanish-tapas"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "5484e80ed936d8c7",
+   "title": "Vivid Flavors of the Middle East",
+   "type": "tours",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 153.99,
+    "max": 153.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A hands-on journey through bright spices and timeless techniques. Explore an exciting Middle Eastern menu in this cooking class led by seasoned Chef Hamzeh. ...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/63193/vivid-flavors-of-the-middle-east"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "8d5c011be4edda03",
+   "title": "Vietnamese Street Food: Rolls and Lemongrass Chicken",
+   "type": "other",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 159.99,
+    "max": 159.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Learn to hand-roll fresh Vietnamese salad rolls and flame-sear lemongrass chicken from scratch. Discover the fresh, vibrant world of Vietnamese street food i...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/70978/vietnamese-street-food-rolls-and-lemongrass-chicken"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "e583f62964f2c213",
+   "title": "Craft Indian Fusion Flavors at Home",
+   "type": "other",
+   "date": "2026-12-07",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 89.99,
+    "max": 89.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Join this Indian fusion session covering tandoori pear salad, Konkani prawn curry and motichur cheesecake. Recreate the bold, creative world of modern Indian...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/70891/craft-indian-fusion-flavors-at-home"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "09b7337cbcd6d49b",
+   "title": "Molecular Gastronomy, Italian-Style",
+   "type": "tours",
+   "date": "2026-12-09",
+   "start": "19:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 129.99,
+    "max": 129.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Experience the mindbending magic of this exciting science-based culinary movement using classic Italian ingredients. The satisfying culinary science of molec...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/19181/molecular-gastronomy-italian-style"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "20e44c92da28e0a6",
+   "title": "Wonders of Asian Street Food",
+   "type": "arts",
+   "date": "2026-12-12",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 139.99,
+    "max": 139.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Join Chef John as he shares the wonders of exotic, authentic Asian street food fare. In this hands-on class with Chef John, you will learn how to prepare five d...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/12270/wonders-of-asian-street-food"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "d41e4249d630fce9",
+   "title": "Handmade Spanish Tapas",
+   "type": "tours",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 139.99,
+    "max": 139.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Discover saffron-infused Spanish cuisine with Chef Sarah. In this cooking class, you'll elevate your culinary game with saffron-infused Spanish fusion alb&oa...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/68576/handmade-spanish-tapas"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "159ccf26cd1d8143",
+   "title": "Fettuccine Like an Italian",
+   "type": "tours",
+   "date": "2026-12-11",
+   "start": "18:30",
+   "end": "20:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 89.99,
+    "max": 89.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Learn to knead, roll and cook fresh fettuccine in this fun hands-on cooking class. In this cooking class with Chef Hamzeh, you'll learn how to make fresh fet...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/67130/fettuccine-like-an-italian"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "tavily",
+   "_found": "2026-12-04"
+  },
+  {
+   "id": "828e6f806b2dcb03",
+   "title": "Paint Nite: Succulent Terrarium in Glass or Wood Container. Pick Your Planter.",
+   "type": "other",
+   "date": "2026-12-05",
+   "start": "14:00",
+   "end": "15:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "London Pub",
+   "address": "Vancouver",
+   "price": {
+    "min": 50,
+    "max": 50,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "paintnite.com",
+     "url": "https://www.paintnite.com/events/10373675"
+    }
+   ],
+   "lat": 49.2784656,
+   "lon": -123.0995788,
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",
@@ -2591,386 +2953,6 @@
    "_found": "2026-12-03"
   },
   {
-   "id": "812ca4c8e742c202",
-   "title": "Vietnamese Street Food: Rolls and Lemongrass Chicken",
-   "type": "other",
-   "date": "2026-12-04",
-   "start": "18:00",
-   "end": "20:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "BC",
-   "price": {
-    "min": 159.99,
-    "max": 159.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Learn to hand-roll fresh Vietnamese salad rolls and flame-sear lemongrass chicken from scratch. Discover the fresh, vibrant world of Vietnamese street food i...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/70978/vietnamese-street-food-rolls-and-lemongrass-chicken"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "1e6a705c08c903a1",
-   "title": "Hands-On Italy on a Plate",
-   "type": "tours",
-   "date": "2026-12-04",
-   "start": "18:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "Vancouver",
-   "price": {
-    "min": 153.99,
-    "max": 153.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Master authentic Italian techniques with a simple and seasonal menu. This hands-on cooking class with Chef Hamzeh invites guests to explore classic Italian c...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/63194/hands-on-italy-on-a-plate"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "4cc910e3c34b68b2",
-   "title": "Authentic Italian Kitchen Classics From Scratch",
-   "type": "other",
-   "date": "2026-12-07",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "BC",
-   "price": {
-    "min": 99.99,
-    "max": 99.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "A hands-on Italian session covering quail egg arancini, lamb ragù linguine and chocolate panna cotta. Dive into the rich, satisfying world of Italian cookin...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/70893/authentic-italian-kitchen-classics-from-scratch"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "75b31a83eb7e7643",
-   "title": "Five-Star French Cuisine",
-   "type": "tours",
-   "date": "2026-12-09",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "BC",
-   "price": {
-    "min": 129.99,
-    "max": 129.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "An enlightening exploration of exceptional French dining is the order of the day. Bring a refined spread of fine French cooking to your dinner table in this ...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/19180/five-star-french-cuisine"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "4ec26a94d9031b2e",
-   "title": "Traditional Spanish Tapas",
-   "type": "arts",
-   "date": "2026-12-10",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "Vancouver",
-   "price": {
-    "min": 139.99,
-    "max": 139.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Learn how to bring the flavors and spirit of authentic Spanish tapas to the table. In this hands-on class with Chef John, you will learn how to prepare an authe...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/12271/traditional-spanish-tapas"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "4c1523ab00d82eee",
-   "title": "Handmade Spanish Tapas",
-   "type": "tours",
-   "date": "2026-12-04",
-   "start": "18:00",
-   "end": "20:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "BC",
-   "price": {
-    "min": 139.99,
-    "max": 139.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Discover saffron-infused Spanish cuisine with Chef Sarah. In this cooking class, you'll elevate your culinary game with saffron-infused Spanish fusion alb&oa...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/68576/handmade-spanish-tapas"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "4e79aec421faa661",
-   "title": "Vivid Flavors of the Middle East",
-   "type": "tours",
-   "date": "2026-12-04",
-   "start": "18:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "Vancouver",
-   "price": {
-    "min": 153.99,
-    "max": 153.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "A hands-on journey through bright spices and timeless techniques. Explore an exciting Middle Eastern menu in this cooking class led by seasoned Chef Hamzeh. ...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/63193/vivid-flavors-of-the-middle-east"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "e583f62964f2c213",
-   "title": "Craft Indian Fusion Flavors at Home",
-   "type": "other",
-   "date": "2026-12-07",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "BC",
-   "price": {
-    "min": 89.99,
-    "max": 89.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Join this Indian fusion session covering tandoori pear salad, Konkani prawn curry and motichur cheesecake. Recreate the bold, creative world of modern Indian...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/70891/craft-indian-fusion-flavors-at-home"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "09b7337cbcd6d49b",
-   "title": "Molecular Gastronomy, Italian-Style",
-   "type": "tours",
-   "date": "2026-12-09",
-   "start": "19:00",
-   "end": "22:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "BC",
-   "price": {
-    "min": 129.99,
-    "max": 129.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Experience the mindbending magic of this exciting science-based culinary movement using classic Italian ingredients. The satisfying culinary science of molec...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/19181/molecular-gastronomy-italian-style"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "20e44c92da28e0a6",
-   "title": "Wonders of Asian Street Food",
-   "type": "arts",
-   "date": "2026-12-12",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "Vancouver",
-   "price": {
-    "min": 139.99,
-    "max": 139.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Join Chef John as he shares the wonders of exotic, authentic Asian street food fare. In this hands-on class with Chef John, you will learn how to prepare five d...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/12270/wonders-of-asian-street-food"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
    "id": "a534c51443a8f24f",
    "title": "Master Flame-Seared Sushi Techniques",
    "type": "tours",
@@ -3003,143 +2985,6 @@
    ],
    "lat": null,
    "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "159ccf26cd1d8143",
-   "title": "Fettuccine Like an Italian",
-   "type": "tours",
-   "date": "2026-12-11",
-   "start": "18:30",
-   "end": "20:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "Vancouver",
-   "price": {
-    "min": 89.99,
-    "max": 89.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Learn to knead, roll and cook fresh fettuccine in this fun hands-on cooking class. In this cooking class with Chef Hamzeh, you'll learn how to make fresh fet...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/67130/fettuccine-like-an-italian"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "b906bef244011e02",
-   "title": "The Meteors @ Rickshaw Theatre",
-   "type": "stage",
-   "date": "2026-12-03",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rickshaw Theatre",
-   "address": "254 E Hastings St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "The Meteors at Rickshaw Theatre at 2026-12-03T19:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43447598-meteors-at-rickshaw-theatre?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28102,
-   "lon": -123.09853,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "e8444077d6413ff8",
-   "title": "STVW @ Fortune Sound Club",
-   "type": "other",
-   "date": "2026-12-03",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Fortune Sound Club",
-   "address": "147 E Pender St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "STVW at Fortune Sound Club at 2026-12-03T19:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43371709-stvw-at-fortune-sound-club?utm_medium=organic&utm_source=microformat"
-    }
-   ],
-   "lat": 49.28053,
-   "lon": -123.10075,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "tavily",
-   "_found": "2026-12-02"
-  },
-  {
-   "id": "755991070cdaffa5",
-   "title": "Buck Meek - Vancouver - Hollywood Theatre - Dec 3, 2026",
-   "type": "stage",
-   "date": "2026-12-03",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Buck Meek at Hollywood Theatre on Dec 3, 2026",
-   "image": null,
-   "sources": [
-    {
-     "name": "jambase.com",
-     "url": "https://www.jambase.com/show/buck-meek-hollywood-theatre-20261203"
-    }
-   ],
-   "lat": 49.2643,
-   "lon": -123.1745,
    "_hints": [],
    "_typeFixed": false,
    "_src": "tavily",

@@ -2215,7 +2215,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/craft-club-cinema-a-nightmare-before-christmas": {
   "v": 2,
-  "at": "2026-11-30T23:27:19.765Z",
+  "at": "2026-12-04T19:07:39.418Z",
   "date": "2026-12-14",
   "start": "18:00",
   "doors": "18:00",
@@ -2223,7 +2223,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/greylab-presents-home-from-the-holidays": {
   "v": 2,
-  "at": "2026-11-30T23:27:19.765Z",
+  "at": "2026-12-04T19:07:39.418Z",
   "date": "2027-01-09",
   "start": "19:00",
   "doors": "19:00",
@@ -2231,7 +2231,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/emily-mcdonald---rewire-your-brain-2027-tour": {
   "v": 2,
-  "at": "2026-11-30T23:27:19.765Z",
+  "at": "2026-12-04T19:07:39.418Z",
   "date": "2027-03-22",
   "start": "20:00",
   "doors": "19:00",
@@ -2239,12 +2239,12 @@
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351468": {
   "v": 1,
-  "at": "2026-11-30T23:27:27.111Z",
+  "at": "2026-12-04T19:07:53.486Z",
   "description": "Be careful what you wish for.\n\nJoin us at the Rio Theatre on Thursday, December 10 for a very special one-night-only screening of the 2026 director's cut of THE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN following a live Q&A with Golden Globe-winning X-Files creator and writer-director Chris Carter together with the lead actress Erin Boyes of his latest feature, QUEENS FOR A DAY.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN\n\nChris Carter‘s 2026 director's cut of the 2008 film restores the horror cut from the original. Mulder (David Duchovny) and Scully (Gillian Anderson) are pulled back in by the FBI to help find a missing agent. They're aided by a disgraced ex-priest (Billy Connolly) who claims visions of the case, and the investigation leads into an organ-harvesting ring. This cut is the Frankenstein story Carter set out to make, with the romance trimmed and the horror dialed up. Also stars Amanda Peet and Xzibit.\n\nThe Q&A with writer, director and X-Files creator Chris Carter and Queens for a Day lead actress, Erin Boyes, will happen immediately before the screening!\n\nThursday, December 10\n\nDoors: 8:30 PM | Q&A with Chris Carter & Erin Boyes: 8.50 PM (approx 30mins) *Start times are approximate and subject to change. Please arrive on time.\n\nThe X-Files: I Want to Believe – Vrach Frankenshteyn: to follow the Q&A\n\nQ&A + The X-Files: I Want To Believe – Vrach Frankenshteyn: $22 + s/c available HERE Doors: 8:30 PM | Q&A: 8:50 PM *Start times are approximate and subject to change. Please arrive on time.\n\nTHE X-FILES: I WANT TO BELIEVE – VRACH FRANKENSHTEYN (Chris Carter, 2026 Director's Cut / NR / 98 mins) Mulder and Scully are pulled back in by the FBI to find a missing agent, in a gorier, scarier cut of Carter's Frankenstein story."
  },
  "https://discoversurreybc.com/events/noel-holiday-light-festival-and-bright-nights/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Noël Holiday Light Festival & Bright Nights | Discover Surrey BC",
@@ -2267,7 +2267,7 @@
  },
  "https://discoversurreybc.com/events/outdoor-skating-surrey-civic-plaza/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Outdoor Skating at Surrey Civic Plaza",
@@ -2290,235 +2290,14 @@
  },
  "https://discoversurreybc.com/events/bear-creek-christmas-train/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Bear Creek Christmas Train",
     "date": "2026-12-01",
-    "start": "10:00",
-    "endDate": null,
-    "end": "17:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-02",
-    "start": "10:00",
-    "endDate": "2026-12-06",
-    "end": "21:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-07",
-    "start": "10:00",
-    "endDate": "2026-12-08",
-    "end": "17:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-09",
-    "start": "10:00",
-    "endDate": "2026-12-13",
-    "end": "21:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-14",
-    "start": "10:00",
-    "endDate": "2026-12-15",
-    "end": "17:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-16",
-    "start": "10:00",
-    "endDate": "2026-12-20",
-    "end": "21:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-21",
-    "start": "10:00",
-    "endDate": "2026-12-22",
-    "end": "17:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-23",
-    "start": "10:00",
-    "endDate": null,
-    "end": "21:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-24",
-    "start": "10:00",
-    "endDate": null,
-    "end": "17:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-26",
-    "start": "10:00",
-    "endDate": "2026-12-27",
-    "end": "21:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-28",
-    "start": "10:00",
-    "endDate": "2026-12-29",
-    "end": "17:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-30",
-    "start": "10:00",
-    "endDate": null,
-    "end": "21:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2026-12-31",
-    "start": "10:00",
-    "endDate": null,
-    "end": "17:00",
-    "venue": null,
-    "address": null,
-    "region": null,
-    "city": null,
-    "geo": null,
-    "online": false,
-    "price": null,
-    "status": null,
-    "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-    "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-   },
-   {
-    "title": "Bear Creek Christmas Train",
-    "date": "2027-01-01",
-    "start": "10:00",
+    "start": null,
     "endDate": "2027-01-03",
-    "end": "21:00",
+    "end": null,
     "venue": null,
     "address": null,
     "region": null,
@@ -2534,7 +2313,7 @@
  },
  "https://discoversurreybc.com/events/cloverdale-christmas-tree-fest/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "WinterFest",
@@ -2608,7 +2387,7 @@
  },
  "https://discoversurreybc.com/events/stlw-christmas-craft-market/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "stɑlə̓w̓ Christmas Craft Market",
@@ -2631,7 +2410,7 @@
  },
  "https://discoversurreybc.com/events/deck-the-halls/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Deck the Halls at Historic Stewart Farm | Discover Surrey",
@@ -2654,7 +2433,7 @@
  },
  "https://discoversurreybc.com/events/victorian-christmas-historic-stewart-farm/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Victorian Christmas Evening",
@@ -2677,7 +2456,7 @@
  },
  "https://discoversurreybc.com/events/spectral-stories-a-christmas-carol/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Spectral Stories: A Christmas Carol at Historic Stewart Farm",
@@ -2717,12 +2496,12 @@
  },
  "https://discoversurreybc.com/events/homemade-holidays-at-historic-stewart-farm/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": []
  },
  "https://discoversurreybc.com/events/candlelight-queen-vs-abba/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Candlelight: Queen vs ABBA",
@@ -2762,7 +2541,7 @@
  },
  "https://discoversurreybc.com/events/family-movie-nights/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Family Movie Nights",
@@ -2819,7 +2598,7 @@
  },
  "https://discoversurreybc.com/events/jack-and-the-beanstalk-panto/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Jack and the Beanstalk | Surrey Arts Centre, Dec 18–27 | Discover Surrey BC",
@@ -2944,7 +2723,7 @@
  },
  "https://discoversurreybc.com/events/lets-celebrate-at-historic-stewart-farm/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Let's Celebrate at Historic Stewart Farm",
@@ -2967,7 +2746,7 @@
  },
  "https://discoversurreybc.com/events/wickfest/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Wickenheiser World Female Hockey Festival | Discover Surrey BC",
@@ -2990,7 +2769,7 @@
  },
  "https://discoversurreybc.com/events/music-city-showcase/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Music City Showcase | Live Music Event in Surrey | Discover Surrey BC",
@@ -3013,7 +2792,7 @@
  },
  "https://discoversurreybc.com/events/ramadan-fest-and-night-market/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Ramadan Fest & Night Market",
@@ -3036,7 +2815,7 @@
  },
  "https://discoversurreybc.com/events/the-reluctant-princess-and-her-extraordinary-band-of-pirates/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "The Reluctant Princess & Her Extraordinary Band of Pirates",
@@ -3110,7 +2889,7 @@
  },
  "https://discoversurreybc.com/events/vaisakhi-parade/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Vaisakhi Parade",
@@ -3133,7 +2912,7 @@
  },
  "https://discoversurreybc.com/events/cloverdale-bed-races/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Cloverdale Bed Races & Bike Parade",
@@ -3173,7 +2952,7 @@
  },
  "https://discoversurreybc.com/events/cloverdale-rodeo-and-country-fair/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Cloverdale Rodeo & Country Fair 2027",
@@ -3281,7 +3060,7 @@
  },
  "https://discoversurreybc.com/events/cloverdale-rodeo-parade/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Annual Cloverdale Rodeo Parade",
@@ -3304,7 +3083,7 @@
  },
  "https://discoversurreybc.com/events/surrey-canada-day/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Surrey Canada Day",
@@ -3327,7 +3106,7 @@
  },
  "https://discoversurreybc.com/events/fvded-in-the-park/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "FVDED In The Park 2027",
@@ -3350,7 +3129,7 @@
  },
  "https://discoversurreybc.com/events/naija-food-fest/": {
   "v": 1,
-  "at": "2026-12-01T04:20:05.568Z",
+  "at": "2026-12-04T19:08:28.786Z",
   "events": [
    {
     "title": "Naija Food Fest",
@@ -3373,7 +3152,7 @@
  },
  "https://www.visitrichmondbc.com/calendar-events/kwantlen-farmers-market/": {
   "v": 1,
-  "at": "2026-12-01T04:20:48.427Z",
+  "at": "2026-12-04T19:09:39.347Z",
   "events": [
    {
     "title": "Kwantlen Farmers Market",
@@ -3400,7 +3179,7 @@
  },
  "https://www.visitrichmondbc.com/calendar-events/42nd-street/": {
   "v": 1,
-  "at": "2026-12-01T04:20:48.427Z",
+  "at": "2026-12-04T19:09:39.347Z",
   "events": [
    {
     "title": "42nd Street",
@@ -3427,7 +3206,7 @@
  },
  "https://www.visitrichmondbc.com/calendar-events/something-blue-wedding-show/": {
   "v": 1,
-  "at": "2026-12-01T04:20:48.427Z",
+  "at": "2026-12-04T19:09:39.347Z",
   "events": [
    {
     "title": "Something Blue Wedding Show",
@@ -3454,7 +3233,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/dune-part-one": {
   "v": 2,
-  "at": "2026-12-01T04:20:55.862Z",
+  "at": "2026-12-04T19:07:39.418Z",
   "date": "2026-12-17",
   "start": "16:00",
   "doors": "16:00",
@@ -3462,7 +3241,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/dune-part-two": {
   "v": 2,
-  "at": "2026-12-01T04:20:55.862Z",
+  "at": "2026-12-04T19:07:39.418Z",
   "date": "2026-12-17",
   "start": "19:30",
   "doors": "19:30",
@@ -3470,7 +3249,7 @@
  },
  "https://eatlocal.org/markets/riley-park-winter/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "Riley Park",
    "day": 6,
@@ -3487,7 +3266,7 @@
  },
  "https://eatlocal.org/markets/kitsilano-winter/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "Kitsilano",
    "day": 0,
@@ -3504,7 +3283,7 @@
  },
  "https://eatlocal.org/markets/trout-lake/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "Trout Lake",
    "day": 6,
@@ -3518,7 +3297,7 @@
  },
  "https://eatlocal.org/markets/riley-park/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "Riley Park – Summer",
    "day": 6,
@@ -3532,7 +3311,7 @@
  },
  "https://eatlocal.org/markets/west-end/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "West End",
    "day": 6,
@@ -3546,7 +3325,7 @@
  },
  "https://eatlocal.org/markets/kitsilano/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "Kitsilano",
    "day": 0,
@@ -3560,7 +3339,7 @@
  },
  "https://eatlocal.org/markets/mount-pleasant/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "Mount Pleasant",
    "day": 0,
@@ -3574,7 +3353,7 @@
  },
  "https://eatlocal.org/markets/downtown/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "Downtown",
    "day": 3,
@@ -3583,12 +3362,12 @@
    "from": "2026-05-13",
    "to": "2026-12-23",
    "closed": [],
-   "address": "Hornby St & W Georgia St"
+   "address": "800 Robson Plaza (South of the Vancouver"
   }
  },
  "https://eatlocal.org/markets/false-creek/": {
   "v": 2,
-  "at": "2026-12-01T04:24:49.012Z",
+  "at": "2026-12-04T19:08:16.508Z",
   "market": {
    "name": "False Creek",
    "day": 4,
@@ -3963,5 +3742,12 @@
     "url": "https://discoversurreybc.com/events/her-preloved-market/"
    }
   ]
+ },
+ "https://vancouvercivictheatres.com/events/ballet-bc-everything-you-ever-mar-4-5-2027/": {
+  "v": 1,
+  "at": "2026-12-04T19:07:57.345Z",
+  "start": null,
+  "doors": null,
+  "performances": []
  }
 }

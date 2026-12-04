@@ -1,49 +1,15 @@
 {
  "id": "venues",
  "name": "Venue websites",
- "lastAttempt": "2026-12-03T12:40:31.523Z",
- "lastSuccess": "2026-12-03T12:40:31.523Z",
+ "lastAttempt": "2026-12-04T19:07:36.878Z",
+ "lastSuccess": "2026-12-04T19:07:36.878Z",
  "status": "ok",
- "count": 937,
- "message": "Vogue Theatre 65, Biltmore Cabaret 27, Hollywood Theatre 51, Fox Cabaret 42, The Cobalt 0, Malkin Bowl 4, Rickshaw Theatre 43, Rio Theatre 58, Vancouver Civic Theatres 94, VIFF 108, The Cinematheque 72, Evergreen Cultural Centre 118, The Dirty Apron 58, Vancouver Farmers Markets 25, MakerLabs 101, Baaad Anna's 40; Roundhouse: Response from https://www.roundhouse.ca/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-03&end_date=2027-03-03 wasn't valid JSON (kept 32 from before); 1 listing(s) left out (not events or no date): closure 1",
+ "count": 947,
+ "message": "Vogue Theatre 66, Biltmore Cabaret 28, Hollywood Theatre 50, Fox Cabaret 41, The Cobalt 16, Malkin Bowl 4, Rickshaw Theatre 43, Rio Theatre 56, Vancouver Civic Theatres 95, VIFF 106, The Cinematheque 72, Roundhouse 30, Evergreen Cultural Centre 118, The Dirty Apron 59, Vancouver Farmers Markets 25, MakerLabs 99, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
  "skipped": {
   "closure": 1
  },
  "events": [
-  {
-   "id": "540e833836375a80",
-   "title": "Storytelling Championship",
-   "type": "stage",
-   "date": "2026-12-03",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vogue Theatre",
-   "address": "918 Granville St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Queen of Crows presents\nAll ages",
-   "image": "https://assets.nuwebgroup.com/public/media/production/4473360/conversions/v2cYKzlRfq4iPl01-thumb.jpg",
-   "sources": [
-    {
-     "name": "Vogue Theatre",
-     "url": "https://admitone.com/events/storytelling-championship-vancouver-154212"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
   {
    "id": "872b2cc759c43392",
    "title": "Choir! Choir! Choir! Un-Silent Night",
@@ -602,6 +568,41 @@
    "_src": "venues"
   },
   {
+   "id": "a51be3713e36d76b",
+   "title": "KARD 2027 WORLD TOUR ‘NOW HERE’ IN VANCOUVER",
+   "type": "concert",
+   "date": "2027-01-19",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6740931/conversions/Yc6k7JcIfDrp4ZlT-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/kard-vancouver-186396"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music",
+    "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "a557fbef60c1ad8e",
    "title": "Humour Me Vancouver",
    "type": "concert",
@@ -947,6 +948,40 @@
    "_src": "venues"
   },
   {
+   "id": "28048e0161aa9376",
+   "title": "Lennon Stella",
+   "type": "concert",
+   "date": "2027-02-25",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6756972/conversions/e1P0sVTa5h0B3gCp-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/lennon-stella-vancouver-186227"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "8baba2d8705596e8",
    "title": "Jiaoying Summers",
    "type": "stage",
@@ -1085,7 +1120,7 @@
   },
   {
    "id": "17537a15b342c946",
-   "title": "Urzila Carlson - Fatty On a Yacht",
+   "title": "Urzila Carlson - Fatty On a Yacht (POSTPONED)",
    "type": "concert",
    "date": "2027-03-01",
    "start": "19:00",
@@ -1119,7 +1154,7 @@
   },
   {
    "id": "f8a4aa8ebcb0eb1e",
-   "title": "Urzila Carlson - Fatty On a Yacht",
+   "title": "Urzila Carlson - Fatty On a Yacht (POSTPONED)",
    "type": "concert",
    "date": "2027-03-01",
    "start": "21:45",
@@ -2853,6 +2888,41 @@
    "_src": "venues"
   },
   {
+   "id": "5aca5a844d111242",
+   "title": "Victor Jones",
+   "type": "concert",
+   "date": "2027-03-24",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Biltmore Cabaret",
+   "address": "2755 Prince Edward St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live presents\n19+",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6728158/conversions/nw7ieZDQduQYeMaU-thumb.jpg",
+   "sources": [
+    {
+     "name": "Biltmore Cabaret",
+     "url": "https://admitone.com/events/victor-jones-vancouver-186115"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music",
+    "concert"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "c39de66193a59a5c",
    "title": "Zainab Johnson",
    "type": "concert",
@@ -3115,7 +3185,7 @@
    "timeNote": null,
    "doors": null,
    "description": "MRG Live presents\n19+",
-   "image": "https://cdn.admitone.com/live/ca7b98724aeb4d40a2832717e210fa61",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6737190/conversions/E7pIX834REz5m96b-thumb.jpg",
    "sources": [
     {
      "name": "Biltmore Cabaret",
@@ -3197,40 +3267,6 @@
    "_hints": [
     "live music",
     "concert"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "73d2694aa8a4a71e",
-   "title": "BUCK MEEK",
-   "type": "concert",
-   "date": "2026-12-03",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:00",
-   "description": "Timbre Concerts Presents\nBUCK MEEK\nWith Guests Kisser\nA gleaner of the forgotten, Buck Meek tips over the familiar and turns the unknown into a companion. On The Mirror, the artist’s fourth solo record and second album released by 4AD, there’s a tender power, countered by immutable vulnerability. With an uncanny curiosity, Meek conjures twin worlds to reveal the uniqueness in the mundane. Inviting in reflection as collaborator and demon as friend, The Mirror doesn’t seek to know but to ask, looking to the shape of a question rather than the illusion of its answer.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Hollywood Theatre",
-     "url": "https://www.hollywoodtheatre.ca/events/buck-meek"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -4936,38 +4972,6 @@
    "_src": "venues"
   },
   {
-   "id": "f33fc199cfde6fd3",
-   "title": "Absolute Unit",
-   "type": "concert",
-   "date": "2026-12-03",
-   "start": "19:00",
-   "end": "22:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Fox Cabaret",
-   "address": "2321 Main St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "For those looking for an unusual musical experience, Absolute Unit is an unpredictable 18-piece spectral post-lounge orchestra, combining drum'n'bass, ambient, noise, soundart, and a few funky hits from the 70s. Absolute Unit is made up of an all-star collection of Vancouver's top artists: 4 laptop/ electronica performers, 2 drummers, 3 keyboard players, bassist, 6 horns, vocalist and projection artist.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Fox Cabaret",
-     "url": "https://www.foxcabaret.com/monthly-calendar-list/2026/dec/absoluteunit"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "4beee422038ce591",
    "title": "The Big Christmas Roast",
    "type": "stage",
@@ -6280,6 +6284,550 @@
    "_src": "venues"
   },
   {
+   "id": "bf1ec4d2b7107e7c",
+   "title": "DISPÖSAL w/ GUESTS",
+   "type": "concert",
+   "date": "2026-12-04",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/dispsal-w-guests"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "d147e6d76555c9aa",
+   "title": "GROOVY SH*T - Volume 1",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": "22:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/0m8qnijvpuglqt6jkumayvz856uv73"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "d217d3d97bdd7120",
+   "title": "A Very Culty Christmas",
+   "type": "concert",
+   "date": "2026-12-06",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/a-very-culty-christmas"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "f052a2ebad7baa19",
+   "title": "Rock & Roll FLEA MARKET & Bingo",
+   "type": "concert",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2-9sc38-aam2x"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "fcf98227b94ed3b3",
+   "title": "TUESDAY KARAOKE NIGHT",
+   "type": "concert",
+   "date": "2026-12-08",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Karaoke every Tuesday at The Cobalt. Hosted by Makayla Bailey, it's a stage-first night with a full PA, real stage lights, and a deep song list. $5 beers all night.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tuesday-karaoke-x9mww-tp3rk-3jd3p-t7nsz-e7p76-kjmg4-jkcaa-73nhe-ht3nz-haxb7-psafm-5yaf3-rfj6m-exmse-xtl73-2zjk7-e2285-9fwyl-gfwse-nlh2y-lt63x-cx4np-37xhn"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "7155cc1977081d1a",
+   "title": "FLUXXX: Dec 10th",
+   "type": "concert",
+   "date": "2026-12-10",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/fluxxx-dec-10th"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "a1d04ce921b7e1d1",
+   "title": "POP PUNK SOCIAL VOL. 3",
+   "type": "concert",
+   "date": "2026-12-11",
+   "start": "19:00",
+   "end": "22:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/pop-punk-social-vol-3"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "a609f3785f995f8f",
+   "title": "Burning Hearts Soul Club: Holiday Soul Spectacular",
+   "type": "concert",
+   "date": "2026-12-11",
+   "start": "22:30",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/burning-hearts-soul-club-holiday-soul-spectacular"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "b6c7af8e26182e3d",
+   "title": "Tribute Night: Alice In Chains, RATM & Primus",
+   "type": "concert",
+   "date": "2026-12-12",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tribute-night-alice-in-chains-ratm-primus"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "e57907b16c75cce0",
+   "title": "Rock & Roll FLEA MARKET & Bingo",
+   "type": "concert",
+   "date": "2026-12-14",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2-9sc38"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "31866a493a2bfeb4",
+   "title": "TUESDAY KARAOKE NIGHT",
+   "type": "concert",
+   "date": "2026-12-15",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Karaoke every Tuesday at The Cobalt. Hosted by Makayla Bailey, it's a stage-first night with a full PA, real stage lights, and a deep song list. $5 beers all night.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tuesday-karaoke-x9mww-tp3rk-3jd3p-t7nsz-e7p76-kjmg4-jkcaa-73nhe-ht3nz-haxb7-psafm-5yaf3-rfj6m-exmse-xtl73-2zjk7-e2285-9fwyl-gfwse-nlh2y-lt63x-cx4np-37xhn-xnfbl"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "25765d9af1a67799",
+   "title": "THE BLACK TAVERN: WINTER EDITION",
+   "type": "concert",
+   "date": "2026-12-18",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": "2026-12-19",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/the-black-tavern-winter-edition"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "3bfcc404b7a6b7cb",
+   "title": "Rock & Roll FLEA MARKET & Bingo",
+   "type": "concert",
+   "date": "2026-12-21",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2-9sc38-gd3ey"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "7e703ac58d95af12",
+   "title": "TUESDAY KARAOKE NIGHT",
+   "type": "concert",
+   "date": "2026-12-22",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Karaoke every Tuesday at The Cobalt. Hosted by Makayla Bailey, it's a stage-first night with a full PA, real stage lights, and a deep song list. $5 beers all night.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tuesday-karaoke-x9mww-tp3rk-3jd3p-t7nsz-e7p76-kjmg4-jkcaa-73nhe-ht3nz-haxb7-psafm-5yaf3-rfj6m-exmse-xtl73-2zjk7-e2285-9fwyl-gfwse-nlh2y-lt63x-cx4np-37xhn-xnfbl-yn9nz"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "d445f7dddd6f8b57",
+   "title": "Rock & Roll FLEA MARKET & Bingo",
+   "type": "concert",
+   "date": "2026-12-28",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2-9sc38-gd3ey-ajenj"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "76827efec3aa961c",
+   "title": "TUESDAY KARAOKE NIGHT",
+   "type": "concert",
+   "date": "2026-12-29",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Karaoke every Tuesday at The Cobalt. Hosted by Makayla Bailey, it's a stage-first night with a full PA, real stage lights, and a deep song list. $5 beers all night.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tuesday-karaoke-x9mww-tp3rk-3jd3p-t7nsz-e7p76-kjmg4-jkcaa-73nhe-ht3nz-haxb7-psafm-5yaf3-rfj6m-exmse-xtl73-2zjk7-e2285-9fwyl-gfwse-nlh2y-lt63x-cx4np-37xhn-xnfbl-yn9nz-44fkf"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "live music"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "c8adf8efd1a7f492",
    "title": "Saint Levant",
    "type": "concert",
@@ -6637,7 +7185,7 @@
    "status": null,
    "timeNote": null,
    "doors": "19:00",
-   "description": "The Rickshaw presents\n\n$40 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nLegendary Blues guitarist Ana Popovic kicks off 2027 by making her return to the Rickshaw stage!",
+   "description": "The Rickshaw presents\n\nWith Antonio Larosa\n\n$40 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nLegendary Blues guitarist Ana Popovic kicks off 2027 by making her return to the Rickshaw stage!",
    "image": null,
    "sources": [
     {
@@ -7874,70 +8422,6 @@
    "_hints": [
     "live music"
    ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "cb2f1ced457dad1f",
-   "title": "HUB Cycling Presents: The Bicycle Film Festival 2026",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "18:15",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "17:45",
-   "description": "The Bicycle Film Festival (BFF) been celebrating bicycles through art, film and music over the last 24 years. BFF spanned the world in over 100 cities worldwide to an audience of over one million people.\n\nBFF Vancouver presents two short film programs: Cycle for Change and Cinematic. These short films appeal to a wide audience from film connoisseurs to avid cyclists and everyone in between. Curated documentaries, narratives, animations, award-winning directors, and emerging talents – all sharing equal billing.\n\nPresented by HUB Cycling\n\nThursday, December 3\n\nProgram 1: Cinematic Shorts\n\nDoors 5:45 pm | Show 6:15 pm *Start time subject to change. Please arrive on time.\n\nProgram 2: Urban Bike Shorts\n\nDoors: 8:00pm | Show 8:30 pm *Start time subject to change. Please arrive on time.\n\nSingle Program: $24 + s/c\n\nDouble Bill: $45 + s/c\n\nProgram 1: Cinematic Shorts (99min)\n\nCHICAGO CRITICAL MASS | United States 2025 3min. / Dir. Cyrus Dowlatshahi. The last Friday of every month, rain or shine, Chicagoans on bikes gather to take over the streets.\n\nFOR THE LOVE | Canada 2024 3min. / Dir. Brayden Barrett-Hay, Brad C. Scholl. Bayden Barrett-Hay, a world class freestyle MTB rider reflects on his journey: “I would rather fail at something I’m passionate about than find success in a career I hate.”\n\nPACIFIC COAST HIGHWAY | FASTEST KNOWN TIME | United States 2026 9min. / Dir. Nicholas Weissman. Daniel Connell attempts a self-supported Fastest Known Time from Vancouver to Tijuana, covering over 1,500 miles in 6.5 days, including a 500 mile, 35 hour nonstop push through extreme fatigue and sleep deprivation.\n\nIT WILL BE DIFFERENT FOR YOU | United States 2024 18min. / Dir. Megan Mayhew Bergman, Simon Perkins. Lea Davison, a two-time Olympian and one of the most decorated American women in mountain biking, has helped drive MTB beyond the inequities and barriers she encountered.\n\nTHIS IS HOME – MATHIEU VAN DER POEL | Canada 2026 14min. / Dir. Darcy Wittenburg. From cyclocross dominance at Worlds to Monument glory at Paris-Roubaix and unforgettable Tour de France moments, this film traces the legacy of one of cycling's all-time greats, who redefined every discipline he touched.\n\nNARMOOK | Iran 2025 15min. / Dir. Ghazal Zoghiniya. An Iranian teenager has her beloved bicycle taken away as she reaches puberty. She fights her family and society to get it back.\n\nMOGAST: A TEN YEARS LONG JOURNEY | Italy 2026 12min. / Dir. Marco Artusi A group of friends once conquered three Alpine passes in a single day, fueled by youth and adrenaline. Ten years later, that dare has grown into Mogast — a three-day celebration of cycling, friendship, art, and Italy's finest sport: gastronomy.\n\nSYSTEMS OF DREAMS | UK 2026 6min. Dir. Nicolas Collignon, Marie Dupont, Sabrina Argoub. A playful dance through archival footage reveals the systematic construction of car-centric cities: a vision manufactured by power and mistaken for the only possible reality.\n\nAMÉRICA | Peru 2026 19min / Dir. Javier Augusto Arias-Stella\n\nProgram 2: Urban Bike Shorts (98 min)\n\nIN THE HEART (LUCUM CONUCARE) | United States 2026 9min. / Dir. Kyle Kramb. Behind abandoned warehouses, BMXers transform forgotten industrial land into world-class trails for community. Sanctuary, Battleground, Redemption.\n\nLE TOUR DE CANADA | Canada 2026 6min. Dir. John Hollands Two rival cyclists face offin a grueling and surreal cross-Canada cycling race, Le Tour De Canada!\n\nWIE DER HASE LAUFT – INSIDE MESSENGER LIFE | Germany 2025 7min. / Dir. Fritz Willner, Johannes Müller. A glimpse into Albert Rabaev's everyday world as a bicycle courier in Düsseldorf.\n\nTHE SLOW PROJECT | Chile 2026 12min / Dir. Benjamín Vicente Mena, Diego Cristian Sallaberry. Two friends, one from a cycling background and the other from skiing, set out to ski four volcanoes in southern Chile, linking each summit by riding 1,200 km on bicycles.\n\nTHE SECRET TRUTH OF THE UNIVERSE | USA 2016 4min. / Dir. Sai Selvarajan. A woman rides home alone at night.\n\nLIFE IS A GIFT | United States 2026 3min. / Dir. Gloria Joy Kazuko Muhammad, Mu Knowles. What does it mean to be liberated? To be free? For you and those you love.\n\nEVEN THE GIRLS! | USA 2004 5min. / Dir. Ashira Fox. Documentary portrait of women bicycle messengers in New York.\n\nSTYROFOAM | China, USA 2017 5min. / Dir. Noah Sheldon. Guo Jie is one of the estimated 277 million rural migrant workers in China. In Shanghai, she buys and collects styrofoam boxes from markets selling fresh produce and takes them to a seafood wholesale market where she resells them. She does one round trip a day, piling as much styrofoam on her bike as possible so she doesn’t have to go back and forth. Scored by Nick Zinner of the Yeah Yeah Yeahs.\n\nCITY BIKE BOY | USA 2025 5min. / Dir. Jerome Peel. A look back into the life of a lifelong bike rider. The ups and downs, and where he is today.\n\nBEAR | Australia 2015 10min. / Dir. Nash Edgerton. Jack means well, but sometimes good intentions have horrible c…",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/event/hub-cycling-presents-the-bicycle-film-festival-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "f1de1c51611bba61",
-   "title": "HUB Cycling Presents: The Bicycle Film Festival 2026",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "20:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "20:00",
-   "description": "The Bicycle Film Festival (BFF) been celebrating bicycles through art, film and music over the last 24 years. BFF spanned the world in over 100 cities worldwide to an audience of over one million people.\n\nBFF Vancouver presents two short film programs: Cycle for Change and Cinematic. These short films appeal to a wide audience from film connoisseurs to avid cyclists and everyone in between. Curated documentaries, narratives, animations, award-winning directors, and emerging talents – all sharing equal billing.\n\nPresented by HUB Cycling\n\nThursday, December 3\n\nProgram 1: Cinematic Shorts\n\nDoors 5:45 pm | Show 6:15 pm *Start time subject to change. Please arrive on time.\n\nProgram 2: Urban Bike Shorts\n\nDoors: 8:00pm | Show 8:30 pm *Start time subject to change. Please arrive on time.\n\nSingle Program: $24 + s/c\n\nDouble Bill: $45 + s/c\n\nProgram 1: Cinematic Shorts (99min)\n\nCHICAGO CRITICAL MASS | United States 2025 3min. / Dir. Cyrus Dowlatshahi. The last Friday of every month, rain or shine, Chicagoans on bikes gather to take over the streets.\n\nFOR THE LOVE | Canada 2024 3min. / Dir. Brayden Barrett-Hay, Brad C. Scholl. Bayden Barrett-Hay, a world class freestyle MTB rider reflects on his journey: “I would rather fail at something I’m passionate about than find success in a career I hate.”\n\nPACIFIC COAST HIGHWAY | FASTEST KNOWN TIME | United States 2026 9min. / Dir. Nicholas Weissman. Daniel Connell attempts a self-supported Fastest Known Time from Vancouver to Tijuana, covering over 1,500 miles in 6.5 days, including a 500 mile, 35 hour nonstop push through extreme fatigue and sleep deprivation.\n\nIT WILL BE DIFFERENT FOR YOU | United States 2024 18min. / Dir. Megan Mayhew Bergman, Simon Perkins. Lea Davison, a two-time Olympian and one of the most decorated American women in mountain biking, has helped drive MTB beyond the inequities and barriers she encountered.\n\nTHIS IS HOME – MATHIEU VAN DER POEL | Canada 2026 14min. / Dir. Darcy Wittenburg. From cyclocross dominance at Worlds to Monument glory at Paris-Roubaix and unforgettable Tour de France moments, this film traces the legacy of one of cycling's all-time greats, who redefined every discipline he touched.\n\nNARMOOK | Iran 2025 15min. / Dir. Ghazal Zoghiniya. An Iranian teenager has her beloved bicycle taken away as she reaches puberty. She fights her family and society to get it back.\n\nMOGAST: A TEN YEARS LONG JOURNEY | Italy 2026 12min. / Dir. Marco Artusi A group of friends once conquered three Alpine passes in a single day, fueled by youth and adrenaline. Ten years later, that dare has grown into Mogast — a three-day celebration of cycling, friendship, art, and Italy's finest sport: gastronomy.\n\nSYSTEMS OF DREAMS | UK 2026 6min. Dir. Nicolas Collignon, Marie Dupont, Sabrina Argoub. A playful dance through archival footage reveals the systematic construction of car-centric cities: a vision manufactured by power and mistaken for the only possible reality.\n\nAMÉRICA | Peru 2026 19min / Dir. Javier Augusto Arias-Stella\n\nProgram 2: Urban Bike Shorts (98 min)\n\nIN THE HEART (LUCUM CONUCARE) | United States 2026 9min. / Dir. Kyle Kramb. Behind abandoned warehouses, BMXers transform forgotten industrial land into world-class trails for community. Sanctuary, Battleground, Redemption.\n\nLE TOUR DE CANADA | Canada 2026 6min. Dir. John Hollands Two rival cyclists face offin a grueling and surreal cross-Canada cycling race, Le Tour De Canada!\n\nWIE DER HASE LAUFT – INSIDE MESSENGER LIFE | Germany 2025 7min. / Dir. Fritz Willner, Johannes Müller. A glimpse into Albert Rabaev's everyday world as a bicycle courier in Düsseldorf.\n\nTHE SLOW PROJECT | Chile 2026 12min / Dir. Benjamín Vicente Mena, Diego Cristian Sallaberry. Two friends, one from a cycling background and the other from skiing, set out to ski four volcanoes in southern Chile, linking each summit by riding 1,200 km on bicycles.\n\nTHE SECRET TRUTH OF THE UNIVERSE | USA 2016 4min. / Dir. Sai Selvarajan. A woman rides home alone at night.\n\nLIFE IS A GIFT | United States 2026 3min. / Dir. Gloria Joy Kazuko Muhammad, Mu Knowles. What does it mean to be liberated? To be free? For you and those you love.\n\nEVEN THE GIRLS! | USA 2004 5min. / Dir. Ashira Fox. Documentary portrait of women bicycle messengers in New York.\n\nSTYROFOAM | China, USA 2017 5min. / Dir. Noah Sheldon. Guo Jie is one of the estimated 277 million rural migrant workers in China. In Shanghai, she buys and collects styrofoam boxes from markets selling fresh produce and takes them to a seafood wholesale market where she resells them. She does one round trip a day, piling as much styrofoam on her bike as possible so she doesn’t have to go back and forth. Scored by Nick Zinner of the Yeah Yeah Yeahs.\n\nCITY BIKE BOY | USA 2025 5min. / Dir. Jerome Peel. A look back into the life of a lifelong bike rider. The ups and downs, and where he is today.\n\nBEAR | Australia 2015 10min. / Dir. Nash Edgerton. Jack means well, but sometimes good intentions have horrible c…",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/event/hub-cycling-presents-the-bicycle-film-festival-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
    "_typeFixed": false,
    "_src": "venues"
   },
@@ -12970,341 +13454,35 @@
    "_src": "venues"
   },
   {
-   "id": "74f38b485d486d10",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "13:00",
-   "end": "15:21",
-   "endDate": null,
+   "id": "58808566363b9ffd",
+   "title": "Ballet BC: Everything you ever... 1",
+   "type": "stage",
+   "date": "2027-03-04",
+   "start": null,
+   "end": null,
+   "endDate": "2027-03-05",
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
+   "multipleDates": true,
+   "venue": "Queen Elizabeth Theatre",
+   "address": "630 Hamilton St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "description": "This era-defining weekend captures the essence of what Ballet BC has become: rooted in legacy, deeply collaborative, and fearless in its pursuit of bold, boundary-pushing creation. Across two programs, five distinct works come together to create a live dance experience like no other.",
    "image": null,
    "sources": [
     {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/minotaur/"
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/ballet-bc-everything-you-ever-mar-4-5-2027/"
     }
    ],
    "lat": null,
    "lon": null,
    "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "df647e6b9e9a9193",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-04",
-   "start": "20:30",
-   "end": "22:51",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/minotaur/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "3a18346d3dba79e9",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-05",
-   "start": "14:15",
-   "end": "16:36",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/minotaur/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "869519bd2ae0316b",
-   "title": "Hen",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "16:00",
-   "end": "17:37",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "5fb8c9d13ca1c890",
-   "title": "Hen",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "20:50",
-   "end": "22:27",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "945dca931b5ac4c6",
-   "title": "Hen",
-   "type": "film",
-   "date": "2026-12-04",
-   "start": "16:00",
-   "end": "17:37",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "3af2eaaa4454779e",
-   "title": "Horia",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "18:30",
-   "end": "20:19",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Ana Maria Comănescu · 109 min\n\nSeries: Romanian Film Festival\n\nRestless teenager Horia takes off on his father's old motorbike in a cross-country journey to reunite with his love. On the road, he is joined by Stela, a sassy 13-year-old, and an unlikely friendship blooms.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/horia/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "76a5abd6f03e30ee",
-   "title": "The Wedding",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "18:30",
-   "end": "20:16",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 106 min\n\nSeries: Andrzej Wajda 100\n\nThis densely allegorical satire is based on a 1901 play by Stanislaw Wyspianski, which was in turn based on a real wedding between a member of the affluent intelligentsia and a farmgirl. The drunken village revelries spiral through the night....",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-wedding/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "631c3f5fcb5359ec",
-   "title": "The Wedding",
-   "type": "film",
-   "date": "2026-12-04",
-   "start": "20:15",
-   "end": "22:01",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 106 min\n\nSeries: Andrzej Wajda 100\n\nThis densely allegorical satire is based on a 1901 play by Stanislaw Wyspianski, which was in turn based on a real wedding between a member of the affluent intelligentsia and a farmgirl. The drunken village revelries spiral through the night....",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-wedding/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "0f39e65537bde19f",
-   "title": "Virgins by Choice",
-   "type": "film",
-   "date": "2026-12-03",
-   "start": "20:30",
-   "end": "22:25",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Sonia Șuvagău, Adriana Villi · 115 min\n\nSeries: Romanian Film Festival\n\nIn a desperate act to heal their broken hearts, two girlfriends vow to give up sex for a year only to discover that true love has no timeline.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/virgins-by-choice/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
+    "Dance"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -13412,6 +13590,74 @@
    "_src": "venues"
   },
   {
+   "id": "945dca931b5ac4c6",
+   "title": "Hen",
+   "type": "film",
+   "date": "2026-12-04",
+   "start": "16:00",
+   "end": "17:37",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/hen/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "419f863d811d2c79",
+   "title": "Hen",
+   "type": "film",
+   "date": "2026-12-05",
+   "start": "12:00",
+   "end": "13:37",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/hen/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "37456481596ebf19",
    "title": "Nuisance Bear",
    "type": "film",
@@ -13446,7 +13692,7 @@
    "_src": "venues"
   },
   {
-   "id": "b40ef022f3a488fa",
+   "id": "f5976d642c5c61d5",
    "title": "Nuisance Bear",
    "type": "film",
    "date": "2026-12-05",
@@ -13537,6 +13783,142 @@
     {
      "name": "VIFF",
      "url": "https://viff.org/whats-on/everything-for-sale/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "631c3f5fcb5359ec",
+   "title": "The Wedding",
+   "type": "film",
+   "date": "2026-12-04",
+   "start": "20:15",
+   "end": "22:01",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrzej Wajda · 106 min\n\nSeries: Andrzej Wajda 100\n\nThis densely allegorical satire is based on a 1901 play by Stanislaw Wyspianski, which was in turn based on a real wedding between a member of the affluent intelligentsia and a farmgirl. The drunken village revelries spiral through the night....",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/the-wedding/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "df647e6b9e9a9193",
+   "title": "Minotaur",
+   "type": "film",
+   "date": "2026-12-04",
+   "start": "20:30",
+   "end": "22:51",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - VIFF Cinema",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/minotaur/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "c734b9ec068c9d76",
+   "title": "Minotaur",
+   "type": "film",
+   "date": "2026-12-05",
+   "start": "14:15",
+   "end": "16:36",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/minotaur/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "0f6f60a6f0d6f024",
+   "title": "Minotaur",
+   "type": "film",
+   "date": "2026-12-06",
+   "start": "17:20",
+   "end": "19:41",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/minotaur/"
     }
    ],
    "lat": null,
@@ -15543,6 +15925,74 @@
     {
      "name": "VIFF",
      "url": "https://viff.org/whats-on/korczak/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "7e45d9a74b5d72e1",
+   "title": "It's a Wonderful Life",
+   "type": "film",
+   "date": "2026-12-24",
+   "start": "11:30",
+   "end": "13:40",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - VIFF Cinema",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Frank Capra · 130 min\n\nEvery time a bell rings, an angel gets its wings. This Christmas classic is whimsical, sure, but it has the depth to stand up to multiple watches, and it really should be a communal experience, because that is what it's about.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/its-a-wonderful-life/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "594e3c1bad5c5132",
+   "title": "It's a Wonderful Life",
+   "type": "film",
+   "date": "2026-12-26",
+   "start": "17:00",
+   "end": "19:10",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Frank Capra · 130 min\n\nEvery time a bell rings, an angel gets its wings. This Christmas classic is whimsical, sure, but it has the depth to stand up to multiple watches, and it really should be a communal experience, because that is what it's about.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/its-a-wonderful-life/"
     }
    ],
    "lat": null,
@@ -19087,79 +19537,6 @@
     "film"
    ],
    "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "45c92b0db3a9e10d",
-   "title": "Project EveryBODY: Celebrating All Abilities on Stage & Screen",
-   "type": "concert",
-   "date": "2026-12-03",
-   "start": "16:00",
-   "end": "19:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Roundhouse Arts & Recreation Centre",
-   "address": "181 Roundhouse Mews, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "@\n\nA Roundhouse partnership with Open Door Group\nThu Dec 3, 4:00 – 7:30 PM\nExhibition Hall & Performance Centre\nInfo & Registration: Eventbrite\n\nJoin us on December 3 for Project EveryBODY: Celebrating All Abilities on Stage & Screen, an evening recognizing the United Nations International Day of Persons with Disabilities. The event will feature a panel discussion on disability and authentic representation in stage and screen, networking opportunities, a community resource fair, live music, refreshments, and an inclusive dance performance presented in partnership with All Bodies Dance Project.\n\nOpen Door Group\n\nView Organizer Website\n\nAdd to calendar\n\nGoogle Calendar\n\niCalendar\n\nOutlook 365\n\nOutlook Live",
-   "image": "https://www.roundhouse.ca/wp-content/uploads/2026/11/Screenshot-2026-11-17-140846.png",
-   "sources": [
-    {
-     "name": "Roundhouse",
-     "url": "https://www.roundhouse.ca/event/international-day-of-disabilities-project-everybody-inclusion-dance/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Dance"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "356e07df69f35697",
-   "title": "Phenomena",
-   "type": "stage",
-   "date": "2026-12-03",
-   "start": "19:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Roundhouse Arts & Recreation Centre",
-   "address": "181 Roundhouse Mews, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "@\n\nA Roundhouse partnership with All Bodies Dance Project\nThursday, December 3, 7:30pm\n*Free preview performance in celebration of International Day of Person with Disabilities presented by Project EveryBODY\n\nFriday, December 4, 7:30pm\nSaturday, December 5, 4pm\n\nPerformance Centre\nTickets allbodies.ca\n\nFeaturing three new works created and performed by All Bodies Dance\nProject’s diverse community of artists with and without disabilities.\n\nWith thanks to Canada Council for the Arts, Vancouver Park Board\n\nPay what you wish\n\nAll Bodies Dance Project\n\nView Organizer Website\n\nAdd to calendar\n\nGoogle Calendar\n\niCalendar\n\nOutlook 365\n\nOutlook Live",
-   "image": "https://www.roundhouse.ca/wp-content/uploads/2026/11/Screenshot-2026-11-12-101350-1.png",
-   "sources": [
-    {
-     "name": "Roundhouse",
-     "url": "https://www.roundhouse.ca/event/phenomena/2026-12-03/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Dance"
-   ],
-   "_typeFixed": false,
    "_src": "venues"
   },
   {
@@ -25000,6 +25377,38 @@
    "_src": "venues"
   },
   {
+   "id": "7a044ea0fd935a36",
+   "title": "A Tavola! Prepare A Three Course Italian Feast (cooking class)",
+   "type": "tours",
+   "date": "2027-03-04",
+   "start": "17:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Dirty Apron",
+   "address": "540 Beatty St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Come and join us at the \"tavola\", our Italian dinner table, where you get prepare and enjoy a beautiful Italian three-course meal, featuring some our favourite recipes.\n\nTo start, you’ll master the technique of preparing crispy-seared Branzino with Saba & Orange caramelized Fennel and Confit Tomatoes. For your main dish, you get to try your hand at creating a beautiful Italian Osso Buco with Roasted Garlic-Asiago Polenta. And to top it off? A delicate Chocolate & Barollo Crema for dessert. What are you waiting for? A Tavola!",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Dirty Apron",
+     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/A-Tavola-Feast-2026/5.30pm-thu-04-mar-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
    "id": "15e5de93008201f8",
    "title": "A Tavola! Prepare A Three Course Italian Feast (cooking class)",
    "type": "tours",
@@ -27042,7 +27451,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Downtown Farmers Market",
-   "address": "Hornby St & W Georgia St, Vancouver",
+   "address": "800 Robson Plaza (South of the Vancouver, Vancouver",
    "price": {
     "min": 0,
     "max": 0,
@@ -27079,7 +27488,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Downtown Farmers Market",
-   "address": "Hornby St & W Georgia St, Vancouver",
+   "address": "800 Robson Plaza (South of the Vancouver, Vancouver",
    "price": {
     "min": 0,
     "max": 0,
@@ -27116,7 +27525,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Downtown Farmers Market",
-   "address": "Hornby St & W Georgia St, Vancouver",
+   "address": "800 Robson Plaza (South of the Vancouver, Vancouver",
    "price": {
     "min": 0,
     "max": 0,
@@ -27138,142 +27547,6 @@
    "lon": null,
    "_hints": [],
    "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "93141a8d8eaf5f2c",
-   "title": "Cutting Board Workshop Part 1 of 2",
-   "type": "arts",
-   "date": "2026-12-03",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "In this beginner woodworking class students will build a cutting board that is 10\" x 14\", made out maple and walnut. Participants will learn some basic woodworking skills and walk away with a simple and attractive cutting board that is ready to use at home. At the end of Part 2, students can laser engrave a small design on their board.\n\nThis is a two-part workshop. Please note that Part 1 will take place from 6pm to 9pm on the date listed, and Part 2 will take place from 6pm to 9pm one week later.\n\nPart 1:\nLearn how to rip and cut wood using the table saw. Boards will be glued up and assembled and left to dry.\nPart 2:\nNow that your cutting board is dry, you will learn to use the planer and jointer to make the board level. After planing, the edges will be routed using the table router. The boards will then be sanded and customized with a laser engraving. At the end of the class, the cutting board will be finished with foodsafe oil so it is ready to take home and use.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/programs/122996?subCategoryIds=6327837"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "87d3a89edaaa2b8d",
-   "title": "Woodworking Residency - Class 5 of 5",
-   "type": "arts",
-   "date": "2026-12-03",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Want to get into woodworking, but not sure where to start? This residency is designed for those that are completely new to woodworking and are interested in learning to use all of the tools that we have available in the WoodLab.\nThe first month residents will cover the curriculums in WoodLab 101, WoodLab 102, WoodLab 201, Table Saw 101, and Lathe 101, while building a side table with a sliding drawer out of hardwood, with the assistance of an instructor. Each week, students will learn new tools and skills and will be given homework to complete within the week following the class. Students will also be available to come in on their own time during the week or during supplemental support nights to receive additional help from an instructor.\nDuring the second month, residents act as a mentor for the next cohort, and start to pursue their own independent woodworking projects while getting support from an instructor.\nThis residency will be running on a first come, first served basis.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://www.makerlabs.com/woodworking-residency"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "fb83330ecbe78bbd",
-   "title": "Ceramics 102: Wheel Throwing",
-   "type": "arts",
-   "date": "2026-12-03",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "In this class, students will learn about wheel throwing on the pottery wheel. Students will end up with two to three completed vessels at the end of this class.\nThis class takes place once a week, over three weeks.\nPart 1: 6pm to 9pm\nStudio orientation\nIntroduction to the wheel\nThrowing two finished vessels\nPart 2: 6pm to 9pm\nTrimming pieces\nPart 3: 6pm to 9pm\nPainting with underglaze\nLearn about glazing",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/programs/122995?subCategoryIds=6391481"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "a41ed4989be7ee94",
-   "title": "LaserLab 101",
-   "type": "arts",
-   "date": "2026-12-03",
-   "start": "18:00",
-   "end": "20:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "The laser cutter is a versatile tool that can cut, etch, and engrave a wide variety of materials including wood, cardboard, paper, leather, and even acrylic. In this orientation, you will learn the basics of how a laser cutter works, and how to prepare a digital design for cutting. You will use RetinaEngrave software to control the laser cutter, and you will have the chance to create and cut a small design of your own.\n\nSome knowledge of 2D vector design or CAD (computer-aided design) software is helpful, but not necessary for this course.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327746"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
    "_src": "venues"
   },
   {
@@ -28082,6 +28355,40 @@
     {
      "name": "MakerLabs",
      "url": "https://www.eventbrite.ca/e/monthly-maker-meetup-tickets-383758290377"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "65369b8d6bed6d79",
+   "title": "Radical Care & Repair Night",
+   "type": "arts",
+   "date": "2026-12-17",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Varvara Pearl is a textile artist, maker, mom, and a radical creative with 20+ years of experience of making and upcycling clothing, objects and textile waste.\n\nVarvara invites you to bring your pre-loved and heavily used clothes that needs some extra care and love (or to do it for someone you love) and join the evening of stitching, fixing, visible mending and radical creativity at Makerlabs.\n\nT-shirts, shirts, pants, anything - things you once loved but now it needs a little extra care to continue its story with you! We'll stitch it over with stories and memories during a cozy evening together.\n\ntools, threads, and fabrics for patching will be provided (but bring your own if you feel like it).\nVarvara will be there to support your creative ideas.\n\nThank you for your care for clothes, it's stories and environment.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7350815"
     }
    ],
    "lat": null,
@@ -30564,6 +30871,40 @@
     {
      "name": "MakerLabs",
      "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389539"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "be0f19f70ea2bc25",
+   "title": "Soldering & Electronics 101",
+   "type": "arts",
+   "date": "2027-03-03",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A beginner-friendly introduction to electronics prototyping. Includes practical theory, tools, and techniques for working with circuits including an in depth tutorial session on soldering.\nThis class takes you through the process of rapid prototyping from concept to prototype. Topics include electronics theory, breadboard based wiring, schematic diagrams, and an introduction to hardware components.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389513"
     }
    ],
    "lat": null,

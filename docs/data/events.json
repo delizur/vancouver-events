@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-03T12:47:08.054Z",
+ "generatedAt": "2026-12-04T19:11:29.502Z",
  "timezone": "America/Vancouver",
  "window": {
-  "from": "2026-12-03",
-  "to": "2027-03-03",
-  "pastFrom": "2026-11-03"
+  "from": "2026-12-04",
+  "to": "2027-03-04",
+  "pastFrom": "2026-11-04"
  },
  "types": [
   {
@@ -67,7 +67,7 @@
   {
    "id": "ticketmaster",
    "name": "Ticketmaster",
-   "lastAttempt": "2026-12-03T12:40:05.353Z",
+   "lastAttempt": "2026-12-04T19:07:11.116Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -76,44 +76,44 @@
   {
    "id": "showpass",
    "name": "Showpass",
-   "lastAttempt": "2026-12-03T12:40:05.360Z",
-   "lastSuccess": "2026-12-03T12:40:05.360Z",
+   "lastAttempt": "2026-12-04T19:07:11.126Z",
+   "lastSuccess": "2026-12-04T19:07:11.126Z",
    "status": "ok",
-   "count": 419,
-   "message": "140 listing(s) left out (not events or no date): membership 104, pass 15, no date 4, program 3, merchandise 3, admission 2, package 2, fee 2, subscription 1, test listing 1, trial 1, rental 1, registration 1",
+   "count": 408,
+   "message": "137 listing(s) left out (not events or no date): membership 104, pass 14, no date 4, merchandise 3, admission 2, program 2, fee 2, subscription 1, test listing 1, trial 1, rental 1, package 1, registration 1",
    "skipped": {
     "admission": 2,
     "no date": 4,
     "membership": 104,
-    "program": 3,
-    "pass": 15,
+    "program": 2,
+    "pass": 14,
     "subscription": 1,
     "test listing": 1,
-    "package": 2,
-    "fee": 2,
     "merchandise": 3,
+    "fee": 2,
     "trial": 1,
     "rental": 1,
+    "package": 1,
     "registration": 1
    }
   },
   {
    "id": "cityofvancouver",
    "name": "City of Vancouver",
-   "lastAttempt": "2026-12-03T12:40:31.328Z",
-   "lastSuccess": "2026-12-03T12:40:31.328Z",
+   "lastAttempt": "2026-12-04T19:07:36.618Z",
+   "lastSuccess": "2026-12-04T19:07:36.618Z",
    "status": "ok",
-   "count": 45,
+   "count": 44,
    "message": null
   },
   {
    "id": "venues",
    "name": "Venue websites",
-   "lastAttempt": "2026-12-03T12:40:31.523Z",
-   "lastSuccess": "2026-12-03T12:40:31.523Z",
+   "lastAttempt": "2026-12-04T19:07:36.878Z",
+   "lastSuccess": "2026-12-04T19:07:36.878Z",
    "status": "ok",
-   "count": 937,
-   "message": "Vogue Theatre 65, Biltmore Cabaret 27, Hollywood Theatre 51, Fox Cabaret 42, The Cobalt 0, Malkin Bowl 4, Rickshaw Theatre 43, Rio Theatre 58, Vancouver Civic Theatres 94, VIFF 108, The Cinematheque 72, Evergreen Cultural Centre 118, The Dirty Apron 58, Vancouver Farmers Markets 25, MakerLabs 101, Baaad Anna's 40; Roundhouse: Response from https://www.roundhouse.ca/wp-json/tribe/events/v1/events?per_page=50&start_date=2026-12-03&end_date=2027-03-03 wasn't valid JSON (kept 32 from before); 1 listing(s) left out (not events or no date): closure 1",
+   "count": 947,
+   "message": "Vogue Theatre 66, Biltmore Cabaret 28, Hollywood Theatre 50, Fox Cabaret 41, The Cobalt 16, Malkin Bowl 4, Rickshaw Theatre 43, Rio Theatre 56, Vancouver Civic Theatres 95, VIFF 106, The Cinematheque 72, Roundhouse 30, Evergreen Cultural Centre 118, The Dirty Apron 59, Vancouver Farmers Markets 25, MakerLabs 99, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
    "skipped": {
     "closure": 1
    }
@@ -121,16 +121,16 @@
   {
    "id": "guides",
    "name": "Event guides",
-   "lastAttempt": "2026-12-03T12:44:53.501Z",
-   "lastSuccess": "2026-12-03T12:44:53.501Z",
+   "lastAttempt": "2026-12-04T19:08:26.437Z",
+   "lastSuccess": "2026-12-04T19:08:26.437Z",
    "status": "ok",
-   "count": 259,
-   "message": "BC Ale Trail 192, Discover Surrey 64, Visit Richmond 3"
+   "count": 247,
+   "message": "BC Ale Trail 192, Discover Surrey 52, Visit Richmond 3"
   },
   {
    "id": "ical",
    "name": "Venue calendars",
-   "lastAttempt": "2026-12-03T12:45:15.514Z",
+   "lastAttempt": "2026-12-04T19:09:42.123Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -139,20 +139,20 @@
   {
    "id": "instagram",
    "name": "Instagram",
-   "lastAttempt": "2026-12-03T12:45:15.518Z",
-   "lastSuccess": "2026-12-03T12:45:15.518Z",
+   "lastAttempt": "2026-12-04T19:09:42.129Z",
+   "lastSuccess": "2026-12-04T19:09:42.129Z",
    "status": "ok",
-   "count": 943,
-   "message": "OCR: 49 recent slide(s); 0 read now, 49 from earlier runs; 24 recent post(s) without a clear date: listed under \"Check post for details\"; 2 unclear post(s) matched to events already listed"
+   "count": 453,
+   "message": "OCR: 29 recent slide(s); 0 read now, 29 from earlier runs; 21 recent post(s) without a clear date: listed under \"Check post for details\"; 3 unclear post(s) matched to events already listed"
   },
   {
    "id": "tavily",
    "name": "Web search",
-   "lastAttempt": "2026-12-03T12:45:32.463Z",
-   "lastSuccess": "2026-12-03T12:45:32.463Z",
+   "lastAttempt": "2026-12-04T19:09:55.088Z",
+   "lastSuccess": "2026-12-04T19:09:55.088Z",
    "status": "ok",
-   "count": 216,
-   "message": "76 found today, 140 still coming up from earlier searches; 15 searches (15 credits); 49 pages read, 3 not allowed by robots.txt, 0 on blocked sites, 8 failed"
+   "count": 211,
+   "message": "18 found today, 193 still coming up from earlier searches; 15 searches (15 credits); 40 pages read, 3 not allowed by robots.txt, 0 on blocked sites, 9 failed"
   }
  ],
  "events": [
@@ -3357,6 +3357,36 @@
    "priceLabel": null
   },
   {
+   "id": "eb66141d98bc63b9",
+   "title": "Bear Creek Christmas Train",
+   "type": "other",
+   "date": "2026-12-01",
+   "start": null,
+   "end": null,
+   "endDate": "2027-01-03",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "eca6b9f89314a36c",
    "title": "END OF THE LINE JAM",
    "type": "stage",
@@ -3874,41 +3904,6 @@
    ],
    "lat": 49.277554405790795,
    "lon": -122.80973989391782,
-   "priceLabel": "Free"
-  },
-  {
-   "id": "e7a04e2ec87ee670",
-   "title": "Miracle on Main Street Toy Drive",
-   "type": "tours",
-   "date": "2026-12-01",
-   "start": "12:00",
-   "end": "22:00",
-   "endDate": "2026-12-19",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Main St. Brewing",
-   "address": "261 E 7th Ave, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "At a craft brewery (BC Ale Trail).",
-   "image": null,
-   "sources": [
-    {
-     "name": "BC Ale Trail",
-     "url": "https://bcaletrail.ca/event/miracle-on-main-street-toy-drive/"
-    }
-   ],
-   "lat": 49.26476211911075,
-   "lon": -123.09932419649148,
    "priceLabel": "Free"
   },
   {
@@ -5858,36 +5853,6 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=5"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "ace2b06a2115208d",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-02",
-   "start": "10:00",
-   "end": "21:00",
-   "endDate": "2026-12-06",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
     }
    ],
    "lat": null,
@@ -8328,36 +8293,6 @@
    "priceLabel": null
   },
   {
-   "id": "6aed23539bb6b2a2",
-   "title": "Noel Surrey with the Magic of Bright Nights",
-   "type": "other",
-   "date": "2026-12-03",
-   "start": "15:00",
-   "end": "20:30",
-   "endDate": "2026-12-29",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Noël Holiday Light Festival",
-   "address": "17905 62 Ave, Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": null,
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/noel-surrey/img-banner/fb632142-86f.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/noel-surrey-bn/"
-    }
-   ],
-   "lat": 49.11586,
-   "lon": -122.7267,
-   "priceLabel": null
-  },
-  {
    "id": "869519bd2ae0316b",
    "title": "Hen",
    "type": "film",
@@ -8423,41 +8358,6 @@
    "priceLabel": "Free"
   },
   {
-   "id": "4019ee7c5695c25d",
-   "title": "Vancouver Christmas Market 2026",
-   "type": "market",
-   "date": "2026-12-03",
-   "start": "16:00",
-   "end": "20:00",
-   "endDate": "2026-12-24",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Vancouver Christmas Market",
-   "address": "1055 Canada Pl, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 22.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Please arrive on your chosen time within your 30-minute timeslot and stay as long as you like!\n* Please note doors close 30 minutes prior to event end time\n* Last call for alcohol is 30 minutes prior to event end time\nTicket Policy\nAll purchases are final sale.\nFor Carousel rides, children must meet the following criteria:\nChildren must be at least two years old, taller than 36 inches, and accompanied by an adult\nIf riding alone, they must be 42 inches or taller.\nOutside food or beverages are not permitted into the Market.\nService animals are welcome within the premises. However, in compliance with food and service licensing regulations, dogs of any size and other pets are not permitted in the Market area.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/28753897-19f.png",
-   "sources": [
-    {
-     "name": "tickets.vancouverchristmasmarket.com",
-     "url": "https://tickets.vancouverchristmasmarket.com/"
-    }
-   ],
-   "lat": 49.2883921,
-   "lon": -123.115542,
-   "priceLabel": "Free–$22.99"
-  },
-  {
    "id": "724b1c004b2e8648",
    "title": "VanDusen Festival of lights",
    "type": "festival",
@@ -8489,70 +8389,6 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "4527589d34dc947f",
-   "title": "VANDUSEN FESTIVAL OF LIGHTS",
-   "type": "festival",
-   "date": "2026-12-03",
-   "start": "16:00",
-   "end": "21:00",
-   "endDate": "2027-01-03",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "VanDusen Botanical Garden",
-   "address": "5251 Oak St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "See vandusenfestivaloflights.ca for more details on the event. We welcome neurodiverse individuals, their families, and caretakers to join us for a sensory-friendly evening on December 1!\n📅 November 27 to January 3🕙 4 PM TO 10 PM (half hour entry times - Last entry at 9pm)*Closed December 25\n\nParking & Transportation\n\nParking is FREE in our lot off West 37th avenue but spaces are limited. Free street parking is also available in the surrounding area (where street signs permit). Please respect our neighbourhood and driveways of our neighbours.\nParking can get quite busy, so we recommend taking public transit, walking, or biking. We’re located on the #17 Oak bus route and a 15-minute walk from the Oakridge Canada Line station.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/festival-of-lights/img-banner/3e41ddc4-07b.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
-    }
-   ],
-   "lat": 49.2385564,
-   "lon": -123.1287215,
-   "coveredDates": [
-    "2026-12-03",
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
    "priceLabel": null
   },
   {
@@ -9286,41 +9122,6 @@
    "lat": 49.26444,
    "lon": -123.17453,
    "priceLabel": null
-  },
-  {
-   "id": "5ee181bca3f8538d",
-   "title": "CFE Marks Night!",
-   "type": "concert",
-   "date": "2026-12-03",
-   "start": "20:00",
-   "end": "03:00",
-   "endDate": "2026-12-04",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Roxy Cabaret",
-   "address": "932 Granville St, Vancouver",
-   "price": {
-    "min": 20,
-    "max": 20,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": "20:00",
-   "description": "🎉 THE ROXY'S CFE PARTY! 🎉\nThursday, December 3rd, 2026 | 8 PM – 3 AM\nYou passed the exams, survived the study sessions, and put in the hours. Now it’s time to celebrate! 🍾\nThe Roxy's annual CFE MARKS PARTY, and we're ready to celebrate all your hard work with a night of live music, dancing, and well-deserved drinks!\n🎸 Live music by The Roxy Rollers🎧 DJs keeping the party going all night🍻 Cold drinks, great friends, and a packed dance floor!\n🎟️ FREE ENTRY ALL NIGHT!Contact your firm's CFE representative to get your exclusive promo code for complimentary entry all night long!\nWhether you're celebrating your results or just ready to blow off some steam with your fellow future CPAs, The Roxy is the place to be!\n📅 Thursday, December 3rd, 2026🕗 Doors: 8 PM – 3 AM📍 The Roxy Cabaret | 932 Granville Street, Vancouver\n19+ event | Valid physical government-issued ID required | Entry subject to capacity\nYou've done the work. Now let's party! 🎉",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-roxy-cabaret/img-banner/fb823755-1a8.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/cfe1226/"
-    }
-   ],
-   "lat": 49.2798774,
-   "lon": -123.12206070000002,
-   "priceLabel": "$20"
   },
   {
    "id": "959a264279f220d3",
@@ -11286,41 +11087,6 @@
    "priceLabel": null
   },
   {
-   "id": "6394cf20ba552677",
-   "title": "Power Yoga Class (Fridays)",
-   "type": "sports",
-   "date": "2026-12-04",
-   "start": "09:30",
-   "end": "10:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "AMS Student Nest",
-   "address": "6133 University Blvd, Vancouver",
-   "price": {
-    "min": 7,
-    "max": 7,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Build strength, find your flow, and break a sweat. This dynamic practice blends powerful poses with continuous movement for an energizing full-body experience.\nROOM 2301\nInstructor: Renata\n*Please note that those without a membership with UBC Yoga Club must purchase a One-Day Pass. Those with a membership may attend free of charge.\nAll levels are welcome.\nAll equipment for the yoga practice is provided, including mats, blocks, straps, bolsters, blankets and more. Please wear comfortable clothes and bring a water bottle <3\nTo contact us, please dm UBC Yoga Club instagram @ubcyogaclub",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-yoga-club/img-banner/075547ca-5ed.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/power-yoga-class-fridays-26-12-04-09-4878/"
-    }
-   ],
-   "lat": 49.26658639999999,
-   "lon": -123.2498349,
-   "priceLabel": "$7"
-  },
-  {
    "id": "6213f91587f972fa",
    "title": "In Waves",
    "type": "film",
@@ -11348,6 +11114,36 @@
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "340e159d9e96f8b6",
+   "title": "Noel Surrey with the Magic of Bright Nights",
+   "type": "other",
+   "date": "2026-12-04",
+   "start": "15:00",
+   "end": "20:30",
+   "endDate": "2026-12-29",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Noël Holiday Light Festival",
+   "address": "17905 62 Ave, Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/noel-surrey/img-banner/fb632142-86f.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/noel-surrey-bn/"
+    }
+   ],
+   "lat": 49.11586,
+   "lon": -122.7267,
    "priceLabel": null
   },
   {
@@ -11416,6 +11212,41 @@
    "priceLabel": null
   },
   {
+   "id": "9bcaa5cc8a4d61f0",
+   "title": "Vancouver Christmas Market 2026",
+   "type": "market",
+   "date": "2026-12-04",
+   "start": "16:00",
+   "end": "20:00",
+   "endDate": "2026-12-24",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Vancouver Christmas Market",
+   "address": "1055 Canada Pl, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 22.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Please arrive on your chosen time within your 30-minute timeslot and stay as long as you like!\n* Please note doors close 30 minutes prior to event end time\n* Last call for alcohol is 30 minutes prior to event end time\nTicket Policy\nAll purchases are final sale.\nFor Carousel rides, children must meet the following criteria:\nChildren must be at least two years old, taller than 36 inches, and accompanied by an adult\nIf riding alone, they must be 42 inches or taller.\nOutside food or beverages are not permitted into the Market.\nService animals are welcome within the premises. However, in compliance with food and service licensing regulations, dogs of any size and other pets are not permitted in the Market area.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/28753897-19f.png",
+   "sources": [
+    {
+     "name": "tickets.vancouverchristmasmarket.com",
+     "url": "https://tickets.vancouverchristmasmarket.com/"
+    }
+   ],
+   "lat": 49.2883921,
+   "lon": -123.115542,
+   "priceLabel": "Free–$22.99"
+  },
+  {
    "id": "7146d02648460ea3",
    "title": "VanDusen Festival of lights",
    "type": "festival",
@@ -11447,6 +11278,69 @@
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "c74ae7680b1e8a8b",
+   "title": "VANDUSEN FESTIVAL OF LIGHTS",
+   "type": "festival",
+   "date": "2026-12-04",
+   "start": "16:00",
+   "end": "21:00",
+   "endDate": "2027-01-03",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": "5251 Oak St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "See vandusenfestivaloflights.ca for more details on the event. We welcome neurodiverse individuals, their families, and caretakers to join us for a sensory-friendly evening on December 1!\n📅 November 27 to January 3🕙 4 PM TO 10 PM (half hour entry times - Last entry at 9pm)*Closed December 25\n\nParking & Transportation\n\nParking is FREE in our lot off West 37th avenue but spaces are limited. Free street parking is also available in the surrounding area (where street signs permit). Please respect our neighbourhood and driveways of our neighbours.\nParking can get quite busy, so we recommend taking public transit, walking, or biking. We’re located on the #17 Oak bus route and a 15-minute walk from the Oakridge Canada Line station.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/festival-of-lights/img-banner/3e41ddc4-07b.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
+    }
+   ],
+   "lat": 49.2385564,
+   "lon": -123.1287215,
+   "coveredDates": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
    "priceLabel": null
   },
   {
@@ -11493,12 +11387,7 @@
    "multipleDates": false,
    "venue": "Rec North",
    "address": "6140 Student Union Blvd, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
+   "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
@@ -11512,7 +11401,7 @@
    ],
    "lat": 49.26591550000001,
    "lon": -123.2512155,
-   "priceLabel": "Free"
+   "priceLabel": null
   },
   {
    "id": "35363d44c6a3844f",
@@ -11756,41 +11645,6 @@
    "priceLabel": null
   },
   {
-   "id": "4c1523ab00d82eee",
-   "title": "Handmade Spanish Tapas",
-   "type": "tours",
-   "date": "2026-12-04",
-   "start": "18:00",
-   "end": "20:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "BC",
-   "price": {
-    "min": 139.99,
-    "max": 139.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Discover saffron-infused Spanish cuisine with Chef Sarah. In this cooking class, you'll elevate your culinary game with saffron-infused Spanish fusion alb&oa...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/68576/handmade-spanish-tapas"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": "$139.99"
-  },
-  {
    "id": "a534c51443a8f24f",
    "title": "Master Flame-Seared Sushi Techniques",
    "type": "tours",
@@ -11856,77 +11710,6 @@
    "priceLabel": null
   },
   {
-   "id": "812ca4c8e742c202",
-   "title": "Vietnamese Street Food: Rolls and Lemongrass Chicken",
-   "type": "tours",
-   "date": "2026-12-04",
-   "start": "18:00",
-   "end": "20:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "BC",
-   "price": {
-    "min": 159.99,
-    "max": 159.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Learn to hand-roll fresh Vietnamese salad rolls and flame-sear lemongrass chicken from scratch. Discover the fresh, vibrant world of Vietnamese street food i...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/70978/vietnamese-street-food-rolls-and-lemongrass-chicken"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": "$159.99",
-   "typeCorrected": true
-  },
-  {
-   "id": "1e6a705c08c903a1",
-   "title": "Hands-On Italy on a Plate",
-   "type": "tours",
-   "date": "2026-12-04",
-   "start": "18:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "Vancouver",
-   "price": {
-    "min": 153.99,
-    "max": 153.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Master authentic Italian techniques with a simple and seasonal menu. This hands-on cooking class with Chef Hamzeh invites guests to explore classic Italian c...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/63194/hands-on-italy-on-a-plate"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": "$153.99"
-  },
-  {
    "id": "5b8bd579390bac9f",
    "title": "In Waves",
    "type": "film",
@@ -11990,41 +11773,6 @@
    "lat": 49.3283546,
    "lon": -123.1560924,
    "priceLabel": "$55"
-  },
-  {
-   "id": "4e79aec421faa661",
-   "title": "Vivid Flavors of the Middle East",
-   "type": "tours",
-   "date": "2026-12-04",
-   "start": "18:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver",
-   "address": "Vancouver",
-   "price": {
-    "min": 153.99,
-    "max": 153.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "A hands-on journey through bright spices and timeless techniques. Explore an exciting Middle Eastern menu in this cooking class led by seasoned Chef Hamzeh. ...",
-   "image": null,
-   "sources": [
-    {
-     "name": "cozymeal.com",
-     "url": "https://www.cozymeal.com/canada/cooking-class/63193/vivid-flavors-of-the-middle-east"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": "$153.99"
   },
   {
    "id": "cb6e7799ea30c3d3",
@@ -12290,8 +12038,8 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Get Ready to Roll Into the Holiday Season! 🎄🪵✨\nTake a break from finals prep and join the German Student Association (GSA UBC) and UBC Baking for the ultimate cozy, high-energy holiday mashup! We’re taking over Brook Collegia on Friday, December 4th for an evening of festive baking, friendly competition, and serious holiday cheer.\n\nWhat’s in Store:\n\nHands-On Yule Log Baking: All ingredients, tools, and step-by-step guidance provided—just bring your decorating A-game!\n\nGerman & Holiday Trivia: Put your knowledge of Weihnachten traditions, holiday movies, and festive fun facts to the test!!\n\nEvent Details:\nDate: Friday, December 4, 2026\n\nTime: 7:30 PM – 9:30 PM\n\nLocation: Brook Collegia (UBC Campus)\n\nHope to see you there!!",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-gsa/img-banner/9bcf9293-884.png",
+   "description": "Get Ready to Roll Into the Holiday Season! 🎄🪵✨Take a break from finals prep and join the German Student Association (GSA UBC) and UBC Baking for the ultimate cozy, high-energy holiday mashup! We’re taking over Brook Collegia on Friday, December 4th for an evening of festive baking, friendly competition, and serious holiday cheer.What’s in Store:Hands-On Yule Log Baking: All ingredients, tools, and step-by-step guidance provided—just bring your decorating A-game!German & Holiday Trivia: Put your knowledge of Weihnachten traditions, holiday movies, and festive fun facts to the test!! Event Details: Date: Friday, December 4, 2026 Time: 7:30 PM – 9:30 PM Location: Brook Collegia (UBC Campus) Hope to see you there!!",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-gsa/images/D8OGBY-9bcf9293-884.png",
    "sources": [
     {
      "name": "Showpass",
@@ -12569,6 +12317,36 @@
    ],
    "lat": 49.27981,
    "lon": -123.12164,
+   "priceLabel": null
+  },
+  {
+   "id": "bf1ec4d2b7107e7c",
+   "title": "DISPÖSAL w/ GUESTS",
+   "type": "concert",
+   "date": "2026-12-04",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/dispsal-w-guests"
+    }
+   ],
+   "lat": null,
+   "lon": null,
    "priceLabel": null
   },
   {
@@ -13036,6 +12814,10 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
+    },
+    {
+     "name": "Instagram @vancom.events",
+     "url": "https://www.instagram.com/reel/DgGO2c1hccZ/"
     }
    ],
    "lat": 49.2771997,
@@ -13074,36 +12856,6 @@
    ],
    "lat": 49.27524,
    "lon": -123.10983,
-   "priceLabel": null
-  },
-  {
-   "id": "fc90822fe9a8abbc",
-   "title": "3 DAYS LEFT FOR ONE OF THE BEST NIGHTS AT SAGA FRIDAYS 🌙",
-   "type": "other",
-   "date": "2026-12-04",
-   "start": "22:30",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "aura.granville · 1180 Granville St",
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "3 DAYS LEFT FOR ONE OF THE BEST NIGHTS AT SAGA FRIDAYS 🌙\npyramido_music comes in for 1 night only to make this Friday something special. Are you gonna miss it?\n\n🎧 Resident sound: pimozz.oficial (pitz_98 & fabiandemoss11)\n\n🤫 And he’s only surprise #1. The rest you’ll see on Friday.\n\n🕺 FRI DEC 4 · 10:30 PM · 19+\n📍 aura.granville · 1180 Granville St\n🎟️ Tickets → link in bio · vancom.events\n\nSee you at SAGA FRIDAYS ❤️‍🔥🌴\n\n#sagafridays #afrolatinhouse #afrohouse #vancouvernightlife yvrnightlife",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vancom.events",
-     "url": "https://www.instagram.com/p/DgbK4JHAAeb/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
    "priceLabel": null
   },
   {
@@ -13528,6 +13280,36 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=15"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "8a7c55595a265743",
+   "title": "CLOCKED IN [LIVE]",
+   "type": "rave",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "CLOCKED IN [LIVE]\nDECEMBER 5\n\nAn all-night improvised jam bringing Carmen, Ephemeral Objects, Iha and Laine together for one continuous collaborative performance.\n\nWorking with hardware and machines, the four artists will play simultaneously, building and changing the session in real time. Rhythms, textures and sounds develop through interaction, with no predetermined direction.\n\nLive visuals by $40 Lawn Chair.\n🔊 Powered by synesthesia_sound_system\n\n🎟 Tickets on RA",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/DgiZ_7aGc67/"
     }
    ],
    "lat": null,
@@ -15695,6 +15477,36 @@
    "priceLabel": null
   },
   {
+   "id": "419f863d811d2c79",
+   "title": "Hen",
+   "type": "film",
+   "date": "2026-12-05",
+   "start": "12:00",
+   "end": "13:37",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/hen/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "9ac57a3febd1d8fb",
    "title": "Holiday Market",
    "type": "market",
@@ -15727,6 +15539,41 @@
    ],
    "lat": 49.2020669834007,
    "lon": -122.92747813390905,
+   "priceLabel": "Free"
+  },
+  {
+   "id": "009d18ba5d909c0d",
+   "title": "Miracle on Main Street Toy Drive",
+   "type": "tours",
+   "date": "2026-12-05",
+   "start": "12:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Main St. Brewing",
+   "address": "261 E 7th Ave, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "At a craft brewery (BC Ale Trail).",
+   "image": null,
+   "sources": [
+    {
+     "name": "BC Ale Trail",
+     "url": "https://bcaletrail.ca/event/miracle-on-main-street-toy-drive/"
+    }
+   ],
+   "lat": 49.26476211911075,
+   "lon": -123.09932419649148,
    "priceLabel": "Free"
   },
   {
@@ -16025,7 +15872,7 @@
    "priceLabel": null
   },
   {
-   "id": "3a18346d3dba79e9",
+   "id": "c734b9ec068c9d76",
    "title": "Minotaur",
    "type": "film",
    "date": "2026-12-05",
@@ -16374,6 +16221,41 @@
    "priceLabel": null
   },
   {
+   "id": "0f7dc527dc6ee63f",
+   "title": "Craft Persian Delights",
+   "type": "tours",
+   "date": "2026-12-05",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 133.99,
+    "max": 133.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Experience the secrets behind Persian cuisine with Chef Sarah. In this cooking class, experience the secrets behind Persian cuisine with Chef Sarah. During t...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/68574/craft-persian-delights"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": "$133.99"
+  },
+  {
    "id": "7503aa621da783bc",
    "title": "John Craigie",
    "type": "concert",
@@ -16447,7 +16329,7 @@
    "priceLabel": null
   },
   {
-   "id": "b40ef022f3a488fa",
+   "id": "f5976d642c5c61d5",
    "title": "Nuisance Bear",
    "type": "film",
    "date": "2026-12-05",
@@ -17611,6 +17493,36 @@
    ],
    "lat": 49.28053,
    "lon": -123.10075,
+   "priceLabel": null
+  },
+  {
+   "id": "d147e6d76555c9aa",
+   "title": "GROOVY SH*T - Volume 1",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": "22:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/0m8qnijvpuglqt6jkumayvz856uv73"
+    }
+   ],
+   "lat": null,
+   "lon": null,
    "priceLabel": null
   },
   {
@@ -19541,6 +19453,36 @@
    "priceLabel": null
   },
   {
+   "id": "0f6f60a6f0d6f024",
+   "title": "Minotaur",
+   "type": "film",
+   "date": "2026-12-06",
+   "start": "17:20",
+   "end": "19:41",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/minotaur/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "eb684ffb07d0b443",
    "title": "Paint Nite: Build a Snowman",
    "type": "other",
@@ -19705,6 +19647,147 @@
    "priceLabel": null
   },
   {
+   "id": "d41e4249d630fce9",
+   "title": "Handmade Spanish Tapas",
+   "type": "tours",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 139.99,
+    "max": 139.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Discover saffron-infused Spanish cuisine with Chef Sarah. In this cooking class, you'll elevate your culinary game with saffron-infused Spanish fusion alb&oa...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/68576/handmade-spanish-tapas"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": "$139.99"
+  },
+  {
+   "id": "23847a63875fdbcb",
+   "title": "Hands-On Italy on a Plate",
+   "type": "tours",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 153.99,
+    "max": 153.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Master authentic Italian techniques with a simple and seasonal menu. This hands-on cooking class with Chef Hamzeh invites guests to explore classic Italian c...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/63194/hands-on-italy-on-a-plate"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": "$153.99"
+  },
+  {
+   "id": "8d5c011be4edda03",
+   "title": "Vietnamese Street Food: Rolls and Lemongrass Chicken",
+   "type": "tours",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "BC",
+   "price": {
+    "min": 159.99,
+    "max": 159.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Learn to hand-roll fresh Vietnamese salad rolls and flame-sear lemongrass chicken from scratch. Discover the fresh, vibrant world of Vietnamese street food i...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/70978/vietnamese-street-food-rolls-and-lemongrass-chicken"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": "$159.99",
+   "typeCorrected": true
+  },
+  {
+   "id": "5484e80ed936d8c7",
+   "title": "Vivid Flavors of the Middle East",
+   "type": "tours",
+   "date": "2026-12-06",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver",
+   "address": "Vancouver",
+   "price": {
+    "min": 153.99,
+    "max": 153.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A hands-on journey through bright spices and timeless techniques. Explore an exciting Middle Eastern menu in this cooking class led by seasoned Chef Hamzeh. ...",
+   "image": null,
+   "sources": [
+    {
+     "name": "cozymeal.com",
+     "url": "https://www.cozymeal.com/canada/cooking-class/63193/vivid-flavors-of-the-middle-east"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": "$153.99"
+  },
+  {
    "id": "401c7e95013ab7db",
    "title": "(Evening) UBC A Cappella PRESENTS Acavengers: Tunesday",
    "type": "concert",
@@ -19773,6 +19856,36 @@
    "lat": 49.33063139999999,
    "lon": -123.0716548,
    "priceLabel": "$37–$45"
+  },
+  {
+   "id": "d217d3d97bdd7120",
+   "title": "A Very Culty Christmas",
+   "type": "concert",
+   "date": "2026-12-06",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/a-very-culty-christmas"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "c990baa48565f5b5",
@@ -20151,36 +20264,6 @@
     {
      "name": "VIFF",
      "url": "https://viff.org/whats-on/the-history-of-concrete/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "c94b3cd4e0c45908",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-07",
-   "start": "10:00",
-   "end": "17:00",
-   "endDate": "2026-12-08",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
     }
    ],
    "lat": null,
@@ -20640,6 +20723,36 @@
     {
      "name": "The Cinematheque",
      "url": "https://thecinematheque.ca/films/2026/gangsterism"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "f052a2ebad7baa19",
+   "title": "Rock & Roll FLEA MARKET & Bingo",
+   "type": "concert",
+   "date": "2026-12-07",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2-9sc38-aam2x"
     }
    ],
    "lat": null,
@@ -21282,6 +21395,41 @@
    "priceLabel": "Free"
   },
   {
+   "id": "7c103b24ba9370fa",
+   "title": "Paint Nite: Hootin around the Christmas Tree",
+   "type": "other",
+   "date": "2026-12-08",
+   "start": "19:00",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Wings Port Moody",
+   "address": "Port Moody",
+   "price": {
+    "min": 45,
+    "max": 45,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "paintnite.com",
+     "url": "https://www.paintnite.com/events/10376133"
+    }
+   ],
+   "lat": 49.2769761,
+   "lon": -122.8575218,
+   "priceLabel": "$45"
+  },
+  {
    "id": "9c06d5e15fa56d54",
    "title": "open mic(helle)",
    "type": "stage",
@@ -21378,6 +21526,36 @@
    ],
    "lat": 49.27981,
    "lon": -123.12164,
+   "priceLabel": null
+  },
+  {
+   "id": "fcf98227b94ed3b3",
+   "title": "TUESDAY KARAOKE NIGHT",
+   "type": "concert",
+   "date": "2026-12-08",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Karaoke every Tuesday at The Cobalt. Hosted by Makayla Bailey, it's a stage-first night with a full PA, real stage lights, and a deep song list. $5 beers all night.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tuesday-karaoke-x9mww-tp3rk-3jd3p-t7nsz-e7p76-kjmg4-jkcaa-73nhe-ht3nz-haxb7-psafm-5yaf3-rfj6m-exmse-xtl73-2zjk7-e2285-9fwyl-gfwse-nlh2y-lt63x-cx4np-37xhn"
+    }
+   ],
+   "lat": null,
+   "lon": null,
    "priceLabel": null
   },
   {
@@ -21583,36 +21761,6 @@
    "priceLabel": "$89"
   },
   {
-   "id": "f32a4583b50d4a02",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-09",
-   "start": "10:00",
-   "end": "21:00",
-   "endDate": "2026-12-13",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
    "id": "8f8d8ce2d0f730d0",
    "title": "NAZA",
    "type": "film",
@@ -21685,7 +21833,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Downtown Farmers Market",
-   "address": "Hornby St & W Georgia St, Vancouver",
+   "address": "800 Robson Plaza (South of the Vancouver, Vancouver",
    "price": {
     "min": 0,
     "max": 0,
@@ -22223,7 +22371,7 @@
    "status": "sold out",
    "timeNote": null,
    "doors": null,
-   "description": "A beloved tradition returns for three nights of energizing sounds\nAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.\nThis year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.\nPerforming together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.\nWorld-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.\nMusic for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.\nChoose from three nights of gorgeous music that fills your soul. Book your ticket today!\nThis concert is generously sponsored by Eileen Mate.\nGrand piano provided by Showcase Pianos.\nPhoto by Jamie Kronick",
+   "description": "A beloved tradition returns for three nights of energizing soundsAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.This year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.Performing together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.World-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.Music for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.Choose from three nights of gorgeous music that fills your soul. Book your ticket today!This concert is generously sponsored by Eileen Mate.Grand piano provided by Showcase Pianos.Photo by Jamie Kronick",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/music-on-main/img-banner/13eee295-697.png",
    "sources": [
     {
@@ -22838,6 +22986,36 @@
    "priceLabel": null
   },
   {
+   "id": "7155cc1977081d1a",
+   "title": "FLUXXX: Dec 10th",
+   "type": "concert",
+   "date": "2026-12-10",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/fluxxx-dec-10th"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "ef5cdf3274c5396e",
    "title": "Pernell Reichert @ The Painted Ship",
    "type": "other",
@@ -22987,10 +23165,10 @@
     "currency": "CAD",
     "text": null
    },
-   "status": null,
+   "status": "sold out",
    "timeNote": null,
    "doors": null,
-   "description": "A beloved tradition returns for three nights of energizing sounds\nAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.\nThis year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.\nPerforming together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.\nWorld-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.\nMusic for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.\nChoose from three nights of gorgeous music that fills your soul. Book your ticket today!\nThis concert is generously sponsored by Eileen Mate.\nGrand piano provided by Showcase Pianos.\nPhoto by Jamie Kronick",
+   "description": "A beloved tradition returns for three nights of energizing soundsAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.This year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.Performing together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.World-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.Music for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.Choose from three nights of gorgeous music that fills your soul. Book your ticket today!This concert is generously sponsored by Eileen Mate.Grand piano provided by Showcase Pianos.Photo by Jamie Kronick",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/music-on-main/img-banner/13eee295-697.png",
    "sources": [
     {
@@ -23833,6 +24011,36 @@
    "typeCorrected": true
   },
   {
+   "id": "a1d04ce921b7e1d1",
+   "title": "POP PUNK SOCIAL VOL. 3",
+   "type": "concert",
+   "date": "2026-12-11",
+   "start": "19:00",
+   "end": "22:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/pop-punk-social-vol-3"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "8a2c05f21590e987",
    "title": "Ruby Haunt",
    "type": "concert",
@@ -24015,10 +24223,10 @@
     "currency": "CAD",
     "text": null
    },
-   "status": "sold out",
+   "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "A beloved tradition returns for three nights of energizing sounds\nAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.\nThis year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.\nPerforming together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.\nWorld-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.\nMusic for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.\nChoose from three nights of gorgeous music that fills your soul. Book your ticket today!\nThis concert is generously sponsored by Eileen Mate.\nGrand piano provided by Showcase Pianos.\nPhoto by Jamie Kronick",
+   "description": "A beloved tradition returns for three nights of energizing soundsAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.This year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.Performing together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.World-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.Music for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.Choose from three nights of gorgeous music that fills your soul. Book your ticket today!This concert is generously sponsored by Eileen Mate.Grand piano provided by Showcase Pianos.Photo by Jamie Kronick",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/music-on-main/img-banner/13eee295-697.png",
    "sources": [
     {
@@ -24590,6 +24798,36 @@
    "priceLabel": null
   },
   {
+   "id": "a609f3785f995f8f",
+   "title": "Burning Hearts Soul Club: Holiday Soul Spectacular",
+   "type": "concert",
+   "date": "2026-12-11",
+   "start": "22:30",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/burning-hearts-soul-club-holiday-soul-spectacular"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "44f65224b0e043c5",
    "title": "Black Christmas",
    "type": "film",
@@ -25013,6 +25251,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "9852a9ac23ef82ec",
+   "title": "Miracle on Main Street Toy Drive",
+   "type": "tours",
+   "date": "2026-12-12",
+   "start": "12:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Main St. Brewing",
+   "address": "261 E 7th Ave, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "At a craft brewery (BC Ale Trail).",
+   "image": null,
+   "sources": [
+    {
+     "name": "BC Ale Trail",
+     "url": "https://bcaletrail.ca/event/miracle-on-main-street-toy-drive/"
+    }
+   ],
+   "lat": 49.26476211911075,
+   "lon": -123.09932419649148,
+   "priceLabel": "Free"
   },
   {
    "id": "e0f282ad0cf5923c",
@@ -25656,6 +25929,36 @@
    "lat": 49.18865419999999,
    "lon": -122.7542665,
    "priceLabel": "$25–$30"
+  },
+  {
+   "id": "b6c7af8e26182e3d",
+   "title": "Tribute Night: Alice In Chains, RATM & Primus",
+   "type": "concert",
+   "date": "2026-12-12",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tribute-night-alice-in-chains-ratm-primus"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "7306d118636f4f20",
@@ -27578,36 +27881,6 @@
    "priceLabel": null
   },
   {
-   "id": "8103ec72f68b838a",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-14",
-   "start": "10:00",
-   "end": "17:00",
-   "endDate": "2026-12-15",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
    "id": "55fbd14cbb414041",
    "title": "GSSXCUPE2278: Marking Party (Three Dates)",
    "type": "other",
@@ -27630,8 +27903,8 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Final exams are almost upon us, and so is the marking pile. Instead of grading alone, join your fellow graduate TAs for an afternoon of focused marking in good company. Not a TA? No problem, you are still welcome to join us and work on a paper, your thesis, or anything else that you want to work on.\nWhen: 3:00-6:00PM on December 14th, 16th, 18th Where: Graduate Life Centre (Main Floor of Thea Koerner House) Bring: Your exams, rubrics, thesis, willpower, laptop, and charger\nWhat to expect:\n\nFocused marking sessions: a quiet, productive space to work through your stack\nBreak time, your way: step away from the papers/exams and recharge with either:\n\n🧘 a short guided meditation to reset your mind, or\n🎲 games and activities for some low-key fun and relaxation\n\nSnacks and drinks to keep you going\n\nWhether you have 20 exams left or 200, come get it done with people who understand. Marking is better together, and breaks are mandatory!\nNotes:\n\nPlease bring your UBC ID to access the Graduate Life Centre. For non-graduate student guests please arrive with a graduate student to access.\nIf you have questions about accessibility please contact the email addresses below.\n\nGot any questions? Shoot us an email at events@gss.ubc.ca and eventsassistant@gss.ubc.ca.\nWe will be taking photos at the event, if you would prefer to not take part, please email us or let one of the organizers know during the event.\nThe marking parties are jointly organized by CUPE2278 and GSS",
-   "image": null,
+   "description": "Final exams are almost upon us, and so is the marking pile. Instead of grading alone, join your fellow graduate TAs for an afternoon of focused marking in good company. Not a TA? No problem, you are still welcome to join us and work on a paper, your thesis, or anything else that you want to work on. When: 3:00-6:00PM on December 14th, 16th, 18th Where: Graduate Life Centre (Main Floor of Thea Koerner House) Bring: Your exams, rubrics, thesis, willpower, laptop, and chargerWhat to expect:Focused marking sessions: a quiet, productive space to work through your stackBreak time, your way: step away from the papers/exams and recharge with either:🧘 a short guided meditation to reset your mind, or🎲 games and activities for some low-key fun and relaxationSnacks and drinks to keep you going Whether you have 20 exams left or 200, come get it done with people who understand. Marking is better together, and breaks are mandatory!Notes:Please bring your UBC ID to access the Graduate Life Centre. For non-graduate student guests please arrive with a graduate student to access.If you have questions about accessibility please contact the email addresses below.Got any questions? Shoot us an email at events@gss.ubc.ca and eventsassistant@gss.ubc.ca. We will be taking photos at the event, if you would prefer to not take part, please email us or let one of the organizers know during the event. The marking parties are jointly organized by CUPE2278 and GSS",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-graduate-student-society/img-banner/893b5376-935.png",
    "sources": [
     {
      "name": "Showpass",
@@ -27990,6 +28263,36 @@
    "lat": 49.277554405790795,
    "lon": -122.80973989391782,
    "priceLabel": "Free"
+  },
+  {
+   "id": "e57907b16c75cce0",
+   "title": "Rock & Roll FLEA MARKET & Bingo",
+   "type": "concert",
+   "date": "2026-12-14",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2-9sc38"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "ce730a4450e99f94",
@@ -28458,7 +28761,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Get ready for a silly stroll through holiday tropes!\nGuaranteed to serve Christmas cheese, brighten up your winter blues, and *maybe* make you reconsider that overplayed song you hate, it's your new favourite burlesque holiday: Cringemas!\nFeaturing local purveyors of groans and moans:\n🎁Ava Hart 🎁Dante Inferno 🎁Heavy Duty Dance Collective🎁Homo Hardware🎁Priscilla Cybn 🎁Rainbow Glitz🎁Vita Devourand your host, Sparkle Plenty 🎁\nDoors at 7:00, show at 7:30pm.\nLimited seating available so grab your tickets in advance!\nSeats are first come, first served - arrive early to grab your spot!\nThis is a 19+ event.",
+   "description": "Get ready for a silly stroll through holiday tropes!Guaranteed to serve Christmas cheese, brighten up your winter blues, and *maybe* make you reconsider that overplayed song you hate, it's your new favourite burlesque holiday: Cringemas! Featuring local purveyors of groans and moans: 🎁Ada Snack🎁Ava Hart 🎁Dante Inferno 🎁Heavy Duty Dance Collective🎁Homo Hardware🎁Rainbow Glitz🎁Vita Devourand your host, Sparkle Plenty 🎁Doors at 7:00, show at 7:30pm.Limited seating available so grab your tickets in advance!Seats are first come, first served - arrive early to grab your spot!This is a 19+ event.",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/halena-lou-presents/img-banner/a9c097ff-8c0.png",
    "sources": [
     {
@@ -28696,6 +28999,36 @@
    "priceLabel": null
   },
   {
+   "id": "31866a493a2bfeb4",
+   "title": "TUESDAY KARAOKE NIGHT",
+   "type": "concert",
+   "date": "2026-12-15",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Karaoke every Tuesday at The Cobalt. Hosted by Makayla Bailey, it's a stage-first night with a full PA, real stage lights, and a deep song list. $5 beers all night.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tuesday-karaoke-x9mww-tp3rk-3jd3p-t7nsz-e7p76-kjmg4-jkcaa-73nhe-ht3nz-haxb7-psafm-5yaf3-rfj6m-exmse-xtl73-2zjk7-e2285-9fwyl-gfwse-nlh2y-lt63x-cx4np-37xhn-xnfbl"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "25cfafc679bf9f1f",
    "title": "TWNTY20 / JILLIAN MARKS / TUESDAY GROOVE / ORFAE",
    "type": "concert",
@@ -28835,36 +29168,6 @@
    "priceLabel": "$10–$100"
   },
   {
-   "id": "3004e9756db4cec1",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-16",
-   "start": "10:00",
-   "end": "21:00",
-   "endDate": "2026-12-20",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
    "id": "53e8e5737d73d72f",
    "title": "Downtown Farmers Market",
    "type": "market",
@@ -28877,7 +29180,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Downtown Farmers Market",
-   "address": "Hornby St & W Georgia St, Vancouver",
+   "address": "800 Robson Plaza (South of the Vancouver, Vancouver",
    "price": {
     "min": 0,
     "max": 0,
@@ -29522,6 +29825,10 @@
     {
      "name": "Showpass",
      "url": "https://www.showpass.com/happy-hour-comedy-11/"
+    },
+    {
+     "name": "Instagram @vancom.events",
+     "url": "https://www.instagram.com/reel/DggVlqEAJeG/"
     }
    ],
    "lat": 49.2837602,
@@ -30051,6 +30358,36 @@
     {
      "name": "MakerLabs",
      "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/6327746"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "65369b8d6bed6d79",
+   "title": "Radical Care & Repair Night",
+   "type": "arts",
+   "date": "2026-12-17",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Varvara Pearl is a textile artist, maker, mom, and a radical creative with 20+ years of experience of making and upcycling clothing, objects and textile waste.\n\nVarvara invites you to bring your pre-loved and heavily used clothes that needs some extra care and love (or to do it for someone you love) and join the evening of stitching, fixing, visible mending and radical creativity at Makerlabs.\n\nT-shirts, shirts, pants, anything - things you once loved but now it needs a little extra care to continue its story with you! We'll stitch it over with stories and memories during a cozy evening together.\n\ntools, threads, and fabrics for patching will be provided (but bring your own if you feel like it).\nVarvara will be there to support your creative ideas.\n\nThank you for your care for clothes, it's stories and environment.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7350815"
     }
    ],
    "lat": null,
@@ -30982,6 +31319,36 @@
    "priceLabel": null
   },
   {
+   "id": "25765d9af1a67799",
+   "title": "THE BLACK TAVERN: WINTER EDITION",
+   "type": "concert",
+   "date": "2026-12-18",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": "2026-12-19",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/the-black-tavern-winter-edition"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "f171f39b0c364c3b",
    "title": "A Christmas Story",
    "type": "stage",
@@ -31638,6 +32005,36 @@
     {
      "name": "Vancouver Civic Theatres",
      "url": "https://vancouvercivictheatres.com/events/vancouver-performing-stars-starry-night-dec-19-2026/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "4cc307424fafa95d",
+   "title": "TUNNEL RAVE [WINTER]",
+   "type": "rave",
+   "date": "2026-12-19",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "TUNNEL RAVE [WINTER]\nDECEMBER 19\n\nOn December 19, Vantek, FOG and Friction take over the tunnel for a night of back-to-back sets.\n\nchrissyes b2b janiceheu\nJP-91 (javi_popu b2b pau.dk.pau )\nkishlay18_ _ b2b miiiwmooove\nestebanllugcha b2b topboyslr\n\nDecember 19 · Vancouver\n\n🎟 Tickets on RA",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/Dggm3cePFg8/"
     }
    ],
    "lat": null,
@@ -32648,6 +33045,41 @@
    "priceLabel": "$72.25"
   },
   {
+   "id": "26cebb5c786409c0",
+   "title": "Sleigh All Night!- A Christmas(ISH) Dance Party",
+   "type": "rave",
+   "date": "2026-12-19",
+   "start": "20:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Roxy Cabaret",
+   "address": "932 Granville St, Vancouver",
+   "price": {
+    "min": 10,
+    "max": 10,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "SLEIGH ALL NIGHT 🎄🪩A Christmas-ish Dance Party at The RoxyIT’S TIMEEEEEEE! 🎅🏼Get ready to sleigh the dance floor as we put a festive spin on our Saturday night dance party!We're bringing together the biggest Christmas hits and your favourite pop bangers for a night of festive fun, nostalgic singalongs and unapologetic dancing. Think Mariah Carey meets Britney Spears, with a little Ariana Grande, Taylor Swift and everything in between.Whether you're the ultimate Christmas enthusiast or just looking for an excuse to hit the dance floor with your friends, this one's for you. Festive fits, sparkles, Santa hats and Christmas glam are highly encouraged!Saturday, December 19thDoors: 8 PMDance Party: 8:30–10 PMTickets: Only $10Available at Showpass.comStick around after the dance party for live music from The Roxy Rollers and keep the party going into the early hours!Less silent night, more sleigh all night. 💋19+ | Valid physical ID required.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-roxy-cabaret/img-banner/418a8c3b-46c.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/xmas1226/"
+    }
+   ],
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
+   "priceLabel": "$10"
+  },
+  {
    "id": "be2dbd3a31774c72",
    "title": "Sounds of the City: Live at the ANNEX",
    "type": "concert",
@@ -32713,11 +33145,11 @@
     },
     {
      "name": "Showpass",
-     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/"
+     "url": "https://www.showpass.com/vancouver-christmas-boat-party-2026-xmas-after-dark/"
     },
     {
      "name": "Showpass",
-     "url": "https://www.showpass.com/vancouver-christmas-boat-party-2026-xmas-after-dark/"
+     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/"
     },
     {
      "name": "Showpass",
@@ -32749,22 +33181,22 @@
     },
     {
      "name": "Showpass",
-     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/",
-     "title": "Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise",
-     "start": "20:00",
-     "end": "00:00",
-     "doors": null,
-     "description": "🎅 UGLY SWEATERS. CHRISTMAS MUSIC. BOAT PARTY!\nVancouver, It's Time to Get Festive!\nDust off that ridiculous Christmas sweater.\nFind your Santa hat.\nGather the friends who are always ready for a holiday party.\nBecause this December, we're taking the festive fun onto the water!\nJoin the Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise on Saturday, December 19, for a Christmas celebration packed with holiday outfits, music, dancing, and Vancouver skyline views.\nWhether your sweater has flashing lights, reindeer, snowmen, Christmas trees, or questionable fashion choices, this is the perfect excuse to wear it!\nAnd if ugly sweaters aren't your style? No problem. Festive dresses, spa",
-     "priceLabel": "$40–$65"
-    },
-    {
-     "name": "Showpass",
      "url": "https://www.showpass.com/vancouver-christmas-boat-party-2026-xmas-after-dark/",
      "title": "Vancouver Christmas Boat Party 2026 | Xmas After Dark",
      "start": "20:00",
      "end": "00:00",
      "doors": null,
      "description": "🎄 XMAS AFTER DARK — VANCOUVER CHRISTMAS BOAT PARTY 2026\nChristmas lights. City nights. Music on the water.\nThis December, Vancouver's holiday nightlife is heading offshore!\nGet ready for Vancouver Christmas Boat Party 2026 | Xmas After Dark, a festive night of music, dancing, drinks, and unforgettable waterfront views on Saturday, December 19.\nForget the same crowded bars and ordinary Christmas nights out. Step aboard a floating party venue, surrounded by Vancouver's sparkling skyline, and celebrate the holiday season with people who came to have a great time.\nFrom festive outfits and Christmas favourites to dancefloor anthems and rooftop views, this is your chance to experience an entirely",
+     "priceLabel": "$40–$65"
+    },
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/ugly-sweater-christmas-party-vancouver-2026-xmas-boat-cruise/",
+     "title": "Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise",
+     "start": "20:00",
+     "end": "00:00",
+     "doors": null,
+     "description": "🎅 UGLY SWEATERS. CHRISTMAS MUSIC. BOAT PARTY!\nVancouver, It's Time to Get Festive!\nDust off that ridiculous Christmas sweater.\nFind your Santa hat.\nGather the friends who are always ready for a holiday party.\nBecause this December, we're taking the festive fun onto the water!\nJoin the Ugly Sweater Christmas Party Vancouver 2026 | Xmas Boat Cruise on Saturday, December 19, for a Christmas celebration packed with holiday outfits, music, dancing, and Vancouver skyline views.\nWhether your sweater has flashing lights, reindeer, snowmen, Christmas trees, or questionable fashion choices, this is the perfect excuse to wear it!\nAnd if ugly sweaters aren't your style? No problem. Festive dresses, spa",
      "priceLabel": "$40–$65"
     },
     {
@@ -32977,7 +33409,7 @@
   },
   {
    "id": "551f3fc22f53a6ad",
-   "title": "Comedy Bingo!",
+   "title": "Comedy Bingo! Holiday Edition!",
    "type": "stage",
    "date": "2026-12-19",
    "start": "21:30",
@@ -32998,8 +33430,8 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "A comedy game show on the third Saturday of every month at 9:30 pm in the Raccoon Room at Little Mountain Gallery in Gastown, Vancouver. Comedians compete on stage while the audience plays bingo for prizes.\n‼️ WARNING ‼️\n⚠️ THIS IS NOT A NORMAL COMEDY SHOW! ⚠️\nIt's Comedy Bingo!\nComedians compete while you (the audience) play BINGO for prizes and glory!\nThere's laughs! There's fun! There's too much happening on stage!\nYES WE ARE ACTUALLY PLAYING BINGO\n\nThis show will be presented in the Raccoon Room (Second Floor).\nAccessibility\nPlease note that the venue has two separate spaces, upstairs and downstairs. All show listings should indicate which room they’re in on the description. Please ensure you note the location as both spaces do not have the same level of accessibility.\nThe front entrance has power assisted doors.\nThere’s a powered lift from street level to the main performance space.\nThe venue has six private washrooms on the main floor, one of which is fully accessible with a power assisted door. The theatre doors to the main space are not power assisted at this time. The second floor is not accessible and is up two flights of stairs.\nWe encourage patrons requiring wheelchair seating message us ahead of performances so we can arrange seating at niki@littlemountaingallery.ca\nIndigenous Ticket AccessLittle Mountain Gallery offers free tickets to LMG-produced shows for people who self-identify as Indigenous. Enter the code INDIGENOUSACCESS when you check out online to get up to two free tickets per person.A limited number of these tickets is set aside for each show, while availability lasts. Sold-out shows can’t add extra seats. Please arrive before showtime: as with all tickets, unclaimed seats at sold-out shows may be released at the start of the show.For larger groups or any questions, email niki@littlemountaingallery.ca.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/little-mountain-gallery/img-banner/9abcb675-688.png",
+   "description": "A comedy game show on the third Saturday of every month at 9:30 pm in the Raccoon Room at Little Mountain Gallery in Gastown, Vancouver. Comedians compete on stage while the audience plays bingo for prizes.‼️ WARNING ‼️ ⚠️ THIS IS NOT A NORMAL COMEDY SHOW! ⚠️ It's Comedy Bingo! Comedians compete while you (the audience) play BINGO for prizes and glory!There's laughs! There's fun! There's too much happening on stage!YES WE ARE ACTUALLY PLAYING BINGO This show will be presented in the Raccoon Room (Second Floor).AccessibilityPlease note that the venue has two separate spaces, upstairs and downstairs. All show listings should indicate which room they’re in on the description. Please ensure you note the location as both spaces do not have the same level of accessibility. The front entrance has power assisted doors. There’s a powered lift from street level to the main performance space.The venue has six private washrooms on the main floor, one of which is fully accessible with a power assisted door. The theatre doors to the main space are not power assisted at this time. The second floor is not accessible and is up two flights of stairs.We encourage patrons requiring wheelchair seating message us ahead of performances so we can arrange seating at niki@littlemountaingallery.caIndigenous Ticket AccessLittle Mountain Gallery offers free tickets to LMG-produced shows for people who self-identify as Indigenous. Enter the code INDIGENOUSACCESS when you check out online to get up to two free tickets per person.A limited number of these tickets is set aside for each show, while availability lasts. Sold-out shows can’t add extra seats. Please arrive before showtime: as with all tickets, unclaimed seats at sold-out shows may be released at the start of the show.For larger groups or any questions, email niki@littlemountaingallery.ca.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/little-mountain-gallery/img-banner/d8679a70-58c.png",
    "sources": [
     {
      "name": "Showpass",
@@ -33789,6 +34221,41 @@
    "priceLabel": null
   },
   {
+   "id": "eaa3741cb9dfeac0",
+   "title": "Holiday Card Painting Workshop",
+   "type": "arts",
+   "date": "2026-12-20",
+   "start": "18:30",
+   "end": "20:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver Christmas Market",
+   "address": "1055 Canada Pl, Vancouver",
+   "price": {
+    "min": 42.99,
+    "max": 42.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Join us for a relaxed, creative 2 hours of painting. You will create two hand-painted Christmas tree holiday cards with acrylic paints, ready to keep for yourself or give to someone you love.Your teacher, Chloe, will guide you step by step so that you will leave with two finished cards you're proud of!Perfect for beginners, and if you've painted before, you're welcome to add your own flair. Supplies are included.The workshop will be held at the Alpen Haus.$42.99 ticket price, which includes Market admissionUp to 40 people. Kids accompanied with adults as young as ages 8 and older are welcome (each person must have their own ticket). In case you'd like to learn more about the teacher, visit: www.chloegreenberg.com/art",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/9bb79ada-3c1.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/holiday-card-painting-workshop/"
+    }
+   ],
+   "lat": 49.2883921,
+   "lon": -123.115542,
+   "priceLabel": "$42.99"
+  },
+  {
    "id": "f77166745e52035d",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
@@ -34011,36 +34478,6 @@
     {
      "name": "The Cinematheque",
      "url": "https://thecinematheque.ca/films/2026/no-end"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "dba9248aea2abe69",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-21",
-   "start": "10:00",
-   "end": "17:00",
-   "endDate": "2026-12-22",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
     }
    ],
    "lat": null,
@@ -34377,6 +34814,36 @@
    "priceLabel": "Free"
   },
   {
+   "id": "3bfcc404b7a6b7cb",
+   "title": "Rock & Roll FLEA MARKET & Bingo",
+   "type": "concert",
+   "date": "2026-12-21",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2-9sc38-gd3ey"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "37907ace01556300",
    "title": "TRIVIA NIGHT",
    "type": "trivia",
@@ -34616,7 +35083,7 @@
    "address": "6133 University Blvd, Vancouver",
    "price": {
     "min": 37,
-    "max": 37,
+    "max": 47,
     "currency": "CAD",
     "text": null
    },
@@ -34633,7 +35100,7 @@
    ],
    "lat": 49.26647790000001,
    "lon": -123.2498647,
-   "priceLabel": "$37"
+   "priceLabel": "$37–$47"
   },
   {
    "id": "b9cf96857a679464",
@@ -34896,6 +35363,36 @@
    "priceLabel": "$22"
   },
   {
+   "id": "7e703ac58d95af12",
+   "title": "TUESDAY KARAOKE NIGHT",
+   "type": "concert",
+   "date": "2026-12-22",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Karaoke every Tuesday at The Cobalt. Hosted by Makayla Bailey, it's a stage-first night with a full PA, real stage lights, and a deep song list. $5 beers all night.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tuesday-karaoke-x9mww-tp3rk-3jd3p-t7nsz-e7p76-kjmg4-jkcaa-73nhe-ht3nz-haxb7-psafm-5yaf3-rfj6m-exmse-xtl73-2zjk7-e2285-9fwyl-gfwse-nlh2y-lt63x-cx4np-37xhn-xnfbl-yn9nz"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "2cc77a234e240d21",
    "title": "A Short Film About Killing",
    "type": "film",
@@ -34919,36 +35416,6 @@
     {
      "name": "The Cinematheque",
      "url": "https://thecinematheque.ca/films/2026/short-film-about-killing"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "beee7d411f51579a",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-23",
-   "start": "10:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
     }
    ],
    "lat": null,
@@ -35003,7 +35470,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Downtown Farmers Market",
-   "address": "Hornby St & W Georgia St, Vancouver",
+   "address": "800 Robson Plaza (South of the Vancouver, Vancouver",
    "price": {
     "min": 0,
     "max": 0,
@@ -35284,29 +35751,29 @@
    "priceLabel": null
   },
   {
-   "id": "2e2a981b69dfdb8d",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
+   "id": "7e45d9a74b5d72e1",
+   "title": "It's a Wonderful Life",
+   "type": "film",
    "date": "2026-12-24",
-   "start": "10:00",
-   "end": "17:00",
+   "start": "11:30",
+   "end": "13:40",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
+   "venue": "VIFF Centre - VIFF Cinema",
+   "address": "1181 Seymour St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
+   "description": "Dir. Frank Capra · 130 min\n\nEvery time a bell rings, an angel gets its wings. This Christmas classic is whimsical, sure, but it has the depth to stand up to multiple watches, and it really should be a communal experience, because that is what it's about.",
    "image": null,
    "sources": [
     {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/its-a-wonderful-life/"
     }
    ],
    "lat": null,
@@ -35487,6 +35954,36 @@
    "priceLabel": "Free"
   },
   {
+   "id": "4033db4a47938b3a",
+   "title": "EDDIE SANTINI",
+   "type": "rave",
+   "date": "2026-12-26",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "EDDIE SANTINI\nVANTEK — 7 YEAR ANNIVERSARY\n\nWith a career spanning nearly three decades, Eddie Santini has been a driving force in the techno scene since the mid-90s. A familiar face behind the decks at Vantek over the years, he has been part of many nights and moments along the way. We’re glad to have him back for this celebration.\n\nDecember 26 · 3 Stages\n7 YEAR ANNIVERSARY 🖤",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/DggKuaYFU99/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "960b9c3921613996",
    "title": "EDGAR CAL",
    "type": "rave",
@@ -35630,36 +36127,6 @@
     {
      "name": "Instagram @vantekgroup",
      "url": "https://www.instagram.com/p/DgY21s1FVAh/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "8d9a0a96e19152fa",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-26",
-   "start": "10:00",
-   "end": "21:00",
-   "endDate": "2026-12-27",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
     }
    ],
    "lat": null,
@@ -35893,6 +36360,36 @@
     {
      "name": "Showpass",
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "594e3c1bad5c5132",
+   "title": "It's a Wonderful Life",
+   "type": "film",
+   "date": "2026-12-26",
+   "start": "17:00",
+   "end": "19:10",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Frank Capra · 130 min\n\nEvery time a bell rings, an angel gets its wings. This Christmas classic is whimsical, sure, but it has the depth to stand up to multiple watches, and it really should be a communal experience, because that is what it's about.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/its-a-wonderful-life/"
     }
    ],
    "lat": null,
@@ -36878,36 +37375,6 @@
    "priceLabel": "$199.99–$449.99"
   },
   {
-   "id": "018c5180c7a00465",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-28",
-   "start": "10:00",
-   "end": "17:00",
-   "endDate": "2026-12-29",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
    "id": "369627847b75e13b",
    "title": "Bossa Casino Card Show - Delta Marriott Grand Villa Casino - Mon, Dec 28, 2026",
    "type": "market",
@@ -37200,6 +37667,36 @@
    "lat": 49.277554405790795,
    "lon": -122.80973989391782,
    "priceLabel": "Free"
+  },
+  {
+   "id": "d445f7dddd6f8b57",
+   "title": "Rock & Roll FLEA MARKET & Bingo",
+   "type": "concert",
+   "date": "2026-12-28",
+   "start": "19:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "Rock & Roll Bingo at The Cobalt, every Monday. Hosted by Bugsy, it's a weekly hang built around rock, punk, metal, goth, and hardcore, with rotating themes, prizes, cheap drinks, and free entry. Doors 7 PM.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/rock-roll-bingo-69zra-t2b2a-achj9-cc5xj-frpsd-xaj9k-ar825-af6s2-8daga-39cwh-73d6m-crd96-9xghk-728gb-jsblg-lgcsn-983e5-pp8rz-4d5h6-yh5zh-r9w2w-kfs3y-4c6k2-9sc38-gd3ey-ajenj"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "983cf750cdeabbd3",
@@ -37586,6 +38083,36 @@
    "priceLabel": "Free–$7"
   },
   {
+   "id": "76827efec3aa961c",
+   "title": "TUESDAY KARAOKE NIGHT",
+   "type": "concert",
+   "date": "2026-12-29",
+   "start": "20:00",
+   "end": "23:59",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Cobalt",
+   "address": "917 Main St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Karaoke every Tuesday at The Cobalt. Hosted by Makayla Bailey, it's a stage-first night with a full PA, real stage lights, and a deep song list. $5 beers all night.",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Cobalt",
+     "url": "https://www.thecobalt.ca/calendar/tuesday-karaoke-x9mww-tp3rk-3jd3p-t7nsz-e7p76-kjmg4-jkcaa-73nhe-ht3nz-haxb7-psafm-5yaf3-rfj6m-exmse-xtl73-2zjk7-e2285-9fwyl-gfwse-nlh2y-lt63x-cx4np-37xhn-xnfbl-yn9nz-44fkf"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "f71060bcbf3d2d33",
    "title": "Dekalog",
    "type": "film",
@@ -37609,36 +38136,6 @@
     {
      "name": "The Cinematheque",
      "url": "https://thecinematheque.ca/films/2026/dekalog"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "3ac7859f95aa9481",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-30",
-   "start": "10:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
     }
    ],
    "lat": null,
@@ -37998,36 +38495,6 @@
    "lat": 49.2837602,
    "lon": -123.1069523,
    "priceLabel": "$10"
-  },
-  {
-   "id": "231163af2a9193ad",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2026-12-31",
-   "start": "10:00",
-   "end": "17:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
   },
   {
    "id": "0e87064eb7705970",
@@ -38446,7 +38913,7 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "🎉 Ring in the New Year at The Roxy! 🎉Thursday, December 31st | 8 PM – 4 AMStep into 2027 the only way we know how to do it—loud, legendary, and late. Join us for The Roxy’s biggest party of the year as we count down with live music, DJs, ice-cold drinks, and that unmistakable Roxy energy that keeps the dance floor packed until the lights come on.✨ Early Bird Tickets$40 each4-Pack Bundle: $120Available now until Christmas Day — snag them while they last. **ALL GUEST MUST ARRIVE TOGETHER**✨ Regular Tickets$50 eachOn sale December 26-31.🎆 Your Ticket Includes a complimentary bubbly toast at midnightDress up, show up, and let’s send off 2026 in true Roxy fashion.Let’s Get It On - NYE Edition. All entry subject to capacity | 19+| 2 pieces of valid ID required for entry",
+   "description": "🎉 Ring in the New Year at The Roxy! 🎉Thursday, December 31st | 8 PM – 4 AMStep into 2027 the only way we know how to do it—loud, legendary, and late. Join us for The Roxy’s biggest party of the year as we count down with live music, DJs, ice-cold drinks, and that unmistakable Roxy energy that keeps the dance floor packed until the lights come on.✨ Early Bird Tickets$40 each4-Pack Bundle: $120Available now until Christmas Day — snag them while they last. **ALL GUEST MUST ARRIVE TOGETHER****TICKETS VALID UNTIL FOR ENTRY BEFORE 10 PM**✨ Regular Tickets$50 eachOn sale December 26-31.**TICKETS VALID UNTIL FOR ENTRY BEFORE 10 PM**🎆 Your Ticket Includes a complimentary bubbly toast at midnightDress up, show up, and let’s send off 2026 in true Roxy fashion.Let’s Get It On - NYE Edition. All entry subject to capacity | 19+| 2 pieces of valid ID required for entry | **TICKETS VALID UNTIL FOR ENTRY BEFORE 10 PM**",
    "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-roxy-cabaret/img-banner/d115fec4-843.jpg",
    "sources": [
     {
@@ -38574,7 +39041,7 @@
    "address": "181 Carrall St, Vancouver",
    "price": {
     "min": 75,
-    "max": 1350,
+    "max": 1500,
     "currency": "CAD",
     "text": null
    },
@@ -38591,7 +39058,7 @@
    ],
    "lat": 49.28378619999999,
    "lon": -123.1044645,
-   "priceLabel": "$75–$1350"
+   "priceLabel": "$75–$1500"
   },
   {
    "id": "ca2c12e66bdeda72",
@@ -38762,36 +39229,6 @@
    "lat": 49.284252047728074,
    "lon": -123.11128182296142,
    "priceLabel": "$30–$150"
-  },
-  {
-   "id": "6a627313e83b934f",
-   "title": "Bear Creek Christmas Train",
-   "type": "other",
-   "date": "2027-01-01",
-   "start": "10:00",
-   "end": "21:00",
-   "endDate": "2027-01-03",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Ride the Santa Express by day or the Christmas Night Train by dark.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
   },
   {
    "id": "94b5403e8631ea7d",
@@ -40741,7 +41178,7 @@
    "status": null,
    "timeNote": null,
    "doors": "19:00",
-   "description": "The Rickshaw presents\n\n$40 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nLegendary Blues guitarist Ana Popovic kicks off 2027 by making her return to the Rickshaw stage!",
+   "description": "The Rickshaw presents\n\nWith Antonio Larosa\n\n$40 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nLegendary Blues guitarist Ana Popovic kicks off 2027 by making her return to the Rickshaw stage!",
    "image": null,
    "sources": [
     {
@@ -42529,8 +42966,8 @@
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "Science Undergraduate Society",
-   "address": "East Mall, Vancouver",
+   "venue": "SWNG 207",
+   "address": "2175 West Mall, Vancouver",
    "price": {
     "min": 0,
     "max": 0,
@@ -42548,8 +42985,8 @@
      "url": "https://www.showpass.com/wick-and-whisk/"
     }
    ],
-   "lat": 49.2672332,
-   "lon": -123.2517125,
+   "lat": 49.2628881,
+   "lon": -123.2544466,
    "priceLabel": "Free"
   },
   {
@@ -43186,6 +43623,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "e8399a671731d6e2",
+   "title": "Off the Record",
+   "type": "concert",
+   "date": "2027-01-15",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Abdul Ladha Science Student Centre",
+   "address": "Abdul Ladha Science Student Centre, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A social event by the Science Undergraduate Society in collaboration with LFS Undergraduate Society that provides students with an opportunity to socialize and connect with others in a cozy, comfortable atmosphere. This event will feature mocktails and a jazz bar style theme, incorporating an interactive magician, card and roulette game activities, raffles, and prizes. The event aims to create an engaging and relaxing evening for Science students to reconnect and celebrate the start of the second semester.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/science-undergraduate-society/images/d610d036-de0.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/off-the-record/"
+    }
+   ],
+   "lat": 49.2660521,
+   "lon": -123.2513838,
+   "priceLabel": "Free"
   },
   {
    "id": "f6a5783fa9cbedc7",
@@ -45295,6 +45767,36 @@
    "lat": 49.2837602,
    "lon": -123.1069523,
    "priceLabel": "Free–$7"
+  },
+  {
+   "id": "a51be3713e36d76b",
+   "title": "KARD 2027 WORLD TOUR ‘NOW HERE’ IN VANCOUVER",
+   "type": "concert",
+   "date": "2027-01-19",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6740931/conversions/Yc6k7JcIfDrp4ZlT-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/kard-vancouver-186396"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "8992e0769effa95b",
@@ -50369,6 +50871,41 @@
    "lat": 49.2827291,
    "lon": -123.1207375,
    "priceLabel": "$18.37"
+  },
+  {
+   "id": "799bb60533be2d85",
+   "title": "HEXXED! - Kinky Warehouse Party - GET TICKETS",
+   "type": "rave",
+   "date": "2027-01-30",
+   "start": "21:30",
+   "end": "02:30",
+   "endDate": "2027-01-31",
+   "overnight": true,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Skylight Warehouse",
+   "address": "1800 Main St, Vancouver",
+   "price": {
+    "min": 20,
+    "max": 20,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Everyone has been asking, when is the next warehouse party? HUGE NEWS, the city's longest running fetish night SIN CITY is teaming up with the city's longest running goth night COFFIN CLUB to throw our newest special edition series called HEXXED, which has SOLD OUT every time we have held it, held at SKYLIGHT, that awesome new queer-run private venue everyone is buzzing about! The last party was INSANE, and we expect this one to be even crazier! We are welcoming our first international headliner, guest DJ STARR NOIR, coming in from San Francisco! There's going to be loads of fun things to do - hang out, socialize & soak up the vibes, hit the dancefloor, or visit the various different kink play areas of the party! Read on for more info! FETISH DRESS CODE IN EFFECT - you must be in some kind of kinky / sexy / risque outfit - anyone in just boring plainclothes will be turned away at the door! HOWEVER! For this party we are accepting all head to toe dressed in black (including shoes!) as a bare minimum that is still acceptable! Bring your first-timer friend and dress them up! Singles, couples, poly, straight, LGBTQ+, cross-dressers, butch, femme, non-binary, lifestylers, regulars, newbies, all body shapes and size and all age groups 19-65+ are welcome ... Sin City and Coffin Club are safer and welcoming pervy party & play spaces for everyone! Stay connected OFF of Facebook! Sign up to our Newsletter for direct news of upcoming events --> https://bit.ly/kinkynewsletter------------------------------------ HEXXED / GOTH / FETISH STYLES & OUTFITS SUGGESTED!------------------------------------ THE DIRTIEST OF DANCEFLOORS WITH DJs :STARR NOIRhttps://www.instagram.com/djstarrnoirPANDEMONIUMwww.djpandemonium.comEVILYN13https://www.instagram.com/evilyn13/ R-LEXhttps://www.instagram.com/rlextherobot/HEXXED unleashes a high standard of party rocking DJs & music, where the dancefloor is always pulsating with a crazy sexual energy with all sorts of notorious naughtiness erupting spontaneously!For this party we will be delivering a focus on darker electronic styles, with that vibe perfect for a fetish club dancefloor!DARKWAVEINDUSTRIALEBMEDMRETRO REMIXESSYNTHPOP& MORE GO GO STAGE SHOWS DRIPPING WITH HEXX APPEAL, PERFORMERS TBA------------------------------------ COUPLES PLAY ROOM FOR INTIMATE ENCOUNTERSBy popular demand, the couples room is back! Head upstairs with a consenting pervy partner and step behind the curtain to the red light play area, decked out with sturdy & padded dungeon play furniture, all monitored at a discreet distance by our femme-led Consent Queen Team to make sure all play is safe and consensual. If people are playing - please do not distract or touch them, and give them space. Respect your fellow partiers! KINKY CARNIVAL GAMES, HOSTED BY SWITCH KITCHEN!Try your luck on the infamous Spin Of Sin and win 5 minutes of delicious torture from one of our host Dommes or Dominatrixes!------------------------------------ FETISH DRESS CODE IN EFFECTAbsolutely no streetwear or regular daywear! As always, we’re always on the lookout for people to showcase their awesome outfits and ideas, and any fetish outfit as per the dress code will do and will be absolutely appreciated. NOT PERMITTED :Plain jeans, cargo pants, briefs or boxers, t-shirts, suits or plain work wear. Absolutely no street or casual wear! Lower genital nudity is not permitted. HIGHLY ENCOURAGED ATTIRE:Suggested attire includes but is certainly not limited to – vinyl, pvc, leather, rubber, bondage, straps, chaps, full-on goth, punk, cyber, tuxedo, tailcoats / fancy dress, military / full uniform, fantasy or period costume, armour, drag / cross-dress, body paint, fancy lingerie, kilt, or any other risque costume your perverted little mind can dream up … HEAD TO TOE BLACK ATTIRE WELCOME BUT BE WARNED ...If your outfit is 100% plainclothes, and not otherwise fetish in any way, it better be 100% black! This means - black shoes, black belt, no big overwhelming non-black logos (small ones, or fetish-appropriate ones are OK). Not light grey, BLACK!Use your imagination to concoct a crazy outfit that highlights the naughty goth sexpot in you! NO PERSONAL PHOTOS OR CAMERAS ALLOWED!This is in order to give everyone the freedom to dress as wild as they dare, and enjoy a night of sexy socializing, debaucherous dancing and kink play, off the record!------------------------------------ PROUDLY PRESENTED BY RESTRICTED ENTERTAINMENTYour trusted servant to the scene, presenting cult & counter-culture events to the alternative, LGBTQ and fetish communities for well over 400 events and 30 action-packed years! STILL HAVE QUESTIONS?Head over to the Sin City website for our full fetish dress code guidelines, photo galleries of past event, and much more!http://sincityfetishnight.com/house-rules/fetish-dress-code/",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/restricted-entertainment-official/img-banner/bc0d6641-b11.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/hexxed-kinky-warehouse-party-get-tickets/"
+    }
+   ],
+   "lat": 49.26866280000001,
+   "lon": -123.1004195,
+   "priceLabel": "$20"
   },
   {
    "id": "28b95d9502078e81",
@@ -59327,6 +59864,36 @@
    "priceLabel": null
   },
   {
+   "id": "28048e0161aa9376",
+   "title": "Lennon Stella",
+   "type": "concert",
+   "date": "2027-02-25",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live presents\nAll ages",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6756972/conversions/e1P0sVTa5h0B3gCp-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/lennon-stella-vancouver-186227"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "90376c84a6fabb5f",
    "title": "Mark Simmons",
    "type": "stage",
@@ -60533,6 +61100,41 @@
    "priceLabel": "Free"
   },
   {
+   "id": "8dd400cb04cf462a",
+   "title": "Flozone x STVSH at SUBculture Saturdays",
+   "type": "concert",
+   "date": "2027-02-27",
+   "start": "22:00",
+   "end": "03:00",
+   "endDate": "2027-02-28",
+   "overnight": true,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Red Room",
+   "address": "398 Richards St, Vancouver",
+   "price": {
+    "min": 25,
+    "max": 150,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Digital Motion & Clearz proudly presents- SUBculture Saturdays 2.27.2026Join us for a night of Dubstep and modern bass music blending aggressive, heavy bass with melodic elements and dirty south influences featuring special guests: FLOZONE https://www.instagram.com/flozonebasshttps://soundcloud.com/officialflozoneBorn out of a passion for penetrating bass and gritty leads, Flozone offers fluidity and aggression to anything he comes into contact with. Dirty south influences coupled with the obscurity of modern bass music shine through in all of his work, whether it be an original composition or a live music experienceSTVSH - [Atlanta] https://www.instagram.com/secret_stvshhttps://soundcloud.com/secretstvshNathan Lienau, AKA STVSH, is a rising bass music producer out of Atlanta, Georgia, with a unique background in Foley art. Known for infusing his production with old-school sounds of hip-hop and the gritty textures of urban cityscapes, STVSH’s music is a reflection of his creative vision, combining his love for atmospheric sound design with hard-hitting beats and melodies that resonate with listeners. STVSH’s goals with the project are to remain true to his roots while being fluid in his track creation, drawing inspiration from a diverse range of artists, including Copycatt, Medasin, Tsuruda, Kenny Beats, and JID. With his passion for creating innovative music that pushes boundaries, STVSH has established himself as one to watch in the bass music community.with local support to be announced!We recommend grabbing your ticket early rather than waiting until the door. Once a tier sells out, the price moves up to the next level.The Red Room's PK Sound system will be in place for a proper bass & electronic music experience. Hearing protection is strongly advised. Our high fidelity, reusable ear plugs will be available for purchase at coat check or at our apparel table if you need.https://clearzearplugs.comhttps://www.instagram.com/clearzearplugshttps://www.facebook.com/clearzearplugsDoors at 10:00pm sharp. Open and serving up Music, good vibrations and drinks until 3am. Plan accordingly, arrive early to avoid the line and to support all of the artists on the lineup. 19+ only w/ two pieces of valid ID to enter ★ Mature PLUR vibes ★ Please respect the venue, your neighbours & party responsibly. *Harm reduction and extra support will be available via our SAFEculture team all night*Please read through our code of conduct before buying tickets and attending our events --> https://digitalmotionbc.ca/code-of-conduct",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/digital-motion/img-banner/f5ae2f08-9af.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/flozonestvshvancouver/"
+    }
+   ],
+   "lat": 49.284252047728074,
+   "lon": -123.11128182296142,
+   "priceLabel": "$25–$150"
+  },
+  {
    "id": "207c99d58d508a57",
    "title": "Beginner Crochet 1/1",
    "type": "arts",
@@ -61054,7 +61656,7 @@
   },
   {
    "id": "17537a15b342c946",
-   "title": "Urzila Carlson - Fatty On a Yacht",
+   "title": "Urzila Carlson - Fatty On a Yacht (POSTPONED)",
    "type": "concert",
    "date": "2027-03-01",
    "start": "19:00",
@@ -61084,7 +61686,7 @@
   },
   {
    "id": "f8a4aa8ebcb0eb1e",
-   "title": "Urzila Carlson - Fatty On a Yacht",
+   "title": "Urzila Carlson - Fatty On a Yacht (POSTPONED)",
    "type": "concert",
    "date": "2027-03-01",
    "start": "21:45",
@@ -61603,6 +62205,36 @@
    "priceLabel": null
   },
   {
+   "id": "be0f19f70ea2bc25",
+   "title": "Soldering & Electronics 101",
+   "type": "arts",
+   "date": "2027-03-03",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A beginner-friendly introduction to electronics prototyping. Includes practical theory, tools, and techniques for working with circuits including an in depth tutorial session on soldering.\nThis class takes you through the process of rapid prototyping from concept to prototype. Topics include electronics theory, breadboard based wiring, schematic diagrams, and an introduction to hardware components.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389513"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "c2af367ae77850de",
    "title": "Gerry Dee",
    "type": "stage",
@@ -61626,6 +62258,130 @@
     {
      "name": "Vancouver Civic Theatres",
      "url": "https://vancouvercivictheatres.com/events/gerry-dee-the-new-stuff-tour-mar-3-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "58808566363b9ffd",
+   "title": "Ballet BC: Everything you ever... 1",
+   "type": "stage",
+   "date": "2027-03-04",
+   "start": null,
+   "end": null,
+   "endDate": "2027-03-05",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "Queen Elizabeth Theatre",
+   "address": "630 Hamilton St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "This era-defining weekend captures the essence of what Ballet BC has become: rooted in legacy, deeply collaborative, and fearless in its pursuit of bold, boundary-pushing creation. Across two programs, five distinct works come together to create a live dance experience like no other.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/ballet-bc-everything-you-ever-mar-4-5-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "7a044ea0fd935a36",
+   "title": "A Tavola! Prepare A Three Course Italian Feast (cooking class)",
+   "type": "tours",
+   "date": "2027-03-04",
+   "start": "17:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Dirty Apron",
+   "address": "540 Beatty St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Come and join us at the \"tavola\", our Italian dinner table, where you get prepare and enjoy a beautiful Italian three-course meal, featuring some our favourite recipes.\n\nTo start, you’ll master the technique of preparing crispy-seared Branzino with Saba & Orange caramelized Fennel and Confit Tomatoes. For your main dish, you get to try your hand at creating a beautiful Italian Osso Buco with Roasted Garlic-Asiago Polenta. And to top it off? A delicate Chocolate & Barollo Crema for dessert. What are you waiting for? A Tavola!",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Dirty Apron",
+     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/A-Tavola-Feast-2026/5.30pm-thu-04-mar-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "1320a64f96920ae9",
+   "title": "Caroline Rose",
+   "type": "concert",
+   "date": "2027-03-04",
+   "start": "19:30",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Biltmore Cabaret",
+   "address": "2755 Prince Edward St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live presents\n19+",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6264890/conversions/P8QoN3hq2eiQOfW7-thumb.jpg",
+   "sources": [
+    {
+     "name": "Biltmore Cabaret",
+     "url": "https://admitone.com/events/caroline-rose-vancouver-181301"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43505082-caroline-rose-at-biltmore-cabaret?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.26041,
+   "lon": -123.09668,
+   "priceLabel": null
+  },
+  {
+   "id": "6b7188d01833265a",
+   "title": "strongboi headline tour 2027",
+   "type": "concert",
+   "date": "2027-03-04",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": "3123 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": "19:00",
+   "description": "NEW DATE!\nThis event has been rescheduled for March 4, 2027 at Hollywood Theatre\nAll previously purchased tickets will be honoured.\nFor a refund, contact by October 16, 2026 at 5pm PT.\nstrongboi headline tour 2027",
+   "image": null,
+   "sources": [
+    {
+     "name": "Hollywood Theatre",
+     "url": "https://www.hollywoodtheatre.ca/events/strongboi"
     }
    ],
    "lat": null,
@@ -61789,6 +62545,16 @@
    "source": "Instagram"
   },
   {
+   "id": "17958894912082489",
+   "account": "thisweekinvan",
+   "url": "https://www.instagram.com/p/DgG9EHwER9S/",
+   "posted": "2026-11-23",
+   "text": "Your calendar is here! 🎵Anchoress - Fir🎵 anchoressband _______ For events with \"Location TBA\" or \"Secret Location\" please check the event organizer’s social media channels and ticket page for details. As always, respec",
+   "caption": "Your calendar is here! \n\n🎵Anchoress - Fir🎵 anchoressband\n_______\nFor events with \"Location TBA\" or \"Secret Location\" please check the event organizer’s social media channels and ticket page for details. As always, respect the organizer's requests for privacy.\n\nSee a pink event? These are a perk of our promotions and partnerships. They're a lil' pop of colour to let their events stand out.\n\nPaid promotions help us maintain this free calendar. If you'd like to get your poster on our feed, visit twiv.ca/promotewithus.\nLink in bio!\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
+   "reason": "no date written",
+   "source": "Instagram"
+  },
+  {
    "id": "18124210700469703",
    "account": "yvrunderground",
    "url": "https://www.instagram.com/p/DgEFqryGE8R/",
@@ -61826,56 +62592,6 @@
    "text": "Catch Cactus Blossoms this Sunday at the Biltmore! Don't miss out, get your tickets now!! Link in bio! ______ Want your event here? Use our submission form! Link in bio. The provided caption is submitted and does not nec",
    "caption": "Catch Cactus Blossoms this Sunday at the Biltmore! Don't miss out, get your tickets now!!\nLink in bio!\n______\nWant your event here? Use our submission form! Link in bio.\n\nThe provided caption is submitted and does not necessarily represent TWIV.\n\nAll posters have been declared to be human made upon submission.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
    "reason": "no date written",
-   "source": "Instagram"
-  },
-  {
-   "id": "18115499441465924",
-   "account": "vanravecommunity",
-   "url": "https://www.instagram.com/p/Df82EKpCXwg/",
-   "posted": "2026-11-19",
-   "text": "Hi VRC! Here is the event overview for 11/19-11/22! If you haven't yet, grab a ticket to NIGHTFALL and also VAULTAGE before they sell out - don't miss out on special guests from Germany 👀 Don't want to miss out on event",
-   "caption": "Hi VRC! \n\nHere is the event overview for 11/19-11/22! \n\nIf you haven't yet, grab a ticket to NIGHTFALL and also VAULTAGE before they sell out - don't miss out on special guests from Germany 👀 \n\nDon't want to miss out on events? Sign up for our weekly event newsletter through the link in our bio. \n\nNeed help with your event promotion? DM us to see how we can help your reach. Collab & DJ roster requests are also open! See how we can throw a cool event with you or help you get an opportunity to play. \n\nSee you on the dance floor 💃🏻🕺\n\n—\n\n#edm #events #rave #nightlife #vancouver",
-   "reason": "no date written",
-   "source": "Instagram"
-  },
-  {
-   "id": "18085055729360794",
-   "account": "yvrunderground",
-   "url": "https://www.instagram.com/p/Df8oJ1ejDrN/",
-   "posted": "2026-11-19",
-   "text": "band.of.strays at redgateartssociety . . 24/10/2026 . . #yvrunderground #yvrmusic #vancouvermusicscene #localmusicscene #yvrshows",
-   "caption": "band.of.strays at redgateartssociety\n.\n.\n24/10/2026\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
-   "reason": "no date written",
-   "source": "Instagram"
-  },
-  {
-   "id": "18357379111267988",
-   "account": "yvrunderground",
-   "url": "https://www.instagram.com/p/Df79FwJmNfZ/",
-   "posted": "2026-11-19",
-   "text": "truckviolence at thecobaltvancouver . . 13/11/2026 . . #yvrunderground #canadamusic #canadamusicscene #localmusicscene #yvrshows",
-   "caption": "truckviolence at thecobaltvancouver\n.\n.\n13/11/2026\n.\n.\n#yvrunderground #canadamusic\n#canadamusicscene\n#localmusicscene\n#yvrshows",
-   "reason": "no date written",
-   "source": "Instagram"
-  },
-  {
-   "id": "18023216933952660",
-   "account": "thisweekinvan",
-   "url": "https://www.instagram.com/reel/Df8aP0HxH2O/",
-   "posted": "2026-11-19",
-   "text": "We are back!! This is a labor of love and we hope you like it! Our upcoming episodes will have interviews, live performances, games, and more! Think much music, MTV, but now! Go watch our new episode in our link tree! Li",
-   "caption": "We are back!! This is a labor of love and we hope you like it! Our upcoming episodes will have interviews, live performances, games, and more! Think much music, MTV, but now!\n\nGo watch our new episode in our link tree!\n\nLive footage courtesy of riffs_around_vancouver \n\nVisit our link tree to find ways to get your events, products etc on our show!",
-   "reason": "no date written",
-   "source": "Instagram"
-  },
-  {
-   "id": "18170516665471794",
-   "account": "the.pearl.vancouver",
-   "url": "https://www.instagram.com/p/Df74BIUiTKa/",
-   "posted": "2026-11-19",
-   "text": "Just Announced! Greylan James is coming to The Pearl on February 10th 2027 for his “Wedding Season Tour”! Tickets go on sale Friday November 20th at 10am PT Link in bio 🔗",
-   "caption": "Just Announced! Greylan James is coming to The Pearl on February 10th 2027 for his “Wedding Season Tour”!\n\nTickets go on sale Friday November 20th at 10am PT\n\nLink in bio 🔗",
-   "reason": "more than one date",
    "source": "Instagram"
   }
  ]
