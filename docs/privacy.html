@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy – Vancouver Events</title>
+<meta name="description" content="What Vancouver Events stores about you, who can see it, and how to have it deleted.">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<style>
+  :root { color-scheme: light dark; --text: #1b1b1f; --muted: #5c5c66; --bg: #f7f7f8; --accent: #3b5bdb; }
+  @media (prefers-color-scheme: dark) { :root { --text: #ececf1; --muted: #a2a2ad; --bg: #121216; --accent: #748ffc; } }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 680px; margin: 0 auto; padding: 24px 20px 48px; }
+  h1 { font-size: 26px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 28px 0 6px; }
+  p, li { margin: 6px 0; }
+  ul { padding-left: 22px; }
+  .muted { color: var(--muted); }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Privacy</h1>
+  <p class="muted">Vancouver Events · last updated December 5, 2026</p>
+
+  <p>Vancouver Events is a personal calendar of public events around Vancouver, shared with a few friends who are invited to it. It isn't a business, it has no ads, and nothing about you is sold or shared with anyone for marketing.</p>
+
+  <h2>What is stored when you sign in</h2>
+  <ul>
+    <li><strong>Your email address</strong>, to invite you and let you sign in.</li>
+    <li><strong>Your name</strong>, from your Google account if you sign in with Google, or the first part of your email address otherwise. Google also passes on a link to your profile picture, which the app doesn't use.</li>
+    <li>When you signed in, and the security logs Supabase (below) keeps of sign-ins, which include the time and your IP address.</li>
+  </ul>
+  <p>If you sign in with Google, the app only asks Google for your name and email address. It never sees your Google password, your contacts, your calendar or anything else in your account.</p>
+
+  <h2>What you save in the app</h2>
+  <ul>
+    <li>Events you like or remove, events you add yourself, and your settings (which types, prices and places you want to see).</li>
+    <li>Corrections you make for yourself (an event's type or neighbourhood).</li>
+    <li>Suggestions you send (a correction for everyone, or an idea for the app).</li>
+  </ul>
+
+  <h2>Who can see it</h2>
+  <ul>
+    <li>Your likes, removals, own events, settings and personal corrections are <strong>only visible to you</strong>, on any device where you're signed in.</li>
+    <li>Your suggestions are seen by the person who runs the app, who decides whether to accept them. An accepted correction changes the event for everyone, without your name on it.</li>
+    <li>Your name can be seen by the other invited people. If features for sharing things with each other are added later (for example, seeing which friends liked an event), you'll be told before anything of yours becomes visible to others.</li>
+  </ul>
+
+  <h2>Where it's kept</h2>
+  <p>Your account and what you save are stored with <a href="https://supabase.com">Supabase</a>, a database service. A copy is also kept on your own phone or computer, so the app works offline. The list of events itself comes from public listings (venues, ticket sites, event guides) and contains nothing about you. Sign-in emails are sent from a Gmail account.</p>
+  <p>The app doesn't use cookies for tracking, analytics, advertising or any outside scripts.</p>
+
+  <h2>Deleting your data</h2>
+  <p>Ask the person who invited you, and your account and everything saved with it will be deleted. Suggestions that were already accepted stay in the events (without your name). Signing out of the app and clearing its site data removes the copy on that device.</p>
+
+  <p class="muted"><a href="./">Back to the calendar</a></p>
+</main>
+</body>
+</html>
