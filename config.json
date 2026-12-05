@@ -8,7 +8,7 @@
   "radiusKm": 35,
   "daysAhead": 90,
   "daysBehind": 30,
-  "encrypt": false,
+  "encrypt": true,
   "_encrypt_help": "true = encrypt the published data with the DATA_PASSWORD secret (the app then asks for the password).",
   "sources": {
     "ticketmaster": {

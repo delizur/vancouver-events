@@ -62,6 +62,24 @@ export async function fetchEvents(base, { fresh = false } = {}) {
 }
 
 /**
+ * Unlock with a password this app was given (by Supabase, when signed in)
+ * instead of one typed in. Remembers the key; throws if it doesn't fit.
+ * `envelope` is the encrypted events file (fetched when not given).
+ */
+export async function unlockWith(password, envelope, base = 'data/') {
+  if (!envelope) {
+    const res = await fetch(`${base}events.enc.json`, { cache: 'no-cache' });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    envelope = await res.json();
+  }
+  const key = await keyFromPassword(password);
+  const data = await decryptJson(envelope, key);
+  store.set(KEY, await exportKey(key));
+  store.set(PROTECTED, '1');
+  return data;
+}
+
+/**
  * Show the password screen until the right password is typed. Resolves with
  * the decrypted data. `envelope` is the encrypted events file.
  */

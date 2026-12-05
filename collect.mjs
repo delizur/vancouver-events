@@ -27,6 +27,7 @@ import { classify, TYPES } from './lib/classify.mjs';
 import { dedupe } from './lib/dedupe.mjs';
 import { todayLocal, addDays, TZ } from './lib/time.mjs';
 import { userAgent, redact } from './lib/http.mjs';
+import { publishDataPassword } from './lib/supabase.mjs';
 
 import * as ticketmaster from './sources/ticketmaster.mjs';
 import * as showpass from './sources/showpass.mjs';
@@ -302,6 +303,12 @@ export async function main(argv = process.argv.slice(2), env = process.env, over
     }
   };
   const save = async (file, value) => writeFile(file, JSON.stringify(encrypt ? await encryptJson(value, key) : value, null, encrypt ? 0 : 1));
+
+  // Signed-in friends' app gets the password from Supabase (lib/supabase.mjs).
+  if (!a.offline) {
+    const sb = await publishDataPassword(env);
+    if (sb.ok !== null) console.log(`${sb.ok ? '✓' : '✗'} Supabase: ${sb.message}`);
+  }
 
   const selected = SOURCES.filter((s) => !a.only || s.id === a.only);
   const perSource = [];

@@ -86,22 +86,45 @@ same thing, and shown in an installable web app:
 Not built yet: the Android app (stage 4). The old plain list is still at
 `check.html`.
 
-## Password protection
+## Accounts and the password
 
-The calendar can be locked behind a password. The daily job then publishes
-the events **encrypted** (AES-GCM, with a key made from the password), and the
-app asks for the password before showing anything. Each device remembers it
-after the first time; the menu's **Lock this device** forgets it again.
+**Accounts (invited friends).** Friends sign in with Google, or with a link or
+code sent by email; only addresses you invite in Supabase can (open sign-up is
+off). Accounts are in a free Supabase project; its tables and rules are in
+`supabase/schema.sql`. After sign-in the app fetches the events file's password
+from Supabase (only signed-in people can read it), so nobody types it. The
+menu shows who is signed in, with **Sign out** (which also forgets the unlock
+key and the saved copy of the events on that device).
 
-To turn it on: **Settings → Secrets and variables → Actions → New repository
-secret**, name `DATA_PASSWORD`, value = your password. Then run **Actions →
-Collect events → Run workflow** once. The password is never written in the
-code; to change it, edit the secret and run the workflow again (every device
-will ask for the new one).
+How it's wired:
 
-**Currently off:** `"encrypt": false` in `config.json` publishes plain data
-even with the secret set (handy while the app is still being worked on).
-Set it to `true` and run the workflow to lock the calendar again.
+- The **nightly collection** writes the `DATA_PASSWORD` secret into Supabase
+  (`app_secrets`), with the `SUPABASE_URL` and `SUPABASE_SECRET_KEY` secrets.
+- The **"Publish the website" workflow** (`.github/workflows/pages.yml`)
+  publishes `docs/` and adds `js/supabase-config.js` with the project address
+  and its **publishable** key, from the `SUPABASE_URL` and
+  `SUPABASE_PUBLISHABLE_KEY` secrets. The publishable key is made to be in a
+  web page (the database rules protect the data); it's never in the
+  repository, and a secret key put there by mistake stops the publishing. It
+  needs **Settings → Pages → Source: GitHub Actions**.
+- Without those settings the app works as before: the password screen below.
+
+**Removing someone:** delete them in Supabase (**Authentication → Users**);
+their device is signed out the next time it's online. To be sure they can't
+read the events any more, also change `DATA_PASSWORD` and run Collect events.
+
+**Signing in from an iPhone home-screen app:** the email link opens in Safari,
+which doesn't share sign-in with the home-screen app, so type the email's code
+in the app instead (the "Magic link" email template has to show
+`{{ .Token }}`).
+
+**The password.** With `"encrypt": true` in `config.json` and the
+`DATA_PASSWORD` secret set, the daily job publishes the events **encrypted**
+(AES-GCM, with a key made from the password). With accounts, the app gets the
+password from Supabase; without them, it asks for it. Each device remembers the
+key after the first time. To change the password, edit the secret and run
+Collect events (devices then unlock with the new one: from Supabase, or by
+asking).
 
 What it protects, and what it doesn't: anyone can still download the app's
 code and the encrypted files, but the events are unreadable without the

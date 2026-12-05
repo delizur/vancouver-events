@@ -338,6 +338,14 @@ export function getCachedData() {
   return readJson(KEYS.cache, null);
 }
 
+/** Forget the last events copy (signing out). */
+export function clearCachedData() {
+  try {
+    if (globalThis.localStorage) localStorage.removeItem(KEYS.cache);
+  } catch { /* private mode */ }
+  memory.delete(KEYS.cache);
+}
+
 export function setCachedData(data) {
   try {
     storage.set(KEYS.cache, JSON.stringify(data));

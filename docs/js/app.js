@@ -10,7 +10,8 @@ import { icon } from './icons.js';
 import { googleCalendarUrl, buildIcs, importIcs } from './gcal.js';
 import * as store from './store.js';
 import { dataBase, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative, REPO } from './config.js';
-import { fetchEvents, askPassword, LockedError, isProtected, hasSavedKey, forgetPassword } from './lock.js';
+import { fetchEvents, askPassword, unlockWith, LockedError, isProtected, hasSavedKey, forgetPassword } from './lock.js';
+import { createAuth, loadAuthConfig, explain } from './auth.js';
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -45,6 +46,7 @@ const state = {
   openPlaces: new Set(), // unfolded in the Location tab's Venues and Neighbourhoods
   locTab: 'filter', // the Location tab's part shown (Filter first)
   venueSearch: '',
+  auth: null, // accounts (Supabase), when the site is set up for them
   all: [],
 };
 
@@ -144,12 +146,86 @@ async function loadData({ fresh = false } = {}) {
     data = await fetchEvents(dataBase(), { fresh });
   } catch (err) {
     if (!(err instanceof LockedError)) throw err;
-    data = await askPassword(err.cause, dataBase()); // e.g. the password was changed
+    data = state.auth ? await unlockFromAccount(err.cause) : await askPassword(err.cause, dataBase()); // e.g. the password was changed
   }
   if (!Array.isArray(data?.events)) throw new Error('events.json has no events');
   setData(data);
   store.setCachedData(data);
   return data;
+}
+
+// --- accounts (Supabase) -------------------------------------------------------------
+
+/** Signed in: get the events file's password from Supabase and unlock it. */
+async function unlockFromAccount(envelope = null) {
+  let password;
+  try {
+    password = await state.auth.dataPassword();
+  } catch (err) {
+    if (err.status === 401) {
+      await signOut(); // the account was removed, or signed out elsewhere
+      throw new Error('Signed out');
+    }
+    throw new Error(err.status === 404 ? err.message : 'Can’t reach the internet to finish signing in. Connect and tap refresh.');
+  }
+  return unlockWith(password, envelope, dataBase());
+}
+
+/** The sign-in screen (Google, or a link or code by email). The app waits behind it. */
+function showSignIn(message = '') {
+  const root = $('#signin');
+  const err = $('.err', root);
+  const ok = $('.ok', root);
+  const redirect = `${location.origin}${location.pathname}`;
+  document.documentElement.classList.remove('gate');
+  document.documentElement.classList.add('signing');
+  root.hidden = false;
+  err.textContent = message;
+  $('#signin-google').href = state.auth.googleUrl(redirect);
+  const form = $('#signin-form');
+  const codeForm = $('#signin-code');
+  form.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const btn = $('button', form);
+    const email = form.elements.email.value.trim();
+    err.textContent = '';
+    ok.textContent = '';
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+    try {
+      await state.auth.sendLink(email, redirect);
+      ok.textContent = `Sent to ${email}. Open the link in the email, or type its code below. They work once, for an hour.`;
+      codeForm.hidden = false;
+      codeForm.dataset.email = email;
+      codeForm.elements.code.focus();
+    } catch (e) {
+      err.textContent = /^Enter /.test(e.message) ? e.message : explain(e);
+    } finally {
+      btn.disabled = false;
+      btn.textContent = 'Email me a link';
+    }
+  };
+  codeForm.onsubmit = async (ev) => {
+    ev.preventDefault();
+    const btn = $('button', codeForm);
+    err.textContent = '';
+    btn.disabled = true;
+    try {
+      await state.auth.verifyCode(codeForm.dataset.email, codeForm.elements.code.value);
+      location.reload();
+    } catch (e) {
+      err.textContent = /^Enter /.test(e.message) ? e.message
+        : e.status === 403 || /expired|invalid/i.test(e.message) ? 'That code isn’t right, or it has expired. Check it, or email yourself a new one.' : explain(e);
+      btn.disabled = false;
+    }
+  };
+}
+
+/** Sign out here: forget the session, the unlock key and the events copy. */
+async function signOut() {
+  await state.auth?.signOut();
+  forgetPassword();
+  store.clearCachedData();
 }
 
 // --- routing: #view/date ---------------------------------------------------------
@@ -782,7 +858,12 @@ function openFilters({ first = false, tab = 'types' } = {}) {
   $('#menu-tabs').hidden = first;
   $('#filters-title').textContent = first ? 'Which events do you want to see?' : 'Menu';
   $('#only-liked').checked = state.onlyLiked;
-  $('#lock-device').hidden = !isProtected();
+  $('#lock-device').hidden = !!state.auth || !isProtected();
+  $('#account-row').hidden = !state.auth;
+  if (state.auth) {
+    const who = state.auth.current()?.user;
+    $('#account-row .who').textContent = who?.email ? `Signed in as ${who.email}` : 'Signed in';
+  }
   $('[data-backup]').innerHTML = `${icon('download', { size: 16 })}Save backup`;
   $('[data-restore]').innerHTML = `${icon('upload', { size: 16 })}Restore backup`;
   $('#filters').dataset.first = first ? '1' : '';
@@ -1500,6 +1581,11 @@ function wire() {
     forgetPassword();
     location.reload();
   };
+  $('#sign-out').onclick = async () => {
+    if (!confirm('Sign out on this device? Your likes and other saved things stay in your account.')) return;
+    await signOut();
+    location.reload();
+  };
   $('#import-file').addEventListener('change', (ev) => { const f = ev.target.files?.[0]; if (f) importFrom(f); ev.target.value = ''; });
   $('#restore-file').addEventListener('change', (ev) => { const f = ev.target.files?.[0]; if (f) restoreFrom(f); ev.target.value = ''; });
   $('#add-delete').onclick = () => {
@@ -1598,10 +1684,25 @@ function handleShare() {
 window.vancouverEventsShare = (payload) => openAdd({ ...store.fromShare(payload || {}), date: '' });
 
 async function start() {
+  const cfg = await loadAuthConfig();
+  state.auth = cfg ? createAuth(cfg) : null;
+  const back = state.auth ? state.auth.handleRedirect() : null; // returning from Google or an email link
   readHash();
   wire();
   wireZoom();
   if (!location.hash) history.replaceState(null, '', `#${state.view}/${state.date}`);
+
+  // Accounts: nothing shows until you're signed in. (Online, the session is
+  // renewed here; an account that was removed is signed out.)
+  if (state.auth) {
+    if (state.auth.signedIn()) await state.auth.token();
+    if (!state.auth.signedIn()) {
+      forgetPassword();
+      store.clearCachedData();
+      showSignIn(back?.error || '');
+      return;
+    }
+  }
 
   // A password-protected site shows nothing until it is unlocked.
   let loadErr = null;
@@ -1610,7 +1711,11 @@ async function start() {
   } catch (err) {
     loadErr = err;
   }
-  if (!state.data && isProtected() && !hasSavedKey()) {
+  if (state.auth && !state.auth.signedIn()) {
+    showSignIn('You’ve been signed out. Sign in again.');
+    return;
+  }
+  if (!state.data && isProtected() && !hasSavedKey() && !state.auth) {
     // Protected, not unlocked on this device, and the data couldn't be loaded.
     const data = await askPassword(null, dataBase());
     setData(data);

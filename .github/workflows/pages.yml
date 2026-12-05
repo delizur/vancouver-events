@@ -1,0 +1,56 @@
+name: Publish the website
+
+# Publishes docs/ to GitHub Pages, adding the app's sign-in settings from the
+# SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY secrets (so they're never in the
+# repository). Runs after every push to main, after each collection and after
+# each saved fix (their commits don't start other workflows by themselves).
+#
+# Needs Settings → Pages → Build and deployment → Source: "GitHub Actions".
+
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ['Collect events', 'Save fixes from the app']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Add the sign-in settings
+        run: node scripts/write-supabase-config.mjs docs/js/supabase-config.js
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_PUBLISHABLE_KEY: ${{ secrets.SUPABASE_PUBLISHABLE_KEY }}
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

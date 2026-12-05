@@ -25,6 +25,28 @@
     <button type="submit" class="primary">Unlock</button>
   </form>
 </div>
+<div id="signin" class="lock" hidden>
+  <div class="lock-card">
+    <img src="icons/icon.svg" alt="" width="64" height="64">
+    <h1>Vancouver Events</h1>
+    <p class="muted">For invited friends. Sign in with the Google account or email address your invite went to.</p>
+    <a class="primary signin-google" id="signin-google" href="#">Continue with Google</a>
+    <p class="muted small signin-or">or get a sign-in link by email</p>
+    <form id="signin-form" novalidate>
+      <label class="sr-only" for="signin-email">Email address</label>
+      <input id="signin-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="Email address" required>
+      <button type="submit" class="text-btn">Email me a link</button>
+    </form>
+    <form id="signin-code" novalidate hidden>
+      <label class="sr-only" for="signin-code-input">Code from the email</label>
+      <input id="signin-code-input" name="code" autocomplete="one-time-code" inputmode="numeric" placeholder="Code from the email">
+      <button type="submit" class="text-btn">Sign in with the code</button>
+    </form>
+    <div class="err" role="alert"></div>
+    <p class="ok" role="status"></p>
+    <p class="muted small"><a href="privacy.html">Privacy</a></p>
+  </div>
+</div>
 <p class="gate-msg">Loading…</p>
 <header class="bar">
   <div class="bar-row">
@@ -79,6 +101,7 @@
       <div id="curate-opts">
         <label class="type-opt liked-opt"><span id="liked-label">Only show events I liked</span><input type="checkbox" id="only-liked"></label>
         <button type="button" class="text-btn" id="lock-device" hidden>Lock this device (ask for the password again)</button>
+        <div class="account-row" id="account-row" hidden><span class="who small muted"></span><span class="spacer"></span><button type="button" class="text-btn" id="sign-out">Sign out</button></div>
         <details class="strip"><summary>Backup</summary><div class="strip-body">
           <p class="small muted">Your likes, removed events, type fixes, chosen types and own events are saved on this device only. Save a backup file to move them to another phone or to the Android app.</p>
           <div class="row gap" style="flex-wrap:wrap">

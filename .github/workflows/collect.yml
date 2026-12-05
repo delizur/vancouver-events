@@ -41,6 +41,8 @@ jobs:
           INSTAGRAM_USER_ID: ${{ secrets.INSTAGRAM_USER_ID }}
           PRIVATE_ICAL_URL: ${{ secrets.PRIVATE_ICAL_URL }}
           DATA_PASSWORD: ${{ secrets.DATA_PASSWORD }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
 
       - name: Save the new events
         if: always()

@@ -1,3 +1,5 @@
 node_modules/
 sample-output/
 .DS_Store
+# Written by the publishing workflow from GitHub secrets (.github/workflows/pages.yml)
+docs/js/supabase-config.js
