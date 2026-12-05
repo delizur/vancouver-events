@@ -1,10 +1,1 @@
-{
- "id": "ical",
- "name": "Venue calendars",
- "lastAttempt": "2026-12-05T18:49:05.145Z",
- "lastSuccess": null,
- "status": "not_configured",
- "count": 0,
- "message": "No calendars yet: add feed links to config.json, or the PRIVATE_ICAL_URL secret",
- "events": []
-}
+{"encrypted":"vancouver-events","v":1,"z":"gzip","iv":"mloPbvquOx8XDmB/","data":"yLTeB+ery6yAW9XR/XLwpmXJXqaA+rHyh4O2XK6IvAuhAEvTZcIbR8/sTbNMdzzyBRvykWc9Fhm3tduwC6Td/GUCDqzbxHkz2TAmG/juKPLYq3jJmQnQXrj7IBoagrIzAAeT5Ac7f/8smBS70rOMKsqvoW5VwTrQKnAC9eTO5VXrKXVV9m2SAPhmYyrkFc9gO8cmoYYWKczVgnRBR/nqVsCdE5705YtyX6f161V0Ir6vfy7itNskv7iRXYN9iCtqOT4/5b4xgwcgmBKSEz0GAk105tQRoarlR/w5Eht/iA=="}
