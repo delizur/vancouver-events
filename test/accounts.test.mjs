@@ -21,6 +21,8 @@ test('only the owner approves; members add pending suggestions and see their own
   assert.match(sql, /"suggestions: add"[^;]*with check \(user_id = auth\.uid\(\) and \(status = 'pending' or public\.is_owner\(\)\)\)/);
   assert.match(sql, /"suggestions: read"[^;]*using \(user_id = auth\.uid\(\) or status = 'approved' or public\.is_owner\(\)\)/);
   assert.match(sql, /"user_data: own"[^;]*using \(user_id = auth\.uid\(\)\) with check \(user_id = auth\.uid\(\)\)/);
+  // A signed-in member can't change a role; the SQL Editor (nobody signed in) can, to set the owner.
+  assert.match(sql, /new\.role is distinct from old\.role and auth\.uid\(\) is not null and not public\.is_owner\(\)/);
   // The password is only read in the app; nothing lets a person write it.
   assert.doesNotMatch(sql, /on public\.app_secrets for (insert|update|delete|all)/);
 });
