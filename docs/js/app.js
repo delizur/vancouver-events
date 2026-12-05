@@ -43,7 +43,7 @@ const state = {
   places: store.getPlaces(), // [{ kind: 'venue' | 'area', key, label }]: show only these (saved; [] = everywhere)
   where: new Map(), // event -> { venue, area }
   openPlaces: new Set(), // unfolded in the Location tab's Venues and Neighbourhoods
-  locTab: 'filter', // the Location tab's part shown
+  locTab: 'areas', // the Location tab's part shown (Neighbourhoods first)
   venueSearch: '',
   all: [],
 };
@@ -1159,6 +1159,13 @@ function saveFilters() {
   render();
 }
 
+/** A tick changed in the menu: apply it now, and update the Location tab's counts. */
+function applyFilters() {
+  saveFilters();
+  renderWhere();
+  renderPlaces();
+}
+
 // --- refresh and source status --------------------------------------------------------
 
 function fmtStamp(iso) {
@@ -1390,10 +1397,18 @@ function wire() {
       render();
     }
   });
-  $('#types-all').onclick = () => $$('#type-list input').forEach((i) => { i.checked = true; });
-  $('#types-none').onclick = () => $$('#type-list input').forEach((i) => { i.checked = false; });
-  $('#prices-all').onclick = () => $$('#price-list input').forEach((i) => { i.checked = true; });
-  $('#prices-none').onclick = () => $$('#price-list input').forEach((i) => { i.checked = false; });
+  // Ticks apply straight away (Done just closes the menu).
+  const tickAll = (list, on) => () => {
+    $$(`${list} input`).forEach((i) => { i.checked = on; });
+    applyFilters();
+  };
+  $('#types-all').onclick = tickAll('#type-list', true);
+  $('#types-none').onclick = tickAll('#type-list', false);
+  $('#prices-all').onclick = tickAll('#price-list', true);
+  $('#prices-none').onclick = tickAll('#price-list', false);
+  $('#filters').addEventListener('change', (ev) => {
+    if (ev.target.matches('#type-list input, #price-list input, #where-list input, #only-liked')) applyFilters();
+  });
   $('#add-form').addEventListener('submit', submitAdd);
   $('#lock-device').onclick = () => {
     forgetPassword();
