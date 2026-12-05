@@ -307,7 +307,7 @@ export async function main(argv = process.argv.slice(2), env = process.env, over
   // Signed-in friends' app gets the password from Supabase (lib/supabase.mjs).
   if (!a.offline) {
     const sb = await publishDataPassword(env);
-    if (sb.ok !== null) console.log(`${sb.ok ? '✓' : '✗'} Supabase: ${sb.message}`);
+    console.log(`${sb.ok ? '✓' : sb.ok === false ? '✗' : '·'} Supabase: ${sb.message}`);
   }
 
   const selected = SOURCES.filter((s) => !a.only || s.id === a.only);
