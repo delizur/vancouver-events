@@ -12,6 +12,7 @@ import * as store from './store.js';
 import { dataBase, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative, REPO } from './config.js';
 import { fetchEvents, askPassword, unlockWith, LockedError, isProtected, hasSavedKey, forgetPassword } from './lock.js';
 import { createAuth, loadAuthConfig, explain } from './auth.js';
+import { createSync } from './sync.js';
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -39,7 +40,7 @@ const state = {
   byKey: new Map(),
   stripOpen: { ongoing: false, series: false, posts: false }, // all folded each time the app opens
   moreLists: [],
-  prefs: store.getPrefs(), // likes, removed events, type fixes (this device only)
+  prefs: store.getPrefs(), // likes, removed events, type and area fixes (in your account when signed in)
   onlyLiked: false,
   places: store.getPlaces(), // [{ kind: 'venue' | 'area', key, label }]: show only these (saved; [] = everywhere)
   where: new Map(), // event -> { venue, area }
@@ -47,6 +48,7 @@ const state = {
   locTab: 'filter', // the Location tab's part shown (Filter first)
   venueSearch: '',
   auth: null, // accounts (Supabase), when the site is set up for them
+  sync: null, // keeps your likes, removals, fixes, own events and choices in your account
   all: [],
 };
 
@@ -226,6 +228,45 @@ async function signOut() {
   await state.auth?.signOut();
   forgetPassword();
   store.clearCachedData();
+  if (state.auth) {
+    store.clearPersonal(); // it's in your account
+    state.sync?.reset();
+  }
+}
+
+/** Keep what's yours in your account (js/sync.js). Resolves after the first sync. */
+function startSync() {
+  state.sync = createSync(state.auth, store, {
+    // The account changed something here (another device): show it.
+    onApplied: () => {
+      state.prefs = store.getPrefs();
+      state.mine = store.getMine();
+      state.selected = store.getTypes() ?? state.selected;
+      state.prices = store.getPrices();
+      state.places = store.getPlaces();
+      indexEvents();
+      render();
+      if ($('#filters').open && !$('#filters').dataset.first) openFilters({ tab: state.menuTab });
+    },
+    onStatus: () => showAccount(),
+  });
+  store.onChange(() => state.sync.schedule());
+  addEventListener('online', () => state.sync.schedule(0));
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'visible') state.sync.schedule(0);
+  });
+  return state.sync.run();
+}
+
+const SYNC_WORDS = { saving: 'saving…', saved: 'saved to your account', waiting: 'changes will be saved when you’re online' };
+
+/** The menu's "Signed in as …" line, with whether your changes are saved. */
+function showAccount() {
+  $('#account-row').hidden = !state.auth;
+  if (!state.auth) return;
+  const who = state.auth.current()?.user;
+  const words = SYNC_WORDS[state.sync?.status()];
+  $('#account-row .who').textContent = `${who?.email ? `Signed in as ${who.email}` : 'Signed in'}${words ? ` · ${words}` : ''}`;
 }
 
 // --- routing: #view/date ---------------------------------------------------------
@@ -859,11 +900,7 @@ function openFilters({ first = false, tab = 'types' } = {}) {
   $('#filters-title').textContent = first ? 'Which events do you want to see?' : 'Menu';
   $('#only-liked').checked = state.onlyLiked;
   $('#lock-device').hidden = !!state.auth || !isProtected();
-  $('#account-row').hidden = !state.auth;
-  if (state.auth) {
-    const who = state.auth.current()?.user;
-    $('#account-row .who').textContent = who?.email ? `Signed in as ${who.email}` : 'Signed in';
-  }
+  showAccount();
   $('[data-backup]').innerHTML = `${icon('download', { size: 16 })}Save backup`;
   $('[data-restore]').innerHTML = `${icon('upload', { size: 16 })}Restore backup`;
   $('#filters').dataset.first = first ? '1' : '';
@@ -1582,7 +1619,12 @@ function wire() {
     location.reload();
   };
   $('#sign-out').onclick = async () => {
-    if (!confirm('Sign out on this device? Your likes and other saved things stay in your account.')) return;
+    let unsaved = '';
+    if (state.sync) {
+      await state.sync.run();
+      if (state.sync.status() !== 'saved') unsaved = '\n\nThis device can’t reach your account right now: changes made here since it last could will be lost.';
+    }
+    if (!confirm(`Sign out on this device? Your likes and other saved things stay in your account.${unsaved}`)) return;
     await signOut();
     location.reload();
   };
@@ -1737,6 +1779,12 @@ async function start() {
         return;
       }
     }
+  }
+  // Signed in: your likes and choices from your account (a new device waits a
+  // moment for them rather than asking which types you want).
+  if (state.auth) {
+    const first = startSync();
+    if (state.selected == null) await Promise.race([first, new Promise((ok) => setTimeout(ok, 5000))]);
   }
   showNotice();
   render();

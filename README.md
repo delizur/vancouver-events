@@ -93,8 +93,18 @@ code sent by email; only addresses you invite in Supabase can (open sign-up is
 off). Accounts are in a free Supabase project; its tables and rules are in
 `supabase/schema.sql`. After sign-in the app fetches the events file's password
 from Supabase (only signed-in people can read it), so nobody types it. The
-menu shows who is signed in, with **Sign out** (which also forgets the unlock
-key and the saved copy of the events on that device).
+menu shows who is signed in and whether your changes are saved, with **Sign
+out** (which saves first, then forgets your data, the unlock key and the copy
+of the events on that device).
+
+**What's yours is in your account:** likes, removed events, your type and area
+fixes, your own events, and your type, price and place choices are kept in
+Supabase (`user_data`, one row each; `docs/js/sync.js`) and are the same on
+every device where you're signed in. Changes save a moment after you make them
+(or when the device is back online), and other devices pick them up when the
+app is opened or comes back to the front. The first time a device signs in,
+what was already on it is added to your account; your saved choices win over a
+new device's defaults.
 
 How it's wired:
 

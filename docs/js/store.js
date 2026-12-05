@@ -1,4 +1,5 @@
-// Things saved on this device only: your chosen types and the events you
+// Things saved on this device (and, when signed in, in your account through
+// js/sync.js): your chosen types and the events you
 // add yourself. Uses localStorage; falls back to memory where that's missing
 // (tests, private browsing).
 
@@ -7,6 +8,38 @@ import { addDays } from './format.js';
 const KEYS = { places: 've.places.v1', prices: 've.prices.v1', types: 've.types.v1', known: 've.typesKnown.v1', mine: 've.myEvents.v1', cache: 've.lastData.v1' };
 
 const memory = new Map();
+// What's yours (saved in your account when signed in: js/sync.js). A write
+// to any of these tells the listeners, unless it's the sync writing.
+const PERSONAL = ['ve.prefs.v1', 've.myEvents.v1', 've.types.v1', 've.typesKnown.v1', 've.prices.v1', 've.places.v1'];
+const listeners = new Set();
+let muted = 0;
+
+/** Call fn(key) after each change to your own data on this device. */
+export function onChange(fn) {
+  listeners.add(fn);
+  return () => listeners.delete(fn);
+}
+
+/** Write without telling the listeners (the sync applying your account's data). */
+export function quietly(fn) {
+  muted++;
+  try {
+    return fn();
+  } finally {
+    muted--;
+  }
+}
+
+/** Forget your own data on this device (signing out; it's in your account). */
+export function clearPersonal() {
+  for (const k of PERSONAL) {
+    try {
+      if (globalThis.localStorage) localStorage.removeItem(k);
+    } catch { /* private mode */ }
+    memory.delete(k);
+  }
+}
+
 const storage = {
   get(k) {
     try {
@@ -22,6 +55,7 @@ const storage = {
     } catch {
       memory.set(k, v);
     }
+    if (!muted && PERSONAL.includes(k)) for (const fn of listeners) fn(k);
   },
 };
 
@@ -132,6 +166,12 @@ export function linkName(url) {
     'dice.fm': 'DICE', 'tixr.com': 'Tixr', 'universe.com': 'Universe',
   };
   return known[host] || host;
+}
+
+/** Replace your own events (the sync, from your account). */
+export function setMineList(list) {
+  storage.set(KEYS.mine, JSON.stringify(Array.isArray(list) ? list : []));
+  return getMine();
 }
 
 export function getMine() {
