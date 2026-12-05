@@ -202,7 +202,7 @@ export function buildOutput(perSource, ctx, previousEvents = []) {
   const merged = dedupe(resolveDateOptions(all))
     .filter((e) => (e.endDate || e.date) >= ctx.from && e.date <= ctx.to)
     .map((e) => {
-      const { _hints, _typeFixed, _src, _found, _dateOptions, _slide, ...rest } = e;
+      const { _hints, _typeFixed, _src, _found, _dateOptions, _slide, _ocr, ...rest } = e;
       rest.priceLabel = priceLabel(rest.price);
       if (rest.listings) rest.listings = rest.listings.map(({ price, ...l }) => ({ ...l, priceLabel: priceLabel(price) }));
       return rest;

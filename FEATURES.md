@@ -27,6 +27,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-12-05 | **This Week in Van clean-up** (checked on the Dec 5 collection): a name read from a slide with one letter wrong ("Concord Christnas") still merges with the venue's own listing (only for text read from pictures; on all 2,320 events this merged that one pair and nothing else); marks after venue names are dropped ("The Waldorf++", "Wise Hall,+"); OCR noise before category headings is dropped ("5, TRIVIA/GAMES", "2FILM/MOVIE"); and a featured slide's paragraph replaces "Listed by @thisweekinvan under…" when the two merge. Past events keep the version they had (Buds and Suds, Dec 2, still shows no time). |
 | 2026-12-03 | **This Week in Van: featured slides.** The "events that'll brighten your week" slides (one event each) become events with the venue, a description and, when the slide gives it on the same line as the date, the time (2 of 10 so far). "DEC 4 & 5" is one event a day. |
 | 2026-12-03 | **This Week in Van: a heading with the wrong weekday** ("FRIDAY, DEC 5", a Saturday) is no longer dropped: its events go on the date other sources confirm (at least 3 matches and twice as many as the other date), or are left out if that isn't clear. Dec 5: 27 events, 7 confirmed. |
 | 2026-12-03 | **Addresses for venues named without one** (This Week in Van, Instagram), taken from another listing at the same venue when all of them agree on the building: about 90 events, which also gives them a map link and a neighbourhood. |

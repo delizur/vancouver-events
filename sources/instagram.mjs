@@ -158,6 +158,7 @@ function slideEvents(m, handle, posted, ocr, ctx) {
       // A slide featuring one event, with its time when the slide gives it.
       parseFeature(text, posted.date).forEach((f, i) => out.push({
         sourceId: `${sl.id}|f${i}`,
+        fromImage: true,
         title: f.title,
         date: f.date,
         start: f.start,
@@ -171,6 +172,7 @@ function slideEvents(m, handle, posted, ocr, ctx) {
     }
     events.forEach((e, i) => out.push({
       sourceId: `${sl.id}|${i}`,
+      fromImage: true,
       // The heading's weekday and date disagree: settled against other sources.
       ...(options ? { dateOptions: options, slide: sl.id } : {}),
       title: e.title,
