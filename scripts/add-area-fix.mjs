@@ -45,7 +45,7 @@ async function main() {
     pub.data.areaFixes = updated.fixes.map(({ venue, title, area }) => ({ venue, title, area }));
     await pub.save();
   }
-  console.log(quiet(`Added: ${fix.venue ? `everything at "${fix.venue}"` : `"${fix.title}"`} is in **${fix.area}** on every device (the Areas tab and the event's details).`));
+  console.log(quiet(`Added: ${fix.venue ? `everything at "${fix.venue}"` : `"${fix.title}"`} is in **${fix.area}** on every device (menu → Location → Neighbourhoods, and the event's details).`));
 }
 
 if (process.argv[1] && import.meta.url.endsWith(path.basename(process.argv[1]))) main();

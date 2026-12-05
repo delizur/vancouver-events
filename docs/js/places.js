@@ -1,5 +1,5 @@
 // Which venue and which neighbourhood an event is at, for the menu's Venues
-// and Areas tabs. Nothing here is looked up online: neighbourhoods come from
+// and Neighbourhoods lists. Nothing here is looked up online: neighbourhoods come from
 // the coordinates a source gives (or another event at the same place gives),
 // the city in the address, or the short list of venues below.
 

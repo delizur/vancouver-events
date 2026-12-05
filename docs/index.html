@@ -61,8 +61,8 @@
     </div>
     <div class="tabs" role="tablist" aria-label="Menu" id="menu-tabs">
       <button type="button" role="tab" data-tab="types">Types</button>
-      <button type="button" role="tab" data-tab="venues">Venues</button>
-      <button type="button" role="tab" data-tab="areas">Areas</button>
+      <button type="button" role="tab" data-tab="price">Price</button>
+      <button type="button" role="tab" data-tab="location">Location</button>
       <button type="button" role="tab" data-tab="liked">Liked</button>
       <button type="button" role="tab" data-tab="mine">My events</button>
       <button type="button" role="tab" data-tab="hidden">Removed</button>
@@ -76,13 +76,6 @@
         <button type="button" class="text-btn" id="types-all">Select all</button>
         <button type="button" class="text-btn" id="types-none">Clear</button>
       </div>
-      <h3 class="list-h">Price <span class="muted small">(the cheapest ticket)</span></h3>
-      <div class="price-list" id="price-list"></div>
-      <details class="strip" id="where-box"><summary>Where <span class="muted small" id="where-sum"></span></summary><div class="strip-body">
-        <p class="small muted">Tick areas or venues to show only events there. Nothing ticked: everywhere.</p>
-        <div id="where-list"></div>
-        <button type="button" class="text-btn" data-where-clear>Clear (everywhere)</button>
-      </div></details>
       <div id="curate-opts">
         <label class="type-opt liked-opt"><span id="liked-label">Only show events I liked</span><input type="checkbox" id="only-liked"></label>
         <button type="button" class="text-btn" id="lock-device" hidden>Lock this device (ask for the password again)</button>
@@ -103,8 +96,28 @@
         </div></details>
       </div>
     </section>
-    <section role="tabpanel" data-panel="venues" class="list-panel" hidden></section>
-    <section role="tabpanel" data-panel="areas" class="list-panel" hidden></section>
+    <section role="tabpanel" data-panel="price" hidden>
+      <p class="small muted">Show events by their cheapest ticket.</p>
+      <div class="price-list" id="price-list"></div>
+      <div class="row gap">
+        <button type="button" class="text-btn" id="prices-all">Select all</button>
+        <button type="button" class="text-btn" id="prices-none">Clear</button>
+      </div>
+    </section>
+    <section role="tabpanel" data-panel="location" hidden>
+      <div class="subtabs" role="tablist" aria-label="Location">
+        <button type="button" role="tab" data-loc="filter">Filter <span class="muted small" id="where-sum"></span></button>
+        <button type="button" role="tab" data-loc="venues">Venues</button>
+        <button type="button" role="tab" data-loc="areas">Neighbourhoods</button>
+      </div>
+      <div data-locpanel="filter">
+        <p class="small muted">Tick areas or venues to show only events there. Nothing ticked: everywhere.</p>
+        <div id="where-list"></div>
+        <button type="button" class="text-btn" data-where-clear>Clear (everywhere)</button>
+      </div>
+      <div data-locpanel="venues" class="list-panel" hidden></div>
+      <div data-locpanel="areas" class="list-panel" hidden></div>
+    </section>
     <section role="tabpanel" data-panel="liked" class="list-panel" hidden></section>
     <section role="tabpanel" data-panel="mine" class="list-panel" hidden></section>
     <section role="tabpanel" data-panel="hidden" class="list-panel" hidden><div id="hidden-list"></div></section>

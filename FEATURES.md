@@ -67,6 +67,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-12-04 | **Menu tabs: Types, Price, Location**, then Liked, My events, Removed, Fixed. **Price** has Select all and Clear. **Location** has Filter (the area and venue ticks), Venues and Neighbourhoods; the bar's **Change** opens its Filter. |
 | 2026-12-04 | **Area and venue filter**: menu → Types → **Where**: tick any areas (with counts), and venues added from the Venues tab ("Add to the calendar filter"). The calendar shows events in any of them, remembered on this device; the bar above the calendar has **Change** and **Show all**. Replaces the one-place "Show only this on the calendar". |
 | 2026-12-04 | **Ongoing starts folded** every time the app opens, like Multiple dates and Check post for details. |
 | 2026-12-03 | **Area on every event**, with **Wrong area?**: pick the right one (for every event at that venue). Save on this device, or send it to GitHub for every device. |

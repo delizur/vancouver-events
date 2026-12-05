@@ -21,13 +21,13 @@ same thing, and shown in an installable web app:
   workshops, festival / community, comedy / theatre, film / movies, sports /
   fitness, tours / food & drink, trivia / games, other. The app asks which you want the first time; the filter
   button changes it.
-- **Venues and Areas** (in the menu): upcoming events by venue (the busy ones
-  first, with a search) or by neighbourhood. **Add to the calendar filter** puts
-  it in menu → Types → **Where**, where you can also tick areas; the calendar
-  then shows only events there until you tap **Show all**. Each event shows its area;
+- **Location** (in the menu): **Venues** and **Neighbourhoods** list upcoming
+  events by venue (the busy ones first, with a search) or by neighbourhood.
+  **Filter** has a tick for every area, plus the venues you **Add to the calendar
+  filter**; the calendar then shows only events there until you tap **Show all**. Each event shows its area;
   **Wrong area?** corrects it on this device or, through a GitHub issue
   ("Area fix: …", saved in `areas.json`), on every device.
-- **Price filter** (menu → Types): free, $10 or less, $10–25, $25–50, $50–100,
+- **Price** (in the menu): free, $10 or less, $10–25, $25–50, $50–100,
   over $100, price not listed.
 - **Suggest a feature or change** (menu): opens a GitHub issue "Idea: …".
 - **Curate:** on any event, **♥ Like** it, **Remove…** it (just this event,

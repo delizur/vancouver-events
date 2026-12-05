@@ -42,7 +42,8 @@ const state = {
   onlyLiked: false,
   places: store.getPlaces(), // [{ kind: 'venue' | 'area', key, label }]: show only these (saved; [] = everywhere)
   where: new Map(), // event -> { venue, area }
-  openPlaces: new Set(), // unfolded in the Venues and Areas tabs
+  openPlaces: new Set(), // unfolded in the Location tab's Venues and Neighbourhoods
+  locTab: 'filter', // the Location tab's part shown
   venueSearch: '',
   all: [],
 };
@@ -790,7 +791,15 @@ function openFilters({ first = false, tab = 'types' } = {}) {
   $('#filters').dataset.first = first ? '1' : '';
   renderLists();
   showTab(first ? 'types' : tab);
+  showLoc(state.locTab);
   if (!$('#filters').open) $('#filters').showModal();
+}
+
+/** The Location tab's Filter, Venues or Neighbourhoods. */
+function showLoc(name) {
+  state.locTab = name;
+  for (const b of $$('#filters [data-loc]')) b.setAttribute('aria-selected', String(b.dataset.loc === name));
+  for (const p of $$('#filters [data-locpanel]')) p.hidden = p.dataset.locpanel !== name;
 }
 
 /** The Types tab's "Where" list: every area, and the venues you picked. */
@@ -807,9 +816,9 @@ function renderWhere() {
     + `<h4 class="where-h">Around Vancouver</h4><div class="price-list">${areas(AREA_CHOICES.around)}</div>`
     + `<h4 class="where-h">Venues</h4>`
     + (venues.length ? `<div class="price-list">${venues.map((v) => opt('venue', v.key, v.label)).join('')}</div>` : '')
-    + `<p class="small muted">Add venues in the <button type="button" class="inline-link" data-tab="venues">Venues</button> tab (open one, then “Add to the calendar filter”).</p>`;
+    + `<p class="small muted">Add venues under <button type="button" class="inline-link" data-loc="venues">Venues</button> (open one, then “Add to the calendar filter”).</p>`;
   const n = state.places.length;
-  $('#where-sum').textContent = n ? `${n} chosen` : 'everywhere';
+  $('#where-sum').textContent = n ? `· ${n}` : '';
 }
 
 function showTab(name) {
@@ -831,12 +840,12 @@ function eventList(events, empty, extra = () => '') {
     + (past.length ? `<details class="past"><summary>Past · ${past.length}</summary>${past.map(item).join('')}</details>` : '');
 }
 
-// --- Venues and Areas tabs ---------------------------------------------------------
+// --- Location tab: venues and neighbourhoods ---------------------------------------------------------
 
 const MAJOR_VENUE = 5; // upcoming events for a venue to be listed straight away
 const PLACE_EVENTS = 40; // listed at once under one place
 
-/** Upcoming events of the chosen types (what the Venues and Areas tabs count). */
+/** Upcoming events of the chosen types (what the Location tab counts). */
 function placeEvents() {
   const chosen = state.selected ?? state.types.map((t) => t.id);
   return cal.filterTypes(state.all.filter((e) => !e._hidden && !isPast(e) && priceOk(e)), chosen);
@@ -869,11 +878,11 @@ function places() {
 
 function renderPlaces() {
   const p = places();
-  $('[data-panel="venues"]').innerHTML = `<input type="search" id="venue-search" placeholder="Find a venue" aria-label="Find a venue" autocomplete="off" value="${esc(state.venueSearch)}">
+  $('[data-locpanel="venues"]').innerHTML = `<input type="search" id="venue-search" placeholder="Find a venue" aria-label="Find a venue" autocomplete="off" value="${esc(state.venueSearch)}">
     <div id="venue-list" class="list-panel"></div>`;
   renderVenueList(p.venue);
   const section = (title, list) => (list.length ? `<h3 class="list-h">${title}</h3>${list.map((a) => placeRow('area', a)).join('')}` : '');
-  $('[data-panel="areas"]').innerHTML = (section('Vancouver neighbourhoods', p.areas.vancouver) + section('Around Vancouver', p.areas.around)
+  $('[data-locpanel="areas"]').innerHTML = (section('Vancouver neighbourhoods', p.areas.vancouver) + section('Around Vancouver', p.areas.around)
     + section('No location given', p.areas.unknown) || '<p class="small muted">No upcoming events of the types you chose.</p>')
     + '<p class="small muted">Neighbourhoods are based on the City of Vancouver’s local area map, with a few borders moved. Contains information licensed under the Open Government Licence – Vancouver.</p>';
 }
@@ -989,6 +998,11 @@ function filterAction(ev) {
   const tab = ev.target.closest('[data-tab]');
   if (tab) {
     showTab(tab.dataset.tab);
+    return true;
+  }
+  const loc = ev.target.closest('[data-loc]');
+  if (loc) {
+    showLoc(loc.dataset.loc);
     return true;
   }
   const tog = ev.target.closest('[data-place-toggle]');
@@ -1259,9 +1273,8 @@ function wire() {
     if (c) return openDetail(state.byKey.get(c.dataset.key));
     if (ev.target.closest('[data-place-clear]')) return setPlaces([]);
     if (ev.target.closest('[data-place-edit]')) {
-      openFilters();
-      $('#where-box').open = true;
-      return $('#where-box').scrollIntoView({ block: 'start' });
+      state.locTab = 'filter';
+      return openFilters({ tab: 'location' });
     }
     const d = ev.target.closest('[data-day]');
     if (d) return go('day', d.dataset.day);
@@ -1359,6 +1372,8 @@ function wire() {
   });
   $('#types-all').onclick = () => $$('#type-list input').forEach((i) => { i.checked = true; });
   $('#types-none').onclick = () => $$('#type-list input').forEach((i) => { i.checked = false; });
+  $('#prices-all').onclick = () => $$('#price-list input').forEach((i) => { i.checked = true; });
+  $('#prices-none').onclick = () => $$('#price-list input').forEach((i) => { i.checked = false; });
   $('#add-form').addEventListener('submit', submitAdd);
   $('#lock-device').onclick = () => {
     forgetPassword();
