@@ -802,23 +802,38 @@ function showLoc(name) {
   for (const p of $$('#filters [data-locpanel]')) p.hidden = p.dataset.locpanel !== name;
 }
 
-/** The Types tab's "Where" list: every area, and the venues you picked. */
+/**
+ * The Location tab's Filter: areas and venues with upcoming events (of the
+ * types and prices chosen), and any you ticked, in three foldable groups.
+ */
 function renderWhere() {
-  const counts = {};
-  for (const e of placeEvents()) {
-    const a = state.where.get(e)?.area;
-    if (a) counts[a] = (counts[a] || 0) + 1;
-  }
-  const opt = (kind, key, label) => `<label class="price-opt"><span>${esc(label)} <span class="n">${kind === 'area' ? counts[key] || 0 : ''}</span></span><input type="checkbox" name="where" data-kind="${kind}" value="${esc(key)}" data-label="${esc(label)}"${isChosenPlace(kind, key) ? ' checked' : ''}></label>`;
-  const areas = (list) => list.map((a) => opt('area', a, a)).join('');
-  const venues = state.places.filter((p) => p.kind === 'venue');
-  $('#where-list').innerHTML = `<h4 class="where-h">Vancouver</h4><div class="price-list">${areas(AREA_CHOICES.vancouver)}</div>`
-    + `<h4 class="where-h">Around Vancouver</h4><div class="price-list">${areas(AREA_CHOICES.around)}</div>`
-    + `<h4 class="where-h">Venues</h4>`
-    + (venues.length ? `<div class="price-list">${venues.map((v) => opt('venue', v.key, v.label)).join('')}</div>` : '')
-    + `<p class="small muted">Add venues under <button type="button" class="inline-link" data-loc="venues">Venues</button> (open one, then “Add to the calendar filter”).</p>`;
+  const p = places();
+  const opt = (kind, g) => `<label class="price-opt" data-name="${esc(venueSearchText(g.label))}"><span>${esc(g.label)} <span class="n">${g.events.length}</span></span><input type="checkbox" name="where" data-kind="${kind}" value="${esc(g.key)}" data-label="${esc(g.label)}"${isChosenPlace(kind, g.key) ? ' checked' : ''}></label>`;
+  // Ticked ones stay listed (to untick) even with nothing coming up.
+  // (each in its own group: an area in Vancouver or around it).
+  const inVancouver = new Set(AREA_CHOICES.vancouver);
+  const fits = { 'where-van': (x) => inVancouver.has(x.key), 'where-around': (x) => !inVancouver.has(x.key), 'where-venues': () => true };
+  const withTicked = (id, kind, groups) => [...groups, ...state.places.filter((x) => x.kind === kind && fits[id](x) && !groups.some((g) => g.key === x.key)).map((x) => ({ key: x.key, label: x.label, events: [] }))];
+  const group = (id, title, kind, groups, extra = '') => {
+    const list = withTicked(id, kind, groups).sort((a, b) => a.label.localeCompare(b.label));
+    const ticked = list.filter((g) => isChosenPlace(kind, g.key)).length;
+    const open = state.openPlaces.has(id);
+    return `<details class="strip where-sec" data-place="${id}"${open ? ' open' : ''}><summary>${title} <span class="muted small">· ${list.length}${ticked ? ` · ${ticked} ticked` : ''}</span></summary><div class="strip-body">`
+      + `${extra}<div class="price-list">${list.map((g) => opt(kind, g)).join('') || '<p class="small muted">None with upcoming events.</p>'}</div></div></details>`;
+  };
+  const search = `<input type="search" id="where-search" placeholder="Find a venue" aria-label="Find a venue to tick" autocomplete="off" value="${esc(state.whereSearch || '')}">`;
+  $('#where-list').innerHTML = group('where-van', 'Vancouver', 'area', p.areas.vancouver)
+    + group('where-around', 'Around Vancouver', 'area', p.areas.around)
+    + group('where-venues', 'Venues', 'venue', p.venue, search);
+  filterWhereVenues();
   const n = state.places.length;
   $('#where-sum').textContent = n ? `· ${n}` : '';
+}
+
+/** Hide the Filter's venues that don't match its search box. */
+function filterWhereVenues() {
+  const q = venueSearchText(state.whereSearch);
+  for (const l of $$('[data-place="where-venues"] .price-opt')) l.hidden = !!q && !l.dataset.name.includes(q);
 }
 
 function showTab(name) {
@@ -1137,7 +1152,8 @@ function saveFilters() {
   const bands = $$('#price-list input:checked').map((i) => i.value);
   state.prices = bands.length === cal.PRICE_BANDS.length ? null : bands;
   store.setPrices(state.prices);
-  const where = $$('#where-list input:checked').map((i) => ({ kind: i.dataset.kind, key: i.value, label: i.dataset.label }));
+  const where = $$('#where-list input:checked').map((i) => ({ kind: i.dataset.kind, key: i.value, label: i.dataset.label }))
+    .filter((p, i, all) => all.findIndex((x) => x.kind === p.kind && x.key === p.key) === i);
   state.places = where;
   store.setPlaces(where);
   render();
@@ -1352,11 +1368,15 @@ function wire() {
     if (g) body.innerHTML = placeBody(kind, g);
   }, true);
   $('#filters').addEventListener('input', (ev) => {
+    if (ev.target.id === 'where-search') {
+      state.whereSearch = ev.target.value;
+      return filterWhereVenues();
+    }
     if (ev.target.id !== 'venue-search') return;
     state.venueSearch = ev.target.value;
     renderVenueList();
   });
-  $('#filters').addEventListener('keydown', (ev) => { if (ev.target.id === 'venue-search' && ev.key === 'Enter') ev.preventDefault(); });
+  $('#filters').addEventListener('keydown', (ev) => { if (/^(venue|where)-search$/.test(ev.target.id) && ev.key === 'Enter') ev.preventDefault(); });
   $('#filters-form').addEventListener('submit', (ev) => {
     if (ev.submitter?.value === 'save') saveFilters();
   });

@@ -23,8 +23,10 @@ same thing, and shown in an installable web app:
   button changes it.
 - **Location** (in the menu): **Venues** and **Neighbourhoods** list upcoming
   events by venue (the busy ones first, with a search) or by neighbourhood.
-  **Filter** has a tick for every area, plus the venues you **Add to the calendar
-  filter**; the calendar then shows only events there until you tap **Show all**. Each event shows its area;
+  **Filter** has ticks for the areas (Vancouver, Around Vancouver) and venues
+  (with a search) that have upcoming events, in foldable groups; **Add to the
+  calendar filter** under Venues ticks one too. The calendar then shows only
+  events there until you tap **Show all**. Each event shows its area;
   **Wrong area?** corrects it on this device or, through a GitHub issue
   ("Area fix: …", saved in `areas.json`), on every device.
 - **Price** (in the menu): free, $10 or less, $10–25, $25–50, $50–100,
