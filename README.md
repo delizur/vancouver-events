@@ -119,6 +119,21 @@ How it's wired:
   needs **Settings → Pages → Source: GitHub Actions**.
 - Without those settings the app works as before: the password screen below.
 
+**Fixes for everyone (suggestions).** Signed in, "Wrong type?", "Wrong area?",
+"Remove…", Restore and "Suggest a feature or change" don't open GitHub any
+more. The owner's (yours: `role = 'owner'` in `profiles`) apply for everyone at
+once ("Save for everyone", "Remove for everyone"); a friend's become
+suggestions ("Save and suggest for everyone") that wait in the owner's
+**Suggestions** tab (menu) with **Approve** / **Reject**. Approved fixes show on
+every device straight away; the nightly collection then saves them in
+`corrections.json`, `areas.json` and `removals.json` (step "Save fixes approved
+in the app", `scripts/save-suggestions.mjs`, through the same scripts the
+GitHub issues used) and marks them saved. Without accounts, the GitHub-issue
+way still works (`.github/workflows/corrections.yml`).
+
+**Theme:** menu → Types → Theme: Automatic (as the phone is set), Light or
+Dark; it follows your account like your other choices.
+
 **Removing someone:** delete them in Supabase (**Authentication → Users**);
 their device is signed out the next time it's online. To be sure they can't
 read the events any more, also change `DATA_PASSWORD` and run Collect events.

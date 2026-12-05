@@ -111,6 +111,35 @@ create table if not exists public.suggestions (
   decided_by uuid references auth.users on delete set null
 );
 create index if not exists suggestions_status on public.suggestions (status, created_at);
+-- Set by the nightly collection once an approved fix is saved in the
+-- repository's correction files (result: what it said, shown to the owner).
+alter table public.suggestions add column if not exists saved_at timestamptz;
+alter table public.suggestions add column if not exists result text;
+
+-- People in the app can't set those, or change what a suggestion says or whose
+-- it is (the owner only decides: status). The collection (no signed-in person) can.
+create or replace function public.suggestions_guard() returns trigger
+language plpgsql security definer set search_path = '' as $$
+begin
+  if auth.uid() is not null then
+    if tg_op = 'INSERT' then
+      new.saved_at := null;
+      new.result := null;
+    else
+      new.saved_at := old.saved_at;
+      new.result := old.result;
+      new.payload := old.payload;
+      new.kind := old.kind;
+      new.user_id := old.user_id;
+      new.note := old.note;
+    end if;
+  end if;
+  return new;
+end $$;
+
+drop trigger if exists suggestions_guard on public.suggestions;
+create trigger suggestions_guard before insert or update on public.suggestions
+  for each row execute function public.suggestions_guard();
 
 alter table public.suggestions enable row level security;
 drop policy if exists "suggestions: read" on public.suggestions;

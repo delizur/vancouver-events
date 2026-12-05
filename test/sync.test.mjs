@@ -64,7 +64,7 @@ test("the store's data as rows and back, unchanged (the real store)", () => {
   realStore.saveMine({ id: 'm-1', title: '[TEST] Dinner', date: '2026-12-10', start: '18:00', type: 'other' });
   const before = { prefs: realStore.getPrefs(), mine: realStore.getMine(), types: realStore.getTypes(), prices: realStore.getPrices(), places: realStore.getPlaces() };
   const rows = localRows(realStore);
-  assert.deepEqual([...rows.keys()].sort(), ['areafix|v:rio', 'like|e:abc', 'mine|m-1', 'remove|title:test karaoke@the cobalt', 'remove|venue:test loud bar', 'setting|places', 'setting|prices', 'setting|types', 'typefix|e:def']);
+  assert.deepEqual([...rows.keys()].sort(), ['areafix|v:rio', 'like|e:abc', 'mine|m-1', 'remove|title:test karaoke@the cobalt', 'remove|venue:test loud bar', 'setting|places', 'setting|prices', 'setting|theme', 'setting|types', 'typefix|e:def']);
   realStore.clearPersonal();
   assert.equal(realStore.getPrefs().liked.length, 0);
   // The database reorders keys inside values: still the same.
@@ -103,7 +103,7 @@ test('two devices: the first sign-in moves the phone\'s likes in; then each sees
   const b = createSync(auth, laptop, { storage: mem() });
   await a.run();
   assert.equal(a.status(), 'saved');
-  assert.equal(server.rows.size, 5, 'like, removal, types, prices, places');
+  assert.equal(server.rows.size, 5, 'like, removal, types, prices, places (the fake store has no theme)');
   await b.run();
   assert.deepEqual([liked(laptop), laptop.getTypes(), laptop.getPrices()], [['e:old'], ['rave', 'film'], ['free']], "a new device gets the account's choices, not its defaults pushed over them");
   // The laptop likes one and unlikes the old one; the phone changes its price choice.

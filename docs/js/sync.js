@@ -47,6 +47,7 @@ export function localRows(s) {
   if (types) add('setting', 'types', { ids: types, known: s.getKnownTypes() || null });
   add('setting', 'prices', { ids: s.getPrices() });
   add('setting', 'places', { list: s.getPlaces() });
+  if (s.getTheme) add('setting', 'theme', { theme: s.getTheme() });
   return rows;
 }
 
@@ -57,6 +58,7 @@ export function applyRows(s, rows) {
   let types = null;
   let prices = null;
   let places = [];
+  let theme = null;
   for (const { kind, key, value } of rows.values()) {
     if (kind === 'like') {
       p.liked.push(key);
@@ -73,12 +75,14 @@ export function applyRows(s, rows) {
     else if (kind === 'setting' && key === 'types' && Array.isArray(value?.ids)) types = value;
     else if (kind === 'setting' && key === 'prices') prices = Array.isArray(value?.ids) ? value.ids : null;
     else if (kind === 'setting' && key === 'places') places = Array.isArray(value?.list) ? value.list : [];
+    else if (kind === 'setting' && key === 'theme') theme = value?.theme || 'auto';
   }
   s.setPrefs(p);
   s.setMineList(mine.sort((a, b) => a.date.localeCompare(b.date) || (a.start || '').localeCompare(b.start || '')));
   if (types) s.setTypes(types.ids, Array.isArray(types.known) ? types.known : null);
   s.setPrices(prices);
   s.setPlaces(places);
+  if (theme && s.setTheme) s.setTheme(theme);
 }
 
 /**

@@ -11,6 +11,10 @@
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="app.css">
+<script>
+  // The theme chosen in the menu, before anything is drawn (no flash of the other one).
+  try { var t = JSON.parse(localStorage.getItem('ve.theme.v1')); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
+</script>
 </head>
 <body>
 <!-- Password screen: shown instead of the app until the password is entered -->
@@ -89,6 +93,7 @@
       <button type="button" role="tab" data-tab="mine">My events</button>
       <button type="button" role="tab" data-tab="hidden">Removed</button>
       <button type="button" role="tab" data-tab="fixed">Fixed</button>
+      <button type="button" role="tab" data-tab="suggestions" hidden>Suggestions</button>
     </div>
 
     <section role="tabpanel" data-panel="types">
@@ -99,6 +104,11 @@
         <button type="button" class="text-btn" id="types-none">Clear</button>
       </div>
       <div id="curate-opts">
+        <div class="theme-row"><span class="small muted">Theme</span><div class="subtabs" role="radiogroup" aria-label="Theme">
+          <button type="button" role="radio" data-theme-opt="auto">Automatic</button>
+          <button type="button" role="radio" data-theme-opt="light">Light</button>
+          <button type="button" role="radio" data-theme-opt="dark">Dark</button>
+        </div></div>
         <label class="type-opt liked-opt"><span id="liked-label">Only show events I liked</span><input type="checkbox" id="only-liked"></label>
         <button type="button" class="text-btn" id="lock-device" hidden>Lock this device (ask for the password again)</button>
         <div class="account-row" id="account-row" hidden><span class="who small muted"></span><span class="spacer"></span><button type="button" class="text-btn" id="sign-out">Sign out</button></div>
@@ -112,7 +122,7 @@
           </div>
         </div></details>
         <details class="strip"><summary>Suggest a feature or change</summary><div class="strip-body">
-          <p class="small muted">Opens a GitHub issue with your text filled in; tap <strong>Submit new issue</strong> there (it’s public). Nothing is changed automatically.</p>
+          <p class="small muted" id="idea-help">Opens a GitHub issue with your text filled in; tap <strong>Submit new issue</strong> there (it’s public). Nothing is changed automatically.</p>
           <label class="sr-only" for="idea-text">Your idea</label>
           <textarea id="idea-text" rows="4" maxlength="2000" placeholder="What would you like added or changed?"></textarea>
           <div class="row gap"><span class="spacer"></span><button type="button" class="primary" data-idea>Open on GitHub</button></div>
@@ -154,6 +164,7 @@
     <section role="tabpanel" data-panel="mine" class="list-panel" hidden></section>
     <section role="tabpanel" data-panel="hidden" class="list-panel" hidden><div id="hidden-list"></div></section>
     <section role="tabpanel" data-panel="fixed" class="list-panel" hidden></section>
+    <section role="tabpanel" data-panel="suggestions" class="list-panel" hidden></section>
 
     <div class="row gap">
       <span class="spacer"></span>

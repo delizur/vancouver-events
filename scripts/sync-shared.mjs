@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // The web app can only load files inside docs/, so the collector's iCal
-// reader and time helpers (lib/ics.mjs, lib/time.mjs) are copied to
-// docs/js/shared/ for importing calendar files in the browser.
+// reader, time helpers and fix rules (lib/ics, time, corrections, dedupe,
+// removals .mjs) are copied to
+// docs/js/shared/ for importing calendar files and showing approved fixes.
 //
 //   node scripts/sync-shared.mjs          write the copies
 //   (test/shared-copies.test.mjs fails if they are out of date)
@@ -11,7 +12,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-export const SHARED = ['ics', 'time'];
+export const SHARED = ['ics', 'time', 'corrections', 'dedupe', 'removals'];
 
 /** The browser copy of lib/<name>.mjs: .js imports, plus a header. */
 export async function sharedCopy(name) {

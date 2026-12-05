@@ -34,8 +34,38 @@
   font: 15px/1.4 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 
+/* Dark: chosen in the menu (Theme), or the phone is dark and Light isn't chosen. */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] {
+  color-scheme: dark;
+    --bg: #121216;
+    --surface: #1b1b21;
+    --surface-2: #25252d;
+    --text: #ececf1;
+    --muted: #a0a0ad;
+    --line: #2f2f39;
+    --accent: #748ffc;
+    --accent-text: #0b0b10;
+    --danger: #ff8787;
+    --today: #748ffc;
+    --now: #ff6b6b;
+    --shadow: 0 8px 30px rgb(0 0 0 / 0.6);
+
+    --t-rave: #b197fc;
+    --t-concert: #74c0fc;
+    --t-market: #ffc078;
+    --t-arts: #f783ac;
+    --t-festival: #ffa94d;
+    --t-stage: #66d9e8;
+    --t-film: #d0bfff;
+    --t-sports: #8ce99a;
+    --t-tours: #faa2c1;
+    --t-trivia: #ffe066;
+    --t-other: #ced4da;
+    --t-mine: #91a7ff;
+}
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #121216;
     --surface: #1b1b21;
     --surface-2: #25252d;
@@ -304,7 +334,8 @@ textarea { resize: vertical; }
 .act:active, .act.pressed { background: var(--surface-2); }
 .act.on { color: #e03131; border-color: color-mix(in srgb, #e03131 40%, transparent); background: color-mix(in srgb, #e03131 10%, var(--surface)); }
 .act.on .icon { fill: currentColor; }
-@media (prefers-color-scheme: dark) { .act.on { color: #ff8787; } }
+:root[data-theme="dark"] .act.on { color: #ff8787; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .act.on { color: #ff8787; } }
 .act-panel { display: grid; gap: 4px; background: var(--surface-2); border-radius: var(--radius); padding: 8px 10px; }
 .act-panel .text-btn { text-align: left; justify-content: flex-start; }
 .act-panel.remove { gap: 10px; }
@@ -450,6 +481,11 @@ a.signin-google { display: grid; place-items: center; text-decoration: none; box
 .lock-card .ok { color: var(--text); font-size: 14px; }
 .lock-card .ok:empty { display: none; }
 .account-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 4px 0; }
+.sugg { display: grid; gap: 4px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.sugg .badge { margin-right: 4px; }
+.subtabs button[aria-checked="true"] { background: var(--surface); color: var(--text); box-shadow: 0 1px 3px rgb(0 0 0 / 0.15); }
+.theme-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 4px 0 8px; }
+.theme-row .subtabs { margin: 0; flex: 1; min-width: 220px; }
 .account-row .who { min-width: 0; overflow-wrap: anywhere; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 

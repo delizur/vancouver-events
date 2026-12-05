@@ -10,7 +10,7 @@ const KEYS = { places: 've.places.v1', prices: 've.prices.v1', types: 've.types.
 const memory = new Map();
 // What's yours (saved in your account when signed in: js/sync.js). A write
 // to any of these tells the listeners, unless it's the sync writing.
-const PERSONAL = ['ve.prefs.v1', 've.myEvents.v1', 've.types.v1', 've.typesKnown.v1', 've.prices.v1', 've.places.v1'];
+const PERSONAL = ['ve.prefs.v1', 've.myEvents.v1', 've.types.v1', 've.typesKnown.v1', 've.prices.v1', 've.places.v1', 've.theme.v1'];
 const listeners = new Set();
 let muted = 0;
 
@@ -323,6 +323,16 @@ export function getPrices() {
 
 export function setPrices(ids) {
   storage.set(KEYS.prices, JSON.stringify(ids));
+}
+
+/** 'auto' (as the phone is set), 'light' or 'dark'. (index.html reads it too, before the page draws.) */
+export function getTheme() {
+  const v = readJson('ve.theme.v1', 'auto');
+  return ['light', 'dark'].includes(v) ? v : 'auto';
+}
+
+export function setTheme(theme) {
+  storage.set('ve.theme.v1', JSON.stringify(['light', 'dark'].includes(theme) ? theme : 'auto'));
 }
 
 /** Areas and venues the calendar is limited to: [{ kind: 'area' | 'venue', key, label }] ([] = everywhere). */

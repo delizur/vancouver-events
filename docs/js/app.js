@@ -13,6 +13,7 @@ import { dataBase, RUN_WORKFLOW_URL, FALLBACK_TYPES, isNative, REPO } from './co
 import { fetchEvents, askPassword, unlockWith, LockedError, isProtected, hasSavedKey, forgetPassword } from './lock.js';
 import { createAuth, loadAuthConfig, explain } from './auth.js';
 import { createSync } from './sync.js';
+import { typePayload, areaPayload, removePayload, describe, applyApproved, createSuggestions } from './suggest.js';
 
 const $ = (s, root = document) => root.querySelector(s);
 const $$ = (s, root = document) => [...root.querySelectorAll(s)];
@@ -49,6 +50,10 @@ const state = {
   venueSearch: '',
   auth: null, // accounts (Supabase), when the site is set up for them
   sync: null, // keeps your likes, removals, fixes, own events and choices in your account
+  suggest: null, // fixes for everyone, with accounts (js/suggest.js)
+  role: null, // 'owner' (approves suggestions) or 'member'
+  approved: [], // approved fixes not yet in the published events
+  pending: 0, // suggestions waiting for the owner
   all: [],
 };
 
@@ -75,6 +80,7 @@ function setData(data) {
     if (fresh.length) state.selected = [...state.selected, ...fresh];
     store.setTypes(state.selected, state.types.map((t) => t.id));
   }
+  if (state.approved.length) applyApproved(data, state.approved, { typeIds: state.types.map((t) => t.id), today: today() });
   if (store.relinkLikes(data?.events || [])) state.prefs = store.getPrefs();
   indexEvents();
 }
@@ -244,6 +250,7 @@ function startSync() {
       state.selected = store.getTypes() ?? state.selected;
       state.prices = store.getPrices();
       state.places = store.getPlaces();
+      applyTheme();
       indexEvents();
       render();
       if ($('#filters').open && !$('#filters').dataset.first) openFilters({ tab: state.menuTab });
@@ -267,6 +274,19 @@ function showAccount() {
   const who = state.auth.current()?.user;
   const words = SYNC_WORDS[state.sync?.status()];
   $('#account-row .who').textContent = `${who?.email ? `Signed in as ${who.email}` : 'Signed in'}${words ? ` · ${words}` : ''}`;
+}
+
+/** The theme chosen in the menu (Automatic follows the phone). */
+function applyTheme() {
+  const t = store.getTheme();
+  if (t === 'auto') delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = t;
+  // The phone's status bar colour.
+  for (const m of $$('meta[name="theme-color"]')) {
+    m.dataset.auto ||= m.content;
+    m.content = t === 'dark' ? '#121216' : t === 'light' ? '#f7f7f8' : m.dataset.auto;
+  }
+  for (const b of $$('[data-theme-opt]')) b.setAttribute('aria-checked', String(b.dataset.themeOpt === t));
 }
 
 // --- routing: #view/date ---------------------------------------------------------
@@ -614,6 +634,7 @@ function openDetail(e) {
     ? `<div class="small muted">You changed the type from ${esc(typeInfo(e._origType).label)}. <button class="link" data-undo-type>Undo</button></div>`
     : e.typeCorrected ? '<div class="small muted">Type corrected by you.</div>' : '';
   const similar = e._similar ? `<div class="small similar-note">${icon('sparkle', { size: 14 })} You might like this: ${esc(e._similar)}</div>` : '';
+  const words = sendWords();
   const typeOptions = state.types.map((ty) => `<option value="${esc(ty.id)}"${ty.id === typeOf(e) ? ' selected' : ''}>${esc(ty.label)}</option>`).join('');
   const actions = e.mine ? '' : `
     <div class="actions">
@@ -630,17 +651,17 @@ function openDetail(e) {
       <label>Why? <select data-rm-reason>${Object.entries(REMOVE_REASONS).map(([id, label]) => `<option value="${id}">${esc(label)}</option>`).join('')}</select></label>
       <label>Details (optional) <input data-rm-note maxlength="200" autocomplete="off" placeholder="What’s wrong, or which event it repeats"></label>
       <p class="small muted" data-rm-help></p>
-      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-rm="here">Remove on this device</button><button class="primary" data-rm="send">Remove and send to GitHub</button></div>
+      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-rm="here">Remove on this device</button><button class="primary" data-rm="send">${words.remove}</button></div>
     </div>
     <div class="act-panel remove" data-panel="area" hidden>
       <label>${e.venue ? `Which area is ${esc(e.venue)} in?` : 'Which area is it in?'} <select data-area>${areaOptions(e)}</select></label>
-      <p class="small muted">${e.venue ? `For every event at ${esc(e.venue)}. ` : ''}<strong>Save</strong> changes it on this device. <strong>Save and send fix</strong> fixes it for every device: it opens GitHub with the fix filled in; tap <strong>Submit new issue</strong> there.</p>
-      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-savearea>Save</button><button class="primary" data-sendarea>Save and send fix</button></div>
+      <p class="small muted">${e.venue ? `For every event at ${esc(e.venue)}. ` : ''}<strong>Save</strong> changes it on this device. ${words.help}</p>
+      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-savearea>Save</button><button class="primary" data-sendarea>${words.fix}</button></div>
     </div>
     <div class="act-panel" data-panel="type" hidden>
       <label>What type is it really? <select data-typefix>${typeOptions}</select></label>
-      <p class="small muted"><strong>Save</strong> changes it on this device. <strong>Save and send fix</strong> also fixes it in the collected events for every device: it opens GitHub with the fix filled in; tap <strong>Submit new issue</strong> there.</p>
-      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-savetype>Save</button><button class="primary" data-sendfix>Save and send fix</button></div>
+      <p class="small muted"><strong>Save</strong> changes it on this device. ${words.help}</p>
+      <div class="row gap" style="flex-wrap:wrap"><span class="spacer"></span><button class="text-btn" data-savetype>Save</button><button class="primary" data-sendfix>${words.fix}</button></div>
     </div>`;
 
   const dlg = $('#detail');
@@ -738,11 +759,15 @@ function curate(ev, dlg) {
   if (rm) {
     const scope = $('[data-rm-scope]', dlg).value;
     const send = rm.dataset.rm === 'send' && scope !== 'venue';
-    if (send) window.open(removeIssueUrl(e, { scope, reason: $('[data-rm-reason]', dlg).value, note: $('[data-rm-note]', dlg).value }), '_blank', 'noopener');
+    const how = { scope, reason: $('[data-rm-reason]', dlg).value, note: $('[data-rm-note]', dlg).value };
     savePrefs(store.hide(scope, key, e));
     dlg.close();
     const what = scope === 'event' ? 'Removed' : scope === 'title' ? 'All dates removed' : `Everything at ${e.venue} removed`;
-    toast(send ? `${what}. Finish sending it on GitHub.` : `${what} on this device. Undo in Menu → Removed.`);
+    if (send) {
+      sendFix('remove', removePayload(e, how), () => removeIssueUrl(e, how), {
+        github: `${what}. Finish sending it on GitHub.`, approved: `${what} for everyone.`, pending: `${what} here, and suggested for everyone.`, failed: `${what} on this device. The suggestion couldn’t be sent (no connection?).`,
+      });
+    } else toast(`${what} on this device. Undo in Menu → Removed.`);
     return true;
   }
   if (btn('[data-undo-area]')) {
@@ -760,9 +785,12 @@ function curate(ev, dlg) {
     }
     const was = state.where.get(e)?.area;
     savePrefs(store.setAreaFix(areaPlace(e), area));
-    if (sendArea) window.open(areaIssueUrl(e, area, was), '_blank', 'noopener');
     openDetail(state.byKey.get(key));
-    toast(sendArea ? 'Saved. Finish sending the fix on GitHub.' : 'Area changed on this device.');
+    if (sendArea) {
+      sendFix('area', areaPayload(e, area, was), () => areaIssueUrl(e, area, was), {
+        github: 'Saved. Finish sending the fix on GitHub.', approved: 'Area fixed for everyone.', pending: 'Changed here, and suggested for everyone.', failed: 'Changed on this device. The suggestion couldn’t be sent (no connection?).',
+      });
+    } else toast('Area changed on this device.');
     return true;
   }
   if (btn('[data-undo-type]')) {
@@ -775,9 +803,12 @@ function curate(ev, dlg) {
   if (save || send) {
     const type = $('[data-typefix]', dlg).value;
     savePrefs(store.setTypeFix(key, type === e._origType ? null : type));
-    if (send) window.open(fixIssueUrl(e, type), '_blank', 'noopener');
     openDetail(state.byKey.get(key));
-    toast(send ? 'Saved. Finish sending the fix on GitHub.' : 'Type changed on this device.');
+    if (send) {
+      sendFix('type', typePayload(e, type), () => fixIssueUrl(e, type), {
+        github: 'Saved. Finish sending the fix on GitHub.', approved: 'Type fixed for everyone.', pending: 'Changed here, and suggested for everyone.', failed: 'Changed on this device. The suggestion couldn’t be sent (no connection?).',
+      });
+    } else toast('Type changed on this device.');
     return true;
   }
   return false;
@@ -803,16 +834,16 @@ function removeHelp(dlg) {
   const venue = $('[data-rm-scope]', dlg).value === 'venue';
   const error = $('[data-rm-reason]', dlg).value !== 'not-interested';
   $('[data-rm="send"]', dlg).disabled = venue;
+  const words = sendWords();
   box.innerHTML = venue ? 'A whole venue is removed on this device only.'
-    : `<strong>Send to GitHub</strong> removes it on every device: it opens GitHub with the details filled in; tap <strong>Submit new issue</strong> there (it’s public).${error ? ' The reply says where the event came from, and the mistake is kept so it can be fixed.' : ''}`;
+    : !state.auth ? `<strong>Send to GitHub</strong> removes it on every device: it opens GitHub with the details filled in; tap <strong>Submit new issue</strong> there (it’s public).${error ? ' The reply says where the event came from, and the mistake is kept so it can be fixed.' : ''}`
+      : state.role === 'owner' ? `<strong>${words.remove}</strong> takes it off every device straight away.${error ? ' The mistake is kept so it can be fixed.' : ''}`
+        : `<strong>${words.remove}</strong> removes it on this device, and asks for it to be removed for everyone.`;
 }
 
 /** A pre-filled GitHub issue that the "Save fixes" workflow turns into a removal (or takes one back). */
 function removeIssueUrl(e, { scope, reason, note = '' }, restore = false) {
-  const data = {
-    id: e.id, title: e.title, date: e.date, endDate: e.endDate || null, start: e.start || null, venue: e.venue || null,
-    urls: (e.sources || []).slice(0, 20).map((s) => s.url), scope: scope === 'title' || scope === 'all' ? 'all' : 'date', reason, note: note.replace(/`/g, "'").trim(),
-  };
+  const data = removePayload(e, { scope, reason, note });
   const what = quiet(`**${e.title}** (${data.scope === 'all' ? 'every date' : e.date})`);
   const body = restore
     ? `Sent from the Vancouver Events app. Tap **Submit new issue**; it's handled automatically and this issue closes itself.\n\nBring back ${what}.`
@@ -829,7 +860,7 @@ function areaOptions(e) {
 
 /** A pre-filled GitHub issue that saves a neighbourhood correction (areas.json). */
 function areaIssueUrl(e, area, was) {
-  const fix = { venue: e.venue || null, title: e.title, date: e.date, area, was: was || null };
+  const fix = areaPayload(e, area, was);
   const where = e.venue ? `everything at **${quiet(e.venue)}**` : `**${quiet(e.title)}** (${e.date})`;
   const body = `Sent from the Vancouver Events app. Tap **Submit new issue**; it's saved automatically and this issue closes itself.\n\nThe area of ${where} should be **${area}**${was && was !== UNKNOWN_AREA ? `, not ${was}` : ''}.\n\n\`\`\`json\n${JSON.stringify(fix, null, 1)}\n\`\`\`\n`;
   return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(`Area fix: ${quiet((e.venue || e.title).slice(0, 80))} → ${area}`)}&body=${encodeURIComponent(body)}`;
@@ -844,11 +875,126 @@ function ideaIssueUrl(text) {
 
 /** A pre-filled GitHub issue that the "Save fixes" workflow turns into a correction. */
 function fixIssueUrl(e, type) {
-  const fix = { title: e.title, url: e.sources?.[0]?.url || null, type, was: e._origType, date: e.date };
+  const fix = typePayload(e, type);
   const label = typeInfo(type).label;
   const body = `Sent from the Vancouver Events app. Tap **Submit new issue**; it's saved automatically and this issue closes itself.\n\n**${quiet(e.title)}** (${e.date}) should be **${label}**, not ${typeInfo(e._origType).label}.\n\n\`\`\`json\n${JSON.stringify(fix, null, 1)}\n\`\`\`\n`;
   const title = `Type fix: ${quiet(e.title.slice(0, 80))} → ${label}`;
   return `https://github.com/${REPO}/issues/new?title=${encodeURIComponent(title)}&body=${encodeURIComponent(body)}`;
+}
+
+// --- fixes for everyone (accounts: suggestions; otherwise a GitHub issue) --------------
+
+/** What the "for everyone" buttons say: without accounts, with, and for the owner. */
+function sendWords() {
+  if (!state.auth) {
+    return { fix: 'Save and send fix', remove: 'Remove and send to GitHub', help: '<strong>Save and send fix</strong> also fixes it for every device: it opens GitHub with the fix filled in; tap <strong>Submit new issue</strong> there.' };
+  }
+  if (state.role === 'owner') return { fix: 'Save for everyone', remove: 'Remove for everyone', help: '<strong>Save for everyone</strong> fixes it on every device straight away.' };
+  return { fix: 'Save and suggest for everyone', remove: 'Remove here and suggest for everyone', help: '<strong>Save and suggest for everyone</strong> also asks for it to be fixed for everyone (once it’s approved).' };
+}
+
+/**
+ * Send a fix for everyone: a suggestion (approved at once for the owner, then
+ * shown everywhere), or without accounts the GitHub issue `issueUrl()` makes.
+ * `said`: what to tell you for each outcome.
+ */
+async function sendFix(kind, payload, issueUrl, said) {
+  if (!state.auth || !state.suggest) {
+    window.open(issueUrl(), '_blank', 'noopener');
+    toast(said.github);
+    return;
+  }
+  const owner = state.role === 'owner';
+  try {
+    await state.suggest.send(kind, payload, { owner });
+  } catch {
+    toast(said.failed);
+    return;
+  }
+  if (owner && ['type', 'area', 'remove'].includes(kind)) {
+    const s = { kind, payload };
+    state.approved.push(s);
+    if (state.data) applyApproved(state.data, [s], { typeIds: state.types.map((t) => t.id), today: today() });
+    indexEvents();
+    render();
+    if ($('#detail').open && $('#detail').dataset.ev && state.byKey.get($('#detail').dataset.ev)) openDetail(state.byKey.get($('#detail').dataset.ev));
+  }
+  toast(owner ? said.approved : said.pending); // after redrawing (the message sits in the open sheet)
+}
+
+/** Signed in: your role, the approved fixes not yet published, and the Suggestions tab. */
+async function startFixes() {
+  state.suggest = createSuggestions(state.auth);
+  try {
+    state.role = await state.suggest.role();
+    localStorage.setItem('ve.role.v1', state.role);
+  } catch {
+    state.role = localStorage.getItem('ve.role.v1') || 'member'; // offline: as last time
+  }
+  try {
+    state.approved = (await state.suggest.approvedFixes()) || [];
+  } catch {
+    state.approved = [];
+  }
+  if (state.approved.length && state.data) {
+    applyApproved(state.data, state.approved, { typeIds: state.types.map((t) => t.id), today: today() });
+    indexEvents();
+    render();
+  }
+  if (state.role === 'owner') countPending();
+}
+
+/** How many suggestions wait for you (the tab's badge). */
+async function countPending() {
+  try {
+    const list = await state.suggest.list({ owner: true });
+    state.pending = list.filter((s) => s.status === 'pending').length;
+  } catch { /* offline: keep the last count */ }
+  if ($('#filters').open) renderLists();
+}
+
+const KIND_LABELS = { type: 'Type', area: 'Area', remove: 'Remove', restore: 'Bring back', idea: 'Idea' };
+
+/** The Suggestions tab: for the owner, everyone's (waiting first) with Approve / Reject; for others, their own. */
+async function renderSuggestions() {
+  const box = $('[data-panel="suggestions"]');
+  if (!state.suggest) {
+    box.innerHTML = '<p class="small muted">Sign in to see suggestions.</p>';
+    return;
+  }
+  const owner = state.role === 'owner';
+  box.innerHTML = '<p class="small muted">Loading…</p>';
+  let list;
+  let names = new Map();
+  try {
+    [list, names] = await Promise.all([state.suggest.list({ owner }), owner ? state.suggest.names() : Promise.resolve(new Map())]);
+  } catch {
+    box.innerHTML = '<p class="small muted">Can’t reach your account right now. Try again when you’re online.</p>';
+    return;
+  }
+  state.pending = owner ? list.filter((s) => s.status === 'pending').length : 0;
+  const typeLabel = (t) => typeInfo(t).label;
+  const when = (iso) => (iso ? new Date(iso).toLocaleDateString('en-CA', { month: 'short', day: 'numeric', timeZone: 'America/Vancouver' }) : '');
+  const statusOf = (s) => (s.status === 'pending' ? 'Waiting for approval'
+    : s.status === 'rejected' ? 'Not accepted'
+      : s.kind === 'idea' ? 'Noted'
+        : s.saved_at ? (/^Not saved/.test(s.result || '') ? 'Approved, but couldn’t be saved' : 'Approved and saved') : 'Approved (saved in tonight’s collection)');
+  const row = (s) => `<div class="sugg">
+      <div><span class="badge">${esc(KIND_LABELS[s.kind] || s.kind)}</span> ${esc(describe(s, { typeLabel, reasons: REMOVE_REASONS }))}</div>
+      <div class="small muted">${owner ? `${esc(names.get(s.user_id) || 'Someone')} · ` : ''}${esc(when(s.created_at))} · ${esc(statusOf(s))}</div>
+      ${s.result && /^Not saved/.test(s.result) ? `<div class="small muted">${esc(s.result.slice(0, 300))}</div>` : ''}
+      ${owner && s.status === 'pending' ? `<div class="row gap"><span class="spacer"></span><button type="button" class="text-btn" data-decide="rejected" data-id="${s.id}">Reject</button><button type="button" class="primary" data-decide="approved" data-id="${s.id}">Approve</button></div>`
+        : !owner && s.status === 'pending' ? `<div class="row gap"><span class="spacer"></span><button type="button" class="text-btn" data-withdraw="${s.id}">Take back</button></div>` : ''}
+    </div>`;
+  const waiting = list.filter((s) => s.status === 'pending');
+  const rest = list.filter((s) => s.status !== 'pending');
+  state.suggestionList = list;
+  box.innerHTML = (owner
+    ? `<h3 class="list-h">Waiting for you <span class="muted">· ${waiting.length}</span></h3>${waiting.map(row).join('') || '<p class="small muted">Nothing waiting.</p>'}`
+      + (rest.length ? `<h3 class="list-h">Decided</h3>${rest.map(row).join('')}` : '')
+    : (list.length ? list.map(row).join('') : '<p class="small muted">You haven’t suggested anything yet. Use “Wrong type?”, “Wrong area?” or “Remove…” on an event.</p>'))
+    + `<p class="small muted">${owner ? 'Approved fixes show for everyone straight away; tonight’s collection saves them for good.' : 'Your suggestions go to the person who runs the app.'}</p>`;
+  renderLists();
 }
 
 function toast(msg) {
@@ -952,7 +1098,9 @@ function filterWhereVenues() {
 }
 
 function showTab(name) {
+  if (name === 'suggestions' && !state.auth) name = 'types';
   state.menuTab = name;
+  if (name === 'suggestions') renderSuggestions();
   for (const b of $$('#menu-tabs [data-tab]')) b.setAttribute('aria-selected', String(b.dataset.tab === name));
   for (const p of $$('#filters [data-panel]')) p.hidden = p.dataset.panel !== name;
 }
@@ -1081,7 +1229,13 @@ function renderLists() {
     mine: mine.length,
     hidden: p.hidden.events.length + p.hidden.titles.length + p.hidden.venues.length + (state.data?.removals?.length || 0),
     fixed: fixed.length + sentFixes.length,
+    suggestions: state.role === 'owner' ? state.pending : 0,
   };
+  $('#menu-tabs [data-tab="suggestions"]').hidden = !state.auth;
+  $('#idea-help').innerHTML = !state.auth ? 'Opens a GitHub issue with your text filled in; tap <strong>Submit new issue</strong> there (it’s public). Nothing is changed automatically.'
+    : state.role === 'owner' ? 'Kept in your Suggestions tab.' : 'Sent to the person who runs the app (in their Suggestions tab).';
+  $('[data-idea]').textContent = state.auth ? 'Send' : 'Open on GitHub';
+  for (const b of $$('[data-theme-opt]')) b.setAttribute('aria-checked', String(b.dataset.themeOpt === store.getTheme()));
   for (const b of $$('#menu-tabs [data-tab]')) {
     b.dataset.label ||= b.textContent.trim();
     const n = counts[b.dataset.tab];
@@ -1117,7 +1271,7 @@ function renderHiddenList() {
     const label = (r) => `${r.title} · ${r.scope === 'all' ? 'every date' : fmtDate(r.date, today())}`;
     parts.push(`<h3 class="list-h">Removed on every device <span class="muted">· ${all.length}</span></h3>`
       + [...all].reverse().map((r) => `<div class="row gap hidden-row"><span>${esc(label(r))} <span class="muted small">${esc(REMOVE_REASONS[r.reason] || '')}</span></span><span class="spacer"></span><button type="button" class="text-btn" data-restore-event="${all.indexOf(r)}">Restore</button></div>`).join('')
-      + '<p class="small muted">Restore opens GitHub; tap <strong>Submit new issue</strong>. The event comes back with the next collection.</p>');
+      + `<p class="small muted">${!state.auth ? 'Restore opens GitHub; tap <strong>Submit new issue</strong>. ' : state.role === 'owner' ? '' : 'Restore asks for it to come back. '}The event comes back with the next collection.</p>`);
   }
   $('#hidden-list').innerHTML = parts.length ? parts.join('')
     : '<p class="small muted">Nothing removed. Use “Remove…” on an event to remove it, every date of it, or everything at its venue.</p>';
@@ -1133,6 +1287,37 @@ function filterAction(ev) {
   const loc = ev.target.closest('[data-loc]');
   if (loc) {
     showLoc(loc.dataset.loc);
+    return true;
+  }
+  const th = ev.target.closest('[data-theme-opt]');
+  if (th) {
+    store.setTheme(th.dataset.themeOpt);
+    applyTheme();
+    return true;
+  }
+  const dec = ev.target.closest('[data-decide]');
+  if (dec) {
+    const s = state.suggestionList?.find((x) => String(x.id) === dec.dataset.id);
+    dec.disabled = true;
+    state.suggest.decide(dec.dataset.id, dec.dataset.decide).then(() => {
+      if (s && dec.dataset.decide === 'approved' && ['type', 'area', 'remove'].includes(s.kind)) {
+        state.approved.push(s);
+        if (state.data) applyApproved(state.data, [s], { typeIds: state.types.map((t) => t.id), today: today() });
+        indexEvents();
+        render();
+      }
+      toast(dec.dataset.decide === 'approved' ? (s?.kind === 'idea' ? 'Noted.' : 'Approved: fixed for everyone.') : 'Rejected.');
+      renderSuggestions();
+    }, () => {
+      dec.disabled = false;
+      toast('Couldn’t reach your account. Try again.');
+    });
+    return true;
+  }
+  const wd = ev.target.closest('[data-withdraw]');
+  if (wd) {
+    wd.disabled = true;
+    state.suggest.withdraw(wd.dataset.withdraw).then(() => renderSuggestions(), () => { wd.disabled = false; toast('Couldn’t reach your account. Try again.'); });
     return true;
   }
   const tog = ev.target.closest('[data-place-toggle]');
@@ -1152,9 +1337,10 @@ function filterAction(ev) {
       box.focus();
       return true;
     }
-    window.open(ideaIssueUrl(text), '_blank', 'noopener');
     box.value = '';
-    toast('Finish sending it on GitHub.');
+    sendFix('idea', { text: text.slice(0, 2000) }, () => ideaIssueUrl(text), {
+      github: 'Finish sending it on GitHub.', approved: 'Idea saved in Suggestions.', pending: 'Sent. Thanks!', failed: 'Couldn’t send it (no connection?). Try again later.',
+    });
     return true;
   }
   if (ev.target.closest('[data-add-mine]')) {
@@ -1183,12 +1369,13 @@ function filterAction(ev) {
   if (back) {
     const r = state.data?.removals?.[Number(back.dataset.restoreEvent)];
     if (r) {
-      window.open(removeIssueUrl(r, r, true), '_blank', 'noopener');
+      sendFix('restore', removePayload(r, r), () => removeIssueUrl(r, r, true), {
+        github: 'Finish restoring it on GitHub.', approved: 'It comes back with tonight’s collection.', pending: 'Asked for it to come back.', failed: 'Couldn’t send it (no connection?). Try again later.',
+      });
       // Not removed on this device either, once it's back.
       if (r.id) store.unhide('events', `e:${r.id}`);
       savePrefs(r.scope === 'all' ? store.unhide('titles', store.titleKey(r)) : store.getPrefs());
       renderLists();
-      toast('Finish restoring it on GitHub.');
     }
     return true;
   }
@@ -1784,6 +1971,7 @@ async function start() {
   // moment for them rather than asking which types you want).
   if (state.auth) {
     const first = startSync();
+    startFixes();
     if (state.selected == null) await Promise.race([first, new Promise((ok) => setTimeout(ok, 5000))]);
   }
   showNotice();

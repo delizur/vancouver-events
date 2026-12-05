@@ -31,6 +31,13 @@ jobs:
       - name: Install OCR (for Instagram listing images)
         run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr > /dev/null
 
+      - name: Save fixes approved in the app
+        run: node scripts/save-suggestions.mjs
+        env:
+          DATA_PASSWORD: ${{ secrets.DATA_PASSWORD }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+
       - name: Collect events
         run: node collect.mjs
         env:
@@ -49,7 +56,7 @@ jobs:
         run: |
           git config user.name "events-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data cache
+          git add docs/data cache corrections.json removals.json areas.json fixtures/type-fixes.json
           if git diff --cached --quiet; then
             echo "No changes."
           else
