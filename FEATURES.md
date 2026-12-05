@@ -7,10 +7,15 @@ still to do (TODO, at the top). Newest first in each section. Updated with every
 
 Features still to add. In progress first, then saved for later.
 
+- [ ] **Accounts for invited friends (in progress, planned 2026-12-05).** Supabase (free plan), sign-in with Google or an emailed link, invite-only (open sign-up off; you invite from the Supabase dashboard). The database and its rules are in `supabase/schema.sql`. Steps:
+  - [ ] **1. Setup (you):** Supabase project, schema, Google sign-in client, Gmail app password for the sign-in emails (Supabase's own only reach its team), your account made the owner, GitHub secrets `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, `SUPABASE_SECRET_KEY`. The publishable key is put into the published page by the workflow (agreed: it's made to be public; the rules protect the data).
+  - [ ] **2. Sign-in and encryption back on:** sign-in screen; the events file encrypted again; its password kept in Supabase (written by the nightly collection from `DATA_PASSWORD`, readable only when signed in), so nobody types it. Removing someone: change `DATA_PASSWORD`.
+  - [ ] **3. Your data in your account:** likes, removals, own events, settings and your own fixes saved per person and the same on every device (kept on the phone too, so it works offline); what's on a phone moves in at first sign-in.
+  - [ ] **4. Suggestions:** friends get **Suggest a fix** (type, area, remove for everyone, ideas); you approve or reject them in the app; your own count as approved. Approved ones show for everyone at once, and the nightly collection saves them to the correction files (git history). Then the GitHub-issue workflows are retired.
+  - [ ] **5. Later: social** (friends' likes, "going", shared lists): profiles and per-person rows are there for it.
 - [ ] **Guilt & Co**: ask them whether their calendar may be read once a day.
 - [ ] **Film festivals in season:** VAFF, the Jewish, Latin American and Mountain film festivals sell through Elevent, whose data service blocks bots, so their own festival pages need a reader each when their programmes are out. DOXA and the Short Film Festival (Eventive) need an API key that isn't ours to use. The Queer Film Festival's robots.txt blocks us.
 - [ ] **Your Bandsintown calendar.** Add the `PRIVATE_ICAL_URL` secret (the app's "Venue calendars" line says "Not set up").
-- [ ] **Turn encryption back on** (`"encrypt": true`) before the Android app.
 - [ ] **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it.
 - [ ] **Claude Haiku for flyers.** Read event flyers the free OCR can't (e.g. vancouverislame), and possibly help sort types. Depends on how well the OCR does.
 - [ ] **Classifier test set.** Growing from your type fixes (fixtures/type-fixes.json); aim for about 150 real events with the right type before deciding on an AI model.
