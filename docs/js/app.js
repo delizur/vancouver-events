@@ -36,11 +36,11 @@ const state = {
   view: 'month',
   date: vancouverNow().date,
   byKey: new Map(),
-  stripOpen: { ongoing: true, series: false, posts: false },
+  stripOpen: { ongoing: false, series: false, posts: false }, // all folded each time the app opens
   moreLists: [],
   prefs: store.getPrefs(), // likes, removed events, type fixes (this device only)
   onlyLiked: false,
-  place: null, // { kind: 'venue' | 'area', key, label }: show only that place (until cleared)
+  places: store.getPlaces(), // [{ kind: 'venue' | 'area', key, label }]: show only these (saved; [] = everywhere)
   where: new Map(), // event -> { venue, area }
   openPlaces: new Set(), // unfolded in the Venues and Areas tabs
   venueSearch: '',
@@ -120,12 +120,14 @@ const areaPlace = (e) => (venueKey(e.venue) ? `v:${venueKey(e.venue)}` : `e:${e.
 /** Is its cheapest ticket in a price band you chose? */
 const priceOk = (e) => !state.prices || state.prices.includes(cal.priceBand(e));
 
-/** Is it at the venue or in the area being shown (always true when none is)? */
+/** Is it at one of the venues or in one of the areas chosen (always true when none is)? */
 function atPlace(e) {
-  if (!state.place) return true;
+  if (!state.places.length) return true;
   const w = state.where.get(e);
-  return (state.place.kind === 'venue' ? w?.venue : w?.area) === state.place.key;
+  return state.places.some((p) => (p.kind === 'venue' ? w?.venue : w?.area) === p.key);
 }
+
+const isChosenPlace = (kind, key) => state.places.some((p) => p.kind === kind && p.key === key);
 
 /** Events to show: collected ones of the chosen types (not hidden), plus all of your own. */
 function visibleEvents() {
@@ -236,7 +238,7 @@ function chip(e, { time = true, range = false, sub = false, date = false } = {})
 function strips(evs, from, to, days = null) {
   const ongoing = cal.ongoingIn(evs, from, to);
   const series = cal.seriesIn(evs, from, to);
-  const posts = state.onlyLiked || state.place ? [] : (state.data?.posts || []).filter((p) => safeUrl(p.url));
+  const posts = state.onlyLiked || state.places.length ? [] : (state.data?.posts || []).filter((p) => safeUrl(p.url));
   if (!ongoing.length && !series.length && !posts.length) return '';
   const t = today();
   const until = (e) => `until ${fmtDate(e.endDate, t, { weekday: false })}`;
@@ -403,8 +405,9 @@ function headerLabel() {
 /** The current view's page. */
 function pageHtml() {
   const evs = visibleEvents();
-  const p = state.place;
-  const bar = p ? `<div class="place-bar">${icon('pin', { size: 16 })}<span>Only: <strong>${esc(p.label)}</strong></span><span class="spacer"></span><button type="button" class="text-btn" data-place-clear>Show all</button></div>` : '';
+  const p = state.places;
+  const names = p.slice(0, 3).map((x) => esc(x.label)).join(', ') + (p.length > 3 ? ` +${p.length - 3} more` : '');
+  const bar = p.length ? `<div class="place-bar">${icon('pin', { size: 16 })}<span>Only: <strong>${names}</strong></span><span class="spacer"></span><button type="button" class="text-btn" data-place-edit>Change</button><button type="button" class="text-btn" data-place-clear>Show all</button></div>` : '';
   return bar + (state.view === 'month' ? renderMonth(evs) : state.view === 'week' ? renderWeek(evs) : renderDay(evs));
 }
 
@@ -775,6 +778,7 @@ function openFilters({ first = false, tab = 'types' } = {}) {
   for (const e of state.data?.events || []) bands[cal.priceBand(e)] = (bands[cal.priceBand(e)] || 0) + 1;
   const prices = new Set(state.prices ?? cal.PRICE_BANDS.map((b) => b.id));
   $('#price-list').innerHTML = cal.PRICE_BANDS.map((b) => `<label class="price-opt"><span>${esc(b.label)} <span class="n">${bands[b.id] || 0}</span></span><input type="checkbox" name="price" value="${b.id}"${prices.has(b.id) ? ' checked' : ''}></label>`).join('');
+  renderWhere();
   $('#filters-intro').hidden = !first;
   $('#curate-opts').hidden = first;
   $('#menu-tabs').hidden = first;
@@ -787,6 +791,25 @@ function openFilters({ first = false, tab = 'types' } = {}) {
   renderLists();
   showTab(first ? 'types' : tab);
   if (!$('#filters').open) $('#filters').showModal();
+}
+
+/** The Types tab's "Where" list: every area, and the venues you picked. */
+function renderWhere() {
+  const counts = {};
+  for (const e of placeEvents()) {
+    const a = state.where.get(e)?.area;
+    if (a) counts[a] = (counts[a] || 0) + 1;
+  }
+  const opt = (kind, key, label) => `<label class="price-opt"><span>${esc(label)} <span class="n">${kind === 'area' ? counts[key] || 0 : ''}</span></span><input type="checkbox" name="where" data-kind="${kind}" value="${esc(key)}" data-label="${esc(label)}"${isChosenPlace(kind, key) ? ' checked' : ''}></label>`;
+  const areas = (list) => list.map((a) => opt('area', a, a)).join('');
+  const venues = state.places.filter((p) => p.kind === 'venue');
+  $('#where-list').innerHTML = `<h4 class="where-h">Vancouver</h4><div class="price-list">${areas(AREA_CHOICES.vancouver)}</div>`
+    + `<h4 class="where-h">Around Vancouver</h4><div class="price-list">${areas(AREA_CHOICES.around)}</div>`
+    + `<h4 class="where-h">Venues</h4>`
+    + (venues.length ? `<div class="price-list">${venues.map((v) => opt('venue', v.key, v.label)).join('')}</div>` : '')
+    + `<p class="small muted">Add venues in the <button type="button" class="inline-link" data-tab="venues">Venues</button> tab (open one, then “Add to the calendar filter”).</p>`;
+  const n = state.places.length;
+  $('#where-sum').textContent = n ? `${n} chosen` : 'everywhere';
 }
 
 function showTab(name) {
@@ -823,19 +846,18 @@ const placeId = (kind, key) => `${kind}:${key}`;
 
 function placeRow(kind, g, sub = '') {
   const id = placeId(kind, g.key);
-  const on = state.place?.kind === kind && state.place.key === g.key;
-  return `<details class="place" data-place="${esc(id)}"${state.openPlaces.has(id) ? ' open' : ''}><summary><span class="place-name">${esc(g.label)}${sub ? `<span class="muted small"> ${esc(sub)}</span>` : ''}</span>${on ? '<span class="badge on">showing</span>' : ''}<span class="badge">${g.events.length}</span></summary>`
+  const on = isChosenPlace(kind, g.key);
+  return `<details class="place" data-place="${esc(id)}"${state.openPlaces.has(id) ? ' open' : ''}><summary><span class="place-name">${esc(g.label)}${sub ? `<span class="muted small"> ${esc(sub)}</span>` : ''}</span>${on ? '<span class="badge on">in filter</span>' : ''}<span class="badge">${g.events.length}</span></summary>`
     + `<div class="place-body">${state.openPlaces.has(id) ? placeBody(kind, g) : ''}</div></details>`;
 }
 
 function placeBody(kind, g) {
   const list = [...g.events].sort(byDate);
-  const on = state.place?.kind === kind && state.place.key === g.key;
+  const on = isChosenPlace(kind, g.key);
   const more = list.length - PLACE_EVENTS;
-  return (on ? '<button type="button" class="text-btn" data-place-clear>Show all on the calendar</button>'
-    : `<button type="button" class="text-btn" data-place-only data-kind="${kind}" data-key-of="${esc(g.key)}" data-label="${esc(g.label)}">${icon('pin', { size: 16 })} Show only this on the calendar</button>`)
+  return `<button type="button" class="text-btn" data-place-toggle data-kind="${kind}" data-key-of="${esc(g.key)}" data-label="${esc(g.label)}">${icon('pin', { size: 16 })} ${on ? 'Remove from the calendar filter' : 'Add to the calendar filter'}</button>`
     + list.slice(0, PLACE_EVENTS).map((e) => `<div class="list-item">${chip(e, { sub: true, date: true })}</div>`).join('')
-    + (more > 0 ? `<p class="small muted">${more} more; show only this on the calendar to see them all.</p>` : '');
+    + (more > 0 ? `<p class="small muted">${more} more; add it to the calendar filter to see them all.</p>` : '');
 }
 
 /** The groups the two tabs list: { venue: [...], area: [...] }. */
@@ -874,12 +896,20 @@ function renderVenueList(all = places().venue) {
 
 const venueSearchText = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f'’.]/g, '').toLowerCase().trim();
 
-/** Show only this place on the calendar (null: everything). */
-function setPlace(place) {
-  state.place = place;
-  if ($('#detail').open) $('#detail').close();
-  if ($('#filters').open) $('#filters').close();
+/** Limit the calendar to these areas and venues ([]: everywhere). Saved on this device. */
+function setPlaces(list) {
+  state.places = list;
+  store.setPlaces(list);
   render();
+  if ($('#filters').open) {
+    renderWhere();
+    renderPlaces();
+  }
+}
+
+/** Add a place to the filter, or take it out. */
+function togglePlace(kind, key, label) {
+  setPlaces(isChosenPlace(kind, key) ? state.places.filter((p) => !(p.kind === kind && p.key === key)) : [...state.places, { kind, key, label }]);
 }
 
 /** The Liked, My events, Removed and Fixed tabs, and the counts on the tabs. */
@@ -961,13 +991,13 @@ function filterAction(ev) {
     showTab(tab.dataset.tab);
     return true;
   }
-  const only = ev.target.closest('[data-place-only]');
-  if (only) {
-    setPlace({ kind: only.dataset.kind, key: only.dataset.keyOf, label: only.dataset.label });
+  const tog = ev.target.closest('[data-place-toggle]');
+  if (tog) {
+    togglePlace(tog.dataset.kind, tog.dataset.keyOf, tog.dataset.label);
     return true;
   }
-  if (ev.target.closest('[data-place-clear]')) {
-    setPlace(null);
+  if (ev.target.closest('[data-where-clear]')) {
+    setPlaces([]);
     return true;
   }
   if (ev.target.closest('[data-idea]')) {
@@ -1093,6 +1123,9 @@ function saveFilters() {
   const bands = $$('#price-list input:checked').map((i) => i.value);
   state.prices = bands.length === cal.PRICE_BANDS.length ? null : bands;
   store.setPrices(state.prices);
+  const where = $$('#where-list input:checked').map((i) => ({ kind: i.dataset.kind, key: i.value, label: i.dataset.label }));
+  state.places = where;
+  store.setPlaces(where);
   render();
 }
 
@@ -1224,7 +1257,12 @@ function wire() {
   $('#main').addEventListener('click', (ev) => {
     const c = ev.target.closest('[data-key]');
     if (c) return openDetail(state.byKey.get(c.dataset.key));
-    if (ev.target.closest('[data-place-clear]')) return setPlace(null);
+    if (ev.target.closest('[data-place-clear]')) return setPlaces([]);
+    if (ev.target.closest('[data-place-edit]')) {
+      openFilters();
+      $('#where-box').open = true;
+      return $('#where-box').scrollIntoView({ block: 'start' });
+    }
     const d = ev.target.closest('[data-day]');
     if (d) return go('day', d.dataset.day);
     const m = ev.target.closest('[data-more]');

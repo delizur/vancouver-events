@@ -22,8 +22,9 @@ same thing, and shown in an installable web app:
   fitness, tours / food & drink, trivia / games, other. The app asks which you want the first time; the filter
   button changes it.
 - **Venues and Areas** (in the menu): upcoming events by venue (the busy ones
-  first, with a search) or by neighbourhood. **Show only this on the calendar**
-  filters every view until you tap **Show all**. Each event shows its area;
+  first, with a search) or by neighbourhood. **Add to the calendar filter** puts
+  it in menu → Types → **Where**, where you can also tick areas; the calendar
+  then shows only events there until you tap **Show all**. Each event shows its area;
   **Wrong area?** corrects it on this device or, through a GitHub issue
   ("Area fix: …", saved in `areas.json`), on every device.
 - **Price filter** (menu → Types): free, $10 or less, $10–25, $25–50, $50–100,

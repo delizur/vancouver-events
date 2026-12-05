@@ -67,6 +67,8 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-12-04 | **Area and venue filter**: menu → Types → **Where**: tick any areas (with counts), and venues added from the Venues tab ("Add to the calendar filter"). The calendar shows events in any of them, remembered on this device; the bar above the calendar has **Change** and **Show all**. Replaces the one-place "Show only this on the calendar". |
+| 2026-12-04 | **Ongoing starts folded** every time the app opens, like Multiple dates and Check post for details. |
 | 2026-12-03 | **Area on every event**, with **Wrong area?**: pick the right one (for every event at that venue). Save on this device, or send it to GitHub for every device. |
 | 2026-12-03 | **Price filter** in the menu's Types tab: Free, $10 or less, $10–25, $25–50, $50–100, over $100, not listed (the cheapest ticket; "free" in the name or "admission is free" counts as free). |
 | 2026-12-03 | **Suggest a feature or change** in the menu: opens a GitHub issue titled "Idea: …" with your text (nothing reads it automatically). |

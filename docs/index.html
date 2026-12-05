@@ -78,6 +78,11 @@
       </div>
       <h3 class="list-h">Price <span class="muted small">(the cheapest ticket)</span></h3>
       <div class="price-list" id="price-list"></div>
+      <details class="strip" id="where-box"><summary>Where <span class="muted small" id="where-sum"></span></summary><div class="strip-body">
+        <p class="small muted">Tick areas or venues to show only events there. Nothing ticked: everywhere.</p>
+        <div id="where-list"></div>
+        <button type="button" class="text-btn" data-where-clear>Clear (everywhere)</button>
+      </div></details>
       <div id="curate-opts">
         <label class="type-opt liked-opt"><span id="liked-label">Only show events I liked</span><input type="checkbox" id="only-liked"></label>
         <button type="button" class="text-btn" id="lock-device" hidden>Lock this device (ask for the password again)</button>

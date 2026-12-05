@@ -4,7 +4,7 @@
 
 import { addDays } from './format.js';
 
-const KEYS = { prices: 've.prices.v1', types: 've.types.v1', known: 've.typesKnown.v1', mine: 've.myEvents.v1', cache: 've.lastData.v1' };
+const KEYS = { places: 've.places.v1', prices: 've.prices.v1', types: 've.types.v1', known: 've.typesKnown.v1', mine: 've.myEvents.v1', cache: 've.lastData.v1' };
 
 const memory = new Map();
 const storage = {
@@ -283,6 +283,16 @@ export function getPrices() {
 
 export function setPrices(ids) {
   storage.set(KEYS.prices, JSON.stringify(ids));
+}
+
+/** Areas and venues the calendar is limited to: [{ kind: 'area' | 'venue', key, label }] ([] = everywhere). */
+export function getPlaces() {
+  const v = readJson(KEYS.places, []);
+  return Array.isArray(v) ? v.filter((p) => p && (p.kind === 'area' || p.kind === 'venue') && typeof p.key === 'string' && p.key) : [];
+}
+
+export function setPlaces(list) {
+  storage.set(KEYS.places, JSON.stringify(list || []));
 }
 
 export function setTypeFix(key, type) {

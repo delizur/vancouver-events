@@ -371,6 +371,8 @@ button.link-btn { border: 0; cursor: pointer; font: inherit; }
 .price-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px; }
 .price-opt { display: flex; align-items: center; gap: 8px; padding: 8px 12px; border-radius: var(--radius); background: var(--surface-2); cursor: pointer; min-height: 44px; }
 .price-opt .n { color: var(--muted); font-size: 13px; }
+.where-h { margin: 10px 0 6px; font-size: 14px; font-weight: 600; }
+.inline-link { background: none; border: 0; padding: 0; font: inherit; color: var(--accent); text-decoration: underline; cursor: pointer; }
 .price-opt input { width: 20px; height: 20px; accent-color: var(--accent); margin: 0 0 0 auto; }
 #idea-text { width: 100%; font: inherit; font-size: 16px; color: var(--text); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 9px 10px; resize: vertical; }
 
