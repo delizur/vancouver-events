@@ -484,7 +484,8 @@ a.signin-google { display: grid; place-items: center; text-decoration: none; box
 .sugg { display: grid; gap: 4px; padding: 10px 0; border-bottom: 1px solid var(--line); }
 .sugg .badge { margin-right: 4px; }
 .subtabs button[aria-checked="true"] { background: var(--surface); color: var(--text); box-shadow: 0 1px 3px rgb(0 0 0 / 0.15); }
-.theme-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; padding: 4px 0 8px; }
+.theme-row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin: 12px 0; padding: 14px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.theme-label { font-weight: 650; font-size: 15px; }
 .theme-row .subtabs { margin: 0; flex: 1; min-width: 220px; }
 .account-row .who { min-width: 0; overflow-wrap: anywhere; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
