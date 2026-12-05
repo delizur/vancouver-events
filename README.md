@@ -29,8 +29,9 @@ same thing, and shown in an installable web app:
   events there until you tap **Show all**. Each event shows its area;
   **Wrong area?** corrects it on this device or, through a GitHub issue
   ("Area fix: …", saved in `areas.json`), on every device.
-- **Price** (in the menu): free, $10 or less, $10–25, $25–50, $50–100,
-  over $100, price not listed.
+- **Price** (in the menu): a slider with two ends and a stop at Free, $10, $25,
+  $50, $100 and $100+ (the cheapest ticket), and a tick for events with no
+  price listed.
 - **Suggest a feature or change** (menu): opens a GitHub issue "Idea: …".
 - **Curate:** on any event, **♥ Like** it, **Remove…** it (just this event,
   every date of it, or everything at that venue), or say it has the **wrong

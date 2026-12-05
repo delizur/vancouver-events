@@ -67,6 +67,8 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-12-05 | **Price is a slider** with two ends and a marked stop for each band (Free, $10, $25, $50, $100, $100+), the choice in words with its number of events ("Free – $50 · 596 events"), a tick for "no price listed", and **Any price**. Replaces the price ticks (and their Select all / Clear). |
+| 2026-12-05 | **Pressed colour on a tap:** buttons and events show the hover colour while a finger is on them (at least briefly, so a quick tap is seen), and lose it when it lifts or the touch becomes a scroll. |
 | 2026-12-05 | **Menu ticks apply straight away** (types, price, location, "only liked", Select all / Clear); **Done** and ✕ just close the menu. |
 | 2026-12-05 | **No stuck highlight after a tap on a phone:** hover colours only apply on devices with a mouse. |
 | 2026-12-05 | **Location tab order: Neighbourhoods, Venues, Filter** (opens on Neighbourhoods; the calendar bar's **Change** opens Filter). |

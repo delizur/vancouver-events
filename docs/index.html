@@ -97,11 +97,20 @@
       </div>
     </section>
     <section role="tabpanel" data-panel="price" hidden>
-      <p class="small muted">Show events by their cheapest ticket.</p>
-      <div class="price-list" id="price-list"></div>
+      <p class="small muted">Show events by their cheapest ticket. Drag either end.</p>
+      <div class="price-range" id="price-range">
+        <p class="price-sum" id="price-sum" aria-live="polite"></p>
+        <div class="pr-track">
+          <div class="pr-fill"></div>
+          <div id="pr-dots"></div>
+          <input type="range" id="price-lo" min="0" max="5" step="1" aria-label="Lowest price">
+          <input type="range" id="price-hi" min="0" max="5" step="1" aria-label="Highest price">
+        </div>
+        <div class="pr-ticks" id="pr-ticks"></div>
+      </div>
+      <label class="price-opt pr-none"><span>Also show events with no price listed <span class="n" id="price-none-n"></span></span><input type="checkbox" id="price-none"></label>
       <div class="row gap">
-        <button type="button" class="text-btn" id="prices-all">Select all</button>
-        <button type="button" class="text-btn" id="prices-none">Clear</button>
+        <button type="button" class="text-btn" id="prices-all">Any price</button>
       </div>
     </section>
     <section role="tabpanel" data-panel="location" hidden>

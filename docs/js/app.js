@@ -775,10 +775,7 @@ function openFilters({ first = false, tab = 'types' } = {}) {
   for (const e of state.data?.events || []) counts[typeOf(e)] = (counts[typeOf(e)] || 0) + 1;
   const chosen = new Set(state.selected ?? state.types.map((t) => t.id));
   $('#type-list').innerHTML = state.types.map((t) => `<label class="type-opt type-${t.id}">${icon(t.icon)}<span>${esc(t.label)} <span class="n">${counts[t.id] || 0}</span></span><input type="checkbox" name="type" value="${esc(t.id)}"${chosen.has(t.id) ? ' checked' : ''}></label>`).join('');
-  const bands = {};
-  for (const e of state.data?.events || []) bands[cal.priceBand(e)] = (bands[cal.priceBand(e)] || 0) + 1;
-  const prices = new Set(state.prices ?? cal.PRICE_BANDS.map((b) => b.id));
-  $('#price-list').innerHTML = cal.PRICE_BANDS.map((b) => `<label class="price-opt"><span>${esc(b.label)} <span class="n">${bands[b.id] || 0}</span></span><input type="checkbox" name="price" value="${b.id}"${prices.has(b.id) ? ' checked' : ''}></label>`).join('');
+  renderPriceRange();
   renderWhere();
   $('#filters-intro').hidden = !first;
   $('#curate-opts').hidden = first;
@@ -1149,8 +1146,7 @@ function saveFilters() {
   const ids = $$('#type-list input:checked').map((i) => i.value);
   state.selected = ids;
   store.setTypes(ids, state.types.map((t) => t.id));
-  const bands = $$('#price-list input:checked').map((i) => i.value);
-  state.prices = bands.length === cal.PRICE_BANDS.length ? null : bands;
+  state.prices = readPrices();
   store.setPrices(state.prices);
   const where = $$('#where-list input:checked').map((i) => ({ kind: i.dataset.kind, key: i.value, label: i.dataset.label }))
     .filter((p, i, all) => all.findIndex((x) => x.kind === p.kind && x.key === p.key) === i);
@@ -1159,9 +1155,70 @@ function saveFilters() {
   render();
 }
 
+// --- price slider ---------------------------------------------------------------------
+
+/** The slider's stops, cheapest first ('none', no price listed, is a tick of its own). */
+const PRICE_STOPS = cal.PRICE_BANDS.filter((b) => b.id !== 'none').map((b) => b.id);
+const STOP_LABELS = ['Free', '$10', '$25', '$50', '$100', '$100+'];
+const STOP_AMOUNT = [0, 10, 25, 50, 100];
+
+/** Events per price band (every collected event). */
+function priceCounts() {
+  const n = {};
+  for (const e of state.data?.events || []) n[cal.priceBand(e)] = (n[cal.priceBand(e)] || 0) + 1;
+  return n;
+}
+
+/** Where along the slider stop i is (its thumb is 28px wide). */
+const stopAt = (i) => `calc(14px + ${i / (PRICE_STOPS.length - 1)} * (100% - 28px))`;
+
+/** Set the slider from the saved choice. */
+function renderPriceRange() {
+  const chosen = state.prices ?? cal.PRICE_BANDS.map((b) => b.id);
+  const idx = PRICE_STOPS.map((id, i) => (chosen.includes(id) ? i : -1)).filter((i) => i >= 0);
+  $('#price-lo').value = idx.length ? Math.min(...idx) : 0;
+  $('#price-hi').value = idx.length ? Math.max(...idx) : PRICE_STOPS.length - 1;
+  $('#price-none').checked = chosen.includes('none');
+  $('#pr-ticks').innerHTML = STOP_LABELS.map((l, i) => `<span style="left:${stopAt(i)}">${l}</span>`).join('');
+  $('#pr-dots').innerHTML = STOP_LABELS.map((l, i) => `<i style="left:${stopAt(i)}"></i>`).join('');
+  $('#price-none-n').textContent = priceCounts().none || 0;
+  showPriceRange();
+}
+
+/** The fill between the two ends, and what they mean in words. */
+function showPriceRange() {
+  const lo = Number($('#price-lo').value);
+  const hi = Number($('#price-hi').value);
+  const last = PRICE_STOPS.length - 1;
+  $('.pr-fill').style.left = stopAt(lo);
+  $('.pr-fill').style.width = `calc(${(hi - lo) / last} * (100% - 28px))`;
+  for (const d of $$('#pr-dots i')) d.classList.toggle('on', $$('#pr-dots i').indexOf(d) >= lo && $$('#pr-dots i').indexOf(d) <= hi);
+  // When both ends meet at the right, the lower one goes on top so it can be dragged back.
+  $('#price-lo').style.zIndex = lo >= last / 2 ? 3 : 2;
+  let text;
+  if (lo === 0 && hi === last) text = 'Any price';
+  else if (lo === hi) text = cal.PRICE_BANDS[lo].label;
+  else if (lo === 0) text = `Free – $${STOP_AMOUNT[hi]}`;
+  else if (hi === last) text = lo === 1 ? 'Any paid price' : `$${STOP_AMOUNT[lo - 1]} and up`;
+  else text = lo === 1 ? `Up to $${STOP_AMOUNT[hi]} (not free)` : `$${STOP_AMOUNT[lo - 1]} – $${STOP_AMOUNT[hi]}`;
+  const n = priceCounts();
+  const count = PRICE_STOPS.slice(lo, hi + 1).reduce((s, id) => s + (n[id] || 0), 0) + ($('#price-none').checked ? n.none || 0 : 0);
+  $('#price-sum').innerHTML = `<strong>${esc(text)}</strong> <span class="muted">· ${count} events${$('#price-none').checked ? ', incl. no price listed' : ''}</span>`;
+}
+
+/** The price bands the slider and the "no price listed" tick choose (null: all). */
+function readPrices() {
+  const lo = Number($('#price-lo').value);
+  const hi = Number($('#price-hi').value);
+  const ids = PRICE_STOPS.slice(Math.min(lo, hi), Math.max(lo, hi) + 1);
+  if ($('#price-none').checked) ids.push('none');
+  return ids.length === cal.PRICE_BANDS.length ? null : ids;
+}
+
 /** A tick changed in the menu: apply it now, and update the Location tab's counts. */
 function applyFilters() {
   saveFilters();
+  showPriceRange();
   renderWhere();
   renderPlaces();
 }
@@ -1404,11 +1461,40 @@ function wire() {
   };
   $('#types-all').onclick = tickAll('#type-list', true);
   $('#types-none').onclick = tickAll('#type-list', false);
-  $('#prices-all').onclick = tickAll('#price-list', true);
-  $('#prices-none').onclick = tickAll('#price-list', false);
-  $('#filters').addEventListener('change', (ev) => {
-    if (ev.target.matches('#type-list input, #price-list input, #where-list input, #only-liked')) applyFilters();
+  $('#prices-all').onclick = () => {
+    $('#price-lo').value = 0;
+    $('#price-hi').value = PRICE_STOPS.length - 1;
+    $('#price-none').checked = true;
+    showPriceRange();
+    applyFilters();
+  };
+  // The ends can't cross: dragging one past the other stops at it.
+  $('#filters').addEventListener('input', (ev) => {
+    if (ev.target.id !== 'price-lo' && ev.target.id !== 'price-hi') return;
+    const lo = $('#price-lo');
+    const hi = $('#price-hi');
+    if (Number(lo.value) > Number(hi.value)) ev.target.value = ev.target === lo ? hi.value : lo.value;
+    showPriceRange();
   });
+  $('#filters').addEventListener('change', (ev) => {
+    if (ev.target.matches('#type-list input, #price-range input, #price-none, #where-list input, #only-liked')) applyFilters();
+  });
+  // A tap shows the pressed colour until the finger lifts (at least briefly, so a
+  // quick tap is seen), and not when the touch turns into a scroll.
+  document.addEventListener('pointerdown', (ev) => {
+    if (ev.pointerType === 'mouse') return;
+    const el = ev.target.closest('.icon-btn, .text-btn, .chip, .ad-more, .link-btn, .act, .post, .zoom button');
+    if (!el) return;
+    el.classList.add('pressed');
+    const t0 = Date.now();
+    const off = () => {
+      document.removeEventListener('pointerup', off);
+      document.removeEventListener('pointercancel', off);
+      setTimeout(() => el.classList.remove('pressed'), Math.max(0, 150 - (Date.now() - t0)));
+    };
+    document.addEventListener('pointerup', off);
+    document.addEventListener('pointercancel', off);
+  }, { passive: true });
   $('#add-form').addEventListener('submit', submitAdd);
   $('#lock-device').onclick = () => {
     forgetPassword();
