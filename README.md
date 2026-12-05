@@ -21,8 +21,8 @@ same thing, and shown in an installable web app:
   workshops, festival / community, comedy / theatre, film / movies, sports /
   fitness, tours / food & drink, trivia / games, other. The app asks which you want the first time; the filter
   button changes it.
-- **Location** (in the menu): **Neighbourhoods** and **Venues** list upcoming
-  events by neighbourhood or by venue (the busy ones first, with a search).
+- **Location** (in the menu): **Venues** and **Neighbourhoods** list upcoming
+  events by venue (the busy ones first, with a search) or by neighbourhood.
   **Filter** has ticks for the areas (Vancouver, Around Vancouver) and venues
   (with a search) that have upcoming events, in foldable groups; **Add to the
   calendar filter** under Venues ticks one too. The calendar then shows only

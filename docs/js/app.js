@@ -43,7 +43,7 @@ const state = {
   places: store.getPlaces(), // [{ kind: 'venue' | 'area', key, label }]: show only these (saved; [] = everywhere)
   where: new Map(), // event -> { venue, area }
   openPlaces: new Set(), // unfolded in the Location tab's Venues and Neighbourhoods
-  locTab: 'areas', // the Location tab's part shown (Neighbourhoods first)
+  locTab: 'filter', // the Location tab's part shown (Filter first)
   venueSearch: '',
   all: [],
 };

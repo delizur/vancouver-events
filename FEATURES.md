@@ -71,7 +71,7 @@ Features still to add. In progress first, then saved for later.
 | 2026-12-05 | **Pressed colour on a tap:** buttons and events show the hover colour while a finger is on them (at least briefly, so a quick tap is seen), and lose it when it lifts or the touch becomes a scroll. |
 | 2026-12-05 | **Menu ticks apply straight away** (types, price, location, "only liked", Select all / Clear); **Done** and ✕ just close the menu. |
 | 2026-12-05 | **No stuck highlight after a tap on a phone:** hover colours only apply on devices with a mouse. |
-| 2026-12-05 | **Location tab order: Neighbourhoods, Venues, Filter** (opens on Neighbourhoods; the calendar bar's **Change** opens Filter). |
+| 2026-12-05 | **Location tab order: Filter, Venues, Neighbourhoods** (opens on Filter). Briefly Neighbourhoods first; changed back. |
 | 2026-12-05 | **Location → Filter lists only places with upcoming events** (of the types and prices chosen; ticked ones stay to untick), in three foldable groups: Vancouver, Around Vancouver, and Venues (every venue, with a search). |
 | 2026-12-04 | **Menu tabs: Types, Price, Location**, then Liked, My events, Removed, Fixed. **Price** has Select all and Clear. **Location** has Filter (the area and venue ticks), Venues and Neighbourhoods; the bar's **Change** opens its Filter. |
 | 2026-12-04 | **Area and venue filter**: menu → Types → **Where**: tick any areas (with counts), and venues added from the Venues tab ("Add to the calendar filter"). The calendar shows events in any of them, remembered on this device; the bar above the calendar has **Change** and **Show all**. Replaces the one-place "Show only this on the calendar". |
