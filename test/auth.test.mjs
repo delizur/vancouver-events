@@ -6,7 +6,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createAuth, claims, explain } from '../docs/js/auth.js';
-import { publishDataPassword } from '../lib/supabase.mjs';
+import { publishDataPassword, projectUrl } from '../lib/supabase.mjs';
 import { supabaseConfig } from '../scripts/write-supabase-config.mjs';
 
 const URL_ = 'https://testproject.supabase.co';
@@ -117,6 +117,16 @@ test('the collector keeps the password in Supabase (secret key only to Supabase)
   assert.equal((await publishDataPassword({ ...env, SUPABASE_SECRET_KEY: 'sb_publishable_X' }, fetch)).ok, false);
   const msg = (await publishDataPassword(env, async () => { throw new Error('boom'); })).message;
   assert.ok(!msg.includes('sb_secret') && !msg.includes('test-password'), 'nothing secret in the log');
+});
+
+test('the Project URL is read however it was pasted, and a wrong one is explained without repeating it', () => {
+  for (const raw of ['https://testproject.supabase.co', ' https://TestProject.supabase.co/ ', 'https://testproject.supabase.co/rest/v1/', 'testproject.supabase.co', '"https://testproject.supabase.co"', 'https://supabase.com/dashboard/project/testproject/settings/api']) {
+    assert.equal(projectUrl(raw).url, URL_, raw);
+  }
+  assert.match(projectUrl('sb_publishable_ABC').error, /holds a key/);
+  assert.match(projectUrl('https://example.com').error, /doesn’t mention supabase/);
+  assert.ok(!projectUrl('https://example.com/private').error.includes('example.com'), 'the value is not repeated in the log');
+  assert.equal(supabaseConfig({ SUPABASE_URL: 'https://testproject.supabase.co/rest/v1/', SUPABASE_PUBLISHABLE_KEY: KEY }).error, undefined);
 });
 
 test('publishing adds the publishable key, refuses a secret one, and never commits it', () => {

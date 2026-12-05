@@ -9,13 +9,14 @@
 
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
+import { projectUrl } from '../lib/supabase.mjs';
 
 /** { text } for the file, or { error }. */
 export function supabaseConfig(env) {
-  const url = String(env.SUPABASE_URL || '').trim().replace(/\/+$/, '');
   const key = String(env.SUPABASE_PUBLISHABLE_KEY || '').trim();
-  if (!url && !key) return { error: 'SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY are not set: the app keeps its password screen' };
-  if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url)) return { error: 'SUPABASE_URL should look like https://abcdefgh.supabase.co' };
+  if (!String(env.SUPABASE_URL || '').trim() && !key) return { error: 'SUPABASE_URL and SUPABASE_PUBLISHABLE_KEY are not set: the app keeps its password screen' };
+  const { url, error } = projectUrl(env.SUPABASE_URL);
+  if (error) return { error };
   if (/^sb_secret_/.test(key) || /service_role/.test(key)) return { error: 'SUPABASE_PUBLISHABLE_KEY holds a SECRET key. It must never be in the web page: put the publishable one (sb_publishable_…) there' };
   if (!/^sb_publishable_[A-Za-z0-9_-]+$/.test(key)) return { error: 'SUPABASE_PUBLISHABLE_KEY should start with sb_publishable_' };
   return { text: `// Written while publishing (scripts/write-supabase-config.mjs). Not in the repository.\nexport const SUPABASE = ${JSON.stringify({ url, key })};\n` };
