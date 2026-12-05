@@ -1,50 +1,15 @@
 {
  "id": "venues",
  "name": "Venue websites",
- "lastAttempt": "2026-12-04T19:07:36.878Z",
- "lastSuccess": "2026-12-04T19:07:36.878Z",
+ "lastAttempt": "2026-12-05T18:48:16.295Z",
+ "lastSuccess": "2026-12-05T18:48:16.295Z",
  "status": "ok",
- "count": 947,
- "message": "Vogue Theatre 66, Biltmore Cabaret 28, Hollywood Theatre 50, Fox Cabaret 41, The Cobalt 16, Malkin Bowl 4, Rickshaw Theatre 43, Rio Theatre 56, Vancouver Civic Theatres 95, VIFF 106, The Cinematheque 72, Roundhouse 30, Evergreen Cultural Centre 118, The Dirty Apron 59, Vancouver Farmers Markets 25, MakerLabs 99, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
+ "count": 940,
+ "message": "Vogue Theatre 65, Biltmore Cabaret 28, Hollywood Theatre 49, Fox Cabaret 39, The Cobalt 15, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 54, Vancouver Civic Theatres 96, VIFF 106, The Cinematheque 72, Roundhouse 29, Evergreen Cultural Centre 119, The Dirty Apron 59, Vancouver Farmers Markets 25, MakerLabs 99, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
  "skipped": {
   "closure": 1
  },
  "events": [
-  {
-   "id": "872b2cc759c43392",
-   "title": "Choir! Choir! Choir! Un-Silent Night",
-   "type": "concert",
-   "date": "2026-12-04",
-   "start": "20:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vogue Theatre",
-   "address": "918 Granville St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "MRG Live presents\nAll ages",
-   "image": "https://assets.nuwebgroup.com/public/media/production/4891597/conversions/G03NGfGIWKp1vXVZ-thumb.jpg",
-   "sources": [
-    {
-     "name": "Vogue Theatre",
-     "url": "https://admitone.com/events/choir-choir-choir-vancouver-161816"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music",
-    "concert"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
   {
    "id": "f4ae6170affb1795",
    "title": "Strawberry Guy",
@@ -3272,40 +3237,6 @@
    "_src": "venues"
   },
   {
-   "id": "cbad4bbb8c59a034",
-   "title": "Home By Midnight Christmas Party",
-   "type": "rave",
-   "date": "2026-12-04",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Hollywood Theatre",
-   "address": "3123 W Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "19:00",
-   "description": "Home by Midnight\nHome By Midnight Christmas Party\nHome By Midnight’s Office Christmas Party is coming to the legendary Hollywood Theatre! Come in your best business casual and leave with your tie knotted around your head.\n\nBigger crowd, killer beats from DJ Why So Serious (spinning the hottest pop, hip-hop, and R&B that keeps the floor packed and the energy high!) and a special appearance by the one and only Dust Cwaine.\n\nCome solo, bring your crew, dress to move, and get ready to hit the dance floor with the city’s best party for early-risers! No late nights, just pure joy, connection, and nonstop dancing before midnight.\n\nWe are thrilled to be able to offer group bookings for this event. Limited tables for 4 and 6 are available, and groups of 10 or more receive a special price.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Hollywood Theatre",
-     "url": "https://www.hollywoodtheatre.ca/events/home-by-midnight-christmas-party"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "7503aa621da783bc",
    "title": "John Craigie",
    "type": "concert",
@@ -4972,70 +4903,6 @@
    "_src": "venues"
   },
   {
-   "id": "4beee422038ce591",
-   "title": "The Big Christmas Roast",
-   "type": "stage",
-   "date": "2026-12-04",
-   "start": "19:00",
-   "end": "22:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Fox Cabaret",
-   "address": "2321 Main St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Get ready for a holiday night filled with big laughs, bold jokes, and a little festive disrespect! The Big Christmas Roast brings together Indigenous comedians for a hilarious evening of sharp observations, playful jabs, and unapologetic roasting. With plenty of holiday spirits, these comedians are putting each other on the naughty list and leaving nothing off the table.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Fox Cabaret",
-     "url": "https://www.foxcabaret.com/monthly-calendar-list/2026/dec/indigegirlxmas"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "23836c17126b9693",
-   "title": "Cheap Thrills Dance Party",
-   "type": "rave",
-   "date": "2026-12-04",
-   "start": "22:30",
-   "end": "02:00",
-   "endDate": "2026-12-05",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Fox Cabaret",
-   "address": "2321 Main St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "First Friday of every month. 90s to now hits. Cheap cover. Cheap drinks. Cheap Thrills!",
-   "image": null,
-   "sources": [
-    {
-     "name": "Fox Cabaret",
-     "url": "https://www.foxcabaret.com/monthly-calendar-list/2026/cheapthrillsjan-hpkhs-5wpj6-celzm-dlcn8-ancnw-hx9nh-nhsrg-xgln2-zlabl-56b65-xx7tx-9scex"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "ad778aacebdbb280",
    "title": "The Zozzled Hepcats with The Grouches & Cursed Cabaret",
    "type": "stage",
@@ -6284,40 +6151,6 @@
    "_src": "venues"
   },
   {
-   "id": "bf1ec4d2b7107e7c",
-   "title": "DISPÖSAL w/ GUESTS",
-   "type": "concert",
-   "date": "2026-12-04",
-   "start": "20:00",
-   "end": "23:59",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Cobalt",
-   "address": "917 Main St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": null,
-   "image": null,
-   "sources": [
-    {
-     "name": "The Cobalt",
-     "url": "https://www.thecobalt.ca/calendar/dispsal-w-guests"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "d147e6d76555c9aa",
    "title": "GROOVY SH*T - Volume 1",
    "type": "concert",
@@ -6953,40 +6786,6 @@
     {
      "name": "Malkin Bowl",
      "url": "https://www.malkinbowl.com/upcoming/2027/09/23-tds"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "live music"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "fff465fe283b377d",
-   "title": "Guilt Trip",
-   "type": "concert",
-   "date": "2026-12-04",
-   "start": "18:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rickshaw Theatre",
-   "address": "254 E Hastings St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "18:00",
-   "description": "The Rickshaw presents\n\nWith Gates to Hell, Mauled, Narrow Path\n\n$30 +S/C adv · +19 (with 2 pieces of govt issued ID)\n\nFrom Manchester, UK Guilt Trip are bringing their thrashy hybrid of hardcore and metal to the Rickshaw for an unforgettable night of earth-splitting, throat-slashing music this December with US bands Gates to Hell and Mauled and Okanagan Valley band Narrow Path!",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rickshaw Theatre",
-     "url": "https://rickshawtheatre.com/show_listings/guilt-trip/"
     }
    ],
    "lat": null,
@@ -8426,72 +8225,6 @@
    "_src": "venues"
   },
   {
-   "id": "cb6e7799ea30c3d3",
-   "title": "Alistair Ogden",
-   "type": "stage",
-   "date": "2026-12-04",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": "18:00",
-   "description": "Sold out\n\nHello! It's me (Alistair)! Vancouver's hometown boy returning to an iconic East Van theatre for my biggest stand up comedy show yet. Don't miss it.\n\nOne of Canada’s rising stand-up comedy stars, Alistair Ogden first came to prominence when he won CBC’s Next Up Competition in 2019. since then, he’s taped televised sets at the Halifax Comedy Festival and Just For Laughs Vancouver, featured on a Just For Laughs Originals Comedy album, appeared at both Just For Laughs Toronto and Toronto Sketchfest, and gained over 8 million views across instagram and tiktok. He now produces and performs with Don’t Tell Comedy in Toronto and can be seen at comedy clubs across the country.\n\nSetting the vibe before the main event is fellow home-grown Vancouver comedian Jess Lupini.\n\nFriday, December 4 SOLD OUT\n\nDoors 6:00 pm | Event: 7:00 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/event/alistair-ogden/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "c2198255590d2537",
-   "title": "Bad Santa",
-   "type": "film",
-   "date": "2026-12-04",
-   "start": "23:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Rio Theatre",
-   "address": "1660 E Broadway, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "\"F**k me, Santa! F**k me, Santa! F**k me, Santa!\"\n\nMake merry-merry with seriously fun Friday Late Night Movie screening of the seriously hi-la-rious ho-ho-holiday classic BAD SANTA.\n\nBilly Bob Thornton has never been better than as the grumpy, alcoholic con-man mall Santa (who, underneath it all actually does have a heart of gold) in the wickedly dark seasonal favourite BAD SANTA. Directed by Terry Zwigoff (GHOST WORLD, CRUMB), the film also stars the late, great Bernie Mac and Lauren Graham.\n\nBAD SANTA (Terry Zwigoff, 2003 / 91 mins / 18A) A miserable conman and his partner pose as Santa and his Little Helper to rob department stores on Christmas Eve. But they run into problems when the conman befriends a troubled kid, and the security boss discovers the plot.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Rio Theatre",
-     "url": "https://riotheatre.ca/movie/bad-santa/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
    "id": "9ef3676fcf07c4a9",
    "title": "Let It Be Done: The Fiat Echoes Still",
    "type": "stage",
@@ -9565,7 +9298,7 @@
    "status": null,
    "timeNote": null,
    "doors": "18:00",
-   "description": "Jordan Jensen is a stand-up comedian and actor whose critically acclaimed hour long comedy special, TAKE ME WITH YOU, debuted on Netflix and was praised by Decider as “a winning comedy debut that takes on femininity standards”.\n\nJordan is currently on tour, selling out venues and adding shows by popular demand. She has amassed nearly 2 million followers across her social media platforms and has over 2.5 million views on her YouTube special. Jordan has built a strong digital following alongside her podcasts — co-hosting “Bein’ Ian with Jordan” and hosting her own, \"RIP Jordan Jensen.\"\n\nJordan can be seen in Bradley Cooper's feature IS THIS THING ON? for Searchlight starring Will Arnett and was recently a staff writer on Season 2 of Tom Segura’s Netflix series BAD THOUGHTS. In 2025, Jordan was spotlighted in Deadline's \"The Future Of Funny: 15 Comedians Ready To Break Out In 2025\", following her earlier recognition in Vulture’s “Comedians You Should and Will Know”. She has appeared on The Late Late Show with James Corden, Comedy Central Features, Don’t Tell Comedy, Vice’s Super Maximum Retro Show with Chris Distefano and voiced the lead character in Adult Swim's \"The Elephant\". In 2021, she became the first female comic to win NY’s Funniest Stand-Up Award at the New York Comedy Festival\n\nThursday, January 8\n\nDoors 6:00 pm | Show 7:00 pm *Start times are subject to change. Please arrive on time.\n\nTickets HERE",
+   "description": "Jordan Jensen is a stand-up comedian and actor whose critically acclaimed hour long comedy special, TAKE ME WITH YOU, debuted on Netflix and was praised by Decider as “a winning comedy debut that takes on femininity standards”.\n\nJordan is currently on tour, selling out venues and adding shows by popular demand. She has amassed nearly 2 million followers across her social media platforms and has over 2.5 million views on her YouTube special. Jordan has built a strong digital following alongside her podcasts — co-hosting “Bein’ Ian with Jordan” and hosting her own, \"RIP Jordan Jensen.\"\n\nJordan can be seen in Bradley Cooper's feature IS THIS THING ON? for Searchlight starring Will Arnett and was recently a staff writer on Season 2 of Tom Segura’s Netflix series BAD THOUGHTS. In 2025, Jordan was spotlighted in Deadline's \"The Future Of Funny: 15 Comedians Ready To Break Out In 2025\", following her earlier recognition in Vulture’s “Comedians You Should and Will Know”. She has appeared on The Late Late Show with James Corden, Comedy Central Features, Don’t Tell Comedy, Vice’s Super Maximum Retro Show with Chris Distefano and voiced the lead character in Adult Swim's \"The Elephant\". In 2021, she became the first female comic to win NY’s Funniest Stand-Up Award at the New York Comedy Festival\n\nThursday, January 8\n\nDoors 6:00 pm | Show 7:00 pm *Start times are subject to change. Please arrive on time.\n\nTickets HERE\n\nThis is a venue upgrade and all tickets for the original venue will be honoured for this show.",
    "image": null,
    "sources": [
     {
@@ -9757,7 +9490,7 @@
    "status": null,
    "timeNote": null,
    "doors": "17:15",
-   "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nDoors 5:15 pm l Movie 6:00 pm *Start times subject to change. Please arrive on time\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance.",
+   "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nFollowing the screening of Just Our Heart, stay for a discussion touching on the films themes, with Dennis McKenna and other guests TBD\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nFeaturing a Post-Show Q&A\n\nDoors 5:15 pm l Movie 6:00 pm *Start times subject to change. Please arrive on time\n\nPanel: 7:45 – 8:45 PM\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance.",
    "image": null,
    "sources": [
     {
@@ -10252,40 +9985,6 @@
    "_hints": [
     "VCT Presents",
     "Film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "7f74bb0bfeb4a760",
-   "title": "VSO: Philip Glass & The Firebird",
-   "type": "concert",
-   "date": "2026-12-04",
-   "start": "19:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Orpheum",
-   "address": "601 Smithe St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Anne Akiko Meyers returns to the VSO for the BC première of Philip Glass’s mesmerizing First Violin Concerto.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Vancouver Civic Theatres",
-     "url": "https://vancouvercivictheatres.com/events/vso-musically-speaking-philip-glass-the-firebird-dec-4-2026/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Classical"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -10902,6 +10601,40 @@
    "lon": null,
    "_hints": [
     "Classical"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "0ff327aa93be0129",
+   "title": "Miami Nights",
+   "type": "stage",
+   "date": "2026-12-12",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-13",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "ANNEX",
+   "address": "823 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "The way you move goes on a girls trip to Miami! And you're invited to come with us! What could happen when 30 woman take Miami?! From chaos, lust, liberation, romance heartbreak and hours on the dance floor.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/the-way-you-move-miami-nights-dec-12-13-2026/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Dance"
    ],
    "_typeFixed": false,
    "_src": "venues"
@@ -13488,29 +13221,63 @@
    "_src": "venues"
   },
   {
-   "id": "6213f91587f972fa",
-   "title": "In Waves",
+   "id": "8b12f974713a1a43",
+   "title": "VSO: Strauss, Schumann & Respighi",
+   "type": "concert",
+   "date": "2027-03-05",
+   "start": null,
+   "end": null,
+   "endDate": "2027-03-06",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "Orpheum",
+   "address": "601 Smithe St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Guest conductor Giordano Bellincampi takes you on an orchestral tour of four Italian landmarks from dawn through sunset in Respighi’s vivid and painterly Fountains of Rome.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/vso-masterworks-strauss-schumann-respighi-mar-5-6-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Classical"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "419f863d811d2c79",
+   "title": "Hen",
    "type": "film",
-   "date": "2026-12-04",
-   "start": "14:00",
-   "end": "15:31",
+   "date": "2026-12-05",
+   "start": "12:00",
+   "end": "13:37",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
    "address": "1181 Seymour St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
+   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
    "image": null,
    "sources": [
     {
      "name": "VIFF",
-     "url": "https://viff.org/whats-on/in-waves/"
+     "url": "https://viff.org/whats-on/hen/"
     }
    ],
    "lat": null,
@@ -13522,29 +13289,97 @@
    "_src": "venues"
   },
   {
-   "id": "5b8bd579390bac9f",
-   "title": "In Waves",
+   "id": "c734b9ec068c9d76",
+   "title": "Minotaur",
    "type": "film",
-   "date": "2026-12-04",
-   "start": "18:30",
-   "end": "20:01",
+   "date": "2026-12-05",
+   "start": "14:15",
+   "end": "16:36",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
    "address": "1181 Seymour St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
    "image": null,
    "sources": [
     {
      "name": "VIFF",
-     "url": "https://viff.org/whats-on/in-waves/"
+     "url": "https://viff.org/whats-on/minotaur/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "89a74ccc12aa0a10",
+   "title": "Minotaur",
+   "type": "film",
+   "date": "2026-12-06",
+   "start": "17:20",
+   "end": "19:41",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/minotaur/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "7fdd5d87bf246478",
+   "title": "Minotaur",
+   "type": "film",
+   "date": "2026-12-08",
+   "start": "19:30",
+   "end": "21:51",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/minotaur/"
     }
    ],
    "lat": null,
@@ -13590,46 +13425,12 @@
    "_src": "venues"
   },
   {
-   "id": "945dca931b5ac4c6",
-   "title": "Hen",
-   "type": "film",
-   "date": "2026-12-04",
-   "start": "16:00",
-   "end": "17:37",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "419f863d811d2c79",
-   "title": "Hen",
+   "id": "9b5b2dc1841df901",
+   "title": "In Waves",
    "type": "film",
    "date": "2026-12-05",
-   "start": "12:00",
-   "end": "13:37",
+   "start": "19:30",
+   "end": "21:01",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
@@ -13641,12 +13442,12 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. György Pálfi · 97 min\n\nYou'll be cheering on the daring adventures of the unnamed chicken in this one-of-a-kind live action escape movie from director György Pálfi (Hukkle), one of the oddest but most compelling films of the year.",
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
    "image": null,
    "sources": [
     {
      "name": "VIFF",
-     "url": "https://viff.org/whats-on/hen/"
+     "url": "https://viff.org/whats-on/in-waves/"
     }
    ],
    "lat": null,
@@ -13658,29 +13459,29 @@
    "_src": "venues"
   },
   {
-   "id": "37456481596ebf19",
-   "title": "Nuisance Bear",
+   "id": "5ea2eefe5e5436f1",
+   "title": "In Waves",
    "type": "film",
-   "date": "2026-12-04",
-   "start": "16:20",
-   "end": "17:50",
+   "date": "2026-12-06",
+   "start": "15:10",
+   "end": "16:41",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
    "address": "1181 Seymour St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Gabriela Osio Vanden, Jack Weisman · 90 min\n\nSeries: Festival Encores\n\nWinner of the highly coveted Sundance Grand Jury Prize for Documentary, Nuisance Bear follows a polar bear through Churchill, Manitoba, where the town profits from bears as spectacle while treating their arrival as a problem.",
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
    "image": null,
    "sources": [
     {
      "name": "VIFF",
-     "url": "https://viff.org/whats-on/nuisance-bear/"
+     "url": "https://viff.org/whats-on/in-waves/"
     }
    ],
    "lat": null,
@@ -13760,80 +13561,12 @@
    "_src": "venues"
   },
   {
-   "id": "0223582ab5e1bc03",
-   "title": "Everything For Sale",
+   "id": "e8ab649c5417b5bc",
+   "title": "Nuisance Bear",
    "type": "film",
-   "date": "2026-12-04",
-   "start": "18:00",
-   "end": "19:45",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 105 min\n\nSeries: Andrzej Wajda 100\n\nThis self-reflexive work serves as both a tribute to Ashes and Diamonds star Zbigniew Cybulski (who died in an accident at 39) and a meta-cinematic exploration of grief, memory, and the filmmaking process itself.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/everything-for-sale/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "631c3f5fcb5359ec",
-   "title": "The Wedding",
-   "type": "film",
-   "date": "2026-12-04",
-   "start": "20:15",
-   "end": "22:01",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 106 min\n\nSeries: Andrzej Wajda 100\n\nThis densely allegorical satire is based on a 1901 play by Stanislaw Wyspianski, which was in turn based on a real wedding between a member of the affluent intelligentsia and a farmgirl. The drunken village revelries spiral through the night....",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-wedding/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "df647e6b9e9a9193",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-04",
-   "start": "20:30",
-   "end": "22:51",
+   "date": "2026-12-08",
+   "start": "17:40",
+   "end": "19:10",
    "endDate": null,
    "overnight": false,
    "multiDay": false,
@@ -13845,148 +13578,12 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "description": "Dir. Gabriela Osio Vanden, Jack Weisman · 90 min\n\nSeries: Festival Encores\n\nWinner of the highly coveted Sundance Grand Jury Prize for Documentary, Nuisance Bear follows a polar bear through Churchill, Manitoba, where the town profits from bears as spectacle while treating their arrival as a problem.",
    "image": null,
    "sources": [
     {
      "name": "VIFF",
-     "url": "https://viff.org/whats-on/minotaur/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "c734b9ec068c9d76",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-05",
-   "start": "14:15",
-   "end": "16:36",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/minotaur/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "0f6f60a6f0d6f024",
-   "title": "Minotaur",
-   "type": "film",
-   "date": "2026-12-06",
-   "start": "17:20",
-   "end": "19:41",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/minotaur/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "8df2a7f8af393231",
-   "title": "The Promised Land",
-   "type": "film",
-   "date": "2026-12-05",
-   "start": "11:00",
-   "end": "13:49",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 169 min\n\nSeries: Andrzej Wajda 100\n\nThe Promised Land is a furious, dynamic, richly paradoxical epic of the Industrial Revolution and rampaging capitalism worthy of Zola or Dickens, a movie about three young entrepreneurs determined to get rich at any cost.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-promised-land/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "film"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
-   "id": "8d402f5cdae9e077",
-   "title": "The Promised Land",
-   "type": "film",
-   "date": "2026-12-06",
-   "start": "14:15",
-   "end": "17:04",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 169 min\n\nSeries: Andrzej Wajda 100\n\nThe Promised Land is a furious, dynamic, richly paradoxical epic of the Industrial Revolution and rampaging capitalism worthy of Zola or Dickens, a movie about three young entrepreneurs determined to get rich at any cost.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-promised-land/"
+     "url": "https://viff.org/whats-on/nuisance-bear/"
     }
    ],
    "lat": null,
@@ -14134,6 +13731,40 @@
    "_src": "venues"
   },
   {
+   "id": "8d402f5cdae9e077",
+   "title": "The Promised Land",
+   "type": "film",
+   "date": "2026-12-06",
+   "start": "14:15",
+   "end": "17:04",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - VIFF Cinema",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrzej Wajda · 169 min\n\nSeries: Andrzej Wajda 100\n\nThe Promised Land is a furious, dynamic, richly paradoxical epic of the Industrial Revolution and rampaging capitalism worthy of Zola or Dickens, a movie about three young entrepreneurs determined to get rich at any cost.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/the-promised-land/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "10005bdc7003dff3",
    "title": "ReFrame: Nuisance Bear",
    "type": "film",
@@ -14270,7 +13901,7 @@
    "_src": "venues"
   },
   {
-   "id": "ef3672e400b5dbe8",
+   "id": "c68af38e6a6c1784",
    "title": "The History of Concrete",
    "type": "film",
    "date": "2026-12-06",
@@ -15143,6 +14774,40 @@
     {
      "name": "VIFF",
      "url": "https://viff.org/whats-on/5-centimeters-per-second-live/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "2b30b769f458d61d",
+   "title": "Swan Lake from the Paris Ballet",
+   "type": "stage",
+   "date": "2026-12-16",
+   "start": "13:45",
+   "end": "16:05",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - VIFF Cinema",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Isabelle Julien · 140 min\n\nA magical ballet set to Tchaikovsky's sparkling music, Swan Lake was created in 1877 for the Bolshoi Theatre in Moscow. Nearly a century later, Rudolf Nureyev brought his own interpretation to the Paris Opera in 1984. With Sue Eun Park and Paul Marque.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/swan-lake-from-the-paris-ballet/"
     }
    ],
    "lat": null,
@@ -16095,6 +15760,108 @@
     {
      "name": "VIFF",
      "url": "https://viff.org/whats-on/to-hold-a-mountain/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "b57f4d76b3d3421f",
+   "title": "James McNeill Whistler",
+   "type": "film",
+   "date": "2026-12-26",
+   "start": "15:00",
+   "end": "16:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. David Bickerstaff · 90 min\n\nSeries: Festival Encores\n\nOne of America's greatest artists, James McNeill Whistler fashioned his life as a work of art in its own right. James McNeill Whistler looks beyond his famous portraits and self-styled “nocturnes” to dive into the true depths of Whistler’s legacy.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/james-mcneill-whistler/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "89a985bc194bbcb2",
+   "title": "James McNeill Whistler",
+   "type": "film",
+   "date": "2026-12-27",
+   "start": "12:00",
+   "end": "13:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. David Bickerstaff · 90 min\n\nSeries: Festival Encores\n\nOne of America's greatest artists, James McNeill Whistler fashioned his life as a work of art in its own right. James McNeill Whistler looks beyond his famous portraits and self-styled “nocturnes” to dive into the true depths of Whistler’s legacy.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/james-mcneill-whistler/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "film"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "c1a956c4a393b229",
+   "title": "James McNeill Whistler",
+   "type": "film",
+   "date": "2026-12-30",
+   "start": "13:15",
+   "end": "14:45",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. David Bickerstaff · 90 min\n\nSeries: Festival Encores\n\nOne of America's greatest artists, James McNeill Whistler fashioned his life as a work of art in its own right. James McNeill Whistler looks beyond his famous portraits and self-styled “nocturnes” to dive into the true depths of Whistler’s legacy.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/james-mcneill-whistler/"
     }
    ],
    "lat": null,
@@ -19537,40 +19304,6 @@
     "film"
    ],
    "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
-   "id": "5d5ad68746bdfbb5",
-   "title": "Phenomena",
-   "type": "stage",
-   "date": "2026-12-04",
-   "start": "19:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Roundhouse Arts & Recreation Centre",
-   "address": "181 Roundhouse Mews, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "@\n\nA Roundhouse partnership with All Bodies Dance Project\nThursday, December 3, 7:30pm\n*Free preview performance in celebration of International Day of Person with Disabilities presented by Project EveryBODY\n\nFriday, December 4, 7:30pm\nSaturday, December 5, 4pm\n\nPerformance Centre\nTickets allbodies.ca\n\nFeaturing three new works created and performed by All Bodies Dance\nProject’s diverse community of artists with and without disabilities.\n\nWith thanks to Canada Council for the Arts, Vancouver Park Board\n\nPay what you wish\n\nAll Bodies Dance Project\n\nView Organizer Website\n\nAdd to calendar\n\nGoogle Calendar\n\niCalendar\n\nOutlook 365\n\nOutlook Live",
-   "image": "https://www.roundhouse.ca/wp-content/uploads/2026/11/Screenshot-2026-11-12-101350-1.png",
-   "sources": [
-    {
-     "name": "Roundhouse",
-     "url": "https://www.roundhouse.ca/event/phenomena/2026-12-04/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "Dance"
-   ],
-   "_typeFixed": false,
    "_src": "venues"
   },
   {
@@ -24737,6 +24470,40 @@
    "_src": "venues"
   },
   {
+   "id": "57214c1e220fc76e",
+   "title": "Variety Series: Outerbridge Magic",
+   "type": "concert",
+   "date": "2027-03-05",
+   "start": "19:30",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "OUTERBRIDGE MAGIC\n\nMysteries of the Keyhole House\n\nABOUT THE SHOW\n\nWhat happens when two of Canada’s master illusionists move into a century-old house, that’s rumoured to be haunted?\n\nJoin Ted and Marion Outerbridge – fresh from mesmerizing audiences at Hollywood’s Magic Castle – as they blend their family friendly illusions with a spine-tingling true tale that’s captivated over 30 million viewers worldwide.\n\nThis isn’t just another magic show.\n\nIt’s an unforgettable journey into the unexplained, where every illusion adds to the mystery, and unlocking secrets only leads to deeper questions. As seen on CTV National News, CBC, TVO, and The Golf Channel.\n\nABOUT THE PERFORMERS\n\nThe hallmarks of Outerbridge performances include cutting-edge theatrical illusion, world class dance, and high energy magical adventure alongside a compelling narrative, that will leave the entire family spellbound.\n\nTed Outerbridge has been performing professionally since 1982, he has been featured in theatres from coast to coast and on both sides of the Atlantic, where he set box office records with his tours Illusions, Magician Extraordinaire, Magical Moments in Time, and The Time Capsule Tour. Ted has done everything from materializing Fortune 500 executives, to consulting for the Cirque du Soleil, He has made over 100 television appearances, from Much Music to The Discovery Channel’s Mystery Hunters, and on his own TV special Magic with Ted Outerbridge. Ted & Marion began their journey together 25 years ago and together they have headlined across the globe and received honours from performing arts presenters yet to be achieved in the magic industry.\n\nMarion’s mastery of ballet, jazz, character dance, and tap has resulted in a career as a dancer and choreographer with world-class dance companies around the globe. As a result, she speaks five languages fluently—sometimes all at the same time! Marion made her film debut in The Whole Nine Yards and has since appeared in numerous films and television productions including White House Down, Warm Bodies, and Barney's Version.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $50 | Seniors: $46 | Students: $19\n\nAges 6+\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/05/Variety-Series-Outerbridge-Magic-small-image_LQaWX2EQ.jpg",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/variety-series-outerbridge-magic/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "Variety Series"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
    "id": "ab5e71569ca1d3fe",
    "title": "MAMMA MIA - THE ORIGINAL ITALIAN CLASS (cooking class)",
    "type": "tours",
@@ -25857,38 +25624,6 @@
    "_src": "venues"
   },
   {
-   "id": "6313d04d0e91530b",
-   "title": "Lavish Comfort: Indulgent Dishes With A Touch Of Elegance (cooking class)",
-   "type": "tours",
-   "date": "2027-02-23",
-   "start": "17:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Dirty Apron",
-   "address": "540 Beatty St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Join us for a hands-on cooking experience where you will learn to prepare an exquisite three-course meal that blends savoury sophistication with sweet indulgence. The menu of the night carefully elevates traditional comfort foods by balancing the hearty with the elegant: Beef Tenderloin & Mushroom Stroganoff, paired with a rich thyme-infused sour cream. Next you will be preparing Barbecued Prawns with Lemon Herb Risotto and Charred Broccolini, followed by a show-stopping sweet finish in the form of a classic Apple Tarte Tatin.\nThroughout the class, our expert chef will share tips and techniques for mastering key culinary skills, from creating a smooth, velvety stroganoff sauce to perfecting risotto, as well as achieving the ideal caramelization for your Tarte Tatin. So whether you're a seasoned cook or a beginner, this class will leave you inspired and with a delicious meal to savour!",
-   "image": null,
-   "sources": [
-    {
-     "name": "The Dirty Apron",
-     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/lavish-comfort-2026/5.30pm-tue-23-feb-2027/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": true,
-   "_src": "venues"
-  },
-  {
    "id": "91675df10731673b",
    "title": "Lavish Comfort: Indulgent Dishes With A Touch Of Elegance (cooking class)",
    "type": "tours",
@@ -26232,6 +25967,38 @@
     {
      "name": "The Dirty Apron",
      "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/best-brunch-2026/11.00am-sat-16-jan-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": true,
+   "_src": "venues"
+  },
+  {
+   "id": "8c2fa58b4faf2a9f",
+   "title": "CULINARY COUPLINGS - Adding Romance to Your Plate (cooking class)",
+   "type": "tours",
+   "date": "2027-03-05",
+   "start": "17:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Dirty Apron",
+   "address": "540 Beatty St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cooking and sharing a beautiful meal together makes for a romantic evening- especially when neither of you has to do the dishes!\n\nBring the fire and turn up the heat with your partner as you work as a team while learning to prepare Cognac-buttered Jumbo Prawns with toasted Almonds, Lemon and Basil Linguini; followed by Moroccan-braised Lamb with Cucumber Mint Yogurt, Pistachio & Herb Couscous; and an Orange Cinnamon Chocolate Soufflé for dessert. Kissing the cook was never more deserved than on this night...",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Dirty Apron",
+     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/culinary-couplings-2026/5.30pm-fri-05-mar-2027/"
     }
    ],
    "lat": null,
@@ -29148,40 +28915,6 @@
    "_src": "venues"
   },
   {
-   "id": "27349ec4c302dfbe",
-   "title": "Textile Lab 101",
-   "type": "arts",
-   "date": "2027-01-19",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "In this class you will learn some basic sewing techniques while making a tote bag using a domestic sewing machine. Students will learn basic sewing terms, different stitch types, how to read a pattern, and will be oriented to a domestic sewing machine. This is a great class for someone with little to no sewing experience.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389529"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "be1874ce254fd7df",
    "title": "Ceramics Lab Orientation",
    "type": "arts",
@@ -30236,40 +29969,6 @@
    "_src": "venues"
   },
   {
-   "id": "34fc88e49be26c95",
-   "title": "Textile Lab 101",
-   "type": "arts",
-   "date": "2027-02-16",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "In this class you will learn some basic sewing techniques while making a tote bag using a domestic sewing machine. Students will learn basic sewing terms, different stitch types, how to read a pattern, and will be oriented to a domestic sewing machine. This is a great class for someone with little to no sewing experience.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389529"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "workshop"
-   ],
-   "_typeFixed": false,
-   "_src": "venues"
-  },
-  {
    "id": "9bd31de000d8a41f",
    "title": "Ceramics Lab Orientation",
    "type": "arts",
@@ -30905,6 +30604,74 @@
     {
      "name": "MakerLabs",
      "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389513"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "2c0c883ab50e453e",
+   "title": "LaserLab 101",
+   "type": "arts",
+   "date": "2027-03-04",
+   "start": "18:00",
+   "end": "20:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "The laser cutter is a versatile tool that can cut, etch, and engrave a wide variety of materials including wood, cardboard, paper, leather, and even acrylic. In this orientation, you will learn the basics of how a laser cutter works, and how to prepare a digital design for cutting. You will use RetinaEngrave software to control the laser cutter, and you will have the chance to create and cut a small design of your own! Although it's not a requirement, it is strongly recommended that students have some knowledge of 2D vector design or CAD (computer-aided design) software for this class.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389514"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "workshop"
+   ],
+   "_typeFixed": false,
+   "_src": "venues"
+  },
+  {
+   "id": "347da2b351b6f4f1",
+   "title": "Woodworking Residency - Class 5 of 5",
+   "type": "arts",
+   "date": "2027-03-04",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Want to get into woodworking, but not sure where to start? This residency is designed for those that are completely new to woodworking and are interested in learning to use all of the tools that we have available in the WoodLab.\nThe first month residents will cover the curriculums in WoodLab 101, WoodLab 102, WoodLab 201, Table Saw 101, and Lathe 101, while building a side table with a sliding drawer out of hardwood, with the assistance of an instructor. Each week, students will learn new tools and skills and will be given homework to complete within the week following the class. Students will also be available to come in on their own time during the week or during supplemental support nights to receive additional help from an instructor.\nDuring the second month, residents act as a mentor for the next cohort, and start to pursue their own independent woodworking projects while getting support from an instructor.\nThis residency will be running on a first come, first served basis.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://www.makerlabs.com/woodworking-residency"
     }
    ],
    "lat": null,

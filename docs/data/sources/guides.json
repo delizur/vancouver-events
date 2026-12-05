@@ -1,49 +1,12 @@
 {
  "id": "guides",
  "name": "Event guides",
- "lastAttempt": "2026-12-04T19:08:26.437Z",
- "lastSuccess": "2026-12-04T19:08:26.437Z",
+ "lastAttempt": "2026-12-05T18:49:00.804Z",
+ "lastSuccess": "2026-12-05T18:49:00.804Z",
  "status": "ok",
- "count": 247,
- "message": "BC Ale Trail 192, Discover Surrey 52, Visit Richmond 3",
+ "count": 245,
+ "message": "BC Ale Trail 191, Discover Surrey 51, Visit Richmond 3",
  "events": [
-  {
-   "id": "acc98f7e58096cd8",
-   "title": "Wreath Workshop at Yellow Dog Brewing Port Moody",
-   "type": "arts",
-   "date": "2026-12-03",
-   "start": "19:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Yellow Dog Brewing",
-   "address": "2817 Murray St #1, Port Moody",
-   "price": {
-    "min": 80,
-    "max": 80,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "At a craft brewery (BC Ale Trail).",
-   "image": null,
-   "sources": [
-    {
-     "name": "BC Ale Trail",
-     "url": "https://bcaletrail.ca/event/wreath-workshop-at-yellow-dog-brewing-port-moody/"
-    }
-   ],
-   "lat": 49.27850495889342,
-   "lon": -122.84880468774891,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
   {
    "id": "0c748ae359570cb6",
    "title": "Dark Enough to See the Stars at Luppolo Brewing",
@@ -7144,38 +7107,6 @@
    "_src": "guides"
   },
   {
-   "id": "a5671c3845709691",
-   "title": "Outdoor Skating at Surrey Civic Plaza",
-   "type": "sports",
-   "date": "2026-11-21",
-   "start": null,
-   "end": null,
-   "endDate": "2027-02-15",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "An outdoor skating rink has arrived at Surrey Civic Plaza, inviting visitors to enjoy free public skating in a central and accessible setting. With skate rentals, group bookings and plenty of nearby cafés and restaurants, it is a simple way to add winter fun to your time in Surrey.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/outdoor-skating-surrey-civic-plaza/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
    "id": "eb66141d98bc63b9",
    "title": "Bear Creek Christmas Train",
    "type": "other",
@@ -7199,134 +7130,6 @@
     {
      "name": "Discover Surrey",
      "url": "https://discoversurreybc.com/events/bear-creek-christmas-train/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
-   "id": "809cc9dbf9e8fd5a",
-   "title": "Robin Hood! The Panto",
-   "type": "stage",
-   "date": "2026-12-03",
-   "start": "19:30",
-   "end": "21:30",
-   "endDate": "2026-12-04",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
-   "id": "3f06cf12dcc999ec",
-   "title": "Robin Hood! The Panto",
-   "type": "stage",
-   "date": "2026-12-05",
-   "start": "14:30",
-   "end": "16:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
-   "id": "609ba370796becf8",
-   "title": "Robin Hood! The Panto",
-   "type": "stage",
-   "date": "2026-12-05",
-   "start": "19:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [],
-   "_typeFixed": false,
-   "_src": "guides"
-  },
-  {
-   "id": "71109223aee35cd1",
-   "title": "Robin Hood! The Panto",
-   "type": "stage",
-   "date": "2026-12-06",
-   "start": "14:30",
-   "end": "16:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": "Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
-   "image": null,
-   "sources": [
-    {
-     "name": "Discover Surrey",
-     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
     }
    ],
    "lat": null,
@@ -7464,6 +7267,38 @@
    "_src": "guides"
   },
   {
+   "id": "a5671c3845709691",
+   "title": "Outdoor Skating at Surrey Civic Plaza",
+   "type": "sports",
+   "date": "2026-11-21",
+   "start": null,
+   "end": null,
+   "endDate": "2027-02-15",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "An outdoor skating rink has arrived at Surrey Civic Plaza, inviting visitors to enjoy free public skating in a central and accessible setting. With skate rentals, group bookings and plenty of nearby cafés and restaurants, it is a simple way to add winter fun to your time in Surrey.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/outdoor-skating-surrey-civic-plaza/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
    "id": "7dd8234965b48f37",
    "title": "Deck the Halls at Historic Stewart Farm",
    "type": "stage",
@@ -7487,6 +7322,102 @@
     {
      "name": "Discover Surrey",
      "url": "https://discoversurreybc.com/events/deck-the-halls/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "3f06cf12dcc999ec",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-05",
+   "start": "14:30",
+   "end": "16:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "609ba370796becf8",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-05",
+   "start": "19:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [],
+   "_typeFixed": false,
+   "_src": "guides"
+  },
+  {
+   "id": "71109223aee35cd1",
+   "title": "Robin Hood! The Panto",
+   "type": "stage",
+   "date": "2026-12-06",
+   "start": "14:30",
+   "end": "16:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": "Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cheer the heroes, boo the villain and sing along in a festive family panto at Surrey Arts Centre. Shows Dec 3–6.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Discover Surrey",
+     "url": "https://discoversurreybc.com/events/robin-hood-the-panto/"
     }
    ],
    "lat": null,

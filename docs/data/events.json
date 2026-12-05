@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-04T19:11:29.502Z",
+ "generatedAt": "2026-12-05T18:50:51.304Z",
  "timezone": "America/Vancouver",
  "window": {
-  "from": "2026-12-04",
-  "to": "2027-03-04",
-  "pastFrom": "2026-11-04"
+  "from": "2026-12-05",
+  "to": "2027-03-05",
+  "pastFrom": "2026-11-05"
  },
  "types": [
   {
@@ -67,7 +67,7 @@
   {
    "id": "ticketmaster",
    "name": "Ticketmaster",
-   "lastAttempt": "2026-12-04T19:07:11.116Z",
+   "lastAttempt": "2026-12-05T18:47:49.358Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -76,10 +76,10 @@
   {
    "id": "showpass",
    "name": "Showpass",
-   "lastAttempt": "2026-12-04T19:07:11.126Z",
-   "lastSuccess": "2026-12-04T19:07:11.126Z",
+   "lastAttempt": "2026-12-05T18:47:49.366Z",
+   "lastSuccess": "2026-12-05T18:47:49.366Z",
    "status": "ok",
-   "count": 408,
+   "count": 387,
    "message": "137 listing(s) left out (not events or no date): membership 104, pass 14, no date 4, merchandise 3, admission 2, program 2, fee 2, subscription 1, test listing 1, trial 1, rental 1, package 1, registration 1",
    "skipped": {
     "admission": 2,
@@ -100,20 +100,20 @@
   {
    "id": "cityofvancouver",
    "name": "City of Vancouver",
-   "lastAttempt": "2026-12-04T19:07:36.618Z",
-   "lastSuccess": "2026-12-04T19:07:36.618Z",
+   "lastAttempt": "2026-12-05T18:48:15.878Z",
+   "lastSuccess": "2026-12-05T18:48:15.878Z",
    "status": "ok",
-   "count": 44,
+   "count": 43,
    "message": null
   },
   {
    "id": "venues",
    "name": "Venue websites",
-   "lastAttempt": "2026-12-04T19:07:36.878Z",
-   "lastSuccess": "2026-12-04T19:07:36.878Z",
+   "lastAttempt": "2026-12-05T18:48:16.295Z",
+   "lastSuccess": "2026-12-05T18:48:16.295Z",
    "status": "ok",
-   "count": 947,
-   "message": "Vogue Theatre 66, Biltmore Cabaret 28, Hollywood Theatre 50, Fox Cabaret 41, The Cobalt 16, Malkin Bowl 4, Rickshaw Theatre 43, Rio Theatre 56, Vancouver Civic Theatres 95, VIFF 106, The Cinematheque 72, Roundhouse 30, Evergreen Cultural Centre 118, The Dirty Apron 59, Vancouver Farmers Markets 25, MakerLabs 99, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
+   "count": 940,
+   "message": "Vogue Theatre 65, Biltmore Cabaret 28, Hollywood Theatre 49, Fox Cabaret 39, The Cobalt 15, Malkin Bowl 4, Rickshaw Theatre 42, Rio Theatre 54, Vancouver Civic Theatres 96, VIFF 106, The Cinematheque 72, Roundhouse 29, Evergreen Cultural Centre 119, The Dirty Apron 59, Vancouver Farmers Markets 25, MakerLabs 99, Baaad Anna's 40; 1 listing(s) left out (not events or no date): closure 1",
    "skipped": {
     "closure": 1
    }
@@ -121,16 +121,16 @@
   {
    "id": "guides",
    "name": "Event guides",
-   "lastAttempt": "2026-12-04T19:08:26.437Z",
-   "lastSuccess": "2026-12-04T19:08:26.437Z",
+   "lastAttempt": "2026-12-05T18:49:00.804Z",
+   "lastSuccess": "2026-12-05T18:49:00.804Z",
    "status": "ok",
-   "count": 247,
-   "message": "BC Ale Trail 192, Discover Surrey 52, Visit Richmond 3"
+   "count": 245,
+   "message": "BC Ale Trail 191, Discover Surrey 51, Visit Richmond 3"
   },
   {
    "id": "ical",
    "name": "Venue calendars",
-   "lastAttempt": "2026-12-04T19:09:42.123Z",
+   "lastAttempt": "2026-12-05T18:49:05.145Z",
    "lastSuccess": null,
    "status": "not_configured",
    "count": 0,
@@ -139,20 +139,20 @@
   {
    "id": "instagram",
    "name": "Instagram",
-   "lastAttempt": "2026-12-04T19:09:42.129Z",
-   "lastSuccess": "2026-12-04T19:09:42.129Z",
+   "lastAttempt": "2026-12-05T18:49:05.148Z",
+   "lastSuccess": "2026-12-05T18:49:05.148Z",
    "status": "ok",
-   "count": 453,
-   "message": "OCR: 29 recent slide(s); 0 read now, 29 from earlier runs; 21 recent post(s) without a clear date: listed under \"Check post for details\"; 3 unclear post(s) matched to events already listed"
+   "count": 490,
+   "message": "OCR: 29 recent slide(s); 0 read now, 29 from earlier runs; 20 recent post(s) without a clear date: listed under \"Check post for details\"; 3 unclear post(s) matched to events already listed"
   },
   {
    "id": "tavily",
    "name": "Web search",
-   "lastAttempt": "2026-12-04T19:09:55.088Z",
-   "lastSuccess": "2026-12-04T19:09:55.088Z",
+   "lastAttempt": "2026-12-05T18:49:17.072Z",
+   "lastSuccess": "2026-12-05T18:49:17.072Z",
    "status": "ok",
-   "count": 211,
-   "message": "18 found today, 193 still coming up from earlier searches; 15 searches (15 credits); 40 pages read, 3 not allowed by robots.txt, 0 on blocked sites, 9 failed"
+   "count": 215,
+   "message": "88 found today, 127 still coming up from earlier searches; 15 searches (15 credits); 48 pages read, 3 not allowed by robots.txt, 1 on blocked sites, 6 failed"
   }
  ],
  "events": [
@@ -466,13 +466,13 @@
    "title": "Theatresports™",
    "type": "stage",
    "date": "2026-09-04",
-   "start": "21:00",
-   "end": "22:30",
+   "start": null,
+   "end": null,
    "endDate": "2026-12-19",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "The Improv Centre",
    "address": "Canada, Vancouver",
    "price": null,
@@ -797,13 +797,13 @@
    "title": "Elf: The Musical",
    "type": "stage",
    "date": "2026-11-12",
-   "start": "19:30",
-   "end": "19:30",
+   "start": null,
+   "end": null,
    "endDate": "2026-12-27",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Stanley BFL CANADA Stage",
    "address": "2750 Granville Street, Vancouver",
    "price": null,
@@ -925,13 +925,13 @@
    "title": "COCK by Mike Bartlett",
    "type": "stage",
    "date": "2026-11-26",
-   "start": "19:30",
-   "end": "19:30",
+   "start": null,
+   "end": null,
    "endDate": "2026-12-13",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Revue Stage and Studio Theatre",
    "address": "1601 Johnston St, Vancouver",
    "price": null,
@@ -955,13 +955,13 @@
    "title": "The Elvis Christmas Comeback Special",
    "type": "concert",
    "date": "2026-11-26",
-   "start": "19:30",
-   "end": "19:30",
+   "start": null,
+   "end": null,
    "endDate": "2026-12-27",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Olympic Village Stage at the BMO Theatre Centre",
    "address": "162 W 1st Ave #203, Vancouver, BC V5Y 0H6, Vancouver",
    "price": null,
@@ -985,13 +985,13 @@
    "title": "A Small Miracle",
    "type": "stage",
    "date": "2026-11-27",
-   "start": "19:30",
-   "end": "19:30",
+   "start": null,
+   "end": null,
    "endDate": "2026-12-20",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Jericho Arts Centre",
    "address": "1675 Discovery St., Vancouver",
    "price": null,
@@ -1173,7 +1173,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -1186,8 +1186,8 @@
      "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339146"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -1443,7 +1443,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Painted Ship",
-   "address": null,
+   "address": "2884 W Broadway, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -1456,8 +1456,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=2"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26387,
+   "lon": -123.16969,
    "priceLabel": null
   },
   {
@@ -1803,7 +1803,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Vancouver Playhouse",
-   "address": null,
+   "address": "600 Hamilton St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -1816,8 +1816,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=3"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28108959999999,
+   "lon": -123.1127794,
    "priceLabel": null
   },
   {
@@ -1893,7 +1893,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Wise Lounge",
-   "address": null,
+   "address": "1882 Adanac St., Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -1906,8 +1906,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=2"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2773,
+   "lon": -123.06607,
    "priceLabel": null
   },
   {
@@ -2043,7 +2043,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Strange Fellows Brewery",
-   "address": null,
+   "address": "1345 Clark Dr, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -2056,8 +2056,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=2"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2725703,
+   "lon": -123.0777551,
    "priceLabel": null
   },
   {
@@ -2073,7 +2073,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Commodore Ballroom",
-   "address": null,
+   "address": "868 Granville Street, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -2086,8 +2086,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=3"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28065,
+   "lon": -123.12089,
    "priceLabel": null
   },
   {
@@ -2133,7 +2133,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Fortune Sound Club",
-   "address": null,
+   "address": "147 E Pender St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -2146,8 +2146,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=2"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28053,
+   "lon": -123.10075,
    "priceLabel": null
   },
   {
@@ -2163,7 +2163,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Roxy",
-   "address": null,
+   "address": "932 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -2176,8 +2176,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=2"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
    "priceLabel": null
   },
   {
@@ -2253,7 +2253,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Rogers Arena",
-   "address": null,
+   "address": "800 Griffiths Wy, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -2266,8 +2266,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=3"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2777744,
+   "lon": -123.1085205,
    "priceLabel": null
   },
   {
@@ -2493,7 +2493,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Strange Fellows Brewery",
-   "address": null,
+   "address": "1345 Clark Dr, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -2506,8 +2506,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=3"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2725703,
+   "lon": -123.0777551,
    "priceLabel": null
   },
   {
@@ -2643,7 +2643,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -2656,8 +2656,8 @@
      "url": "https://vancouver.ca/news-calendar/calendar-of-events.aspx?trumbaEmbed=view%3Devent%26eventid%3D213339147"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -3489,7 +3489,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Cobalt",
-   "address": null,
+   "address": "917 Main St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -3699,7 +3699,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Roxy",
-   "address": null,
+   "address": "932 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -3712,8 +3712,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=4"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
    "priceLabel": null
   },
   {
@@ -3789,7 +3789,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Celebrities Nightclub",
-   "address": null,
+   "address": "1022 Davie Street, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -3802,8 +3802,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=4"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.27942,
+   "lon": -123.12994,
    "priceLabel": null
   },
   {
@@ -3911,13 +3911,13 @@
    "title": "UBC Real Estate Club x Grosvenor | Inaugural Case Competition",
    "type": "other",
    "date": "2026-12-01",
-   "start": "12:00",
-   "end": "23:59",
+   "start": null,
+   "end": null,
    "endDate": "2027-01-24",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Real Estate Club",
    "address": "6133 University Blvd, Vancouver",
    "price": {
@@ -3954,7 +3954,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -3971,8 +3971,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -4844,7 +4844,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Hollywood Theatre",
-   "address": null,
+   "address": "3123 W Broadway, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -4857,8 +4857,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=6"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26444,
+   "lon": -123.17453,
    "priceLabel": null
   },
   {
@@ -4874,7 +4874,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Main St. Brewing",
-   "address": null,
+   "address": "261 E 7th Ave, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -4891,8 +4891,8 @@
      "url": "https://www.instagram.com/p/DgDlx_7THdH/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26476211911075,
+   "lon": -123.09932419649148,
    "priceLabel": null
   },
   {
@@ -5242,7 +5242,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Portside Pub",
-   "address": null,
+   "address": "7 Alexander St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -5255,8 +5255,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=6"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2836185,
+   "lon": -123.1039182,
    "priceLabel": null
   },
   {
@@ -5482,7 +5482,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Roxy",
-   "address": null,
+   "address": "932 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -5495,8 +5495,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=6"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
    "priceLabel": null
   },
   {
@@ -5722,7 +5722,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Blarney Stone",
-   "address": null,
+   "address": "216 Carrall St., Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -5735,8 +5735,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=6"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28277199999999,
+   "lon": -123.1039827,
    "priceLabel": null
   },
   {
@@ -6037,7 +6037,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -6054,8 +6054,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -7160,7 +7160,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Wise Lounge",
-   "address": null,
+   "address": "1882 Adanac St., Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -7173,8 +7173,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=7"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2773,
+   "lon": -123.06607,
    "priceLabel": null
   },
   {
@@ -7400,7 +7400,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Wise",
-   "address": null,
+   "address": "1882 Adanac St., Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -7413,8 +7413,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=7"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2773,
+   "lon": -123.06607,
    "priceLabel": null
   },
   {
@@ -7460,7 +7460,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Painted Ship",
-   "address": null,
+   "address": "2884 W Broadway, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -7473,8 +7473,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=8"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26387,
+   "lon": -123.16969,
    "priceLabel": null
   },
   {
@@ -7730,7 +7730,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Biltmore Cabaret",
-   "address": null,
+   "address": "2755 Prince Edward St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -7743,8 +7743,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=8"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26041,
+   "lon": -123.09668,
    "priceLabel": null
   },
   {
@@ -7790,7 +7790,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Roxy",
-   "address": null,
+   "address": "932 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -7803,8 +7803,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=8"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
    "priceLabel": null
   },
   {
@@ -7910,7 +7910,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Show Cellar",
-   "address": null,
+   "address": "1755 Davie St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -8370,7 +8370,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -8387,8 +8387,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -9433,7 +9433,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Green Auto",
-   "address": null,
+   "address": "1822 Pandora St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -9583,7 +9583,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Red Room",
-   "address": null,
+   "address": "398 Richards St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -9596,8 +9596,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.284252047728074,
+   "lon": -123.11128182296142,
    "priceLabel": null
   },
   {
@@ -9643,7 +9643,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Village Studios",
-   "address": null,
+   "address": "1024 Davie Street, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -9656,8 +9656,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.27939,
+   "lon": -123.13002,
    "priceLabel": null
   },
   {
@@ -9793,7 +9793,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Green Auto",
-   "address": null,
+   "address": "1822 Pandora St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -9973,7 +9973,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Celebrities Nightclub",
-   "address": null,
+   "address": "1022 Davie Street, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -9986,8 +9986,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.27942,
+   "lon": -123.12994,
    "priceLabel": null
   },
   {
@@ -10063,7 +10063,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Mansion Nightclub",
-   "address": null,
+   "address": "1161 W Georgia St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10076,8 +10076,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2867571,
+   "lon": -123.1241366,
    "priceLabel": null
   },
   {
@@ -10093,7 +10093,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Portside Pub",
-   "address": null,
+   "address": "7 Alexander St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10106,8 +10106,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2836185,
+   "lon": -123.1039182,
    "priceLabel": null
   },
   {
@@ -10153,7 +10153,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Fortune Sound Club",
-   "address": null,
+   "address": "147 E Pender St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10166,8 +10166,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28053,
+   "lon": -123.10075,
    "priceLabel": null
   },
   {
@@ -10354,6 +10354,7 @@
    "lon": null,
    "coveredDates": [
     "2026-12-04",
+    "2026-12-05",
     "2026-12-06"
    ],
    "priceLabel": null
@@ -10371,7 +10372,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Little Mountain Gallery",
-   "address": null,
+   "address": "110 Water St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10384,8 +10385,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=11"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2837602,
+   "lon": -123.1069523,
    "priceLabel": null
   },
   {
@@ -10431,7 +10432,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Painted Ship",
-   "address": null,
+   "address": "2884 W Broadway, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10444,8 +10445,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=9"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26387,
+   "lon": -123.16969,
    "priceLabel": null
   },
   {
@@ -10731,7 +10732,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Pearl",
-   "address": null,
+   "address": "881 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10744,8 +10745,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28071,
+   "lon": -123.12143,
    "priceLabel": null
   },
   {
@@ -10761,7 +10762,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Roxy",
-   "address": null,
+   "address": "932 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10774,8 +10775,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
    "priceLabel": null
   },
   {
@@ -10791,7 +10792,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Blarney Stone",
-   "address": null,
+   "address": "216 Carrall St., Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10804,8 +10805,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28277199999999,
+   "lon": -123.1039827,
    "priceLabel": null
   },
   {
@@ -10971,7 +10972,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Vancouver Playhouse",
-   "address": null,
+   "address": "600 Hamilton St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -10988,8 +10989,8 @@
      "url": "https://vancouvercivictheatres.com/events/making-spirits-bright-dec-4-6-2026/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28108959999999,
+   "lon": -123.1127794,
    "priceLabel": null
   },
   {
@@ -11020,6 +11021,10 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=9"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=8"
     }
    ],
    "lat": 49.2773,
@@ -11069,7 +11074,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Blarney Stone",
-   "address": null,
+   "address": "216 Carrall St., Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -11082,8 +11087,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=9"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28277199999999,
+   "lon": -123.1039827,
    "priceLabel": null
   },
   {
@@ -11114,36 +11119,6 @@
    ],
    "lat": null,
    "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "340e159d9e96f8b6",
-   "title": "Noel Surrey with the Magic of Bright Nights",
-   "type": "other",
-   "date": "2026-12-04",
-   "start": "15:00",
-   "end": "20:30",
-   "endDate": "2026-12-29",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Noël Holiday Light Festival",
-   "address": "17905 62 Ave, Surrey",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": null,
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/noel-surrey/img-banner/fb632142-86f.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/noel-surrey-bn/"
-    }
-   ],
-   "lat": 49.11586,
-   "lon": -122.7267,
    "priceLabel": null
   },
   {
@@ -11212,41 +11187,6 @@
    "priceLabel": null
   },
   {
-   "id": "9bcaa5cc8a4d61f0",
-   "title": "Vancouver Christmas Market 2026",
-   "type": "market",
-   "date": "2026-12-04",
-   "start": "16:00",
-   "end": "20:00",
-   "endDate": "2026-12-24",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "Vancouver Christmas Market",
-   "address": "1055 Canada Pl, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 22.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Please arrive on your chosen time within your 30-minute timeslot and stay as long as you like!\n* Please note doors close 30 minutes prior to event end time\n* Last call for alcohol is 30 minutes prior to event end time\nTicket Policy\nAll purchases are final sale.\nFor Carousel rides, children must meet the following criteria:\nChildren must be at least two years old, taller than 36 inches, and accompanied by an adult\nIf riding alone, they must be 42 inches or taller.\nOutside food or beverages are not permitted into the Market.\nService animals are welcome within the premises. However, in compliance with food and service licensing regulations, dogs of any size and other pets are not permitted in the Market area.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/28753897-19f.png",
-   "sources": [
-    {
-     "name": "tickets.vancouverchristmasmarket.com",
-     "url": "https://tickets.vancouverchristmasmarket.com/"
-    }
-   ],
-   "lat": 49.2883921,
-   "lon": -123.115542,
-   "priceLabel": "Free–$22.99"
-  },
-  {
    "id": "7146d02648460ea3",
    "title": "VanDusen Festival of lights",
    "type": "festival",
@@ -11259,7 +11199,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -11276,71 +11216,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "c74ae7680b1e8a8b",
-   "title": "VANDUSEN FESTIVAL OF LIGHTS",
-   "type": "festival",
-   "date": "2026-12-04",
-   "start": "16:00",
-   "end": "21:00",
-   "endDate": "2027-01-03",
-   "overnight": false,
-   "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
-   "venue": "VanDusen Botanical Garden",
-   "address": "5251 Oak St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "See vandusenfestivaloflights.ca for more details on the event. We welcome neurodiverse individuals, their families, and caretakers to join us for a sensory-friendly evening on December 1!\n📅 November 27 to January 3🕙 4 PM TO 10 PM (half hour entry times - Last entry at 9pm)*Closed December 25\n\nParking & Transportation\n\nParking is FREE in our lot off West 37th avenue but spaces are limited. Free street parking is also available in the surrounding area (where street signs permit). Please respect our neighbourhood and driveways of our neighbours.\nParking can get quite busy, so we recommend taking public transit, walking, or biking. We’re located on the #17 Oak bus route and a 15-minute walk from the Oakridge Canada Line station.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/festival-of-lights/img-banner/3e41ddc4-07b.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
-    }
-   ],
    "lat": 49.2385564,
    "lon": -123.1287215,
-   "coveredDates": [
-    "2026-12-04",
-    "2026-12-05",
-    "2026-12-06",
-    "2026-12-07",
-    "2026-12-08",
-    "2026-12-09",
-    "2026-12-10",
-    "2026-12-11",
-    "2026-12-12",
-    "2026-12-13",
-    "2026-12-14",
-    "2026-12-15",
-    "2026-12-16",
-    "2026-12-17",
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20",
-    "2026-12-21",
-    "2026-12-22",
-    "2026-12-23",
-    "2026-12-24",
-    "2026-12-25",
-    "2026-12-26",
-    "2026-12-27",
-    "2026-12-28",
-    "2026-12-29",
-    "2026-12-30",
-    "2026-12-31",
-    "2027-01-01",
-    "2027-01-02",
-    "2027-01-03"
-   ],
    "priceLabel": null
   },
   {
@@ -12194,13 +12071,13 @@
    "title": "STUART LITTLE",
    "type": "stage",
    "date": "2026-12-04",
-   "start": "19:30",
-   "end": "19:30",
+   "start": null,
+   "end": null,
    "endDate": "2026-12-20",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Waterfront Theatre",
    "address": "1412 Cartwright Street (Granville Island), Vancouver",
    "price": null,
@@ -12444,45 +12321,6 @@
    "priceLabel": null
   },
   {
-   "id": "5dae7cd5d6bc8758",
-   "title": "Dance or Get Lost Vol. 6",
-   "type": "rave",
-   "date": "2026-12-04",
-   "start": "21:00",
-   "end": "02:00",
-   "endDate": "2026-12-05",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "KW Studios",
-   "address": "111 W Hastings St, Vancouver",
-   "price": {
-    "min": 15,
-    "max": 20,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dance or Get Lost started in each other’s houses: friends opening their doors, sharing the tracks they couldn’t keep to themselves, and making space to dance freely and look after one another. Each night moved through a carefully chosen mix of sounds, with no need to stay in one lane.\nFor Vol. 6, we open the doors to the public for the first time. Berlin based DJ and producer THE VISITOR makes his Vancouver debut, bringing hypnotic energy and a dark, melancholic edge to the floor. DJ Shin, DJ Poliwhirl and DJ EJ join him behind the decks.\nDance or Get Lost is a nonprofit series run entirely by volunteers. All ticket revenue goes toward venue costs and paying the DJs, supporting the people and spaces that keep our local music scene alive.\nWe encourage you to keep your phone away. No photos, no videos. Dance in circles, catch each other’s energy, and be part of the room instead of watching it through a screen.\nThe room is bigger now. The invitation is the same: come as you are, get close, and lose yourself in the light, sound and body heat.\nDate: Friday, December 4thDoors: 8:00PMShow: 9:00PM-2:00AMVenue: KW Studios (111 West Hastings Street Vancouver)Tickets: $15 Tier 1 Early Bird SOLD OUT| $20 Tier 2 GA | $25 Tier 3 Final Release | $30 Door\nThis event is 19+\n\nKW Studios location: 111 West Hastings Street Vancouver. Look for the KW sign off Hastings Street for the entrance.\nKW Studios events are NOTAFLOF: (No one turn away for lack of funds). NOTAFLOF tickets are of limited capacity. Please consider your financial need relative to folks in the DTES community where we reside before asking to pay less. We practice the policy NOTAFLOF specifically to allow access to folks negatively impacted by gentrification projects within the DTES community. If you are a student or low income worker, please consider saving up for the next show as the artists and KW staff are also low income workers.\nKW Studios Accessibility: Our staff can assist those who need elevator access and our washrooms are fully accessible and gender neutral. KW events are both auditory and visual. Sound can be loud, but earplugs can be provided free of charge. Lighting is generally lower but can be adjusted and raised to accommodate people who need brighter venues.\nKW Studios Land Acknowledgement: This event takes place on the unceded and occupied homelands of the Coast Salish peoples of xʷməθkʷəy̓əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh) Nations. We are immensely grateful for being allowed to continue to live, work, and play on these lands.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/kw-studios-kokoro-dance-theatre-society/img-banner/e79fd830-113.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/dance-or-get-lost-vol-6-2/"
-    },
-    {
-     "name": "Instagram @thisweekinvan",
-     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
-    }
-   ],
-   "lat": 49.282282,
-   "lon": -123.1072742,
-   "priceLabel": "$15–$20"
-  },
-  {
    "id": "a49c1fc453ede967",
    "title": "FEAST II",
    "type": "stage",
@@ -12596,41 +12434,6 @@
    "priceLabel": "$12"
   },
   {
-   "id": "ba9c109813216e61",
-   "title": "Free Cover at Mansion Nightclub! CityVibez Friday Party!",
-   "type": "rave",
-   "date": "2026-12-04",
-   "start": "21:30",
-   "end": "03:00",
-   "endDate": "2026-12-05",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Mansion Nightclub",
-   "address": "1161 W Georgia St, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": "21:00",
-   "description": "Just say \"CityVibez-Suma Guestlist\" at the door for FREE ENTRY till 11PM!Get ready to kick off the weekend with Cityvibez Fridays @ Mansion – where the party is just getting started!\n🔥 FRIDAYS AT MANSION NIGHTCLUB – CITYVIBEZ CLUB PARTIES 🔥 FREE COVER till 11PM\nLooking for things to do in Vancouver this Friday night? Experience one of the best Vancouver nightlife events at Mansion Nightclub in downtown Vancouver.\nCityVibez Club Parties brings you a high-energy Friday night party featuring hip hop, EDM, afrobeats, dancehall, reggaeton, and nonstop party anthems all night long. Whether you're celebrating a birthday, going out with friends, visiting Vancouver, or just looking for the best clubbing experience in the city, this is where the weekend starts.\n🎉 FREE COVER BEFORE 11 PM🎧 Top Vancouver DJs🍾 VIP & Bottle Service Available🔥 Massive Dance Floor & High-Energy Atmosphere📍 Downtown Vancouver Nightlife Experience\nJoin students, young professionals, tourists, and party lovers from all over the city for one of the hottest Friday night events in Vancouver.\nIf you’re searching for:• Vancouver nightlife• Vancouver Friday night events• Hip hop clubs in Vancouver• Downtown Vancouver parties• EDM and dance parties• Things to do in Vancouver this weekend\n— this is the party you do not want to miss.\n━━━━━━━━━━━━━━━\n📍 VENUEMansion Nightclub\n⏰ FREE COVER TILL 11 PM\n🔞 19+ ONLY\n🪪 2 PIECE GOVERNMENT ID MANDATORY\n👔 Dress to ImpressManagement reserves the right to refuse entry.\nFollow CityVibez Club Parties for upcoming Vancouver events, nightclub parties, guest DJs, and exclusive downtown Vancouver nightlife experiences every weekend.\nFollow us @cityvibezclubpartiesFollow our WhatsApp ChannelJoin our WhatsApp Group\n***\nFrequently Asked Questions (FAQ)What time do doors open?Doors open at 9 PM. But arrivng at 9:30 PM is better, but youre welcome to come as early as 9 PM just to experience the Nightclub before all the fun begins! Arriving early is strongly recommended for guaranteed free entry and to avoid long waiting lines.Is there free entry?Yes. Free entry is available until 11PM SHARP. Please arrive atleast 30 minutes early, there could be long waiting lines.To guarantee free entry, you must arrive before 11 PM. After 11 PM, $25 regular cover applies, and entry is based on venue capacity.Can I pay at the door after free entry ends?Yes — cash, card, or tap (depending on the venue’s system).Do I need to be on a guestlist?You can say “CityVibez/Suma Guestlist” at the door for free entry before 11 PM SHARP. You can also show this meetup event page at the door. You may also use the Eventbrite ticket link (Check whatsapp channel). For any questions, DM SumaWhat is the age requirement?All events are 19+ only.What ID do I need?You must bring two pieces of valid government-issued ID. One must be a physical primary ID with photo and birthdate (driver’s licence, passport, BCID). Digital IDs are not accepted.What’s the dress code?Clean, stylish, and party-ready. No athletic wear or overly casual outfits. The venue has final discretion.What music do you play?A mix of Top 40, hip-hop, R&B, reggaeton, afrobeats, EDM, and club anthems. Music rotates depending on the night and DJ lineup.Is re-entry allowed?Yes, please ask the bouncer before leaving the venue and make sure you get stamped for re-entryIs there parking near the venue?Yes, metered street parking is available, free after 10 PM on the weekends. Make sure you check the signs before parking to avoid getting your car towed. Paid parking lots available as well.Is there a Coat Check?Yes, $4 CASH ONLY. There is an ATM at the door.Is there an ATM at the venue?Yes.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/cityvibez-club-parties-vancouver/img-banner/a709191c-fd6.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/free-cover-at-mansion-nightclub-cityvibez-friday-party-25/"
-    }
-   ],
-   "lat": 49.2867571,
-   "lon": -123.1241366,
-   "priceLabel": "Free"
-  },
-  {
    "id": "b3f6d78d1d657b61",
    "title": "Holiday Spiritss",
    "type": "stage",
@@ -12670,76 +12473,6 @@
    "priceLabel": "$10"
   },
   {
-   "id": "d9813cfa9428e270",
-   "title": "SIAAH",
-   "type": "rave",
-   "date": "2026-12-04",
-   "start": "21:30",
-   "end": "02:00",
-   "endDate": "2026-12-05",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Monarca",
-   "address": "181 Carrall St, Vancouver",
-   "price": {
-    "min": 40,
-    "max": 40,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "FRIDAY, December 4 — SIAAH AT MONARCA 🌿1 Water St19+ w/ valid ID only ------------------------------------------------------------------------------------------------------------------------ Music:A night dedicated strictly to house music.Monarca welcomes SIAAH, the Berlin-based DJ and music producer known for blending Persian musical heritage with hypnotic electronic grooves, for an intimate night in the jungle. ------------------------------------------------------------------------------------------------------------------------ Artist Bio: SIAAH: SIAAH is a Berlin-based DJ, music producer, and audio engineer, originally from Tehran. Inspired by Persian folk music, he blends traditional elements with Melodic House & Techno, Electronica/Downtempo, and more recently, Indie Dance & Disco. His journey began in 2010 when he studied audio engineering in Tehran. Learning instruments like the piano and setar deepened his passion for music production. In 2021, he completed his studies at SAE Berlin, refining his skills in sound design and experimental production techniques. For SIAAH, music is a reflection of emotions and daily experiences. By incorporating ambient textures and deep, rhythmic grooves, he creates immersive soundscapes that transport listeners between past and present. Instagram:https://www.instagram.com/siaahmusic MusicSoundcloud: https://soundcloud.com/siaahmusicSpotify: Spotify Siaah MusicBeatport: https://www.beatport.com/artist/siaah Labels:Café de AnatoliaMenar JonboonPipe & PochetChakra RecordsLUT Project ------------------------------------------------------------------------------------------------------------------------ Local Support: Ali Fard https://www.instagram.com/alifard Arash https://www.instagram.com/arashvoramusicPooya https://www.instagram.com/pooyaba------------------------------------------------------------------------------------------------------------------------ Tickets:Category 1: $30 (Sold out)Category 2: $35 (Sold out)Category 3: $40 NO REFUND VIP Inquiries:Mo: +1-778-389-6777 (WhatsApp ONLY)",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/boro-berim/img-banner/6b62c43b-57e.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/siaah/"
-    }
-   ],
-   "lat": 49.2838488,
-   "lon": -123.1044528,
-   "priceLabel": "$40"
-  },
-  {
-   "id": "12100bdb4faf83ce",
-   "title": "Ams Ubc Friday Pass at Mansion Club, 1 Comp Drink & Free Entry All Night",
-   "type": "rave",
-   "date": "2026-12-04",
-   "start": "22:00",
-   "end": "04:00",
-   "endDate": "2026-12-05",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Mansion Night Club Vancouver",
-   "address": "1161 West Georgia Street, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Turn your weekend up at Mansion Night Club with the Weekly AMS Events Friday Pass — built for UBC unforgettable Friday nights.\n\nYour Guest List includes:-\nFREE GUEST-LIST\n\nFree entry all night\n\n1 Comp Drink\n\nExpect high-energy nights, exclusive events, great music, and the full Mansion NightClub experience.\n\n📍 MANSION NIGHTCLUB - 1151 W Georgia St, Vancouver🎟️ secure your spot👑 Skip the line • Exclusive events • Unforgettable nights\n\nTicket Terms & Disclaimer\nTicket Validity: This ticket is valid only for the venue’s regular operating nights and does not guarantee admission on special event or premium nights where separate ticketing, pricing, or admission requirements apply. These may include, but are not limited to, Halloween, New Year’s Eve, long weekends, artist or DJ performances, themed events, private events, and other special occasions designated by the venue.\nAdmission & Venue Policies: Admission is always subject to the venue’s capacity limits, age and identification requirements, dress code, conduct standards, and all other venue policies and applicable laws. The venue retains responsibility and discretion for admission decisions, including the right to refuse entry or remove a guest in accordance with its policies and applicable law. Purchase of a ticket does not guarantee entry to the venue.\nAMS Role & Responsibility: The Alma Mater Society of UBC Vancouver (“AMS”) facilitates the sale and/or promotion of these tickets to students but does not operate, manage, supervise, or control the nightclub venue or its activities. The venue is independently responsible for its premises, operations, staff, security, admission procedures, service, and guest management. To the extent permitted by applicable law, AMS assumes no responsibility for incidents, injuries, losses, damages, disputes, or other circumstances arising at or in connection with the venue or a guest’s attendance.\nOn-Site Safety & Assistance: If you experience a safety concern, require assistance, or encounter an emergency while at the venue, please contact the venue’s security personnel or management immediately. In an emergency requiring police, fire, or medical assistance, call 911.\nBy purchasing and/or using this ticket, the ticket holder acknowledges and agrees to these terms and understands that admission to and conduct within the venue remains subject to the venue’s policies and applicable law.",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ams-events/img-banner/a5d1340a-579.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/ams-ubc-pass-at-mansion-club-1-26-12-04-22-4196/"
-    }
-   ],
-   "lat": 49.28690400000001,
-   "lon": -123.1240714,
-   "priceLabel": "Free"
-  },
-  {
    "id": "137b2b1b36cb18d7",
    "title": "Kasey Riot @ Astoria Events",
    "type": "rave",
@@ -12772,57 +12505,6 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
-  },
-  {
-   "id": "1743894aed1788d2",
-   "title": "PYRAMIDO AT AURA NIGHTCLUB (Dec 4)",
-   "type": "rave",
-   "date": "2026-12-04",
-   "start": "22:00",
-   "end": "04:00",
-   "endDate": "2026-12-05",
-   "overnight": true,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Aura Nightclub",
-   "address": "1180 Granville St, Vancouver",
-   "price": {
-    "min": 24.99,
-    "max": 44.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "🌴✨ SAGA FRIDAYS PRESENTS PYRAMIDO ✨🌴One of LA's most anticipated DJs lands at Aura for one night only. 🔥PYRAMIDO — the LA-based Afro House DJ/producer (Café de Anatolia) — takes over SAGA Fridays for an exclusive Vancouver date. Every one of his Vancouver shows has sold out. This one will too.🎧 HEADLINER: PYRAMIDO (@pyramido_music)with PITZ & DEMOSS (PIMOZZ)🔥 Live fire shows & go-go dancers all night👑 VIP ticket holders get priority entry + front-row access to the fire show including one free coat check item.📅 Friday, December 4⏰ 10:00 PM – 4:00 AM📍 AURA Nightclub, 1180 Granville St, Vancouver🎟️ PRE SALE TICKETS NOW ON,TIER 1 - ALMOST SOLD OUTIMPORTANT19+ · 2 PIECES OF ID REQUIREDNo refunds · Subject to capacity",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-student-events/img-banner/eba4be1c-8ff.jpg",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/pyramido-at-aura-nightclub-dec-4/"
-    },
-    {
-     "name": "Instagram @vancom.events",
-     "url": "https://www.instagram.com/reel/Dgdtk-fgmzn/"
-    },
-    {
-     "name": "Instagram @vancom.events",
-     "url": "https://www.instagram.com/reel/DgJ0aCFhEW-/"
-    },
-    {
-     "name": "Instagram @thisweekinvan",
-     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
-    },
-    {
-     "name": "Instagram @vancom.events",
-     "url": "https://www.instagram.com/reel/DgGO2c1hccZ/"
-    }
-   ],
-   "lat": 49.2771997,
-   "lon": -123.1256034,
-   "priceLabel": "$24.99–$44.99"
   },
   {
    "id": "c10c99dd335ba13f",
@@ -12859,33 +12541,41 @@
    "priceLabel": null
   },
   {
-   "id": "23836c17126b9693",
-   "title": "Cheap Thrills Dance Party",
+   "id": "469fb4ea1acb1661",
+   "title": "Direct from LA. pyramido_music lands at SAGA FRIDAYS. ☀️🔥",
    "type": "rave",
    "date": "2026-12-04",
    "start": "22:30",
-   "end": "02:00",
+   "end": null,
    "endDate": "2026-12-05",
-   "overnight": true,
+   "overnight": false,
    "multiDay": false,
    "longRunning": false,
    "multipleDates": false,
-   "venue": "Fox Cabaret",
-   "address": "2321 Main St, Vancouver",
+   "venue": "aura.granville · 1180 Granville St",
+   "address": null,
    "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "First Friday of every month. 90s to now hits. Cheap cover. Cheap drinks. Cheap Thrills!",
+   "description": "Direct from LA. pyramido_music lands at SAGA FRIDAYS. ☀️🔥\nSave your Friday. Pyramido takes saga.yvr for 1 night only.\n\n🎧pimozz.oficial pitz_98 fabiandemoss11\nAnd that’s not everything... A few more surprises waiting 🔥\n\n🕺 FRI DEC 4 · 10:30 PM · 19+\n📍 aura.granville · 1180 Granville St\n🎫 Tickets → link in bio · vancom.events\n\nSecure your ticket today. Friday’s gonna be fire. ❤️‍🔥\n\n#pyramido #afrolatinhouse #afrohouse #vancouvernightlife #yvrnightlife",
    "image": null,
    "sources": [
     {
-     "name": "Fox Cabaret",
-     "url": "https://www.foxcabaret.com/monthly-calendar-list/2026/cheapthrillsjan-hpkhs-5wpj6-celzm-dlcn8-ancnw-hx9nh-nhsrg-xgln2-zlabl-56b65-xx7tx-9scex"
+     "name": "Instagram @vancom.events",
+     "url": "https://www.instagram.com/reel/Dgdtk-fgmzn/"
+    },
+    {
+     "name": "Instagram @vancom.events",
+     "url": "https://www.instagram.com/reel/DgJ0aCFhEW-/"
     },
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=10"
+    },
+    {
+     "name": "Instagram @vancom.events",
+     "url": "https://www.instagram.com/reel/DgGO2c1hccZ/"
     }
    ],
    "lat": null,
@@ -12939,7 +12629,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Cobalt",
-   "address": null,
+   "address": "917 Main St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -12999,7 +12689,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Village Studios",
-   "address": null,
+   "address": "1024 Davie Street, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -13012,8 +12702,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.27939,
+   "lon": -123.13002,
    "priceLabel": null
   },
   {
@@ -13089,7 +12779,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Skylight Warehouse",
-   "address": null,
+   "address": "1800 Main St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -13102,8 +12792,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26866280000001,
+   "lon": -123.1004195,
    "priceLabel": null
   },
   {
@@ -13179,7 +12869,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Waldorf++",
-   "address": null,
+   "address": "1489 E Hastings St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -13190,10 +12880,14 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=15"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=10"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2814327,
+   "lon": -123.0742912,
    "priceLabel": null
   },
   {
@@ -13657,6 +13351,66 @@
    "priceLabel": null
   },
   {
+   "id": "0a3b073e833bc70c",
+   "title": "e SATURDAY SOUNDS Ft. Souled Out",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hero's Welcome",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "df002a50738d11c2",
+   "title": "EMO ORCHESTRA Ft. The Spill Canvas, Greywind",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Harbour",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "782553aa06653ec7",
    "title": "FALL IMPROVISATION WORKSHOPS 2026 Ft. DB BOYKO",
    "type": "arts",
@@ -13680,6 +13434,36 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=14"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "07dac3876cc7bf97",
+   "title": "FOUR GOOD EMPERORS + NATE AGOS & THE RETROLYTES",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Tyrant Studios",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -13729,7 +13513,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Green Auto",
-   "address": null,
+   "address": "1822 Pandora St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -13759,7 +13543,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Portside Pub",
-   "address": null,
+   "address": "7 Alexander St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -13772,8 +13556,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2836185,
+   "lon": -123.1039182,
    "priceLabel": null
   },
   {
@@ -13807,6 +13591,36 @@
    "priceLabel": null
   },
   {
+   "id": "4043e6f8f3ebc220",
+   "title": "GRANDVIEW PARK ALL-STARS w/ Gencho Kalaykov",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Painted Ship",
+   "address": "2884 W Broadway, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": 49.26387,
+   "lon": -123.16969,
+   "priceLabel": null
+  },
+  {
    "id": "9ca1c8256b9ab914",
    "title": "GUTO RODRIGUES (MPB/Pop)",
    "type": "concert",
@@ -13837,6 +13651,36 @@
    "priceLabel": null
   },
   {
+   "id": "954d7dd066038eea",
+   "title": "HEATLEY ST BAND",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Billy Bishop Legion",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "2d37ad2460a38fd6",
    "title": "HOLIDAY COMEDY SHOW",
    "type": "stage",
@@ -13849,7 +13693,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Show Cellar",
-   "address": null,
+   "address": "1755 Davie St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -14059,7 +13903,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Wise Lounge",
-   "address": null,
+   "address": "1882 Adanac St., Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -14072,8 +13916,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=15"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2773,
+   "lon": -123.06607,
    "priceLabel": null
   },
   {
@@ -14130,6 +13974,36 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=14"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "af50a7287ad3f4fe",
+   "title": "KHAZEI/NUSANDARI",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "8EAST",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -14239,7 +14113,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Mansion Nightclub",
-   "address": null,
+   "address": "1161 W Georgia St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -14252,8 +14126,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2867571,
+   "lon": -123.1241366,
    "priceLabel": null
   },
   {
@@ -14329,7 +14203,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Pearl",
-   "address": null,
+   "address": "881 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -14340,6 +14214,66 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
+    }
+   ],
+   "lat": 49.28071,
+   "lon": -123.12143,
+   "priceLabel": null
+  },
+  {
+   "id": "2857033406a2001d",
+   "title": "OCEAN AND FIRE",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "2nd Floor Gastown",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "0fb89dc7d8b4cf7a",
+   "title": "PAUL CALDWELL & THE HUMAN CONDITION (Roots/Folk)",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Guilt & Co.",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Early show. Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -14497,6 +14431,36 @@
    "priceLabel": null
   },
   {
+   "id": "1cdc767d09486439",
+   "title": "SALLY & MAURICIO",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Boteco Brasil",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "720a66da7d25954e",
    "title": "SFH 20",
    "type": "rave",
@@ -14587,6 +14551,36 @@
    "priceLabel": null
   },
   {
+   "id": "463bf67647fbdf2c",
+   "title": "SPEEDBUGGY w/ The Bad Beats, Crummy",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Lana Lou's",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "bf7dc23b7f55d06d",
    "title": "SUB ZERO MULTIDISCIPLINARY ARTS FESTIVAL Ft. Altinbas",
    "type": "rave",
@@ -14599,7 +14593,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Biltmore Cabaret",
-   "address": null,
+   "address": "2755 Prince Edward St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -14612,8 +14606,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26041,
+   "lon": -123.09668,
    "priceLabel": null
   },
   {
@@ -14640,6 +14634,36 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=15"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "ce9c852dc6b73158",
+   "title": "SUSANA WILLIAMS",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Guilt & Co.",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Late show. Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -14674,6 +14698,36 @@
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "7b1413c7a0d1a9f0",
+   "title": "SweetBeast",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": 49.28102,
+   "lon": -123.09853,
    "priceLabel": null
   },
   {
@@ -14719,7 +14773,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Hollywood Theatre >)",
-   "address": null,
+   "address": "3123 W Broadway, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -14730,6 +14784,36 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=15"
+    }
+   ],
+   "lat": 49.26444,
+   "lon": -123.17453,
+   "priceLabel": null
+  },
+  {
+   "id": "7eed207fe6485481",
+   "title": "THE HIDEALLS",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Princeton Pub",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -14779,7 +14863,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Roxy",
-   "address": null,
+   "address": "932 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -14792,8 +14876,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
    "priceLabel": null
   },
   {
@@ -14809,7 +14893,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Blarney Stone",
-   "address": null,
+   "address": "216 Carrall St., Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -14820,6 +14904,66 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
+    }
+   ],
+   "lat": 49.28277199999999,
+   "lon": -123.1039827,
+   "priceLabel": null
+  },
+  {
+   "id": "3248cf005532433f",
+   "title": "THE SWEET TARTS",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Donnellan's",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "ac1795d40fc5d85c",
+   "title": "tomato trader",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Green Auto",
+   "address": "1822 Pandora St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -14850,6 +14994,36 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=14"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "f777db3fdaf7de90",
+   "title": "UBC SYMPHONY ORCHESTRA AND CHOIR",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Chan Centre",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -14947,6 +15121,40 @@
    "priceLabel": null
   },
   {
+   "id": "5c028f2e8c6438c7",
+   "title": "VANCOUVER MEN'S CHORUS: Making Spirits Bright",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver Playhouse",
+   "address": "600 Hamilton St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    },
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/making-spirits-bright-dec-4-6-2026/"
+    }
+   ],
+   "lat": 49.28108959999999,
+   "lon": -123.1127794,
+   "priceLabel": null
+  },
+  {
    "id": "c912855d74fdd3e8",
    "title": "VANTEK × LULLABY",
    "type": "rave",
@@ -15030,10 +15238,78 @@
     {
      "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=14"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=9"
     }
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "dad20ab01ee739b0",
+   "title": "WHY?",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fortune Sound Club",
+   "address": "147 E Pender St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": 49.28053,
+   "lon": -123.10075,
+   "priceLabel": null
+  },
+  {
+   "id": "c610e4b630618c3f",
+   "title": "WINTER BLUES FEST NIGHT 2",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Wise Hall,+",
+   "address": "1882 Adanac St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=8"
+    }
+   ],
+   "lat": 49.2773,
+   "lon": -123.06607,
    "priceLabel": null
   },
   {
@@ -15049,7 +15325,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Fortune Sound Club",
-   "address": null,
+   "address": "147 E Pender St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -15062,79 +15338,9 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28053,
+   "lon": -123.10075,
    "priceLabel": null
-  },
-  {
-   "id": "aab0d6ca3357d3b0",
-   "title": "BIG 3 SEMINAR 2026 + FOOD DRIVE",
-   "type": "other",
-   "date": "2026-12-05",
-   "start": "00:30",
-   "end": "03:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "AMS Student Nest",
-   "address": "6133 University Blvd, Vancouver",
-   "price": {
-    "min": 0,
-    "max": 5,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "BIG 3 IS BACK AND BETTER THAN EVER with our annual training seminar 🔥Join us for a one-of-a-kind collaborative class where you’ll get to experience and learn ALL THREE martial arts styles.Whether you’re a complete beginner or a seasoned fighter, this event is for everyone.When: December 5h, 3:30–6:30 PMWhere: UBC Nest, Great Hall SouthSpots for this insane event are limited, sign up now!~ Attendees are highly encouraged to bring non-perishable food donation to support the AMS Food Bank",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ubc-muay-thai-club/img-banner/5d2bfeb9-a59.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/big-3-seminar-2026-food-drive/"
-    }
-   ],
-   "lat": 49.26658639999999,
-   "lon": -123.2498349,
-   "priceLabel": "Free–$5"
-  },
-  {
-   "id": "f1bf8f4deb554aa4",
-   "title": "Vancity Reds Holiday Party",
-   "type": "festival",
-   "date": "2026-12-05",
-   "start": "08:00",
-   "end": "11:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Blarney Stone",
-   "address": "216 Carrall St., Vancouver",
-   "price": {
-    "min": 0,
-    "max": 0,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "🎄⚽ VAN CITY REDS HOLIDAY PARTY! 🔴\nIt's time to kick off The Holiday Season, Reds! 🍻\nJoin us on Saturday, December 5th at 8AM at The Blarney Stone as we bring our Van City Reds family together for a festive morning of football, friends, and holiday cheer!\n🎁 HOLIDAY FOOD DRIVE: We're giving back this season! Bring 3 cans of non-perishable food and receive a complimentary beer as our way of saying thank you for supporting our community.\n🏆 PRIZES & GIVEAWAYS: We'll have some great prizes up for grabs throughout the event, so don't miss out!\nWhether you've been with us for years or you're new to the supporters club, we can't wait to celebrate with you!\nLet's come together, spread some holiday cheer, and kick off the festive season the Van City Reds way!\n🔴 Saturday, December 5th | 8 AM\n📍 The Blarney Stone – 216 Carrall Street, Vancouver\nGlory Glory Man United! 🔴⚽",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/the-blarney-stone/img-banner/81b5746b-2c3.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/vancity-reds-holiday-party/"
-    }
-   ],
-   "lat": 49.28277199999999,
-   "lon": -123.1039827,
-   "priceLabel": "Free"
   },
   {
    "id": "7d7ed912027d4106",
@@ -15387,36 +15593,6 @@
    "priceLabel": "$66.70"
   },
   {
-   "id": "8df2a7f8af393231",
-   "title": "The Promised Land",
-   "type": "film",
-   "date": "2026-12-05",
-   "start": "11:00",
-   "end": "13:49",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "VIFF Centre - VIFF Cinema",
-   "address": "1181 Seymour St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Dir. Andrzej Wajda · 169 min\n\nSeries: Andrzej Wajda 100\n\nThe Promised Land is a furious, dynamic, richly paradoxical epic of the Industrial Revolution and rampaging capitalism worthy of Zola or Dickens, a movie about three young entrepreneurs determined to get rich at any cost.",
-   "image": null,
-   "sources": [
-    {
-     "name": "VIFF",
-     "url": "https://viff.org/whats-on/the-promised-land/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
    "id": "a20b93e5a693661e",
    "title": "2026 CYO Holiday Concert",
    "type": "concert",
@@ -15445,6 +15621,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "5a424c50ccbdc7c1",
+   "title": "Vancouver Christmas Market 2026",
+   "type": "market",
+   "date": "2026-12-05",
+   "start": "11:30",
+   "end": "20:00",
+   "endDate": "2026-12-24",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Vancouver Christmas Market",
+   "address": "1055 Canada Pl, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 22.99,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Please arrive on your chosen time within your 30-minute timeslot and stay as long as you like!\n* Please note doors close 30 minutes prior to event end time\n* Last call for alcohol is 30 minutes prior to event end time\nTicket Policy\nAll purchases are final sale.\nFor Carousel rides, children must meet the following criteria:\nChildren must be at least two years old, taller than 36 inches, and accompanied by an adult\nIf riding alone, they must be 42 inches or taller.\nOutside food or beverages are not permitted into the Market.\nService animals are welcome within the premises. However, in compliance with food and service licensing regulations, dogs of any size and other pets are not permitted in the Market area.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/28753897-19f.png",
+   "sources": [
+    {
+     "name": "tickets.vancouverchristmasmarket.com",
+     "url": "https://tickets.vancouverchristmasmarket.com/"
+    }
+   ],
+   "lat": 49.2883921,
+   "lon": -123.115542,
+   "priceLabel": "Free–$22.99"
   },
   {
    "id": "7dd8234965b48f37",
@@ -15835,6 +16046,10 @@
     {
      "name": "Vancouver Civic Theatres",
      "url": "https://vancouvercivictheatres.com/events/vso-the-snowman-dec-5-2026/"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -15967,6 +16182,36 @@
    "priceLabel": "$25–$52"
   },
   {
+   "id": "38f93de98dbcbc72",
+   "title": "Noel Surrey with the Magic of Bright Nights",
+   "type": "other",
+   "date": "2026-12-05",
+   "start": "15:00",
+   "end": "20:30",
+   "endDate": "2026-12-29",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "Noël Holiday Light Festival",
+   "address": "17905 62 Ave, Surrey",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/noel-surrey/img-banner/fb632142-86f.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/noel-surrey-bn/"
+    }
+   ],
+   "lat": 49.11586,
+   "lon": -122.7267,
+   "priceLabel": null
+  },
+  {
    "id": "f1132b14a496e82a",
    "title": "Paint Nite: A Winter's Night",
    "type": "other",
@@ -16079,7 +16324,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -16096,8 +16341,70 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
+   "priceLabel": null
+  },
+  {
+   "id": "58a2ee5c88b83094",
+   "title": "VANDUSEN FESTIVAL OF LIGHTS",
+   "type": "festival",
+   "date": "2026-12-05",
+   "start": "16:00",
+   "end": "21:00",
+   "endDate": "2027-01-03",
+   "overnight": false,
+   "multiDay": true,
+   "longRunning": true,
+   "multipleDates": false,
+   "venue": "VanDusen Botanical Garden",
+   "address": "5251 Oak St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "See vandusenfestivaloflights.ca for more details on the event. We welcome neurodiverse individuals, their families, and caretakers to join us for a sensory-friendly evening on December 1!\n📅 November 27 to January 3🕙 4 PM TO 10 PM (half hour entry times - Last entry at 9pm)*Closed December 25\n\nParking & Transportation\n\nParking is FREE in our lot off West 37th avenue but spaces are limited. Free street parking is also available in the surrounding area (where street signs permit). Please respect our neighbourhood and driveways of our neighbours.\nParking can get quite busy, so we recommend taking public transit, walking, or biking. We’re located on the #17 Oak bus route and a 15-minute walk from the Oakridge Canada Line station.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/festival-of-lights/img-banner/3e41ddc4-07b.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
+    }
+   ],
+   "lat": 49.2385564,
+   "lon": -123.1287215,
+   "coveredDates": [
+    "2026-12-05",
+    "2026-12-06",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31",
+    "2027-01-01",
+    "2027-01-02",
+    "2027-01-03"
+   ],
    "priceLabel": null
   },
   {
@@ -16292,6 +16599,10 @@
     {
      "name": "songkick.com",
      "url": "https://www.songkick.com/concerts/43341226-john-craigie-at-hollywood-theatre?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": 49.2643,
@@ -16426,7 +16737,7 @@
   {
    "id": "16a8bd4f4c41f751",
    "title": "Frost Children @ The Pearl",
-   "type": "other",
+   "type": "concert",
    "date": "2026-12-05",
    "start": "18:30",
    "end": null,
@@ -16447,6 +16758,10 @@
     {
      "name": "songkick.com",
      "url": "https://www.songkick.com/concerts/43365617-frost-children-at-pearl?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": 49.28071,
@@ -16650,6 +16965,10 @@
     {
      "name": "Fox Cabaret",
      "url": "https://www.foxcabaret.com/monthly-calendar-list/2026/dec/zozzledhepcats"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -16755,6 +17074,10 @@
     {
      "name": "Biltmore Cabaret",
      "url": "https://admitone.com/events/father-of-peace-vancouver-169437"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": null,
@@ -16789,6 +17112,36 @@
    ],
    "lat": 49.26426,
    "lon": -123.10118,
+   "priceLabel": null
+  },
+  {
+   "id": "9b5b2dc1841df901",
+   "title": "In Waves",
+   "type": "film",
+   "date": "2026-12-05",
+   "start": "19:30",
+   "end": "21:01",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/in-waves/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
    "priceLabel": null
   },
   {
@@ -16874,12 +17227,7 @@
    "multipleDates": false,
    "venue": "The Dance Centre",
    "address": "677 Davie St, Vancouver",
-   "price": {
-    "min": 29,
-    "max": 38,
-    "currency": "CAD",
-    "text": null
-   },
+   "price": null,
    "status": null,
    "timeNote": null,
    "doors": null,
@@ -16893,7 +17241,7 @@
    ],
    "lat": 49.2770714,
    "lon": -123.1257152,
-   "priceLabel": "$29–$38"
+   "priceLabel": null
   },
   {
    "id": "609ba370796becf8",
@@ -16957,6 +17305,10 @@
     },
     {
      "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=15"
     }
    ],
@@ -17001,6 +17353,10 @@
     {
      "name": "broadwayworld.com",
      "url": "https://www.broadwayworld.com/vancouver/regional/Vancouver-Youth-Choir-presents-All-is-Brighton-stage-at-the-Queen-Elizabeth-TheatreDecember-52026-4418298"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": 49.2808948,
@@ -17059,12 +17415,16 @@
      "url": "https://www.songkick.com/concerts/43236456-strawberry-guy-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
     },
     {
+     "name": "concerts50.com",
+     "url": "https://concerts50.com/show/strawberry-guy-in-vancouver-tickets-dec-05-2026"
+    },
+    {
      "name": "jambase.com",
      "url": "https://www.jambase.com/show/strawberry-guy-the-vogue-theater-20261205"
     },
     {
-     "name": "concerts50.com",
-     "url": "https://concerts50.com/show/strawberry-guy-in-vancouver-tickets-dec-05-2026"
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
     }
    ],
    "lat": 49.27981,
@@ -17087,7 +17447,7 @@
    "address": "5495 Chancellor Blvd, Vancouver",
    "price": {
     "min": 8,
-    "max": 10,
+    "max": 12.5,
     "currency": "CAD",
     "text": null
    },
@@ -17104,7 +17464,7 @@
    ],
    "lat": 49.2742003,
    "lon": -123.2404155,
-   "priceLabel": "$8–$10"
+   "priceLabel": "$8–$12.50"
   },
   {
    "id": "6729da2540dcfd1a",
@@ -17462,40 +17822,6 @@
    "priceLabel": "Free"
   },
   {
-   "id": "ed8095a6d0189c23",
-   "title": "Frost Children @ Fortune Sound Club",
-   "type": "rave",
-   "date": "2026-12-05",
-   "start": "22:00",
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Fortune Sound Club",
-   "address": "147 E Pender St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Frost Children at Fortune Sound Club at 2026-12-05T22:00:00-0800",
-   "image": null,
-   "sources": [
-    {
-     "name": "songkick.com",
-     "url": "https://www.songkick.com/concerts/43479823-frost-children-at-fortune-sound-club?utm_medium=organic&utm_source=microformat"
-    },
-    {
-     "name": "Instagram @thisweekinvan",
-     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
-    }
-   ],
-   "lat": 49.28053,
-   "lon": -123.10075,
-   "priceLabel": null
-  },
-  {
    "id": "d147e6d76555c9aa",
    "title": "GROOVY SH*T - Volume 1",
    "type": "concert",
@@ -17665,6 +17991,40 @@
    "lat": 49.284252047728074,
    "lon": -123.11128182296142,
    "priceLabel": "$25–$150"
+  },
+  {
+   "id": "e5f68e8b80616880",
+   "title": "Frost Children @ Fortune Sound Club",
+   "type": "rave",
+   "date": "2026-12-05",
+   "start": "23:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fortune Sound Club",
+   "address": "147 E Pender St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Frost Children at Fortune Sound Club at 2026-12-05T23:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43479823-frost-children-at-fortune-sound-club?utm_medium=organic&utm_source=microformat"
+    },
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=13"
+    }
+   ],
+   "lat": 49.28053,
+   "lon": -123.10075,
+   "priceLabel": null
   },
   {
    "id": "c9de4b7d52c8a255",
@@ -17848,6 +18208,36 @@
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "028ea187c97fc197",
+   "title": "Concord Christnas",
+   "type": "arts",
+   "date": "2026-12-06",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Roundhouse",
+   "address": "181 Roundhouse Mews, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Celebrate the season at the Roundhouse with photos with Santa, live entertainment by Quayside Voices and the Elizabeth Irving Duo, cookie decoration, holiday crafts, face painting, hot chocolate & festive lights.\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=11"
+    }
+   ],
+   "lat": 49.2735294,
+   "lon": -123.1216154,
    "priceLabel": null
   },
   {
@@ -18193,7 +18583,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "The Roxy",
-   "address": null,
+   "address": "932 Granville St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -18206,8 +18596,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=16"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2798774,
+   "lon": -123.12206070000002,
    "priceLabel": null
   },
   {
@@ -18223,7 +18613,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Biltmore Cabaret",
-   "address": null,
+   "address": "2755 Prince Edward St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -18236,8 +18626,8 @@
      "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=16"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26041,
+   "lon": -123.09668,
    "priceLabel": null
   },
   {
@@ -18493,7 +18883,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "Vancouver Playhouse",
-   "address": null,
+   "address": "600 Hamilton St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -18510,8 +18900,8 @@
      "url": "https://vancouvercivictheatres.com/events/making-spirits-bright-dec-4-6-2026/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.28108959999999,
+   "lon": -123.1127794,
    "priceLabel": null
   },
   {
@@ -19359,6 +19749,36 @@
    "priceLabel": "$37–$45"
   },
   {
+   "id": "5ea2eefe5e5436f1",
+   "title": "In Waves",
+   "type": "film",
+   "date": "2026-12-06",
+   "start": "15:10",
+   "end": "16:41",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Phuong Mai Nguyen · 91 min\n\nBased on AJ Dungo's autobio-graphic novel about the youthful romance between a surfer girl and a budding artist, this animated tearjerker brings poetic visuals to a tender cancer story.\n\nImage: © Silex Films",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/in-waves/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "ea0710101c538424",
    "title": "Coastal Sound Music: Constellations",
    "type": "concert",
@@ -19401,7 +19821,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -19418,8 +19838,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -19453,7 +19873,7 @@
    "priceLabel": null
   },
   {
-   "id": "0f6f60a6f0d6f024",
+   "id": "89a74ccc12aa0a10",
    "title": "Minotaur",
    "type": "film",
    "date": "2026-12-06",
@@ -19975,8 +20395,8 @@
    "venue": "Little Mountain Gallery",
    "address": "110 Water St, Vancouver",
    "price": {
-    "min": 20,
-    "max": 20,
+    "min": 15,
+    "max": 15,
     "currency": "CAD",
     "text": null
    },
@@ -19997,7 +20417,7 @@
    ],
    "lat": 49.2837602,
    "lon": -123.1069523,
-   "priceLabel": "$20"
+   "priceLabel": "$15"
   },
   {
    "id": "251a3ee0fb4e2571",
@@ -20241,7 +20661,7 @@
    "priceLabel": "$60–$100"
   },
   {
-   "id": "ef3672e400b5dbe8",
+   "id": "c68af38e6a6c1784",
    "title": "The History of Concrete",
    "type": "film",
    "date": "2026-12-06",
@@ -20318,7 +20738,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -20335,8 +20755,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -21105,7 +21525,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -21120,6 +21540,36 @@
     {
      "name": "Showpass",
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
+    }
+   ],
+   "lat": 49.2385564,
+   "lon": -123.1287215,
+   "priceLabel": null
+  },
+  {
+   "id": "e8ab649c5417b5bc",
+   "title": "Nuisance Bear",
+   "type": "film",
+   "date": "2026-12-08",
+   "start": "17:40",
+   "end": "19:10",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - VIFF Cinema",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Gabriela Osio Vanden, Jack Weisman · 90 min\n\nSeries: Festival Encores\n\nWinner of the highly coveted Sundance Grand Jury Prize for Documentary, Nuisance Bear follows a polar bear through Churchill, Manitoba, where the town profits from bears as spectacle while treating their arrival as a problem.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/nuisance-bear/"
     }
    ],
    "lat": null,
@@ -21430,6 +21880,36 @@
    "priceLabel": "$45"
   },
   {
+   "id": "7fdd5d87bf246478",
+   "title": "Minotaur",
+   "type": "film",
+   "date": "2026-12-08",
+   "start": "19:30",
+   "end": "21:51",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Andrey Zvyagintsev · 141 min\n\nSeries: Festival Encores\n\nRussia, 2022. While contending with the fallout of the Russian invasion of Ukraine, a corporate executive tries to insulate his home life from the consequences of the war. But when he discovers that his wife has been unfaithful, things start to implode.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/minotaur/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "9c06d5e15fa56d54",
    "title": "open mic(helle)",
    "type": "stage",
@@ -21728,8 +22208,8 @@
    "endDate": "2026-12-13",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Queen Elizabeth Theatre",
    "address": "600 Block Hamilton St, Vancouver",
    "price": {
@@ -21898,7 +22378,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -21915,8 +22395,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -21983,6 +22463,76 @@
    "lat": null,
    "lon": null,
    "priceLabel": "$129.99"
+  },
+  {
+   "id": "5f0cab8960a46778",
+   "title": "Paint Nite: Mixed Colour Chunky Blanket",
+   "type": "other",
+   "date": "2026-12-09",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Greentree Country Club Westwood Plateau",
+   "address": "Coquitlam",
+   "price": {
+    "min": 80,
+    "max": 80,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "paintnite.com",
+     "url": "https://www.paintnite.com/events/10369792"
+    }
+   ],
+   "lat": 49.3136018,
+   "lon": -122.7860011,
+   "priceLabel": "$80"
+  },
+  {
+   "id": "c07f3d05fc7dd093",
+   "title": "Paint Nite: Winters Glow",
+   "type": "other",
+   "date": "2026-12-09",
+   "start": "18:00",
+   "end": "20:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The One Sixty Wine Bar & Cafe",
+   "address": "Port Moody",
+   "price": {
+    "min": 45,
+    "max": 45,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": null,
+   "image": null,
+   "sources": [
+    {
+     "name": "paintnite.com",
+     "url": "https://www.paintnite.com/events/10371605"
+    }
+   ],
+   "lat": 49.278600999999995,
+   "lon": -122.8401793,
+   "priceLabel": "$45"
   },
   {
    "id": "ff02de16752fd2bc",
@@ -22189,6 +22739,41 @@
    "priceLabel": "Free"
   },
   {
+   "id": "d72c41339f0f9232",
+   "title": "Exammy Jam",
+   "type": "concert",
+   "date": "2026-12-09",
+   "start": "19:00",
+   "end": "22:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Blank Vinyl Project",
+   "address": "6133 University Blvd, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Congratulations on making it this far in the semester! You're in the home stretch, so why not join us for a musical interlude from your final season studies by attending Exammy Jam? This will be an awesome opportunity to play some tunes with your fellow BVP members and meet some new people before the year comes to a close!The event will take place from 7:00-10:00PM on Wednesday December 9th! RSVP IS REQUIRED, so please do not forget to sign up — it'll also be how you receive the address of the location where we are hosting the jam! The code to access the RSVP has been sent via email!Some percussion instruments will be on hand as well as a bass guitar. Please bring your own instruments and amps if need to be to join the jam! We will be providing yummy snacks and drinks, as well as a variety of games and activities to keep you occupied. If you have a picnic blanket or a pillow, feel free to bring them along so you can get extra cozy!",
+   "image": null,
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/exammy-jam/"
+    }
+   ],
+   "lat": 49.2665793,
+   "lon": -123.2498089,
+   "priceLabel": "Free"
+  },
+  {
    "id": "af3c0f9b33dfc440",
    "title": "Incite: Tales of Christmas",
    "type": "stage",
@@ -22363,7 +22948,7 @@
    "venue": "Heritage Hall",
    "address": "3102 Main St, Vancouver",
    "price": {
-    "min": 25,
+    "min": 54,
     "max": 54,
     "currency": "CAD",
     "text": null
@@ -22381,7 +22966,7 @@
    ],
    "lat": 49.2572552,
    "lon": -123.1008704,
-   "priceLabel": "$25–$54"
+   "priceLabel": "$54"
   },
   {
    "id": "9fe850d75346bfe1",
@@ -22635,7 +23220,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -22652,8 +23237,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -23115,13 +23700,13 @@
    "title": "42nd Street",
    "type": "stage",
    "date": "2026-12-10",
-   "start": "19:30",
-   "end": "19:30",
+   "start": null,
+   "end": null,
    "endDate": "2027-01-02",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Gateway Theatre",
    "address": "6500 Gilbert Road, British Columbia, V7C 3V4",
    "price": null,
@@ -23160,7 +23745,7 @@
    "venue": "Heritage Hall",
    "address": "3102 Main St, Vancouver",
    "price": {
-    "min": 25,
+    "min": 54,
     "max": 54,
     "currency": "CAD",
     "text": null
@@ -23178,7 +23763,7 @@
    ],
    "lat": 49.2572552,
    "lon": -123.1008704,
-   "priceLabel": "$25–$54"
+   "priceLabel": "$54"
   },
   {
    "id": "b2a25fe6eaade676",
@@ -23694,7 +24279,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -23711,8 +24296,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -24218,12 +24803,12 @@
    "venue": "Heritage Hall",
    "address": "3102 Main St, Vancouver",
    "price": {
-    "min": 25,
+    "min": 54,
     "max": 54,
     "currency": "CAD",
     "text": null
    },
-   "status": null,
+   "status": "sold out",
    "timeNote": null,
    "doors": null,
    "description": "A beloved tradition returns for three nights of energizing soundsAs the calendar stretches towards its longest night, Music on Main returns to fill Heritage Hall with the sounds of one of Vancouver’s favourite winter traditions.This year, expect a luminous night of music energized by extraordinary performers. Canadian Folk Music Award-winners James Hill (ukulele) and Anne Janelle (cello) join long-time Winter Solstice collaborator Rachel Kiyo Iwaasa (piano) for a night of great tunes, new sounds, and deep connection.Performing together as Champagne Weather, James Hill and Anne Janelle artfully connect folk/roots to modern minimalism. Every song is a shimmering blanket of sound with flashes of Philip Glass, Steve Reich, Appalachian fiddle and Maritime folksong. Their music wraps around the audience, creating transformative musical moments.World-renowned pianist, “keyboard virtuoso and avant-garde muse” (Georgia Straight) Rachel Kiyo Iwaasa brings her extraordinary artistry to the concert, playing intimate, powerful, and unexpected music.Music for the Winter Solstice is the annual concert that audience members call “a musical meditation of winter colours ” and “the holiday special I didn’t know I needed.” After years of sold-out performances, this cherished winter tradition expands to three nights at Vancouver’s Heritage Hall.Choose from three nights of gorgeous music that fills your soul. Book your ticket today!This concert is generously sponsored by Eileen Mate.Grand piano provided by Showcase Pianos.Photo by Jamie Kronick",
@@ -24236,7 +24821,7 @@
    ],
    "lat": 49.2572552,
    "lon": -123.1008704,
-   "priceLabel": "$25–$54"
+   "priceLabel": "$54"
   },
   {
    "id": "faa03c2622dd6c8e",
@@ -24893,6 +25478,36 @@
    "priceLabel": "$49.14–$88.56"
   },
   {
+   "id": "0ff327aa93be0129",
+   "title": "Miami Nights",
+   "type": "stage",
+   "date": "2026-12-12",
+   "start": null,
+   "end": null,
+   "endDate": "2026-12-13",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "ANNEX",
+   "address": "823 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "The way you move goes on a girls trip to Miami! And you're invited to come with us! What could happen when 30 woman take Miami?! From chaos, lust, liberation, romance heartbreak and hours on the dance floor.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/the-way-you-move-miami-nights-dec-12-13-2026/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "63ae747a69c831fe",
    "title": "OSTRICH",
    "type": "rave",
@@ -25503,7 +26118,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -25520,8 +26135,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -25612,6 +26227,36 @@
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "37805c1d1cef0dd2",
+   "title": "Brehdren @ The WISE Hall",
+   "type": "other",
+   "date": "2026-12-12",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The WISE Hall",
+   "address": "1882 Adanac St., Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Brehdren at The WISE Hall at 2026-12-12T18:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43464199-brehdren-at-wise-hall?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2773,
+   "lon": -123.06607,
    "priceLabel": null
   },
   {
@@ -26147,6 +26792,66 @@
    "priceLabel": null
   },
   {
+   "id": "a690e5e91c8859f0",
+   "title": "BELLZ @ The Stores",
+   "type": "other",
+   "date": "2026-12-12",
+   "start": "21:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Stores",
+   "address": "Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "BELLZ at The Stores at 2026-12-12T21:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43551033-bellz-at-stores?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "926f8ee2bed2e7c2",
+   "title": "CRUSH3D @ Fortune Sound Club",
+   "type": "other",
+   "date": "2026-12-12",
+   "start": "21:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fortune Sound Club",
+   "address": "147 E Pender St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "CRUSH3D at Fortune Sound Club at 2026-12-12T21:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43510287-crush3d-at-fortune-sound-club?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28053,
+   "lon": -123.10075,
+   "priceLabel": null
+  },
+  {
    "id": "0fad4bc8d3ec5134",
    "title": "Headliner Stand-Up Comedy",
    "type": "stage",
@@ -26448,6 +27153,66 @@
    ],
    "lat": 49.2749,
    "lon": -123.10887,
+   "priceLabel": null
+  },
+  {
+   "id": "522f128d1b952f34",
+   "title": "Justin Jay @ Village Studios",
+   "type": "other",
+   "date": "2026-12-12",
+   "start": "22:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Village Studios",
+   "address": "1024 Davie Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Justin Jay at Village Studios at 2026-12-12T22:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43504165-justin-jay-at-village-studios?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27939,
+   "lon": -123.13002,
+   "priceLabel": null
+  },
+  {
+   "id": "13951ac84f5c3bbf",
+   "title": "SideQuest @ Celebrities",
+   "type": "other",
+   "date": "2026-12-12",
+   "start": "22:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Celebrities",
+   "address": "1022 Davie Street, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "SideQuest and The Side Quest at Celebrities at 2026-12-12T22:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43449898-sidequest-at-celebrities?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.27942,
+   "lon": -123.12994,
    "priceLabel": null
   },
   {
@@ -27246,7 +28011,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -27263,8 +28028,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -27390,6 +28155,36 @@
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "4b13711ed5526ca5",
+   "title": "Parlour Panther @ Rickshaw Theatre",
+   "type": "stage",
+   "date": "2026-12-13",
+   "start": "17:45",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": "254 E Hastings St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Parlour Panther, Eschoir, and Devours at Rickshaw Theatre at 2026-12-13T17:45:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43470634-parlour-panther-at-rickshaw-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.28102,
+   "lon": -123.09853,
    "priceLabel": null
   },
   {
@@ -27654,10 +28449,14 @@
     {
      "name": "Hollywood Theatre",
      "url": "https://www.hollywoodtheatre.ca/events/the-pineapple-thief"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43161073-pineapple-thief-at-hollywood-theatre?utm_medium=organic&utm_source=microformat"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.26444,
+   "lon": -123.17453,
    "priceLabel": null
   },
   {
@@ -27885,13 +28684,13 @@
    "title": "GSSXCUPE2278: Marking Party (Three Dates)",
    "type": "other",
    "date": "2026-12-14",
-   "start": "15:00",
-   "end": "18:00",
+   "start": null,
+   "end": null,
    "endDate": "2026-12-18",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Graduate Life Centre (Graduate Student Society - UBC Vancouver)",
    "address": "6371 Crescent Rd, Vancouver",
    "price": {
@@ -27958,7 +28757,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -27975,8 +28774,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -28007,6 +28806,36 @@
    ],
    "lat": null,
    "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "5f40b765f254eb7c",
+   "title": "BP Holiday Mixer 2026 @ Good Co. Granville",
+   "type": "other",
+   "date": "2026-12-14",
+   "start": "18:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Good Co. Granville",
+   "address": "Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "BP Holiday Mixer 2026 at Good Co. Granville at 2026-12-14T18:00:00-0800",
+   "image": null,
+   "sources": [
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/festivals/3754153-bp-holiday-mixer/id/43446267-bp-holiday-mixer-2026?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2801,
+   "lon": -123.12226,
    "priceLabel": null
   },
   {
@@ -28527,7 +29356,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -28544,8 +29373,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -29168,6 +29997,36 @@
    "priceLabel": "$10–$100"
   },
   {
+   "id": "2b30b769f458d61d",
+   "title": "Swan Lake from the Paris Ballet",
+   "type": "stage",
+   "date": "2026-12-16",
+   "start": "13:45",
+   "end": "16:05",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - VIFF Cinema",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. Isabelle Julien · 140 min\n\nA magical ballet set to Tchaikovsky's sparkling music, Swan Lake was created in 1877 for the Bolshoi Theatre in Moscow. Nearly a century later, Rudolf Nureyev brought his own interpretation to the Paris Opera in 1984. With Sue Eun Park and Paul Marque.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/swan-lake-from-the-paris-ballet/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "53e8e5737d73d72f",
    "title": "Downtown Farmers Market",
    "type": "market",
@@ -29245,7 +30104,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -29262,8 +30121,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -30193,7 +31052,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -30210,8 +31069,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -30982,7 +31841,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -30999,8 +31858,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -31458,13 +32317,13 @@
    "title": "Jack and the Beanstalk",
    "type": "stage",
    "date": "2026-12-18",
-   "start": "19:30",
-   "end": "19:30",
+   "start": null,
+   "end": null,
    "endDate": "2026-12-27",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Surrey Arts Centre",
    "address": "13750 88 Ave, Surrey",
    "price": null,
@@ -32494,7 +33353,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -32511,8 +33370,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -33330,8 +34189,8 @@
    "status": null,
    "timeNote": null,
    "doors": null,
-   "description": "CANDY 2026 — A Red & White Affair\n\nVancouver’s legendary Red & White party is back for another epic night of high fructose Candy Beats!\nOn December 19th, CANDY once again takes over 3 ROOMS with a ridiculously stacked lineup of some of the very best selectors in town and beyond.\nRound up your crew and get your tickets today. This will sell out\nWear red. Wear white. You know the drill!!\nDecember 19th 9pm till late\nLINEUP\n❤️🤍 ESETTE ❤️🤍\n\nInstagram | SoundCloud\n❤️🤍 DJ LEANNE ❤️🤍\n\nInstagram | SoundCloud\n❤️🤍 FOXY MORON ❤️🤍\n\nInstagram\n❤️🤍 THOMAS WORKSHOP ❤️🤍\n\nInstagram | SoundCloud\n❤️🤍 RICCO & HARLEY B ❤️🤍\n\nRicco: Instagram | SoundCloud\nHarley B: Instagram | SoundCloud\n❤️🤍 VINYL RITCHIE ❤️🤍\n\nInstagram | SoundCloud\n❤️🤍 SIRENA ❤️🤍\n\nInstagram | SoundCloud\n❤️🤍 NEIGHBOUR ❤️🤍\n\nInstagram | SoundCloud\n❤️🤍 CLINICAL TRIALS ❤️🤍\n\nInstagram: Todd Wautier | Jimmy Haslam\nClinical Trials on SoundCloud\n❤️🤍 SHELDON KNIGHT ❤️🤍\n\nInstagram | SoundCloud\n❤️🤍 CONCINNITY ❤️🤍\n\nInstagram | SoundCloud",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/focus-events-inc/img-banner/12e6c779-ddb.png",
+   "description": "CANDY 2026 — A Red & White Affair Vancouver’s legendary Red & White party is back for another epic night of high fructose Candy Beats!On December 19th, CANDY once again takes over 3 ROOMS with a ridiculously stacked lineup of some of the very best selectors in town and beyond.Round up your crew and get your tickets today. This will sell outWear red. Wear white. You know the drill!!December 19th 9pm till lateLINEUP❤️🤍 ESETTE ❤️🤍Instagram | SoundCloud❤️🤍 DJ LEANNE ❤️🤍 Instagram | SoundCloud❤️🤍 FOXY MORON ❤️🤍Instagram❤️🤍 THOMAS WORKSHOP ❤️🤍Instagram | SoundCloud❤️🤍 RICCO & HARLEY B ❤️🤍Ricco: Instagram | SoundCloudHarley B: Instagram | SoundCloud❤️🤍 VINYL RITCHIE ❤️🤍Instagram | SoundCloud❤️🤍 SIRENA ❤️🤍Instagram | SoundCloud❤️🤍 NEIGHBOUR ❤️🤍Instagram | SoundCloud❤️🤍 CLINICAL TRIALS ❤️🤍Instagram: Todd Wautier | Jimmy HaslamClinical Trials on SoundCloud❤️🤍 SHELDON KNIGHT ❤️🤍Instagram | SoundCloud❤️🤍 CONCINNITY ❤️🤍Instagram | SoundCloud",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/focus-events-inc/img-banner/1ecb06e6-b08.png",
    "sources": [
     {
      "name": "Showpass",
@@ -33406,6 +34265,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "105c1aedacc87d19",
+   "title": "WE ARE RAVE",
+   "type": "rave",
+   "date": "2026-12-19",
+   "start": "21:00",
+   "end": "02:00",
+   "endDate": "2026-12-20",
+   "overnight": true,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "KW Studios",
+   "address": "111 W Hastings St, Vancouver",
+   "price": {
+    "min": 20,
+    "max": 20,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "ONE NIGHT. ONE SOUND. ONE COMMUNITY. A night of Hard Techno, Schranz, and Acid Techno, with relentless rhythms, immersive visuals, and raw underground energy. Leave the outside world behind. Release the tension. Unleash the beast within. Let the music take control. Here, strangers become one. Connected by rhythm. United by energy. No judgment. No pretending. Just raw emotions, real connections, and pure energy. Come as you are. Become one with the sound. WE ARE RAVE is about creating a space where you can be yourself, express yourself freely, and experience the power of music together. We believe that the dance floor is more than a place to party. It's a place to belong. MORE THAN MUSIC. A MOVEMENT. December 19, 2026 Vancouver, BC WE ARE RAVEDate: Saturday, December 19thDoors: 9:00PMShow: 9:00PM-2:00AM (last entry 1:30AM)Venue: KW Studios (111 West Hastings Street Vancouver)Tickets: $20 Advance | $25 Door This event is 19+ KW Studios location: 111 West Hastings Street Vancouver. Look for the KW sign off Hastings Street for the entrance. KW Studios events are NOTAFLOF: (No one turn away for lack of funds). NOTAFLOF tickets are of limited capacity. Please consider your financial need relative to folks in the DTES community where we reside before asking to pay less. We practice the policy NOTAFLOF specifically to allow access to folks negatively impacted by gentrification projects within the DTES community. If you are a student or low income worker, please consider saving up for the next show as the artists and KW staff are also low income workers.KW Studios Accessibility: Our staff can assist those who need elevator access and our washrooms are fully accessible and gender neutral. KW events are both auditory and visual. Sound can be loud, but earplugs can be provided free of charge. Lighting is generally lower but can be adjusted and raised to accommodate people who need brighter venues.KW Studios Land Acknowledgement: This event takes place on the unceded and occupied homelands of the Coast Salish peoples of xʷməθkʷəy̓əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh) Nations. We are immensely grateful for being allowed to continue to live, work, and play on these lands.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/kw-studios-kokoro-dance-theatre-society/img-banner/3659c8ab-692.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/we-are-rave/"
+    }
+   ],
+   "lat": 49.282282,
+   "lon": -123.1072742,
+   "priceLabel": "$20"
   },
   {
    "id": "551f3fc22f53a6ad",
@@ -34074,7 +34968,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -34091,8 +34985,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -34221,41 +35115,6 @@
    "priceLabel": null
   },
   {
-   "id": "eaa3741cb9dfeac0",
-   "title": "Holiday Card Painting Workshop",
-   "type": "arts",
-   "date": "2026-12-20",
-   "start": "18:30",
-   "end": "20:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "Vancouver Christmas Market",
-   "address": "1055 Canada Pl, Vancouver",
-   "price": {
-    "min": 42.99,
-    "max": 42.99,
-    "currency": "CAD",
-    "text": null
-   },
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Join us for a relaxed, creative 2 hours of painting. You will create two hand-painted Christmas tree holiday cards with acrylic paints, ready to keep for yourself or give to someone you love.Your teacher, Chloe, will guide you step by step so that you will leave with two finished cards you're proud of!Perfect for beginners, and if you've painted before, you're welcome to add your own flair. Supplies are included.The workshop will be held at the Alpen Haus.$42.99 ticket price, which includes Market admissionUp to 40 people. Kids accompanied with adults as young as ages 8 and older are welcome (each person must have their own ticket). In case you'd like to learn more about the teacher, visit: www.chloegreenberg.com/art",
-   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/vancouver-christmas-market/img-banner/9bb79ada-3c1.png",
-   "sources": [
-    {
-     "name": "Showpass",
-     "url": "https://www.showpass.com/holiday-card-painting-workshop/"
-    }
-   ],
-   "lat": 49.2883921,
-   "lon": -123.115542,
-   "priceLabel": "$42.99"
-  },
-  {
    "id": "f77166745e52035d",
    "title": "Sunday Series: Stand-Up Showcase",
    "type": "stage",
@@ -34369,7 +35228,7 @@
    "venue": "Little Mountain Gallery",
    "address": "110 Water St, Vancouver",
    "price": {
-    "min": 15,
+    "min": 20,
     "max": 20,
     "currency": "CAD",
     "text": null
@@ -34387,7 +35246,7 @@
    ],
    "lat": 49.2837602,
    "lon": -123.1069523,
-   "priceLabel": "$15–$20"
+   "priceLabel": "$20"
   },
   {
    "id": "cdb1e4aa1cda1e08",
@@ -34562,7 +35421,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -34579,8 +35438,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -35046,7 +35905,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -35063,8 +35922,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -35083,7 +35942,7 @@
    "address": "6133 University Blvd, Vancouver",
    "price": {
     "min": 37,
-    "max": 47,
+    "max": 37,
     "currency": "CAD",
     "text": null
    },
@@ -35100,7 +35959,7 @@
    ],
    "lat": 49.26647790000001,
    "lon": -123.2498647,
-   "priceLabel": "$37–$47"
+   "priceLabel": "$37"
   },
   {
    "id": "b9cf96857a679464",
@@ -35535,7 +36394,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -35552,8 +36411,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -35740,10 +36599,6 @@
     {
      "name": "Instagram @vantekgroup",
      "url": "https://www.instagram.com/reel/DgNzd6FBxU8/"
-    },
-    {
-     "name": "Instagram @vantekgroup",
-     "url": "https://www.instagram.com/p/DfXzlnSSuWG/"
     }
    ],
    "lat": null,
@@ -35793,7 +36648,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -35810,8 +36665,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -35862,7 +36717,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -35879,8 +36734,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -35952,6 +36807,36 @@
    "lat": 49.28690400000001,
    "lon": -123.1240714,
    "priceLabel": "Free"
+  },
+  {
+   "id": "d389e1ce4fb56455",
+   "title": "CATARIA",
+   "type": "rave",
+   "date": "2026-12-26",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "CATARIA\nVANTEK — 7 YEAR ANNIVERSARY\n\nOne of Vantek’s longest-standing residents, CATaria has been part of the collective almost from the very beginning. Known for her versatility and strong musical selection, she brings something special to every set. We’re proud to have her as part of the Vantek family and excited to celebrate another year together.\n\nDecember 26 · 3 Stages\n7 YEAR ANNIVERSARY 🖤",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/Dgi8Ru6Ev35/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
   },
   {
    "id": "4033db4a47938b3a",
@@ -36298,6 +37183,36 @@
    "priceLabel": null
   },
   {
+   "id": "b57f4d76b3d3421f",
+   "title": "James McNeill Whistler",
+   "type": "film",
+   "date": "2026-12-26",
+   "start": "15:00",
+   "end": "16:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. David Bickerstaff · 90 min\n\nSeries: Festival Encores\n\nOne of America's greatest artists, James McNeill Whistler fashioned his life as a work of art in its own right. James McNeill Whistler looks beyond his famous portraits and self-styled “nocturnes” to dive into the true depths of Whistler’s legacy.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/james-mcneill-whistler/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "2862687b2b503b2a",
    "title": "Live Music",
    "type": "concert",
@@ -36345,7 +37260,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -36362,8 +37277,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -36861,6 +37776,36 @@
    "priceLabel": null
   },
   {
+   "id": "89a985bc194bbcb2",
+   "title": "James McNeill Whistler",
+   "type": "film",
+   "date": "2026-12-27",
+   "start": "12:00",
+   "end": "13:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. David Bickerstaff · 90 min\n\nSeries: Festival Encores\n\nOne of America's greatest artists, James McNeill Whistler fashioned his life as a work of art in its own right. James McNeill Whistler looks beyond his famous portraits and self-styled “nocturnes” to dive into the true depths of Whistler’s legacy.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/james-mcneill-whistler/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "08b0070ea2e1b471",
    "title": "Katyn",
    "type": "film",
@@ -37068,7 +38013,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -37085,8 +38030,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -37482,7 +38427,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -37499,8 +38444,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -37961,7 +38906,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -37978,8 +38923,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -38178,6 +39123,36 @@
    "priceLabel": "Free"
   },
   {
+   "id": "c1a956c4a393b229",
+   "title": "James McNeill Whistler",
+   "type": "film",
+   "date": "2026-12-30",
+   "start": "13:15",
+   "end": "14:45",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "VIFF Centre - Lochmaddy Studio Theatre",
+   "address": "1181 Seymour St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Dir. David Bickerstaff · 90 min\n\nSeries: Festival Encores\n\nOne of America's greatest artists, James McNeill Whistler fashioned his life as a work of art in its own right. James McNeill Whistler looks beyond his famous portraits and self-styled “nocturnes” to dive into the true depths of Whistler’s legacy.",
+   "image": null,
+   "sources": [
+    {
+     "name": "VIFF",
+     "url": "https://viff.org/whats-on/james-mcneill-whistler/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "5e264c50284e89b6",
    "title": "A Short Film About Love",
    "type": "film",
@@ -38220,7 +39195,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -38237,8 +39212,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -38539,7 +39514,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -38556,8 +39531,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -38695,13 +39670,13 @@
    "title": "Jack and the Beanstalk",
    "type": "stage",
    "date": "2026-12-31",
-   "start": "19:30",
-   "end": "19:30",
+   "start": null,
+   "end": null,
    "endDate": "2027-01-03",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Massey Theatre",
    "address": "735 8th Ave, New Westminster",
    "price": null,
@@ -39342,7 +40317,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -39359,8 +40334,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -39566,7 +40541,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -39583,8 +40558,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -39945,7 +40920,7 @@
    "longRunning": false,
    "multipleDates": false,
    "venue": "VanDusen Botanical Garden",
-   "address": null,
+   "address": "5251 Oak St, Vancouver",
    "price": null,
    "status": null,
    "timeNote": null,
@@ -39962,8 +40937,8 @@
      "url": "https://www.showpass.com/vandusen-festival-of-lights-126/"
     }
    ],
-   "lat": null,
-   "lon": null,
+   "lat": 49.2385564,
+   "lon": -123.1287215,
    "priceLabel": null
   },
   {
@@ -41473,7 +42448,7 @@
    "status": null,
    "timeNote": null,
    "doors": "18:00",
-   "description": "Jordan Jensen is a stand-up comedian and actor whose critically acclaimed hour long comedy special, TAKE ME WITH YOU, debuted on Netflix and was praised by Decider as “a winning comedy debut that takes on femininity standards”.\n\nJordan is currently on tour, selling out venues and adding shows by popular demand. She has amassed nearly 2 million followers across her social media platforms and has over 2.5 million views on her YouTube special. Jordan has built a strong digital following alongside her podcasts — co-hosting “Bein’ Ian with Jordan” and hosting her own, \"RIP Jordan Jensen.\"\n\nJordan can be seen in Bradley Cooper's feature IS THIS THING ON? for Searchlight starring Will Arnett and was recently a staff writer on Season 2 of Tom Segura’s Netflix series BAD THOUGHTS. In 2025, Jordan was spotlighted in Deadline's \"The Future Of Funny: 15 Comedians Ready To Break Out In 2025\", following her earlier recognition in Vulture’s “Comedians You Should and Will Know”. She has appeared on The Late Late Show with James Corden, Comedy Central Features, Don’t Tell Comedy, Vice’s Super Maximum Retro Show with Chris Distefano and voiced the lead character in Adult Swim's \"The Elephant\". In 2021, she became the first female comic to win NY’s Funniest Stand-Up Award at the New York Comedy Festival\n\nThursday, January 8\n\nDoors 6:00 pm | Show 7:00 pm *Start times are subject to change. Please arrive on time.\n\nTickets HERE",
+   "description": "Jordan Jensen is a stand-up comedian and actor whose critically acclaimed hour long comedy special, TAKE ME WITH YOU, debuted on Netflix and was praised by Decider as “a winning comedy debut that takes on femininity standards”.\n\nJordan is currently on tour, selling out venues and adding shows by popular demand. She has amassed nearly 2 million followers across her social media platforms and has over 2.5 million views on her YouTube special. Jordan has built a strong digital following alongside her podcasts — co-hosting “Bein’ Ian with Jordan” and hosting her own, \"RIP Jordan Jensen.\"\n\nJordan can be seen in Bradley Cooper's feature IS THIS THING ON? for Searchlight starring Will Arnett and was recently a staff writer on Season 2 of Tom Segura’s Netflix series BAD THOUGHTS. In 2025, Jordan was spotlighted in Deadline's \"The Future Of Funny: 15 Comedians Ready To Break Out In 2025\", following her earlier recognition in Vulture’s “Comedians You Should and Will Know”. She has appeared on The Late Late Show with James Corden, Comedy Central Features, Don’t Tell Comedy, Vice’s Super Maximum Retro Show with Chris Distefano and voiced the lead character in Adult Swim's \"The Elephant\". In 2021, she became the first female comic to win NY’s Funniest Stand-Up Award at the New York Comedy Festival\n\nThursday, January 8\n\nDoors 6:00 pm | Show 7:00 pm *Start times are subject to change. Please arrive on time.\n\nTickets HERE\n\nThis is a venue upgrade and all tickets for the original venue will be honoured for this show.",
    "image": null,
    "sources": [
     {
@@ -43270,6 +44245,41 @@
    "priceLabel": null
   },
   {
+   "id": "fc2939941b6afa10",
+   "title": "(Hot) Characters In Your Area",
+   "type": "stage",
+   "date": "2027-01-13",
+   "start": "19:00",
+   "end": "20:15",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Little Mountain Gallery",
+   "address": "110 Water St, Vancouver",
+   "price": {
+    "min": 10,
+    "max": 17,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "(Hot) Characters In Your Area are waiting to meet you! Watch very funny comedians perform their solo character bits on stage.Your Monthly Cast includes comedians from Just For Laughs Vancouver, Blind Tiger Comedy, The Improv Centre, and of course, your Instagram For You Page.Allie EntwistleDella HaddockMaarten BaylisMary SaundersRiley HardwickRonald DarioPLUS special guests.This show will be presented in the Salazar Stage (Main floor).This show is produced and curated under a rental model, independent of Little Mountain Gallery. If you have questions or comments on this performance please contact the producer at allie.entwistle@gmail.comAccessibilityPlease note that the venue has two separate spaces, upstairs and downstairs. All show listings should indicate which room they’re in on the description. Please ensure you note the location as both spaces do not have the same level of accessibility. The front entrance has power assisted doors. There’s a powered lift from street level to the main performance space. For more information on the limitations of our lift, please check out our website. The venue has six private washrooms on the main floor, one of which is fully accessible with a power assisted door. The theatre doors to the main space are not power assisted at this time. The second floor is not accessible and is up two flights of stairs.We encourage patrons requiring wheelchair seating message us ahead of performances so we can arrange seating at niki@littlemountaingallery.ca",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/little-mountain-gallery/img-banner/ab410573-7e6.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/hot-characters-in-your-area-6/"
+    }
+   ],
+   "lat": 49.2837602,
+   "lon": -123.1069523,
+   "priceLabel": "$10–$17"
+  },
+  {
    "id": "49f89748ea070a2c",
    "title": "Open Mic",
    "type": "stage",
@@ -43723,6 +44733,41 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "18a68887efb25df9",
+   "title": "Shoulda Woulda Coulda: A New Material Showcase",
+   "type": "stage",
+   "date": "2027-01-15",
+   "start": "19:30",
+   "end": "20:45",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Little Mountain Gallery",
+   "address": "110 Water St, Vancouver",
+   "price": {
+    "min": 5,
+    "max": 10,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Professional comedians take the stage to debut brand new material. Join Rachel Schaefer, Danielle Florence, Cory Lupovici, Josh Fleming, & Rory Dunn as they test run new jokes, fresh ideas, and workshop material for their next specials.This show will be presented in the Raccoon Room (Second floor).This show is produced and curated under a rental model, independent of Little Mountain Gallery. If you have questions or comments on this performance please contact the producer at rorydunnproductions@gmail.comAccessibilityPlease note that the venue has two separate spaces, upstairs and downstairs. All show listings should indicate which room they’re in on the description. Please ensure you note the location as both spaces do not have the same level of accessibility.The front entrance has power assisted doors.There’s a powered lift from street level to the main performance space. For more information on the limitations of our lift, please check out our website.The venue has six private washrooms on the main floor, one of which is fully accessible with a power assisted door. The theatre doors to the main space are not power assisted at this time. The second floor is not accessible and is up two flights of stairs.We encourage patrons requiring wheelchair seating message us ahead of performances so we can arrange seating at niki@littlemountaingallery.ca",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/little-mountain-gallery/img-banner/40cfd722-807.jpg",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/shoulda-woulda-coulda-a-new-material-showcase/"
+    }
+   ],
+   "lat": 49.2837602,
+   "lon": -123.1069523,
+   "priceLabel": "$5–$10"
   },
   {
    "id": "85e714a76707630e",
@@ -45342,8 +46387,8 @@
    "endDate": "2027-01-24",
    "overnight": false,
    "multiDay": true,
-   "longRunning": true,
-   "multipleDates": false,
+   "longRunning": false,
+   "multipleDates": true,
    "venue": "Queen Elizabeth Theatre",
    "address": "600 Block Hamilton St, Vancouver",
    "price": {
@@ -45534,36 +46579,6 @@
    "lat": 49.277554405790795,
    "lon": -122.80973989391782,
    "priceLabel": "$39"
-  },
-  {
-   "id": "27349ec4c302dfbe",
-   "title": "Textile Lab 101",
-   "type": "arts",
-   "date": "2027-01-19",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "In this class you will learn some basic sewing techniques while making a tote bag using a domestic sewing machine. Students will learn basic sewing terms, different stitch types, how to read a pattern, and will be oriented to a domestic sewing machine. This is a great class for someone with little to no sewing experience.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389529"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
   },
   {
    "id": "a0fa573cae98b22e",
@@ -52175,7 +53190,7 @@
    "status": null,
    "timeNote": null,
    "doors": "17:15",
-   "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nDoors 5:15 pm l Movie 6:00 pm *Start times subject to change. Please arrive on time\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance.",
+   "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nFollowing the screening of Just Our Heart, stay for a discussion touching on the films themes, with Dennis McKenna and other guests TBD\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nFeaturing a Post-Show Q&A\n\nDoors 5:15 pm l Movie 6:00 pm *Start times subject to change. Please arrive on time\n\nPanel: 7:45 – 8:45 PM\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance.",
    "image": null,
    "sources": [
     {
@@ -55950,7 +56965,7 @@
    "address": "601 Smithe St, Vancouver",
    "price": {
     "min": 18,
-    "max": 282,
+    "max": 288,
     "currency": "CAD",
     "text": null
    },
@@ -55967,7 +56982,7 @@
    ],
    "lat": 49.280238,
    "lon": -123.1201035,
-   "priceLabel": "$18–$282"
+   "priceLabel": "$18–$288"
   },
   {
    "id": "fe91cb70c100c983",
@@ -56518,36 +57533,6 @@
    "lat": 49.277554405790795,
    "lon": -122.80973989391782,
    "priceLabel": "$39"
-  },
-  {
-   "id": "34fc88e49be26c95",
-   "title": "Textile Lab 101",
-   "type": "arts",
-   "date": "2027-02-16",
-   "start": "18:00",
-   "end": "21:00",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "MakerLabs",
-   "address": "780 E Cordova St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "In this class you will learn some basic sewing techniques while making a tote bag using a domestic sewing machine. Students will learn basic sewing terms, different stitch types, how to read a pattern, and will be oriented to a domestic sewing machine. This is a great class for someone with little to no sewing experience.",
-   "image": null,
-   "sources": [
-    {
-     "name": "MakerLabs",
-     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389529"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
   },
   {
    "id": "14cc0c9ccf77a693",
@@ -59347,36 +60332,6 @@
     {
      "name": "Evergreen Cultural Centre",
      "url": "https://evergreenarts.ca/event/reimagine-reinvent-upcycled-fashion-workshop-for-kids-2/2027-02-23/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "priceLabel": null
-  },
-  {
-   "id": "6313d04d0e91530b",
-   "title": "Lavish Comfort: Indulgent Dishes With A Touch Of Elegance (cooking class)",
-   "type": "tours",
-   "date": "2027-02-23",
-   "start": "17:30",
-   "end": "21:30",
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": "The Dirty Apron",
-   "address": "540 Beatty St, Vancouver",
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "Join us for a hands-on cooking experience where you will learn to prepare an exquisite three-course meal that blends savoury sophistication with sweet indulgence. The menu of the night carefully elevates traditional comfort foods by balancing the hearty with the elegant: Beef Tenderloin & Mushroom Stroganoff, paired with a rich thyme-infused sour cream. Next you will be preparing Barbecued Prawns with Lemon Herb Risotto and Charred Broccolini, followed by a show-stopping sweet finish in the form of a classic Apple Tarte Tatin.\nThroughout the class, our expert chef will share tips and techniques for mastering key culinary skills, from creating a smooth, velvety stroganoff sauce to perfecting risotto, as well as achieving the ideal caramelization for your Tarte Tatin. So whether you're a seasoned cook or a beginner, this class will leave you inspired and with a delicious meal to savour!",
-   "image": null,
-   "sources": [
-    {
-     "name": "The Dirty Apron",
-     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/lavish-comfort-2026/5.30pm-tue-23-feb-2027/"
     }
    ],
    "lat": null,
@@ -62325,6 +63280,66 @@
    "priceLabel": null
   },
   {
+   "id": "2c0c883ab50e453e",
+   "title": "LaserLab 101",
+   "type": "arts",
+   "date": "2027-03-04",
+   "start": "18:00",
+   "end": "20:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "The laser cutter is a versatile tool that can cut, etch, and engrave a wide variety of materials including wood, cardboard, paper, leather, and even acrylic. In this orientation, you will learn the basics of how a laser cutter works, and how to prepare a digital design for cutting. You will use RetinaEngrave software to control the laser cutter, and you will have the chance to create and cut a small design of your own! Although it's not a requirement, it is strongly recommended that students have some knowledge of 2D vector design or CAD (computer-aided design) software for this class.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://app.amilia.com/store/en/makerlabs/shop/activities/7389514"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "347da2b351b6f4f1",
+   "title": "Woodworking Residency - Class 5 of 5",
+   "type": "arts",
+   "date": "2027-03-04",
+   "start": "18:00",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "MakerLabs",
+   "address": "780 E Cordova St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Want to get into woodworking, but not sure where to start? This residency is designed for those that are completely new to woodworking and are interested in learning to use all of the tools that we have available in the WoodLab.\nThe first month residents will cover the curriculums in WoodLab 101, WoodLab 102, WoodLab 201, Table Saw 101, and Lathe 101, while building a side table with a sliding drawer out of hardwood, with the assistance of an instructor. Each week, students will learn new tools and skills and will be given homework to complete within the week following the class. Students will also be available to come in on their own time during the week or during supplemental support nights to receive additional help from an instructor.\nDuring the second month, residents act as a mentor for the next cohort, and start to pursue their own independent woodworking projects while getting support from an instructor.\nThis residency will be running on a first come, first served basis.",
+   "image": null,
+   "sources": [
+    {
+     "name": "MakerLabs",
+     "url": "https://www.makerlabs.com/woodworking-residency"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
    "id": "1320a64f96920ae9",
    "title": "Caroline Rose",
    "type": "concert",
@@ -62387,6 +63402,169 @@
    "lat": null,
    "lon": null,
    "priceLabel": null
+  },
+  {
+   "id": "8b12f974713a1a43",
+   "title": "VSO: Strauss, Schumann & Respighi",
+   "type": "concert",
+   "date": "2027-03-05",
+   "start": null,
+   "end": null,
+   "endDate": "2027-03-06",
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": true,
+   "venue": "Orpheum",
+   "address": "601 Smithe St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Guest conductor Giordano Bellincampi takes you on an orchestral tour of four Italian landmarks from dawn through sunset in Respighi’s vivid and painterly Fountains of Rome.",
+   "image": null,
+   "sources": [
+    {
+     "name": "Vancouver Civic Theatres",
+     "url": "https://vancouvercivictheatres.com/events/vso-masterworks-strauss-schumann-respighi-mar-5-6-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "8c2fa58b4faf2a9f",
+   "title": "CULINARY COUPLINGS - Adding Romance to Your Plate (cooking class)",
+   "type": "tours",
+   "date": "2027-03-05",
+   "start": "17:30",
+   "end": "21:30",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Dirty Apron",
+   "address": "540 Beatty St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Cooking and sharing a beautiful meal together makes for a romantic evening- especially when neither of you has to do the dishes!\n\nBring the fire and turn up the heat with your partner as you work as a team while learning to prepare Cognac-buttered Jumbo Prawns with toasted Almonds, Lemon and Basil Linguini; followed by Moroccan-braised Lamb with Cucumber Mint Yogurt, Pistachio & Herb Couscous; and an Orange Cinnamon Chocolate Soufflé for dessert. Kissing the cook was never more deserved than on this night...",
+   "image": null,
+   "sources": [
+    {
+     "name": "The Dirty Apron",
+     "url": "https://www.dirtyapron.com/cooking-school/calendar/classes/culinary-couplings-2026/5.30pm-fri-05-mar-2027/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "57214c1e220fc76e",
+   "title": "Variety Series: Outerbridge Magic",
+   "type": "concert",
+   "date": "2027-03-05",
+   "start": "19:30",
+   "end": "21:00",
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Evergreen Cultural Centre",
+   "address": "1205 Pinetree Way, Coquitlam",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "OUTERBRIDGE MAGIC\n\nMysteries of the Keyhole House\n\nABOUT THE SHOW\n\nWhat happens when two of Canada’s master illusionists move into a century-old house, that’s rumoured to be haunted?\n\nJoin Ted and Marion Outerbridge – fresh from mesmerizing audiences at Hollywood’s Magic Castle – as they blend their family friendly illusions with a spine-tingling true tale that’s captivated over 30 million viewers worldwide.\n\nThis isn’t just another magic show.\n\nIt’s an unforgettable journey into the unexplained, where every illusion adds to the mystery, and unlocking secrets only leads to deeper questions. As seen on CTV National News, CBC, TVO, and The Golf Channel.\n\nABOUT THE PERFORMERS\n\nThe hallmarks of Outerbridge performances include cutting-edge theatrical illusion, world class dance, and high energy magical adventure alongside a compelling narrative, that will leave the entire family spellbound.\n\nTed Outerbridge has been performing professionally since 1982, he has been featured in theatres from coast to coast and on both sides of the Atlantic, where he set box office records with his tours Illusions, Magician Extraordinaire, Magical Moments in Time, and The Time Capsule Tour. Ted has done everything from materializing Fortune 500 executives, to consulting for the Cirque du Soleil, He has made over 100 television appearances, from Much Music to The Discovery Channel’s Mystery Hunters, and on his own TV special Magic with Ted Outerbridge. Ted & Marion began their journey together 25 years ago and together they have headlined across the globe and received honours from performing arts presenters yet to be achieved in the magic industry.\n\nMarion’s mastery of ballet, jazz, character dance, and tap has resulted in a career as a dancer and choreographer with world-class dance companies around the globe. As a result, she speaks five languages fluently—sometimes all at the same time! Marion made her film debut in The Whole Nine Yards and has since appeared in numerous films and television productions including White House Down, Warm Bodies, and Barney's Version.\n\nSINGLE TICKETS ON SALE!\n\nAdults: $50 | Seniors: $46 | Students: $19\n\nAges 6+\n\nBOX OFFICE: 604.927.6555 | Open Monday – Saturday, 12 – 5PM",
+   "image": "https://evergreenarts.ca/wp-content/uploads/2026/05/Variety-Series-Outerbridge-Magic-small-image_LQaWX2EQ.jpg",
+   "sources": [
+    {
+     "name": "Evergreen Cultural Centre",
+     "url": "https://evergreenarts.ca/event/variety-series-outerbridge-magic/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "priceLabel": null
+  },
+  {
+   "id": "58ae3de32153d4a6",
+   "title": "Chvrches",
+   "type": "concert",
+   "date": "2027-03-05",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": "918 Granville St, Vancouver",
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "MRG Live, Timbre present\nAll ages\nSold out",
+   "image": "https://assets.nuwebgroup.com/public/media/production/6271688/conversions/JslvqjeNDq7FH4c8-thumb.jpg",
+   "sources": [
+    {
+     "name": "Vogue Theatre",
+     "url": "https://admitone.com/events/chvrches-vancouver-181502"
+    },
+    {
+     "name": "concerts50.com",
+     "url": "https://concerts50.com/show/chvrches-in-vancouver-tickets-mar-05-2027"
+    },
+    {
+     "name": "songkick.com",
+     "url": "https://www.songkick.com/concerts/43478986-chvrches-at-vogue-theatre?utm_medium=organic&utm_source=microformat"
+    }
+   ],
+   "lat": 49.2798937,
+   "lon": -123.1218082,
+   "priceLabel": null
+  },
+  {
+   "id": "e946180d5f0dad82",
+   "title": "Ams Ubc Friday Pass at Mansion Club, 1 Comp Drink & Free Entry All Night",
+   "type": "rave",
+   "date": "2027-03-05",
+   "start": "22:00",
+   "end": "04:00",
+   "endDate": "2027-03-06",
+   "overnight": true,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Mansion Night Club Vancouver",
+   "address": "1161 West Georgia Street, Vancouver",
+   "price": {
+    "min": 0,
+    "max": 0,
+    "currency": "CAD",
+    "text": null
+   },
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Turn your weekend up at Mansion Night Club with the Weekly AMS Events Friday Pass — built for UBC unforgettable Friday nights.\n\nYour Guest List includes:-\nFREE GUEST-LIST\n\nFree entry all night\n\n1 Comp Drink\n\nExpect high-energy nights, exclusive events, great music, and the full Mansion NightClub experience.\n\n📍 MANSION NIGHTCLUB - 1151 W Georgia St, Vancouver🎟️ secure your spot👑 Skip the line • Exclusive events • Unforgettable nights\n\nTicket Terms & Disclaimer\nTicket Validity: This ticket is valid only for the venue’s regular operating nights and does not guarantee admission on special event or premium nights where separate ticketing, pricing, or admission requirements apply. These may include, but are not limited to, Halloween, New Year’s Eve, long weekends, artist or DJ performances, themed events, private events, and other special occasions designated by the venue.\nAdmission & Venue Policies: Admission is always subject to the venue’s capacity limits, age and identification requirements, dress code, conduct standards, and all other venue policies and applicable laws. The venue retains responsibility and discretion for admission decisions, including the right to refuse entry or remove a guest in accordance with its policies and applicable law. Purchase of a ticket does not guarantee entry to the venue.\nAMS Role & Responsibility: The Alma Mater Society of UBC Vancouver (“AMS”) facilitates the sale and/or promotion of these tickets to students but does not operate, manage, supervise, or control the nightclub venue or its activities. The venue is independently responsible for its premises, operations, staff, security, admission procedures, service, and guest management. To the extent permitted by applicable law, AMS assumes no responsibility for incidents, injuries, losses, damages, disputes, or other circumstances arising at or in connection with the venue or a guest’s attendance.\nOn-Site Safety & Assistance: If you experience a safety concern, require assistance, or encounter an emergency while at the venue, please contact the venue’s security personnel or management immediately. In an emergency requiring police, fire, or medical assistance, call 911.\nBy purchasing and/or using this ticket, the ticket holder acknowledges and agrees to these terms and understands that admission to and conduct within the venue remains subject to the venue’s policies and applicable law.",
+   "image": "https://doavub8d2uzrx.cloudfront.net/media/images/events/ams-events/img-banner/a5d1340a-579.png",
+   "sources": [
+    {
+     "name": "Showpass",
+     "url": "https://www.showpass.com/ams-ubc-pass-at-mansion-club-1-27-03-05-22-7723/"
+    }
+   ],
+   "lat": 49.28690400000001,
+   "lon": -123.1240714,
+   "priceLabel": "Free"
   }
  ],
  "removals": [
@@ -62413,7 +63591,28 @@
    "added": "2026-12-03"
   }
  ],
+ "areaFixes": [],
  "posts": [
+  {
+   "id": "18027619502946683",
+   "account": "vanravecommunity",
+   "url": "https://www.instagram.com/p/Dgi2eSzEp16/",
+   "posted": "2026-12-04",
+   "text": "Hi VRC Fam! Here's event overview for 12/4-12/6! See you on the dance floor! DM for collab or promo requests. 💪 — #edm #rave #vancouver #promo #nightlife",
+   "caption": "Hi VRC Fam! \n\nHere's event overview for 12/4-12/6!\n\nSee you on the dance floor! \n\nDM for collab or promo requests. 💪\n\n—\n\n#edm #rave #vancouver #promo #nightlife",
+   "reason": "no date written",
+   "source": "Instagram"
+  },
+  {
+   "id": "18116100389158428",
+   "account": "yvrunderground",
+   "url": "https://www.instagram.com/reel/DgjaEhsAvPR/",
+   "posted": "2026-12-04",
+   "text": "November 2026 Highlights . . glitterbombyvr dontgetnakedband ivanandthetaxevaders band.of.strays punitive_damage dimelo.gera gabrilsopez caldemh peachesnisker truckviolence magentasentiment gadfly.band babyjanelives feli",
+   "caption": "November 2026 Highlights\n.\n.\nglitterbombyvr\ndontgetnakedband\nivanandthetaxevaders\nband.of.strays\npunitive_damage\ndimelo.gera\ngabrilsopez\ncaldemh\npeachesnisker\ntruckviolence\nmagentasentiment\ngadfly.band\nbabyjanelives\nfelishaandthejazzrejects\nmys01doutreverie\nemmagoldmanband\nunderworld\ninsignificantfunds\n.\n.\ngreenautomusic\nkoernerspub\nthemezzanine_yvr\nredgateartssociety\ncooked.radio\nthecobaltvancouver\nfortunesound\nfoxcabaret\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
+   "reason": "no date written",
+   "source": "Instagram"
+  },
   {
    "id": "18134819881699713",
    "account": "vantekgroup",
@@ -62482,16 +63681,6 @@
    "text": "We’re ending 2026 with a bang, and there’s something in our calendar for everyone this month 🌟 Don’t miss out, get your tickets today before they’re gone at thepearlvancouver.com (link in bio)",
    "caption": "We’re ending 2026 with a bang, and there’s something in our calendar for everyone this month 🌟 Don’t miss out, get your tickets today before they’re gone at thepearlvancouver.com (link in bio)",
    "reason": "no date written",
-   "source": "Instagram"
-  },
-  {
-   "id": "17954515545054919",
-   "account": "thisweekinvan",
-   "url": "https://www.instagram.com/p/DgVt3nAElS_/",
-   "posted": "2026-11-29",
-   "text": "10 new events loaded! ______ Coloured entries with a ✨️ are paid spots. Use our submission form to submit your event! Link in bio. _______ We have some new projects coming, so if you want to see them first, head to our p",
-   "caption": "10 new events loaded! \n______\nColoured entries with a ✨️ are paid spots. Use our submission form to submit your event! Link in bio.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
-   "reason": "no clear date heading on the slides",
    "source": "Instagram"
   },
   {
@@ -62571,26 +63760,6 @@
    "posted": "2026-11-21",
    "text": "gadfly.band at redgateartssociety . . 14/11/2026 . . #yvrunderground #yvrmusic #vancouvermusicscene #localmusicscene #yvrshows",
    "caption": "gadfly.band at redgateartssociety\n.\n.\n14/11/2026\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
-   "reason": "no date written",
-   "source": "Instagram"
-  },
-  {
-   "id": "18136806070781987",
-   "account": "thisweekinvan",
-   "url": "https://www.instagram.com/p/Df-7sdCBUAh/",
-   "posted": "2026-11-20",
-   "text": "Join us for an unforgettable night of scintillating fun, festive flair, and hot performances. Burlyesque brings you the best all-male revue, sizzling brighter than Rudolph's nose and packed tighter than Santa's sack. Mov",
-   "caption": "Join us for an unforgettable night of scintillating fun, festive flair, and hot performances. Burlyesque brings you the best all-male revue, sizzling brighter than Rudolph's nose and packed tighter than Santa's sack. Move over, ladies—it's your night to sit back, relax, and enjoy the view.\n______\nWant your poster here? Use our submission form! Link in bio.\n\nThe provided caption is submitted and does not necessarily represent TWIV.\n\nAll posters have been declared to be human made upon submission.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
-   "reason": "no date written",
-   "source": "Instagram"
-  },
-  {
-   "id": "18122884333763119",
-   "account": "thisweekinvan",
-   "url": "https://www.instagram.com/reel/Df-WQ4oBydD/",
-   "posted": "2026-11-20",
-   "text": "Catch Cactus Blossoms this Sunday at the Biltmore! Don't miss out, get your tickets now!! Link in bio! ______ Want your event here? Use our submission form! Link in bio. The provided caption is submitted and does not nec",
-   "caption": "Catch Cactus Blossoms this Sunday at the Biltmore! Don't miss out, get your tickets now!!\nLink in bio!\n______\nWant your event here? Use our submission form! Link in bio.\n\nThe provided caption is submitted and does not necessarily represent TWIV.\n\nAll posters have been declared to be human made upon submission.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
    "reason": "no date written",
    "source": "Instagram"
   }

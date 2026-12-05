@@ -1,11 +1,11 @@
 {
  "id": "instagram",
  "name": "Instagram",
- "lastAttempt": "2026-12-04T19:09:42.129Z",
- "lastSuccess": "2026-12-04T19:09:42.129Z",
+ "lastAttempt": "2026-12-05T18:49:05.148Z",
+ "lastSuccess": "2026-12-05T18:49:05.148Z",
  "status": "ok",
- "count": 453,
- "message": "OCR: 29 recent slide(s); 0 read now, 29 from earlier runs; 21 recent post(s) without a clear date: listed under \"Check post for details\"",
+ "count": 490,
+ "message": "OCR: 29 recent slide(s); 0 read now, 29 from earlier runs; 20 recent post(s) without a clear date: listed under \"Check post for details\"",
  "events": [
   {
    "id": "469fb4ea1acb1661",
@@ -522,6 +522,40 @@
     "usually:rave"
    ],
    "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "d389e1ce4fb56455",
+   "title": "CATARIA",
+   "type": "rave",
+   "date": "2026-12-26",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": null,
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "CATARIA\nVANTEK — 7 YEAR ANNIVERSARY\n\nOne of Vantek’s longest-standing residents, CATaria has been part of the collective almost from the very beginning. Known for her versatility and strong musical selection, she brings something special to every set. We’re proud to have her as part of the Vantek family and excited to celebrate another year together.\n\nDecember 26 · 3 Stages\n7 YEAR ANNIVERSARY 🖤",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @vantekgroup",
+     "url": "https://www.instagram.com/p/Dgi8Ru6Ev35/"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:vantekgroup"
+   ],
+   "_typeFixed": true,
    "_src": "instagram"
   },
   {
@@ -1160,40 +1194,6 @@
     {
      "name": "Instagram @vantekgroup",
      "url": "https://www.instagram.com/p/DfiP3MaGqTc/"
-    }
-   ],
-   "lat": null,
-   "lon": null,
-   "_hints": [
-    "instagram:vantekgroup"
-   ],
-   "_typeFixed": true,
-   "_src": "instagram"
-  },
-  {
-   "id": "a891cc728e805b45",
-   "title": "FOG: JP-91 — ALL NIGHT LONG🚨",
-   "type": "rave",
-   "date": "2026-12-24",
-   "start": null,
-   "end": null,
-   "endDate": null,
-   "overnight": false,
-   "multiDay": false,
-   "longRunning": false,
-   "multipleDates": false,
-   "venue": null,
-   "address": null,
-   "price": null,
-   "status": null,
-   "timeNote": null,
-   "doors": null,
-   "description": "🚨FOG: JP-91 — ALL NIGHT LONG🚨\nDECEMBER 24\n\nFor the third year in a row, we’re spending Christmas Eve with JP-91 all night long.\n\nFounders of FOG, DK Pau and Pøpu take over the night and take us on a journey from start to finish.\n\nDecember 24 · Vancouver\n\n🎟 Tickets on RA.\nEARLY BIRDS — $10 OUT NOW",
-   "image": null,
-   "sources": [
-    {
-     "name": "Instagram @vantekgroup",
-     "url": "https://www.instagram.com/p/DfXzlnSSuWG/"
     }
    ],
    "lat": null,
@@ -9739,6 +9739,1059 @@
    "_src": "instagram"
   },
   {
+   "id": "df002a50738d11c2",
+   "title": "EMO ORCHESTRA Ft. The Spill Canvas, Greywind",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Harbour",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "342b728d38afdac3",
+   "title": "FATHER OF PEACE w/ Roe Kapara",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Biltmore Cabaret",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "07dac3876cc7bf97",
+   "title": "FOUR GOOD EMPERORS + NATE AGOS & THE RETROLYTES",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Tyrant Studios",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "2a71b689e7c6126a",
+   "title": "FROST CHILDREN w/ Kuru",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Pearl",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "4043e6f8f3ebc220",
+   "title": "GRANDVIEW PARK ALL-STARS w/ Gencho Kalaykov",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Painted Ship",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "954d7dd066038eea",
+   "title": "HEATLEY ST BAND",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Billy Bishop Legion",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "af50a7287ad3f4fe",
+   "title": "KHAZEI/NUSANDARI",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "8EAST",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "3ff02589a5b86b04",
+   "title": "JOHN CRAIGIE w/ Marley Hale",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hollywood Theatre",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "2857033406a2001d",
+   "title": "OCEAN AND FIRE",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "2nd Floor Gastown",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "7b1413c7a0d1a9f0",
+   "title": "SweetBeast",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rickshaw Theatre",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "0fb89dc7d8b4cf7a",
+   "title": "PAUL CALDWELL & THE HUMAN CONDITION (Roots/Folk)",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Guilt & Co.",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Early show. Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "98fb1cf4aa091097",
+   "title": "RUDOLF KOMOROUS",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Annex",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "1cdc767d09486439",
+   "title": "SALLY & MAURICIO",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Boteco Brasil",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "0a3b073e833bc70c",
+   "title": "e SATURDAY SOUNDS Ft. Souled Out",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Hero's Welcome",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "463bf67647fbdf2c",
+   "title": "SPEEDBUGGY w/ The Bad Beats, Crummy",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Lana Lou's",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "7e94cc7e2e1e3725",
+   "title": "STRAWBERRY GUY w/ Jean-Luc Eldenwood",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vogue Theatre",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "ce9c852dc6b73158",
+   "title": "SUSANA WILLIAMS",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Guilt & Co.",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Late show. Listed by @thisweekinvan under LIVE MUSIC (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "7eed207fe6485481",
+   "title": "THE HIDEALLS",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Princeton Pub",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "474d06d707024822",
+   "title": "THE SNOWMAN",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Orpheum",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "3248cf005532433f",
+   "title": "THE SWEET TARTS",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Donnellan's",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "449a70230e43a011",
+   "title": "THE ZOZZLED HEPCATS w/ The Grouches & Cursed Cabaret",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fox Cabaret",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "f777db3fdaf7de90",
+   "title": "UBC SYMPHONY ORCHESTRA AND CHOIR",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Chan Centre",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "5c028f2e8c6438c7",
+   "title": "VANCOUVER MEN'S CHORUS: Making Spirits Bright",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Vancouver Playhouse",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "33d4c5a1ebf16cb8",
+   "title": "VANCOUVER YOUTH CHOIR: All is Bright",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Queen Elizabeth Theatre",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "dad20ab01ee739b0",
+   "title": "WHY?",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fortune Sound Club",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "c610e4b630618c3f",
+   "title": "WINTER BLUES FEST NIGHT 2",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Wise Hall,+",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
+   "id": "ac1795d40fc5d85c",
+   "title": "tomato trader",
+   "type": "arts",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Green Auto",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Listed by @thisweekinvan under ZAMEEN ARTHOUSE (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgY2dQyCa8L/?img_index=12"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": true,
+   "_dateOptions": [
+    "2026-12-05",
+    "2026-12-04"
+   ],
+   "_slide": "18119820494117965",
+   "_src": "instagram"
+  },
+  {
    "id": "94349b5afa874cad",
    "title": "ALL MY FRIENDS (Dance-Punk/Electronic/Indie Rock)",
    "type": "rave",
@@ -13717,6 +14770,346 @@
    "_src": "instagram"
   },
   {
+   "id": "51387f7f17948d09",
+   "title": "Buds and Suds Comedy",
+   "type": "stage",
+   "date": "2026-12-02",
+   "start": "20:00",
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Main St. Brewing",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A monthly showcase produced by Bradley Fung and Bryn Evans. Located at Main St. Brewing in the heart of Mt. Pleasant. They've featured the hottest local comics, national talent, and touring pros since 2023.\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=2"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "7f93a706773c4914",
+   "title": "In Pieces Album Release Show",
+   "type": "concert",
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Red Gate",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Come celebrate with In Pieces the release of their debut album “Duality”! Alongside incredible bands Baron (Vancouver) and Little Venom (Seattle) at Red Gate Arts Society.\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=3"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "86440a76a5e1c163",
+   "title": "Bicycle Film Festival",
+   "type": "film",
+   "date": "2026-12-03",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Rio Theatre",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Presented by HUB Cycling, the Bicycle Film Festival presents two short film programs: Cinematic Shorts and Urban Bike Shorts. These short films include curated documentaries, narratives, animations, award-winning directors, and emerging talents and will appeal to a wide audience, from film connoisseurs to avid cyclists and everyone in between.\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=4"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "f2e2bf30c044a903",
+   "title": "One And Done Single Release Show",
+   "type": "other",
+   "date": "2026-12-04",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "The Mezzanine",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "One And Done's “Tomorrow Never Came” Single Release Show featuring Bleako's Nuclear Disco, Bring Me Flowers, and Li3 at The Mezzanine.\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=5"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "314e2108c19cbb43",
+   "title": "The Big Christmas Roast",
+   "type": "stage",
+   "date": "2026-12-04",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Fox Cabaret",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Get ready for The Big Christmas Roast, starring Cheyenne “Shy” Sapp, breakout star of CTV's hit comedy Acting Good, alongside some of Canada’s sharpest Indigenous comedians!\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=7"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "63aece51b3ff6fb6",
+   "title": "Vancouver Winter Blues Fest",
+   "type": "concert",
+   "date": "2026-12-04",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Wise Hall",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A 2-night blowout at the venerable Wise Hall featuring Canadian blues, funk, soul & roots talent. A brand new music festival you don't want to miss!\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=8"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "4121734311b05590",
+   "title": "Vancouver Winter Blues Fest",
+   "type": "concert",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Wise Hall",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "A 2-night blowout at the venerable Wise Hall featuring Canadian blues, funk, soul & roots talent. A brand new music festival you don't want to miss!\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=8"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "f3fd97b63460b6f5",
+   "title": "Walking Through the Fire",
+   "type": "other",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Mel Lehan Hall",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Walking Through the Fire: Visual Album is a visually stunning and transformative blend of interviews and music video that brings the magic of collaboration to the screen, with award-winning First Nations, Métis, and Inuit artists from across Turtle Island working together with 3x JUNO nominees and Billboard charting Sultans of String to create something extraordinary.\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=9"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "4a85fe778a9f012f",
+   "title": "Burlyesque Unwrapped",
+   "type": "other",
+   "date": "2026-12-05",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Waldorf’s Hideaway Bar",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Burlyesque brings you the best all-male revue, sizzling brighter than Rudolph's nose and packed tighter than Santa's sack. Move over, ladies-—it's your night to sit back, relax, and enjoy the view.\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=10"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
+   "id": "028ea187c97fc197",
+   "title": "Concord Christnas",
+   "type": "arts",
+   "date": "2026-12-06",
+   "start": null,
+   "end": null,
+   "endDate": null,
+   "overnight": false,
+   "multiDay": false,
+   "longRunning": false,
+   "multipleDates": false,
+   "venue": "Roundhouse",
+   "address": null,
+   "price": null,
+   "status": null,
+   "timeNote": null,
+   "doors": null,
+   "description": "Celebrate the season at the Roundhouse with photos with Santa, live entertainment by Quayside Voices and the Elizabeth Irving Duo, cookie decoration, holiday crafts, face painting, hot chocolate & festive lights.\n\nFeatured by @thisweekinvan (read from the post's image).",
+   "image": null,
+   "sources": [
+    {
+     "name": "Instagram @thisweekinvan",
+     "url": "https://www.instagram.com/p/DgVt3nAElS_/?img_index=11"
+    }
+   ],
+   "lat": null,
+   "lon": null,
+   "_hints": [
+    "instagram:thisweekinvan"
+   ],
+   "_typeFixed": false,
+   "_src": "instagram"
+  },
+  {
    "id": "50d70a96123cd02b",
    "title": "Comedy in the Forecast is a monthly showcase of Vancouver's best professional and rising standup co…",
    "type": "stage",
@@ -15419,6 +16812,24 @@
  ],
  "posts": [
   {
+   "id": "18027619502946683",
+   "account": "vanravecommunity",
+   "url": "https://www.instagram.com/p/Dgi2eSzEp16/",
+   "posted": "2026-12-04",
+   "text": "Hi VRC Fam! Here's event overview for 12/4-12/6! See you on the dance floor! DM for collab or promo requests. 💪 — #edm #rave #vancouver #promo #nightlife",
+   "caption": "Hi VRC Fam! \n\nHere's event overview for 12/4-12/6!\n\nSee you on the dance floor! \n\nDM for collab or promo requests. 💪\n\n—\n\n#edm #rave #vancouver #promo #nightlife",
+   "reason": "no date written"
+  },
+  {
+   "id": "18116100389158428",
+   "account": "yvrunderground",
+   "url": "https://www.instagram.com/reel/DgjaEhsAvPR/",
+   "posted": "2026-12-04",
+   "text": "November 2026 Highlights . . glitterbombyvr dontgetnakedband ivanandthetaxevaders band.of.strays punitive_damage dimelo.gera gabrilsopez caldemh peachesnisker truckviolence magentasentiment gadfly.band babyjanelives feli",
+   "caption": "November 2026 Highlights\n.\n.\nglitterbombyvr\ndontgetnakedband\nivanandthetaxevaders\nband.of.strays\npunitive_damage\ndimelo.gera\ngabrilsopez\ncaldemh\npeachesnisker\ntruckviolence\nmagentasentiment\ngadfly.band\nbabyjanelives\nfelishaandthejazzrejects\nmys01doutreverie\nemmagoldmanband\nunderworld\ninsignificantfunds\n.\n.\ngreenautomusic\nkoernerspub\nthemezzanine_yvr\nredgateartssociety\ncooked.radio\nthecobaltvancouver\nfortunesound\nfoxcabaret\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
+   "reason": "no date written"
+  },
+  {
    "id": "18162859504505524",
    "account": "vancom.events",
    "url": "https://www.instagram.com/reel/DggVlqEAJeG/",
@@ -15489,15 +16900,6 @@
    "text": "We’re ending 2026 with a bang, and there’s something in our calendar for everyone this month 🌟 Don’t miss out, get your tickets today before they’re gone at thepearlvancouver.com (link in bio)",
    "caption": "We’re ending 2026 with a bang, and there’s something in our calendar for everyone this month 🌟 Don’t miss out, get your tickets today before they’re gone at thepearlvancouver.com (link in bio)",
    "reason": "no date written"
-  },
-  {
-   "id": "17954515545054919",
-   "account": "thisweekinvan",
-   "url": "https://www.instagram.com/p/DgVt3nAElS_/",
-   "posted": "2026-11-29",
-   "text": "10 new events loaded! ______ Coloured entries with a ✨️ are paid spots. Use our submission form to submit your event! Link in bio. _______ We have some new projects coming, so if you want to see them first, head to our p",
-   "caption": "10 new events loaded! \n______\nColoured entries with a ✨️ are paid spots. Use our submission form to submit your event! Link in bio.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
-   "reason": "no clear date heading on the slides"
   },
   {
    "id": "18111670001188960",
@@ -15587,24 +16989,6 @@
    "posted": "2026-11-21",
    "text": "gadfly.band at redgateartssociety . . 14/11/2026 . . #yvrunderground #yvrmusic #vancouvermusicscene #localmusicscene #yvrshows",
    "caption": "gadfly.band at redgateartssociety\n.\n.\n14/11/2026\n.\n.\n#yvrunderground #yvrmusic\n#vancouvermusicscene\n#localmusicscene\n#yvrshows",
-   "reason": "no date written"
-  },
-  {
-   "id": "18136806070781987",
-   "account": "thisweekinvan",
-   "url": "https://www.instagram.com/p/Df-7sdCBUAh/",
-   "posted": "2026-11-20",
-   "text": "Join us for an unforgettable night of scintillating fun, festive flair, and hot performances. Burlyesque brings you the best all-male revue, sizzling brighter than Rudolph's nose and packed tighter than Santa's sack. Mov",
-   "caption": "Join us for an unforgettable night of scintillating fun, festive flair, and hot performances. Burlyesque brings you the best all-male revue, sizzling brighter than Rudolph's nose and packed tighter than Santa's sack. Move over, ladies—it's your night to sit back, relax, and enjoy the view.\n______\nWant your poster here? Use our submission form! Link in bio.\n\nThe provided caption is submitted and does not necessarily represent TWIV.\n\nAll posters have been declared to be human made upon submission.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
-   "reason": "no date written"
-  },
-  {
-   "id": "18122884333763119",
-   "account": "thisweekinvan",
-   "url": "https://www.instagram.com/reel/Df-WQ4oBydD/",
-   "posted": "2026-11-20",
-   "text": "Catch Cactus Blossoms this Sunday at the Biltmore! Don't miss out, get your tickets now!! Link in bio! ______ Want your event here? Use our submission form! Link in bio. The provided caption is submitted and does not nec",
-   "caption": "Catch Cactus Blossoms this Sunday at the Biltmore! Don't miss out, get your tickets now!!\nLink in bio!\n______\nWant your event here? Use our submission form! Link in bio.\n\nThe provided caption is submitted and does not necessarily represent TWIV.\n\nAll posters have been declared to be human made upon submission.\n_______\nWe have some new projects coming, so if you want to see them first, head to our patreon! All our new video content will be released there first. Exclusive full interviews and additional content coming!\n_______\r\nThis Week in Van acknowledges that it is situated on the unceded traditional territories of the\r\nxʷməθkʷəy̓ əm (Musqueam), Sḵwx̱wú7mesh (Squamish), and səlilwətaɬ (Tsleil-Waututh)\r\nNations. We respectfully acknowledge we are uninvited guests upon these lands and are\r\ngrateful to carry out our work in a respectful way. Thank you. All our relations.\n_______\n#vancouver #events #twiv",
    "reason": "no date written"
   }
  ]
