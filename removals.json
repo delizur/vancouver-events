@@ -50,6 +50,76 @@
     },
     "twin": null
    }
+  },
+  {
+   "id": "828e6f806b2dcb03",
+   "title": "Paint Nite: Succulent Terrarium in Glass or Wood Container. Pick Your Planter.",
+   "date": "2026-12-05",
+   "endDate": null,
+   "start": "14:00",
+   "venue": "London Pub",
+   "urls": [
+    "https://www.paintnite.com/events/10373675"
+   ],
+   "scope": "date",
+   "reason": "not-real",
+   "note": "Got cancelled",
+   "added": "2026-12-06",
+   "evidence": {
+    "event": {
+     "title": "Paint Nite: Succulent Terrarium in Glass or Wood Container. Pick Your Planter.",
+     "date": "2026-12-05",
+     "endDate": null,
+     "start": "14:00",
+     "venue": "London Pub",
+     "address": "Vancouver",
+     "lat": 49.2784656,
+     "lon": -123.0995788,
+     "src": "tavily",
+     "sources": [
+      {
+       "name": "paintnite.com",
+       "url": "https://www.paintnite.com/events/10373675"
+      }
+     ]
+    },
+    "twin": null
+   }
+  },
+  {
+   "id": "f1132b14a496e82a",
+   "title": "Paint Nite: A Winter's Night",
+   "date": "2026-12-05",
+   "endDate": null,
+   "start": "15:00",
+   "venue": "D Lounge Kitchen and Bar",
+   "urls": [
+    "https://www.paintnite.com/events/10375004"
+   ],
+   "scope": "date",
+   "reason": "not-real",
+   "note": "Cancelled",
+   "added": "2026-12-06",
+   "evidence": {
+    "event": {
+     "title": "Paint Nite: A Winter's Night",
+     "date": "2026-12-05",
+     "endDate": null,
+     "start": "15:00",
+     "venue": "D Lounge Kitchen and Bar",
+     "address": "Surrey",
+     "lat": 49.1369158,
+     "lon": -122.8450953,
+     "src": "tavily",
+     "sources": [
+      {
+       "name": "paintnite.com",
+       "url": "https://www.paintnite.com/events/10375004"
+      }
+     ]
+    },
+    "twin": null
+   }
   }
  ]
 }

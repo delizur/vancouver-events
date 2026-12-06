@@ -157,6 +157,16 @@
    "url": "https://www.cozymeal.com/canada/cooking-class/70978/vietnamese-street-food-rolls-and-lemongrass-chicken",
    "expected": "tours",
    "added": "2026-12-03"
+  },
+  {
+   "title": "Paint Nite: My Tiny Snowman",
+   "description": null,
+   "hints": [],
+   "venue": "Poco Inn & Suites Hotel",
+   "source": "tavily",
+   "url": "https://www.paintnite.com/events/10369720",
+   "expected": "arts",
+   "added": "2026-12-06"
   }
  ]
 }
