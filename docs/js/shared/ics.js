@@ -8,7 +8,7 @@
 
 import { toLocal, zonedToLocal, addDays, weekday, daysBetween, TZ } from './time.js';
 
-function unfold(text) {
+export function unfold(text) {
   return text.replace(/\r\n/g, '\n').replace(/\r/g, '\n').replace(/\n[ \t]/g, '');
 }
 

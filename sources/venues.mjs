@@ -14,6 +14,8 @@
 //   dirtyapron - the Dirty Apron's cooking classes
 //   farmersmarket - Vancouver Farmers Markets (one event per market day)
 //   gcal     - a public Google Calendar, through the official API
+//   eventorg - WordPress "Event Organiser" iCal feed (ACC Vancouver's trips)
+//   bcmc     - BC Mountaineering Club's trip list and trip pages
 // The event guides (sources/guides.mjs) use the same readers.
 // One venue failing doesn't stop the others; the message lists each venue's
 // count, so a venue whose website changed shows up as a problem.
@@ -36,6 +38,8 @@ import * as dirtyapron from '../lib/venues/dirtyapron.mjs';
 import * as farmersmarket from '../lib/venues/farmersmarket.mjs';
 import * as gcal from '../lib/venues/gcal.mjs';
 import * as cinematheque from '../lib/venues/cinematheque.mjs';
+import * as eventorg from '../lib/venues/eventorg.mjs';
+import * as bcmc from '../lib/venues/bcmc.mjs';
 
 export const id = 'venues';
 export const name = 'Venue websites';
@@ -43,11 +47,11 @@ export const keyName = null;
 export const fixture = 'venues.json';
 
 export const READERS = {
-  admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque, tribe, jsonld, aletrail, dirtyapron, farmersmarket, gcal,
+  admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque, tribe, jsonld, aletrail, dirtyapron, farmersmarket, gcal, eventorg, bcmc,
 };
 const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
 const CACHE_DAYS = 30;
-const NEEDS_DATE = ['webflow', 'viff', 'jsonld', 'dirtyapron', 'farmersmarket'];
+const NEEDS_DATE = ['webflow', 'viff', 'jsonld', 'dirtyapron', 'farmersmarket', 'eventorg', 'bcmc'];
 
 export function sitesFor(ctx, key = id) {
   return (ctx.config.sources?.[key]?.sites || []).filter((s) => s && s.name && READERS[s.reader] && s.enabled !== false);
