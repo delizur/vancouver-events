@@ -282,10 +282,21 @@ of website:
 | `jsonld` | guides: Discover Surrey, Visit Richmond | Event pages with standard event data (`links`: a pattern for their paths). |
 | `viff` | VIFF (VIFF Centre, and the festival in the fall) | Every showing on the What's On pages. Dates have no year; the weekday settles it. End time from the running time. |
 | `squarespace` | Fox Cabaret, The Cobalt, Malkin Bowl | The events page; times come from each listing's "Google Calendar" link (exact UTC times). The site's JSON and iCal views are blocked by robots.txt, so they aren't used. |
+| `eventorg` | guide: ACC Vancouver (Alpine Club) | The site's iCal feed (WordPress "Event Organiser", `?feed=eo-events`): every trip it ever had, about 8 MB, read once a night; the full description, and the map position. Old trips whose dates were lost come out dated the day the feed is made and are left out. |
+| `bcmc` | guide: BC Mountaineering Club | Its trip list, plus each trip's page for the dates and times, meeting point and description (cached; read again when the trip moves to another day). |
 
 **Event guides** (`sources.guides.sites`) use the same readers but are a
 source of their own: they list other places' events and don't sell tickets,
 so they never lead a merged event or get a ticket card.
+
+**Outdoor clubs** (ACC Vancouver, BCMC) list trips everywhere, so only
+trips within `maxKm` (default 200 km: Whistler, the Coquihalla, Duffey Lake)
+of downtown are kept; a trip without a map position needs a nearby place
+in its title or meeting point (`nearby`, default list in
+`lib/venues/trips.mjs`: Squamish, Garibaldi, Seymour, St David's, ...).
+Cancelled trips and volunteer-instructor sign-ups are left out, times
+that are only placeholders (2:44 PM) are dropped, and a ski week at a hut
+is one trip shown on each of its days (`trip`), not "ongoing".
 
 A site that fails keeps the upcoming events it had, and the panel says so.
 
