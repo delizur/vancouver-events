@@ -32,7 +32,7 @@ test('NHL: home games only, in Vancouver time; postponed left out; "TBD" has no 
     ['Preseason: [TEST] Calgary Flames at Vancouver Canucks', '2026-12-14', null],
   ]);
   assert.equal(out[0].sources[0].url, 'https://www.nhl.com/gamecenter/wsh-vs-van/2026/12/07/1');
-  assert.equal(classify(makeEvent(out[0])), 'sports');
+  assert.equal(classify(makeEvent(out[0])), 'games');
 });
 
 const warriorsPage = (games) => `<html><script>self.__next_f.push([1,"${JSON.stringify({ events: games }).replace(/"/g, '\\"')}"])</script></html>`;
@@ -107,9 +107,9 @@ test('University iCal feeds: home games only, venue after the city, long name sh
   assert.equal(out.length, 1);
   assert.deepEqual([out[0].title, out[0].venue, out[0].address, out[0].start], ['[TEST] SFU Basketball - W vs Western', 'West Gym', 'Burnaby, B.C.', '21:00']);
   assert.equal(out[0].sources[0].url, 'https://athletics.sfu.ca/calendar.aspx?game_id=1&sport_id=2');
-  assert.equal(classify(makeEvent(out[0])), 'sports');
+  assert.equal(classify(makeEvent(out[0])), 'games');
 });
 
-test('Rugby sevens and lacrosse are sports', () => {
-  assert.equal(classify(makeEvent({ title: '[TEST] HSBC Vancouver SVNS', date: '2027-03-06', sources: [{ name: 'BC Place', url: 'https://example.com/' }] })), 'sports');
+test('Rugby sevens is a game to watch', () => {
+  assert.equal(classify(makeEvent({ title: '[TEST] HSBC Vancouver SVNS', date: '2027-03-06', sources: [{ name: 'BC Place', url: 'https://example.com/' }] })), 'games');
 });

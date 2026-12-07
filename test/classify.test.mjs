@@ -32,8 +32,8 @@ test('arts workshops and art crawls', () => {
 test('suggested extra types', () => {
   assert.equal(t('VanDusen Festival of Lights', ['fairs_and_festivals']), 'festival');
   assert.equal(t('Stand-Up Comedy Showcase'), 'stage');
-  assert.equal(t('Canucks vs. Oilers'), 'sports');
-  assert.equal(t('Something', ['segment:sports']), 'sports');
+  assert.equal(t('Canucks vs. Oilers'), 'games');
+  assert.equal(t('Something', ['segment:sports']), 'games');
 });
 
 test('look-alike words do not mislead', () => {
@@ -52,7 +52,7 @@ test('types reviewed against the first live run (real titles and Showpass catego
   assert.equal(t('A Christmas Story', ['arts_and_theatres', 'community_and_culture']), 'stage');
   assert.equal(t('Classical Masters', ['music', 'community_and_culture']), 'concert');
   assert.equal(t('Hatha Yoga Class (Sundays)', ['health_and_wellness', 'community_and_culture']), 'sports');
-  assert.equal(t('FLAMES @ STEELERS', ['community_and_culture']), 'sports');
+  assert.equal(t('FLAMES @ STEELERS', ['community_and_culture']), 'games');
   assert.equal(t('Sauder Capital Markets Challenge 2027', ['business_and_professional']), 'other');
   assert.equal(t('Fifty-Third Annual General Meeting: Dec 8, 2026 | 6 PM', ['arts_and_theatres']), 'other');
   assert.equal(t('Musical Murder Mystery Dinner Theatre', ['comedy', 'arts_and_theatres', 'food_and_beverage']), 'stage');
@@ -97,4 +97,20 @@ test('account types: Vantek always a rave; vanravecommunity usually; fun runs; c
   assert.equal(t('The Big Elf Run', [], 'A festive run with DJs and a dance party at the finish line.'), 'sports');
   assert.notEqual(t('Run DMC Tribute'), 'sports');
   assert.equal(t('Sauder Capital Markets Challenge 2027', [], 'Teams from across Canada compete.'), 'other');
+});
+
+test('Fitness / Outdoors (taking part) and Sports Games (watching) are apart', () => {
+  // Watching: teams, "vs", "AWAY @ HOME", viewing parties, fight nights.
+  for (const title of ['Washington Capitals at Vancouver Canucks', "UBC Women's Basketball vs University of Victoria",
+    'TSUNAMI @ STEELERS', 'MAN U VIEWING PARTY - Sunday, December 13th', 'WWE', 'Vancouver Goldeneyes vs Boston Fleet']) {
+    assert.equal(t(title), 'games', title);
+  }
+  // Taking part: classes, drop-ins, runs, club trips.
+  for (const [title, hints] of [['Vinyasa Yoga Class (Tuesdays)', []], ['Archery Drop-In', []], ['Dodgeball Faculty Face-Off', []],
+    ['Morning Hike/Scramble: Grouse Mountain', []], ['Ski Tour/Split Board @ Heliotrope Ridge', ['Skiing']], ['Thursday Run Club', []],
+    ['NSMBA Trail Day', []], ['Drop-in Volleyball', []], ['The Big Elf Run', []]]) {
+    assert.equal(t(title, hints), 'sports', title);
+  }
+  // A film's running time isn't running.
+  assert.notEqual(t('[TEST] Some Film', [], 'Running time: 95 min. A documentary.'), 'sports');
 });

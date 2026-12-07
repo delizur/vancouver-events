@@ -291,7 +291,7 @@
           "onlyAt": "^Vancouver, B.C.",
           "location": "city-first",
           "hints": [
-            "usually:sports"
+            "usually:games"
           ]
         },
         {
@@ -305,7 +305,7 @@
             "SFU"
           ],
           "hints": [
-            "usually:sports"
+            "usually:games"
           ]
         }
       ],

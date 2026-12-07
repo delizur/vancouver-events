@@ -12,6 +12,7 @@ const P = {
   film: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 5v14M17 5v14M3 9h4M3 15h4M17 9h4M17 15h4"/>',
   masks: '<path d="M3 4h10v5a5 5 0 0 1-10 0z"/><path d="M6 8h.01M10 8h.01"/><path d="M6 11a2 2 0 0 0 4 0"/><path d="M13 9h8v5a5 5 0 0 1-8.7 3.3"/><path d="M16 13h.01M19 13h.01"/><path d="M15.5 17a1.5 1.5 0 0 1 3 0"/>',
   ball: '<circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 4.5h-5L8 10z"/><path d="M12 3v4M16 10l4.5-1.5M14.5 14.5l2.5 4M9.5 14.5l-2.5 4M8 10L3.5 8.5"/>',
+  mountain: '<path d="M2.5 20 9 8l4 7 2.5-4 6 9z"/><path d="M7.2 11.3 9 12.5l1.6-1.2"/>',
   fork: '<path d="M7 3v8a2 2 0 0 0 4 0V3"/><path d="M9 3v18"/><path d="M17 21V3c-2 1-3 3.5-3 7v3h3"/>',
   pin: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
   dice: '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01"/>',
