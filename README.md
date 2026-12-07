@@ -288,6 +288,7 @@ of website:
 | `nhl` | Vancouver Canucks | The schedule data the NHL's website uses (`api-web.nhle.com`, no key): home games, exact times; postponed and cancelled games left out. Rogers Arena's own calendar turns away automated readers. |
 | `warriors` | Vancouver Warriors (lacrosse) | The games' data inside the team's schedule page. Its times are worked out with B.C.'s old winter clock (UTC-8), so they're read that way (they matched Rogers Arena's listing on Dec 6), with a note to check the time. |
 | `activenet` | guides: Metro Vancouver Parks, Vancouver community centres, Burnaby Parks & Rec | Recreation catalogues on ACTIVENet, through the public activity search their own pages use (`org`: the name in the catalogue's address). Only one-day activities, not children's programs (all ages under 18) or cancelled ones. `keywords`: only activities with one of these in their name (the City of Vancouver's catalogue has 16,000 programs, mostly classes and court bookings). |
+| `weekly` | Vancouver Running Co. (Flight Crew run club) | A club's weekly run, on every such day of the window, while the club's own page still says it word for word (`check`, e.g. "Weekly Thursday (6:15pm)"); if it stops saying it, the runs drop out and the panel says why. Only for clubs that keep their own schedule page current. |
 
 **Event guides** (`sources.guides.sites`) use the same readers but are a
 source of their own: they list other places' events and don't sell tickets,

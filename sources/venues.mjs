@@ -20,6 +20,7 @@
 //   nhl      - an NHL team's home games (the NHL's schedule data)
 //   warriors - the Vancouver Warriors' schedule page (the games' data in it)
 //   activenet - recreation catalogues on ACTIVENet (Metro Vancouver parks, city programs)
+//   weekly   - a club's weekly run, while its own page still states it
 // The event guides (sources/guides.mjs) use the same readers.
 // One venue failing doesn't stop the others; the message lists each venue's
 // count, so a venue whose website changed shows up as a problem.
@@ -48,6 +49,7 @@ import * as bcplace from '../lib/venues/bcplace.mjs';
 import * as nhl from '../lib/venues/nhl.mjs';
 import * as warriors from '../lib/venues/warriors.mjs';
 import * as activenet from '../lib/venues/activenet.mjs';
+import * as weekly from '../lib/venues/weekly.mjs';
 
 export const id = 'venues';
 export const name = 'Venue websites';
@@ -55,7 +57,7 @@ export const keyName = null;
 export const fixture = 'venues.json';
 
 export const READERS = {
-  admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque, tribe, jsonld, aletrail, dirtyapron, farmersmarket, gcal, eventorg, bcmc, bcplace, nhl, warriors, activenet,
+  admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque, tribe, jsonld, aletrail, dirtyapron, farmersmarket, gcal, eventorg, bcmc, bcplace, nhl, warriors, activenet, weekly,
 };
 const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
 const CACHE_DAYS = 30;

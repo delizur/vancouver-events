@@ -228,9 +228,28 @@
           "hints": [
             "usually:sports"
           ]
+        },
+        {
+          "name": "Vancouver Running Co.",
+          "reader": "weekly",
+          "url": "https://vanrunco.com/pages/flight-crew",
+          "hints": [
+            "usually:sports"
+          ],
+          "runs": [
+            {
+              "title": "Flight Crew Run Club (3K, 5K, 10K)",
+              "day": "Thursday",
+              "time": "18:15",
+              "check": "Weekly Thursday (6:15pm)",
+              "venue": "Vancouver Running Co.",
+              "address": "2033 W 4th Ave, Vancouver"
+            }
+          ]
         }
       ],
-      "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."
+      "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types.",
+      "_weekly_help": "weekly: a club's weekly run, shown on every such day while its own page still contains `check` word for word. Only for clubs that keep their own schedule page current."
     },
     "guides": {
       "enabled": true,

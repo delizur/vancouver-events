@@ -132,7 +132,7 @@ const KNOWN = {
 const knownVenue = new Map(Object.entries(KNOWN).flatMap(([area, list]) => list.map((v) => [venueKey(v) || plain(v), area])));
 
 // A building with no city or coordinates given.
-const KNOWN_STREETS = { '1675 discovery': 'West Point Grey', '2195 w 45th': 'Kerrisdale', '2750 granville': 'Fairview', '1869 venables': DRIVE, '1201 franklin': DRIVE, '648 kingsway': 'Mount Pleasant', '450 granville': 'Downtown', '917 main': 'Strathcona', '1601 johnston': 'Fairview', '162 w 1st': 'Mount Pleasant' };
+const KNOWN_STREETS = { '2033 w 4th': 'Kitsilano', '1675 discovery': 'West Point Grey', '2195 w 45th': 'Kerrisdale', '2750 granville': 'Fairview', '1869 venables': DRIVE, '1201 franklin': DRIVE, '648 kingsway': 'Mount Pleasant', '450 granville': 'Downtown', '917 main': 'Strathcona', '1601 johnston': 'Fairview', '162 w 1st': 'Mount Pleasant' };
 
 const STREET = /^\s*(?:#?\w+\s*-\s*)?(\d+\s+(?:[nsew]\b\.?\s+|east\s+|west\s+|north\s+|south\s+)?[\p{L}\p{N}'’]+)/iu;
 /** "1515 West 41st Ave, Vancouver" -> "1515 w 41st": the same building, however it's written. */
