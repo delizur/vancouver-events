@@ -19,6 +19,7 @@ Features still to add. In progress first, then saved for later.
 - [ ] **Android app (stage 4).** Capacitor app built by GitHub Actions. On hold until the web app is where you want it.
 - [ ] **Claude Haiku for flyers.** Read event flyers the free OCR can't (e.g. vancouverislame), and possibly help sort types. Depends on how well the OCR does.
 - [ ] **Classifier test set.** Growing from your type fixes (fixtures/type-fixes.json); aim for about 150 real events with the right type before deciding on an AI model.
+- [ ] **More sports and outdoors (checked 2026-12-06):** Vancouver Giants (their schedule comes from a stats service whose key sits in the page: not ours to use), Langley Events Centre (Wix site, nothing readable), Grouse / Seymour / Cypress events and Running Room races (no event list a reader could use), Vancouver Canadians, Vancouver FC and Vancouver Rise FC (summer seasons: look again in spring).
 - [ ] **Bandsintown alert emails.** Read your own Bandsintown emails from Gmail to add shows by artists you follow.
 
 ## Done
@@ -27,6 +28,7 @@ Features still to add. In progress first, then saved for later.
 
 | Added | Feature |
 |---|---|
+| 2026-12-06 | **Pro and university sports.** Canucks home games (the NHL's schedule data), Warriors (the team's schedule page), Goldeneyes plus concerts and shows at the Pacific Coliseum and PNE Forum (the PNE's calendar; the Goldeneyes' one season listing becomes one game each, named by opponent, and its 7 AM typo on Jan 12 is corrected from the schedule table), Whitecaps, BC Lions and stadium shows at BC Place (each event's page), and UBC Thunderbirds and SFU Red Leafs home games (their iCal feeds). On the Dec 6 run, next 90 days: Canucks 20, Warriors 6, PNE 17, BC Place 3 (off-season), UBC 39, SFU 23. Also: BC Place is now known as a venue in Downtown (its name read like a street address), Pacific Coliseum and PNE Forum are in Hastings-Sunrise, and rugby sevens ("SVNS") and lacrosse count as sports. |
 | 2026-12-06 | **Outdoor clubs: ACC Vancouver and BCMC** (event guides). ACC through its iCal feed, BCMC through its trip list and trip pages (robots.txt allows both). Only trips near Vancouver: within 200 km by map position, or naming a nearby place or meeting point (St David's, Squamish, Seymour, ...), so the Rockies, Joshua Tree, Peru and Japan are left out. Cancelled trips and volunteer-instructor sign-ups are left out; placeholder times are dropped (dates kept); BCMC's "members only" and meeting point go at the top of the description. A multi-day ski trip is one **trip** shown on each of its days (not "ongoing" or "multiple dates"); courses stay "multiple dates". All sorted as Sports. On the Dec 6 run: ACC 18, BCMC 11 in the next 90 days (the shared Pebble Creek week merges). |
 | 2026-12-05 | **Fixes approved in the app are saved** in corrections.json, areas.json and removals.json at the start of each collection (`scripts/save-suggestions.mjs`, through the same scripts the GitHub issues used, with the same checks); each suggestion is marked saved with what the script said. |
 | 2026-12-05 | **Encryption back on** (`"encrypt": true`), and each collection puts the password in Supabase for signed-in friends (which also keeps the free project awake). The website is now published by its own workflow (`pages.yml`) after every push, collection and saved fix. |
@@ -121,6 +123,7 @@ Features still to add. In progress first, then saved for later.
 
 | When | What | Why |
 |---|---|---|
+| 2026-12-06 | Rogers Arena's own calendar (Canucks, Warriors and its concerts) | Its site turns away automated readers (403), so the Canucks and Warriors come from the NHL and the team instead; its concerts mostly sell through Ticketmaster, which stays off. |
 | 2026-11-29 | "Possible match" links on unclear Instagram posts, and web searches for them | The matches were mostly wrong, and 5 searches found nothing certain. Web search for posts can be turned back on with `postSearchesPerDay` in config.json. |
 
 ## Decided against (for now)

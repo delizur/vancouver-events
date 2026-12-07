@@ -274,7 +274,7 @@ of website:
 | `rio` | Rio Theatre | The calendar's own listings feed (start and door times), plus each event's or film's WordPress record for the description. |
 | `civic` | Orpheum, Queen Elizabeth Theatre, Vancouver Playhouse, ANNEX | Vancouver Civic Theatres' event list, plus each event's page for the start and door times, or every performance of a run. |
 | `cinematheque` | The Cinematheque | Its calendar page (every screening, with the year), plus each film's page for director, year, running time and blurb (cached). |
-| `tribe` | Roundhouse, Evergreen Cultural Centre; guides: Granville Island | The data feed of WordPress's "The Events Calendar" plugin. |
+| `tribe` | Roundhouse, Evergreen Cultural Centre, PNE (Pacific Coliseum, PNE Forum); guides: Granville Island | The data feed of WordPress's "The Events Calendar" plugin. A date repeated after a title (" – Mon.Dec.07") is dropped. `schedules: [{ match, home }]`: a season listed once with a Date / Time / Visiting team table in its description (PNE's Goldeneyes) gets each game's opponent, and the table's time over the feed's. |
 | `dirtyapron` | The Dirty Apron | The feed behind its class calendar. Private bookings are left out. |
 | `farmersmarket` | Vancouver Farmers Markets | Each market's page: day, hours, season and closures. One event per market day. |
 | `aletrail` | guide: BC Ale Trail | Its events page (exact times and places). Breweries within `radiusKm`; `exclude` drops titles with those words. |
@@ -284,6 +284,9 @@ of website:
 | `squarespace` | Fox Cabaret, The Cobalt, Malkin Bowl | The events page; times come from each listing's "Google Calendar" link (exact UTC times). The site's JSON and iCal views are blocked by robots.txt, so they aren't used. |
 | `eventorg` | guide: ACC Vancouver (Alpine Club) | The site's iCal feed (WordPress "Event Organiser", `?feed=eo-events`): every trip it ever had, about 8 MB, read once a night; the full description, and the map position. Old trips whose dates were lost come out dated the day the feed is made and are left out. |
 | `bcmc` | guide: BC Mountaineering Club | Its trip list, plus each trip's page for the dates and times, meeting point and description (cached; read again when the trip moves to another day). |
+| `bcplace` | BC Place (Whitecaps, BC Lions, stadium shows) | Its event records (no dates in them), plus each event's page for the date and time (cached). Records not changed for over a year aren't read. |
+| `nhl` | Vancouver Canucks | The schedule data the NHL's website uses (`api-web.nhle.com`, no key): home games, exact times; postponed and cancelled games left out. Rogers Arena's own calendar turns away automated readers. |
+| `warriors` | Vancouver Warriors (lacrosse) | The games' data inside the team's schedule page. Its times are worked out with B.C.'s old winter clock (UTC-8), so they're read that way (they matched Rogers Arena's listing on Dec 6), with a note to check the time. |
 
 **Event guides** (`sources.guides.sites`) use the same readers but are a
 source of their own: they list other places' events and don't sell tickets,
@@ -299,6 +302,11 @@ that are only placeholders (2:44 PM) are dropped, and a ski week at a hut
 is one trip shown on each of its days (`trip`), not "ongoing".
 
 A site that fails keeps the upcoming events it had, and the panel says so.
+
+**University sports** (UBC Thunderbirds, SFU Red Leafs) come in as iCal
+feeds (`sources.ical.feeds`) with `onlyAt` (a pattern the location must
+match: home games only), `location: "city-first"` ("Vancouver, B.C., War
+Memorial Gymnasium") and `rename` (["Simon Fraser University", "SFU"]).
 
 **Google Calendar key** (free, for the `gcal` venues):
 
