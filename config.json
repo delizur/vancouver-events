@@ -219,6 +219,15 @@
               "home": "Vancouver Goldeneyes"
             }
           ]
+        },
+        {
+          "name": "Climb Base5",
+          "reader": "tribe",
+          "url": "https://climbbase5.com",
+          "address": "1485 Welch St, North Vancouver",
+          "hints": [
+            "usually:sports"
+          ]
         }
       ],
       "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."
@@ -276,10 +285,83 @@
           "hints": [
             "usually:sports"
           ]
+        },
+        {
+          "name": "Metro Vancouver Parks",
+          "reader": "activenet",
+          "org": "mvregionalparks",
+          "homepage": "https://metrovancouver.org/services/regional-parks/park-programs",
+          "hints": [
+            "usually:sports"
+          ]
+        },
+        {
+          "name": "Vancouver community centres",
+          "reader": "activenet",
+          "org": "vancouver",
+          "keywords": [
+            "bird walk",
+            "birding",
+            "nature walk",
+            "plant walk",
+            "guided walk",
+            "hike",
+            "hiking",
+            "trail run",
+            "kayak",
+            "paddl",
+            "canoe",
+            "run club",
+            "running group",
+            "snowshoe",
+            "orienteering",
+            "backpacking"
+          ],
+          "homepage": "https://anc.ca.apm.activecommunities.com/vancouver/activity/search",
+          "hints": [
+            "usually:sports"
+          ]
+        },
+        {
+          "name": "Burnaby Parks & Rec",
+          "reader": "activenet",
+          "org": "burnaby",
+          "keywords": [
+            "bird walk",
+            "birding",
+            "nature walk",
+            "plant walk",
+            "guided walk",
+            "hike",
+            "hiking",
+            "trail run",
+            "kayak",
+            "paddl",
+            "canoe",
+            "run club",
+            "running group",
+            "snowshoe",
+            "orienteering",
+            "backpacking"
+          ],
+          "homepage": "https://anc.ca.apm.activecommunities.com/burnaby/activity/search",
+          "hints": [
+            "usually:sports"
+          ]
+        },
+        {
+          "name": "Cycling BC",
+          "reader": "tribe",
+          "url": "https://cyclingbc.net",
+          "categories": "vancouver-coast-mountains",
+          "hints": [
+            "usually:sports"
+          ]
         }
       ],
       "_help": "Regional and themed guides (they list events, they don't sell tickets). Same readers as venues; jsonld needs links, a pattern for event page paths, or reads the list page itself.",
-      "_clubs_help": "Outdoor clubs (eventorg: ACC Vancouver; bcmc: BC Mountaineering Club) list trips everywhere; only trips within maxKm (default 200) of downtown are kept, or, with no map position, trips naming a nearby place (nearby: a list of words, default in lib/venues/trips.mjs) in the title or meeting point."
+      "_clubs_help": "Outdoor clubs (eventorg: ACC Vancouver; bcmc: BC Mountaineering Club) list trips everywhere; only trips within maxKm (default 200) of downtown are kept, or, with no map position, trips naming a nearby place (nearby: a list of words, default in lib/venues/trips.mjs) in the title or meeting point.",
+      "_activenet_help": "activenet: a recreation catalogue on ACTIVENet (org: the name in its address). Only one-day activities, not children's programs; keywords: only activities with one of these in their name (for a big catalogue)."
     },
     "ical": {
       "enabled": true,
