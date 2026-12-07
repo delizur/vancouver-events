@@ -3770,5 +3770,1087 @@
   "start": null,
   "doors": null,
   "performances": []
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-winnipeg-blue-bombers-3": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Winnipeg Blue Bombers",
+  "date": "2027-10-08",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-hamilton-tiger-cats-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Hamilton Tiger-Cats",
+  "date": "2027-09-24",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-winnipeg-blue-bombers-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Winnipeg Blue Bombers",
+  "date": "2027-08-29",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-edmonton-elks-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Edmonton Elks",
+  "date": "2027-08-13",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-saskatchewan-roughriders-3": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Saskatchewan Roughriders",
+  "date": "2027-08-07",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-ottawa-redblacks-3": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Ottawa REDBLACKS",
+  "date": "2027-07-18",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-toronto-argonauts-3": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Toronto Argonauts",
+  "date": "2027-06-26",
+  "endDate": null,
+  "time": "13:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-calgary-stampeders-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Calgary Stampeders",
+  "date": "2027-06-12",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-montreal-alouettes-3": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Montreal Alouettes",
+  "date": "2027-05-22",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-la-galaxy-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. LA Galaxy",
+  "date": "2027-04-24",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-minnesota-united-fc-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. Minnesota United FC",
+  "date": "2027-04-21",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-austin-fc-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. Austin FC",
+  "date": "2027-04-10",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-real-salt-lake-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. Real Salt Lake",
+  "date": "2027-04-03",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-seattle-sounders-fc-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. Seattle Sounders FC",
+  "date": "2027-03-20",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-san-diego-fc-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. San Diego FC",
+  "date": "2027-03-13",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-colorado-rapids-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. Colorado Rapids",
+  "date": "2027-02-20",
+  "endDate": null,
+  "time": "17:00"
+ },
+ "https://www.bcplace.com/?event=rugbysvns2027": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "HSBC Vancouver SVNS",
+  "date": "2027-03-06",
+  "endDate": "2027-03-07",
+  "time": "10:00"
+ },
+ "https://www.bcplace.com/?event=mls-cup-playoffs-western-conference-sf": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. San Jose Earthquakes",
+  "date": "2026-12-06",
+  "endDate": null,
+  "time": "16:30"
+ },
+ "https://www.bcplace.com/?event=u2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "U2",
+  "date": "2027-10-18",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=orange-shirt-society-graduation": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Orange Shirt Society Graduation",
+  "date": "2027-04-13",
+  "endDate": null,
+  "time": "10:00"
+ },
+ "https://www.bcplace.com/?event=straykids": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Stray Kids",
+  "date": "2027-05-19",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=zachbryan-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Zach Bryan",
+  "date": "2027-07-27",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=mls-cup-playoffs-round-1-game-1": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs Real Salt Lake",
+  "date": "2026-11-22",
+  "endDate": null,
+  "time": "18:30"
+ },
+ "https://www.bcplace.com/?event=zachbryan": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Zach Bryan",
+  "date": "2027-07-28",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=metallica2027": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Metallica with Limp Bizkit and Avatar",
+  "date": "2027-05-08",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-st-louis-city-sc-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. St. Louis CITY SC",
+  "date": "2026-09-05",
+  "endDate": null,
+  "time": "19:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-cf-montreal": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. CF Montréal",
+  "date": "2026-09-02",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=lukecombs": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Luke Combs",
+  "date": "2027-06-05",
+  "endDate": null,
+  "time": "17:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-fc-juarez-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=noahkahan-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "WWF Climb For Nature",
+  "date": "2026-10-24",
+  "endDate": null,
+  "time": "10:00"
+ },
+ "https://www.bcplace.com/?event=canada-super-60-2-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Canada Super 60 Day 6",
+  "date": "2026-10-04",
+  "endDate": null,
+  "time": "13:30"
+ },
+ "https://www.bcplace.com/?event=canada-super-60-2-2-6": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Canada Super 60 Day 5",
+  "date": "2026-10-03",
+  "endDate": null,
+  "time": "13:30"
+ },
+ "https://www.bcplace.com/?event=canada-super-60-2-2-5": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Canada Super 60 Day 4",
+  "date": "2026-10-02",
+  "endDate": null,
+  "time": "13:30"
+ },
+ "https://www.bcplace.com/?event=canada-super-60-2-2-4": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Canada Super 60 Day 3",
+  "date": "2026-10-01",
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=canada-super-60-2-2-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Canada Super 60 Day 2",
+  "date": "2026-09-30",
+  "endDate": null,
+  "time": "13:30"
+ },
+ "https://www.bcplace.com/?event=noahkahan": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Noah Kahan",
+  "date": "2026-08-28",
+  "endDate": null,
+  "time": "18:30"
+ },
+ "https://www.bcplace.com/?event=bruno-mars-2-2-2-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Bruno Mars: The Romantic Tour",
+  "date": "2026-10-21",
+  "endDate": null,
+  "time": "19:30"
+ },
+ "https://www.bcplace.com/?event=bruno-mars-2-2-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Bruno Mars: The Romantic Tour",
+  "date": "2026-10-20",
+  "endDate": null,
+  "time": "19:30"
+ },
+ "https://www.bcplace.com/?event=bruno-mars-2-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Bruno Mars: The Romantic Tour",
+  "date": "2026-10-17",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bruno-mars-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Bruno Mars: The Romantic Tour",
+  "date": "2026-10-16",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bruno-mars": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BRUNO MARS: The Romantic Tour",
+  "date": "2026-10-14",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-winnipeg-blue-bombers": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Winnipeg Blue Bombers",
+  "date": "2026-10-23",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-ottawa-redblacks-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Ottawa REDBLACKS",
+  "date": "2026-10-09",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-saskatchewan-roughriders-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Saskatchewan Roughriders",
+  "date": "2026-09-25",
+  "endDate": null,
+  "time": "19:30"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-montreal-alouettes-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Montreal Alouettes",
+  "date": "2026-09-12",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-saskatchewan-roughriders": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Saskatchewan Roughriders",
+  "date": "2026-08-23",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-hamilton-tiger-cats": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Hamilton Tiger-Cats",
+  "date": "2026-08-08",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=bc-lions-vs-toronto-argonauts-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "BC Lions vs. Toronto Argonauts",
+  "date": "2026-07-25",
+  "endDate": null,
+  "time": "16:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-seattle-sounders-fc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs Seattle Sounders FC",
+  "date": "2026-11-01",
+  "endDate": null,
+  "time": "13:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-san-diego-fc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. San Diego FC",
+  "date": "2026-10-28",
+  "endDate": null,
+  "time": "19:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-dc-united": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. D.C. United",
+  "date": "2026-09-26",
+  "endDate": null,
+  "time": "19:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-austin-fc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. Austin FC",
+  "date": "2026-09-13",
+  "endDate": null,
+  "time": "15:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-la-galaxy": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. LA Galaxy",
+  "date": "2026-09-09",
+  "endDate": null,
+  "time": "19:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-fc-dallas-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. FC Dallas",
+  "date": "2026-08-22",
+  "endDate": null,
+  "time": "18:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-houston-dynamo-fc-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. Houston Dynamo FC",
+  "date": "2026-08-19",
+  "endDate": null,
+  "time": "19:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-lafc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs. LAFC",
+  "date": "2026-08-01",
+  "endDate": null,
+  "time": "16:30"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-colorado-rapids": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-sporting-kansas-city": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-new-york-city-fc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-portland-timbers-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Vancouver Whitecaps FC vs Seattle Sounders FC",
+  "date": "2025-11-24",
+  "endDate": null,
+  "time": "18:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-san-jose-earthquakes-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-minnesota-united-fc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-toronto-fc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-club-sport-cartagines": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=fifa-world-cup-2026-round-of-32": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Round of 32",
+  "date": "2026-07-02",
+  "endDate": null,
+  "time": "20:00"
+ },
+ "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-real-salt-lake": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=fifa-world-cup-2026-round-of-16": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Round of 16",
+  "date": "2026-07-07",
+  "endDate": null,
+  "time": "13:00"
+ },
+ "https://www.bcplace.com/?event=fifa-world-cup-2026-new-zealand-vs-belgium": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "New Zealand vs Belgium",
+  "date": "2026-06-26",
+  "endDate": null,
+  "time": "20:00"
+ },
+ "https://www.bcplace.com/?event=fifa-world-cup-2026-new-zealand-vs-egypt": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "New Zealand vs Egypt",
+  "date": "2026-06-21",
+  "endDate": null,
+  "time": "18:00"
+ },
+ "https://www.bcplace.com/?event=fifa-world-cup-2026-australia-vs-tbc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Australia vs Turkey",
+  "date": "2026-06-13",
+  "endDate": null,
+  "time": "21:00"
+ },
+ "https://www.bcplace.com/?event=fifa-world-cup-2026-switzerland-vs-canada": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Switzerland vs Canada",
+  "date": "2026-06-24",
+  "endDate": null,
+  "time": "12:00"
+ },
+ "https://www.bcplace.com/?event=fifa-world-cup-2026-canada-vs-qatar": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Canada vs Qatar",
+  "date": "2026-06-18",
+  "endDate": null,
+  "time": "15:00"
+ },
+ "https://www.bcplace.com/?event=whitecaps-fc-playoff-party-2": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=whitecaps-fc-playoff-party": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=guns-n-roses-2026-tour": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Guns N' Roses",
+  "date": "2026-08-29",
+  "endDate": null,
+  "time": "18:25"
+ },
+ "https://www.bcplace.com/?event=2026-hsbc-svns-vancouver": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=ac-dc-power-up-tour": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "AC/DC Power Up Tour",
+  "date": "2026-08-13",
+  "endDate": null,
+  "time": "19:00"
+ },
+ "https://www.bcplace.com/?event=foo-fighters": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": "Foo Fighters: TAKE COVER TOUR 2026",
+  "date": "2026-09-20",
+  "endDate": null,
+  "time": "17:30"
+ },
+ "https://www.bcplace.com/?event=mlsplayoffsvancouver-whitecaps-fc-vs-lafc": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://www.bcplace.com/?event=2025-canadian-championship-final": {
+  "v": 1,
+  "at": "2026-12-07T00:16:26.879Z",
+  "title": null,
+  "date": null,
+  "endDate": null,
+  "time": null
+ },
+ "https://bcmc.ca/events/indoor-climbing-at-cb5-nv-plus-optional-beers-with-acc": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Indoor Climbing at CB5 NV plus optional beers with ACC",
+  "start": {
+   "date": "2026-12-07",
+   "time": "18:00"
+  },
+  "end": {
+   "date": "2026-12-07",
+   "time": "22:00"
+  },
+  "meeting": "Climb Base 5 - 1485 Welch St North Vancouver",
+  "category": "Indoor Climbing",
+  "description": "Our weekly installment of trying hard on the plastic rocks followed by a bit of social time with the ACC crew we see every week at the gym.\nI'm starting a bit earlier this week to get some climbs in before heading out but no worries if you can't join right at 6.  Just drop me a message so I know to keep an eye out for you.\n\nAll levels welcome but please be able to confidently pass the CB5 top rope belay test.",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/alpine-horizons-the-changing-landscape-of-the-southwest-coast-mountains-of-british-columbia": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Alpine Horizons: the Changing Landscape of the Southwest Coast Mountains of British Columbia",
+  "start": {
+   "date": "2026-12-08",
+   "time": "19:00"
+  },
+  "end": {
+   "date": "2026-12-08",
+   "time": "21:00"
+  },
+  "meeting": "Anza Club, 3 W 8th Ave, Vancouver, BC V5Y 1M8",
+  "category": "Social",
+  "description": "By braiding Western and Indigenous knowledges, Alpine Horizons supports the sustainable protection of culturally, spiritually, and ecologically significant places within their broader mountain systems. Lee Johnson, socials presenter and researcher with this project, is an MSc student at UVic investigating current and historical alpine ecosystem change in the southwest Coast Mountains through repeat photography. His work, situated in Garibaldi (Nch’ḵay̓) Provincial Park, seeks to identify and understand mountain communities and ecosystems most vulnerable to landscape and climate change.\n\nColleen Dawson is the project manager for Alpine Horizons. To support project efforts, she works to facilitate collaboration between partner organizations and institutions, as well as coordinate mountain research logistics and activities.\"\nProject Link: https://alpinehorizons.ca/\n\nTrip Photos",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/climbing-at-joshua-tree-national-park": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Climbing @ Joshua Tree National Park",
+  "start": {
+   "date": "2026-12-09",
+   "time": "00:23"
+  },
+  "end": {
+   "date": "2026-12-13",
+   "time": "18:24"
+  },
+  "meeting": "Palm Springs Intl airport",
+  "category": "Rock Climbing",
+  "description": "Looking to checkout some cool trad routes at Joshua Tree and escape the wet weather for a bit.\n\nGear and logistical details can be discussed in a WhatsApp group, hoping to leave Vancouver Dec 9, and return Dec 13.\nA group of 4 with 1 other female is preferred. We will test out group dynamics at local gyms a few times before the trip, get to know each other and see how things work.\nSome of the areas that’s of interest are beginner - intermediate routes (5.8-5.10s) located at the following areas. Open to suggestions.\n\nIntersection Rock https://www.mountainproject.com/area/105720810/intersection-rock\n\nReal Hidden Valley https://www.mountainproject.com/area/105720636/real-hidden-valley\n\nEcho Cove https://www.mountainproject.com/area/106167746/echo-cove\n\nTrip Photos\n\nPrevious\n\nNext",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/wilderness-first-aid-vancouver": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Wilderness First Aid (Vancouver)",
+  "start": {
+   "date": "2026-12-11",
+   "time": "18:00"
+  },
+  "end": {
+   "date": "2026-12-20",
+   "time": "18:00"
+  },
+  "meeting": "8168 Granville St., Unit 209",
+  "category": "Instructional Program",
+  "description": "This 40 hour Canadian Red Cross Wilderness First Aid is designed for anyone who works, lives, or plays more than a few hours into the backcountry.  If you are seeing this page, there's a very good chance that includes you.\n\nPrice and Registration\n\nRegister at https://wildernessfirstaidtraining.ca/wfa/\nThe regular price of this course is $595.  When you register, use the code BCMC15 to get 15% off, for a total of $505.75 plus GST. \nIf this course doesn't work for you, this code works for any course on our website.\n\nSchedule\n\nThis is a two weekend course.  For each weekend:\nFriday night (5 PM - 9 PM)\nSaturday (9 AM - 6 PM)\nSunday (9 AM - 6 PM)\n\nThe second Saturday also includes an evening scenario, that is usually wrapped up by 10 PM.\n\nLocation\nFriday nights take place at our Vancouver base, 8168 Granville St., Unit 209\nThe remainder of the course takes place outside in the Pacific Spirit Park learning areas.  Specific locations and maps will be provided 2 weeks before your course begins\n\nCourse content\nLearn to take the lead in medical emergencies when bystanders are anxious, resources are scarce, and rescue might take up to 24-48 hours.   Topics include:\n \nDecision Making in Medical Emergencies\nLeadership and Group Dynamics\nScene Management and Communication\nCommunication, Prioritization, and Evacuation\nHead, Spinal Injuries\nMajor Bleeds\nChest, Abdominal and Pelvic Injuries\nBone, Muscle and Joint Injuries\nWound Care\nManaging Medical Emergencies\nEnvironmental Emergencies (Hot, Cold, Wet)\nAirway and Breathing Emergencies\nCardiac Arrest (CPR/AED)\nExtended Care in Austere Environments\nWorkplace Considerations\n\nCertification\nThis training includes the following certifications:\nRed Cross Wilderness First Aid with CPR-C\nRed Cross Standard First Aid (IFA/OFA-2 Equivalent) with CPR-C\n\nOther Training\n\nIf this course doesn't work for you, the BCMC15 code works for any course on our website.  Courses include:\nWilderness First Responder (80 Hours)\nWilderness First Responder Recert (40 Hours)\nRemote First Aid (20 Hours)\nRemote or Wilderness First Aid Recertifications (8 / 16 hours)\nEmergency Medical Responder (120 Hours)\nEmergency Medical Responder Upgrade / Recert (60 hours)\n\nReach out if you have any questions - hope to see you in Vancouver!",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/backcountry-emergency-management-practice": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Backcountry Emergency Management Practice",
+  "start": {
+   "date": "2026-12-12",
+   "time": "09:00"
+  },
+  "end": {
+   "date": "2026-12-12",
+   "time": "16:00"
+  },
+  "meeting": "TBA, probably Mt Seymour parking lot",
+  "category": "Training",
+  "description": "For the 3rd consecutive year I will lead a snow-based backcountry emergency management practice day.\nThe goal of the session is to practice (not instruct) avalanche burial skills, casualty evacuation and possibly crevasse rescue for those inclined/equipped.\n\n++DISCLAIMER++ This is not a a course, I am not an instructor. You should have at least AST 1 (or equivalent) training, a recent model (ideally digital) tranceiver, shovel and probe. We will be a group of peers reviewing and practicing already-learned skills. What I will also lead is practice in how to package an injured person and begin moving them out of the backcountry.\n\nIf there is interest, and you are appropriately equipped, we can setup crevasse rescue scenarios as well.\n\nDepending on snow levels, we will ideally train on Mt Seymour, but may relocate or cancel if no suitable alternate is available. Travel method will be your choice. Hiking, snowshoeing or ski touring/split boarding depending on snow conditions are options. If (unlikley) deep snow conditions (ie >1ft), hiking will not be appropriate.\n\nRequirements:\nAST 1 (or equivalent) minimum\nTranceiver, shovel, probe\nKnowledge of and experience in winter travel in mountain terrain\nProper clothing, equipment and safety supplies for a winter environment\nProper equipment and experience for snow travel\nRescue tarp or basic tarp and rope to practice packaging (we will only need 2 sets and I have one)\n\nWe will set up a group chat to plan closer-to the date.\n\nEarly arrival is a must, departure will be 0900 sharp.\n\nTrip Photos\n\nPrevious\n\nNext",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/rogers-pass-ski-touring": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Rogers Pass Ski Touring",
+  "start": {
+   "date": "2026-12-19",
+   "time": "08:00"
+  },
+  "end": {
+   "date": "2026-12-24",
+   "time": "21:00"
+  },
+  "meeting": null,
+  "category": "Backcountry Skiing",
+  "description": "Rogers Pass Ski Touring Trip | December 19–24\n\nI’m looking for adventurous backcountry skiers to join me for a multi-day ski touring trip to the Rogers Pass area over the Christmas break!\nWe’ll leave Vancouver on December 19 and spend a few days exploring the incredible backcountry terrain. The specific ski objectives are still being organized and will depend on group size, availability, snow conditions, and avalanche forecasts.\n\nThe plan is to put together a motivated group of experienced skiers for a few days of great skiing, stunning mountain scenery, and good company.\n\nDates: December 19–24\n Departure: Vancouver, December 19\n Destination: Rogers Pass area, BC\n Accommodation and objectives: To be confirmed.\nThis trip is intended for experienced backcountry skiers with appropriate avalanche safety training, experience, and equipment.\n\nLet’s make the most of the Christmas break in the mountains!",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/christmas-climb-at-the-monastery": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Christmas climb at the Monastery!",
+  "start": {
+   "date": "2026-12-19",
+   "time": "09:00"
+  },
+  "end": {
+   "date": "2026-12-19",
+   "time": "18:00"
+  },
+  "meeting": "Monastery crag / Electric Ave / St davids",
+  "category": "Rock Climbing",
+  "description": "Is is a christmas party? Is it a crag day? Is it going to be cold? Who knows! Are we going to fall off rocks? Absolutely!\n\nWhat we do know is that I want to climb, and in order to entice people, I will be hiking up enough propane to run a firepit for the entire day (approx 5-6hrs), as well as a camp stove, hot drinks, and various things that make us forget it's December!\n\nThere will be a planning spreadsheet for the details as this all gets hashed out.\n\nMonastery is a overhanging crag that stays mostly dry in the winter, however the majority of the routes are 12A and up. There is a 10d that stays dryish, a perma drawed route that can be climbed halfway for an 11a burn, and two side by side routes that can be linked into a 5.10 (but I don't know if that one stays dry). Take a look at the guidebook!\n\nIt also gets direct sunlight in the morning to mid afternoon, which is the time period I will be planning to be there. It is a beautiful crag.\n\nBring yourself, climbing gear, food, drink, and I'll supply the heat.",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/campbell-icefield-chalet-cancelled": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": null,
+  "start": {
+   "date": "2026-12-19",
+   "time": "13:34"
+  },
+  "end": {
+   "date": "2026-12-26",
+   "time": "13:34"
+  },
+  "meeting": null,
+  "category": "Backcountry Skiing",
+  "description": "Unfortunately someone reserved the chalet before I had a chance to organize a group 10.\n\nI’m looking for a minimum of 9 adventurous skiers to join me for an unforgettable backcountry ski trip to the beautiful Campbell Icefield Chalet (December 19-26, fly-in, fly-out). \nExpect spectacular alpine scenery, fantastic ski touring terrain, great company, and a cozy mountain chalet to return to after a day of skiing. A wonderful opportunity to explore some incredible terrain with like-minded mountain enthusiasts! \nCost per person: \nChalet – $800 \nHelicopter- $775 \nBedding (optional) $25 (duvet, sheets, pillow, etc) \nWith added taxes, the trip will be $1680 per person. \nThe trip is suitable for experienced backcountry skiers with appropriate avalanche safety training, experience, and equipment. \n⚠️ Important – Booking Not Yet Confirmed! \nThe chalet is NOT booked or reserved at this stage. \nWe need a minimum of 10 participants to make the trip happen. I’m ready to commit, so I’m looking for 9 more people! \nAs soon as I have 9 confirmed participants and their payments, I’ll proceed with booking the chalet ASAP, subject to availability. \nUntil then, the dates and chalet availability cannot be guaranteed, so the sooner we get our group together, the better! \nIf you’re interested and ready to commit, please get in touch! Let’s make this adventure happen!  \nPlease note: If the chalet is no longer available when I’m ready to book, everyone will receive a full refund immediately. \nThe chalet has a capacity of 22, so the trip can be expanded to that number (same cost per person).\n\nTrip Photos",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/christmas-ski-week-at-pebble-creek-hut": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Christmas Ski Week at Pebble Creek Hut",
+  "start": {
+   "date": "2026-12-20",
+   "time": "08:00"
+  },
+  "end": {
+   "date": "2026-12-27",
+   "time": "15:00"
+  },
+  "meeting": "TBD",
+  "category": "Backcountry Skiing",
+  "description": "Christmas Ski Week at Pebble Creek Hut! \n\nDecember 20–27, 2026 | Fly-in / Fly-out Backcountry Skiing \n\nLooking for a fantastic way to spend Christmas? Join us for a week of backcountry skiing at Pebble Creek Hut, enjoying beautiful mountains, great skiing, and good company! \n\nI'm putting together a group for December 20–27, 2026, and looking for interested participants. \n\nWe will fly in and out of the Pebble Creek cabin and spend the week backcountry skiing.  The terrain offers a mix of tree runs, alpine bowls, and glacier runs.  Skiers should be in good shape, have their AST 1 or better, and be able to handle all snow conditions from great powder to breakable crust and open meadows to tight trees.  The terrain is large and diverse.  This should not be your first ski trip, but there is plenty of terrain for all abilities. \nThe cabin is warm and cozy, and has a propane stove and oven and all the kitchen implements you might find in a well stocked kitchen in town.  There are sleeping mats and pillows, as well as a sauna and shower.\n \n\nEstimated Cost \n\nThe final cost will depend on the number of participants, the number of helicopter flights required (one or two), and weather conditions on the day of the flight. \n\nThe hut rental is a fixed cost, regardless of the group size. The flights are estimated at approximately $3,000 per flight, but the actual cost may vary depending on weather conditions, as the helicopter may need to take a different route. \n\nBased on these estimates: \n\nGroup of 9: Approximately $900 + tax per person (two helicopter flights). \nGroup of 5 or fewer: Approximately $4,500 + tax total for the hut and one helicopter flight, shared equally among participants. \n\nThese are estimates, not fixed prices. The final cost will be calculated based on the actual helicopter charges and divided among participants. \n\nNo Snow? No Financial Risk! \n\nWith the possibility of an El Niño winter, I understand that some people may hesitate to commit to a Christmas ski trip. \n\nThe good news: if there isn't enough snow for skiing, the trip will be cancelled, and everyone will receive a full refund! \n\nI'll collect payments in advance to organize the booking, but thanks to a flexible arrangement with the hut owner, we won't lose our money if snow conditions don't cooperate. \n\nSo, we can look forward to a wonderful Christmas ski adventure without taking a financial gamble on the snow! \n\n \n\nTrip Photos",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/season-intro-ice-climbing-warm-up-practice-session": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Season Intro Ice Climbing Warm up- Practice Session",
+  "start": {
+   "date": "2026-12-26",
+   "time": "05:00"
+  },
+  "end": {
+   "date": "2026-12-26",
+   "time": "23:00"
+  },
+  "meeting": null,
+  "category": "Ice Climbing",
+  "description": "A one day practice of ice climbing to go through the basics of ice climbing safety and techniques.  \nNo previous ice climbing experience is required but you must be fully comfortable with belaying and have ice climbing gears (ice climbing crampons, ice tools, belay device, suitable boots, etc.",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/ski-mountaineering-course": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Ski Mountaineering Course",
+  "start": {
+   "date": "2026-12-28",
+   "time": "06:00"
+  },
+  "end": {
+   "date": "2026-12-29",
+   "time": "20:00"
+  },
+  "meeting": "Whistler, exactl location TBA",
+  "category": "Backcountry Skiing",
+  "description": "I am organizing a 2-day ski/splitboard mountaineering course with alpine ski guide Holly Walker in the Whistler Backcountry. Holly designed several of Altus’s Ski Mountaineering courses and will look to build confidence travelling in alpine terrain and skiing or boarding steep lines safely. Check out Holly's site, Fall Line Guides, to get a better sense of her work. She is humble but truly accomplished, and a pleasure to learn from. \n\nThe course will focus on glaciology, steep snow faces, avalanche assessment and group dynamics. Goals will include understanding rope work and gear, science of glaciers, crevasse formation and bergschrund formation, whiteout navigation, route planning, snow stability forecasting and steep snow climbing/descending. Once the group is established we can shape the learning objectives to suit the needs of the group.\n\nPrerequisites:\n- [ ] AST-1\n- [ ] Solid intermediate touring knowledge and experience- no beginners or novices\n- [ ] Confident skier or boarder on steeps (double black)\n- [ ] Some knowledge of rope systems preferred. The course is usually 3 days, so to make it functional we are assuming a working knowledge of knots and basic climbing rope work.\n\nCourse costs $352.75 for BCMC members (she is offering a 15% discount for us). She will run the course with a minimum of 3 people, max is 6. Rides and other logistics can be organized once the group is formed.\n\nIf you are interested but not sure if you can commit please message me, but do not sign up for the trip. To commit, sign up for the trip and I will send you payment/registration information.",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/nye-kees-and-claire": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "NYE Kees and Claire",
+  "start": {
+   "date": "2026-12-30",
+   "time": "11:37"
+  },
+  "end": {
+   "date": "2027-01-02",
+   "time": "09:37"
+  },
+  "meeting": "Whistler",
+  "category": "Backcountry Skiing",
+  "description": "New Year's Eve at the Kees and Claire Hut (Russet Lake, Garibaldi Provincial Park), with multiple teams. \nWe'll decide additional objectives based on conditions and teams.\n\nNOTE: Trip has a lot of people on the waitlist, this is mostly due to limited spaces at the hut and campsite. If you managed to secure a spot at the campsite or the hut mention it in the questions answers and we will add you to the approved list if you have the relevant experience.\n\nBooking and payment\n\nThis is not a first-come, first-served trip. Teams are built based on skill level and whether you ski, snowboard, or snowshoe.\n\nSign up on the event - this puts you on the waitlist.\nEveryone on the waitlist is screened.\nAfter screening, you will be asked to book your hut spot through the Spearhead Huts Society.\nOnce your hut booking is made, you are confirmed on the trip.\nIf you cancel or cannot attend, you are responsible for filling your spot. The organizer does not handle refunds or move reservations.\n\nTeams\n\nSki team: Dec 31, 2026 – Jan 2, 2027 (2 nights at the hut)\nNikita\nAmy\n4 other non-BCMC friends\n\nSnowshoe team Dec 30, 2026 – Jan 1, 2027 (2 nights at the hut): \nEileen\nMai\n\nDetails\nDates and times may change if some teams decide to arrive at a different time.\nMeeting point: Whistler. Carpooling from Vancouver to be arranged once the group is set; meeting spot and time to be confirmed.\n\nGear\nThe hut sits in avalanche terrain, and both routes cross avalanche paths. Everyone carries a transceiver, probe, and shovel and knows how to use them. AST 1 is expected.\n\nEveryone:\nTransceiver, probe, shovel\nWinter sleeping bag (the hut has mattresses, no bedding)\nHeadlamp, spare batteries\nFood for your nights, plus lunches and snacks\nWarm layers, spare gloves.(hut has crocs)\n\nSki team: touring setup, skins, ski crampons if conditions call for them.\nSnowshoe team: snowshoes with good traction, poles.\nEach team will discuss the final gear check before the trip.\n\nThe hut has a lot of stuff, so aside from skiing and avalanche gear, you only need to bring a sleeping bag and food. It has everythign for cooking and a sleeping pad.",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/mentorship-program-social-happy-hour-pub-night": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Mentorship Program Social: Happy Hour & Pub Night",
+  "start": {
+   "date": "2027-01-19",
+   "time": "17:30"
+  },
+  "end": {
+   "date": "2027-01-19",
+   "time": "19:30"
+  },
+  "meeting": "Brewhall Vancouver",
+  "category": "Backcountry Skiing",
+  "description": "Mentorship Program Social: Happy Hour & Pub Night \n\nTuesday, January 19, 2027\nBrewhall | 5:30pm - downstairs (main pub area)\n97 E 2nd Ave, Vancouver\n\nJoin us for a casual Mentorship Program Happy Hour and meet other mentors and mentees!\nThis is a chance to connect outside the field, chat about your goals for the season, meet new backcountry friends, swap trip ideas, and maybe even plan to get out and shred together.\n\nHappy Hour Tip: Brewhall offers Happy Hour pricing on select beer and food, so if you arrive and order before 5:30 PM, you can take advantage of some great deals.\n\nhttps://brewhall.com/wp-content/uploads/2026/11/BH_Happy-Hour-Menu_10.28.26_Web.pdf\n\nWhether you already have a full list of objectives for the season or are simply looking to meet more people to get outside with, come grab a drink, some food, and enjoy an evening with the mentorship crew.\n\nHope to see you there!",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/japow-ski-japan": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "JAPOW ! Ski Japan",
+  "start": {
+   "date": "2027-01-23",
+   "time": "09:00"
+  },
+  "end": {
+   "date": "2027-02-03",
+   "time": "18:00"
+  },
+  "meeting": "Tokyo",
+  "category": "Backcountry Skiing",
+  "description": "Greetings fellow skiers.\n\nMy friend Anna Milano (ACC) has done this tour with Black Sheep and highly recommends this trip.  I plan to get to Tokyo in advance to de-lag, then finish the trip with a visit to Osaka. \n\nThe Tohoku area is at the north end of Honshu, the main island, just south of Hokkaido. It tends to get more snow than Hokkaido but has fewer people. As it’s less touristy the food is better and the resorts are less expensive with most lift passes costing around $40-$50. \n\nThis link provides trip details and how to sign up.\nhttps://blacksheepadventure.ca/trip/japan-ski-touring-aomori-12-day/\n\nBlack Sheep will provide transportation; two vans for 6 persons each.\nThere is even a scheduled rest day in the middle of trip, but you don't have to rest !\n\nJoin the waitlist.  You will be confirmed for this trip after you place your deposit through the Black Sheep.\nPlease review the information in the link, above.\nYou can contact me, or Balck Sheep directlly, if you have any questions.\n\nGonna be great !\n\nTrip Photos",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/brian-waddington-hut-4-day-ski-touring-trip": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Brian Waddington Hut — 4-Day Ski Touring Trip",
+  "start": {
+   "date": "2027-01-28",
+   "time": "05:00"
+  },
+  "end": {
+   "date": "2027-01-31",
+   "time": "17:00"
+  },
+  "meeting": "St. David's or equivalent (TBD)",
+  "category": "Backcountry Skiing",
+  "description": "Brian Waddington Hut — 4-Day Ski Touring Trip\n\nJanuary 28–31, 2027 | Phelix Creek / Long Lake\n\nFour days of backcountry ski touring based out of Brian Waddington Hut in the Phelix Creek area. The hut sits at approximately 1,715 m, surrounded by excellent alpine terrain, with plenty of potential objectives around Gandalf, Aragorn, Peregrine and the surrounding ridges.\n\nThe plan is to establish a comfortable hut base on Thursday, then spend Friday and Saturday exploring the surrounding terrain. Objectives will be determined by weather, snowpack stability, group ability and conditions. This is complex avalanche terrain, so good judgment, fitness and appropriate experience are essential. No glacier travel is planned.\n\nTentative itinerary\n\nThursday, January 28: Depart Vancouver at 5:00 AM. Drive to the winter trailhead and approach the hut (approximately 10 km and 1,100 m elevation gain). If time and energy permit, we'll do some companion-rescue/beacon practice and snowpack observations in the evening.\nFriday, January 29: Full day of ski touring. Objectives TBD based on conditions, and the best snow.\nSaturday, January 30: Another full day exploring the surrounding alpine terrain, only the fine lines will do.\nSunday, January 31: Early departure from the hut, ski back to the vehicles and drive home, ideally ahead of the Whistler traffic.\n\nExperience & fitness\n\nThis is an intermediate-to-advanced backcountry trip, not suitable for beginners. Participants should be comfortable with long approaches carrying overnight gear, consecutive days of ski touring, and travel in avalanche terrain.\n\nAST 1 or equivalent avalanche training is the minimum expectation. Participants must carry standard avalanche safety equipment and be self-sufficient with their overnight gear, food and cooking equipment.\n\nCarpooling will be coordinated among confirmed participants. Final objectives and logistics will be adjusted as conditions develop.\n\nHut Fees\n\nAll participants are responsible for paying their own hut fees in advance of the trip. Brian Waddington Hut is maintained by the UBC Varsity Outdoor Club (VOC), and fees help support its ongoing maintenance and upkeep.\n\nPlease purchase your hut passes for all three nights (January 28–30) through the VOC booking page: https://www.showpass.com/voc-hut-fees/\n\nTrip Photos\n\nPrevious\n\nNext",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/the-black-tusk-2027-garibaldi-park-centennial-trip-series": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "The Black Tusk - 2027 Garibaldi Park Centennial Trip Series",
+  "start": {
+   "date": "2027-02-06",
+   "time": "08:30"
+  },
+  "end": {
+   "date": "2027-02-07",
+   "time": "19:00"
+  },
+  "meeting": "St. David's United Church",
+  "category": "Mountaineering",
+  "description": "You've probably climbed the Black Tusk false summit in summer, but have you seen what it looks like in winter?\n\nThe plan is to camp at Taylor Meadows on Saturday night, climb the Black Tusk on Sunday morning, and ski back to the car in the afternoon.\n\nWe'll be roped up for the ascent for safety. I'll lead and try to set up an anchor for protection.\nMixed climbing experience is not necessary but an asset.\n\nWe'll have dinner together at the shelter. Bring your favourite food and beverage!\n\nThis trip is highly weather/condition dependent. It may get rescheduled or cancelled. We may also turn back before the chimney if it doesn't look good in there.\n\nIF -- the condition looks amazing from the false summit, and it's easy to protect, we can even make an attempt for the true summit.\n\nGear List\nBackcountry ski set, avalanche gear\nWinter camping set\nIce axes, crampons, harness, helmet\n\nTrip Photos",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/the-neve-traverse-2027-garibaldi-park-centennial": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "The Neve Traverse - 2027 Garibaldi Park Centennial",
+  "start": {
+   "date": "2027-03-12",
+   "time": "14:00"
+  },
+  "end": {
+   "date": "2027-03-14",
+   "time": "18:00"
+  },
+  "meeting": "TBD",
+  "category": "Backcountry Skiing",
+  "description": "South to North | 3 Days / 2 Nights\n\nIn celebration of the Garibaldi Park centennial, we will be doing the classic traverse from Elfin Lakes to Rubble Creek. This trip is for experienced backcountry travelers who can contribute to group decisions and travel safely on glaciers. Final trip details, pace and logistics will be discussed in a dedicated whatsapp group closer to the date. The plan as of now is to do the traverse at a leisurely pace so we can link up with some skiing along the way.\n\nTrip Overview\n\nRoute: Elfin Lakes/Diamond Head → Rubble Creek (South → North)\nDuration: 3 Days / 2 Nights\nCamping 2 nights\nSkills & Experience\n\nAST-1 minimum\nComfortable in avalanche terrain\nGlacier travel experience and basic crevasse rescue knowledge\nWinter camping experience\n\nIn the event of poor weather, we will reschedule for the weekend of April 3rd-4th.",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/diez-vista-50k-apr-10-2027": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Diez Vista 50K - Apr 10, 2027",
+  "start": {
+   "date": "2027-04-10",
+   "time": "08:00"
+  },
+  "end": {
+   "date": "2027-04-10",
+   "time": "18:00"
+  },
+  "meeting": "Belcarra Regional Park, Anmore, BC",
+  "category": "Trail Running",
+  "description": "Date: Saturday, Apr 10, 2027. Registration opens Nov 20, 2026, 7 AM\nDistance: 50K\n\nFrom the race website - https://trailrunning.ca/race/diez-vista/\n\nDiez Vista is one of the most historic ultras in the country, running since 1997 - that makes 2027 our 29th year! Founded by local trail runners to showcase the trails and terrain around Port Moody, BC, the race has developed an incredibly loyal following, and has attracted some of the biggest names in ultra running over it’s storied history.\n\nThe race starts and finishes at Sasamat Lake in Belcarra Regional Park, and takes runners up and down (and up and down) the trails of neighbouring Buntzen Lake, including its namesake Diez Vistas trail. Runners experience over 2000 metres (6500 feet) of elevation gain & loss over roots, rocks, mud and some nice trail.",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/bridge-peak-and-bridge-glacier-ski-mountaineering-trip-late-april": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Bridge Peak and Bridge Glacier Ski Mountaineering Trip (late April)",
+  "start": {
+   "date": "2027-04-22",
+   "time": "14:44"
+  },
+  "end": {
+   "date": "2027-04-26",
+   "time": "14:44"
+  },
+  "meeting": "TBD",
+  "category": "Backcountry Skiing",
+  "description": "This is a trip to guage interest and gather a few commited individuals for a multi day (4-5days) to Bridge Glacier (by Lillooet glacier). Peaks of interest are Bridge Peak, Stanley, and Whitecross. Other options are icemaker gunthrum and ethelweard.\n\nThis trip would require sufficient or good backcountry ski skills and winter preparedness (-10C likely) and must be comfortable with semi exposed and steep snow climbing. Good conditioning and fitness is essential. Round trip around 60-70km and 3000m+ of elevation gain. \n\nPreference for people I have skiied with before and participation is at the discretion of the trip leader and prospective team\n\na 4x4 would shave off about 5km of walking (uphill). So, if you have a 4x4 it would be a HUGE asset :)",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/2027-garibaldi-park-centennial-sphinx-bay": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "2027 Garibaldi Park Centennial Sphinx Bay",
+  "start": {
+   "date": "2027-05-01",
+   "time": "06:00"
+  },
+  "end": {
+   "date": "2027-05-02",
+   "time": "17:00"
+  },
+  "meeting": "TBD",
+  "category": "Backcountry Skiing",
+  "description": "2027 Garibaldi Park Centennial. \nSphinx bay is on the far end of garabaldi lake boasting Burton hut and several glacier routes (ie Castle towers, sphinx, deception among others that feature mellow backcountry terrain. It's a great trip and is intended for competent beginner or intermediate backcountry skiiers and enthusiasts. Trip is option to snowshoes (may be faster than skiers up the switchbacks and lake anyways!) Will be a good weekend to build backcountry skills and enjoy spring in an amazing alpine environment. \n\nTrip Photos\n\nPrevious\n\nNext",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/skaha-bluffs-climbing-qzplvw": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Skaha Bluffs Climbing",
+  "start": {
+   "date": "2027-05-21",
+   "time": "18:00"
+  },
+  "end": {
+   "date": "2027-05-25",
+   "time": "21:00"
+  },
+  "meeting": "Lost Moose Campground",
+  "category": "Rock Climbing",
+  "description": "*Please remember to read through and answer the screening questions when you sign up.\n\nSkaha Bluffs is quite a large park with a lot of options for beginner, intermediate, and advanced climbers. It is mostly known as a sport climbing destination, but there are some opportunities for trad climbing as well. I am planning to take the Tuesday off work as well and make it an extra long weekend.\n\nWe usually split up into smaller groups each day, it will be largely up to the participants to arrange your groups and plan what you will climb. Some people may have a regular partner on the trip they choose to climb with, but there will be ample opportunities to find partners too if you need - just chat with others at camp or ask in the WhatsApp group and see what their plans are.\n\nRequirements: You should have some experience with outdoor climbing and be comfortable leading, lead belaying, setting up anchors and cleaning anchors. You must bring all of your personal rock climbing gear (helmet, harness, shoes, PAS, anchor, etc.) and a good head for safety. Ideally you have a rope, quick draws and are ready to have a lot of fun!\n\nTransportation: We will meet up as a group at the campground. Participants are encouraged to carpool, you can use the planning forum or WhatsApp group to arrange carpooling prior to the event. I am planning to head up Friday evening after work and back on Tuesday.\n\nAccommodation: I have booked three campsites at Lost Moose Campground for up to 18 people total. For those of you who've never been there, it's a great campground in the hills above Skaha. It's about a 15 minute drive to the park from the camp site. The campground has hot showers, running water and washrooms.\n\nCosts: The campsite costs will be split evenly between all attendees - the exact amount will be calculated once I have paid for the sites, but should come to about $60 per person. Transportation costs should be arranged between each driver and their passengers directly.\n\nOther: Keep an eye on the planning forum closer to the trip for carpooling arrangements and other planning info. Shortly before the event I will also create a Whatsapp group for all attendees to finalize carpooling and communicate during the event.\n\nAll attendees must be on the participant list and confirmed. Due to campsite limits of 6 people per site we cannot accommodate +1's who are not on the list, even if they will be sharing a tent or sleeping in your car.",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/opal-cone-2027-garibaldi-park-centennial-trip-series": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Opal Cone - 2027 Garibaldi Park Centennial Trip Series",
+  "start": {
+   "date": "2027-06-05",
+   "time": "05:00"
+  },
+  "end": {
+   "date": "2027-06-05",
+   "time": "17:00"
+  },
+  "meeting": "St Davids Church",
+  "category": "Trail Running",
+  "description": "Hey happy feet! \n\nCome trail run Opal Cone with me!\n\nWe will discuss as a group to discuss start and end point, there are two entry points, rubble creek or helm creek. \n\nThis is not a beginner friendly trail run, it will be around 30K to 40K of trail with at least 1500 meters of elevation gain.\n\nMandatory gear list:\n- 8 to 15 L Running vest\n-at least 1L of water\n-water filter\n-running gloves\n-emergency bivvy\n-headlamp\n-trail running fuel for 8 hours (gels, snacks)\n-mid layer jacket\n-shell jacket\n-bear spray\n-trail running shoes\n-an extra bag to leave in the car with dry clothes, extra food and extra water\n\noptional:\n-trail running poles\n\nWe will go over trip planning, and providing our emergency contacts a trip plan.",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/opal-cone-2027-garibaldi-park-centennial-trip-series-tey5eo": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": null,
+  "start": {
+   "date": "2027-06-05",
+   "time": "05:00"
+  },
+  "end": {
+   "date": "2027-06-05",
+   "time": "17:00"
+  },
+  "meeting": "St Davids Church",
+  "category": "Trail Running",
+  "description": "Hey happy feet! \n\nCome trail run Opal Cone with me!\n\nWe will discuss as a group to discuss start and end point, there are two entry points, rubble creek or helm creek. \n\nThis is not a beginner friendly trail run, it will be around 30K to 40K of trail with at least 1500 meters of elevation gain.\n\nMandatory gear list:\n- 8 to 15 L Running vest\n-at least 1L of water\n-water filter\n-running gloves\n-emergency bivvy\n-headlamp\n-trail running fuel for 8 hours (gels, snacks)\n-mid layer jacket\n-shell jacket\n-bear spray\n-trail running shoes\n-an extra bag to leave in the car with dry clothes, extra food and extra water\n\noptional:\n-trail running poles\n\nWe will go over trip planning, and providing our emergency contacts a trip plan. \n\nTrip Photos\n\nPrevious\n\nNext",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/mount-neal-2027-garibaldi-park-centennial-trip-series": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Mount Neal - 2027 Garibaldi Park Centennial Trip Series",
+  "start": {
+   "date": "2027-06-18",
+   "time": "04:00"
+  },
+  "end": {
+   "date": "2027-06-21",
+   "time": "22:00"
+  },
+  "meeting": "St David's Church, Taylor Way",
+  "category": "Mountaineering",
+  "description": "Explore an area of Garibaldi Park that sees few visitors.\nThis will be a trip with some long days, glacier travel and likely some quite steep snow.\nPlease be experienced with winter camping conditions and crevasse rescue.\nWe will likely rope up for a good portion of the glacier travel\n\nTentative itinerary:\n\nDay 1 (Friday) - Drive to Wedgemount trail head,  climb up the trail to the lake and continue over the Wedge Weart col to camp on the Needles glacier at the Peggy-Eureka Col area.  We will set up a bit of a base camp here.  ~12km 1900m EG\nDay 2 (Saturday) - Day trip to Mount Neal.  Possibly explore a bit further onto the Carter Glacier depending on group energy and conditions.\nDay 3 (Sunday) - Eureka and either Peggy or Oasis.  It looks like the route from Eureka to Oasis should go but I can't find any past reports so we can discuss as a group how we are feeling and if we're keen to give it a go.\nDay 4 (Monday) - Pack up and return to the vehicles\n\nYou will need:\n\nCamping setup sufficient to camp on the glacier at 2300m\nCrampons, ice axe\nSnowshoes\nHarness\nCrevasse Rescue kit\nBelay/Rappel device\nTasty treats to share\n\nWe can refine all of this over the next few months and very likely adjust based on weather and conditions.\nThis is the best reference trip report  I've found:\nhttps://stevensong.com/coastal-interior-bc/sea-to-sky/mount-neal/",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/cordillera-blanca-peru": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Cordillera Blanca - Peru",
+  "start": {
+   "date": "2027-07-01",
+   "time": "10:26"
+  },
+  "end": {
+   "date": "2027-08-01",
+   "time": "10:26"
+  },
+  "meeting": null,
+  "category": "Mountaineering",
+  "description": "I spent a month here in 2025 and had planned to return this year but the universe had other plans for me. I'd like to return next year so putting feelers out for potential climbing/trip partners. This really is a mountaineer's playground but there are also endless trekking opportunities and it could be fun to go with a mixed group and share camps/expenses and go off on different adventures. If you are interested, let's chat! \n\nTrip Photos\n\nPrevious\n\nNext",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/panorama-ridge-2027-garibaldi-park-centennial-trip-series": {
+  "v": 1,
+  "at": "2026-12-07T00:17:40.699Z",
+  "title": "Panorama Ridge - 2027 Garibaldi Park Centennial Trip Series",
+  "start": {
+   "date": "2027-10-02",
+   "time": "05:00"
+  },
+  "end": {
+   "date": "2027-10-02",
+   "time": "17:00"
+  },
+  "meeting": "St Davids",
+  "category": "Trail Running",
+  "description": "Hey happy feet! \n\nCome trail run Panorama Ridge with me!\n\nWe will discuss as a group to discuss start and end point, there are two entry points, rubble creek or helm creek. \n\nThis is not a beginner friendly trail run, it will be around 30K to 40K of trail with at least 1500 meters of elevation gain.\n\nMandatory gear list:\n- 8 to 15 L Running vest\n-at least 1L of water\n-water filter\n-running gloves\n-emergency bivvy\n-headlamp\n-trail running fuel for 8 hours (gels, snacks)\n-mid layer jacket\n-shell jacket\n-bear spray\n-trail running shoes\n-an extra bag to leave in the car with dry clothes, extra food and extra water\n\noptional:\n-trail running poles\n\nWe will go over trip planning, and providing our emergency contacts a trip plan.",
+  "membersOnly": true
  }
 }
