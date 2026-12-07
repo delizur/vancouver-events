@@ -184,6 +184,41 @@
             "private",
             "hold"
           ]
+        },
+        {
+          "name": "Vancouver Canucks",
+          "reader": "nhl",
+          "team": "VAN",
+          "homepage": "https://www.nhl.com/canucks/schedule",
+          "address": "800 Griffiths Way, Vancouver",
+          "hints": []
+        },
+        {
+          "name": "Vancouver Warriors",
+          "reader": "warriors",
+          "team": "Vancouver Warriors",
+          "url": "https://www.vancouverwarriors.com/schedule/",
+          "hints": []
+        },
+        {
+          "name": "BC Place",
+          "reader": "bcplace",
+          "url": "https://www.bcplace.com",
+          "address": "777 Pacific Blvd, Vancouver",
+          "hints": []
+        },
+        {
+          "name": "PNE",
+          "reader": "tribe",
+          "url": "https://www.pne.ca",
+          "address": "2901 E Hastings St, Vancouver",
+          "hints": [],
+          "schedules": [
+            {
+              "match": "Goldeneyes",
+              "home": "Vancouver Goldeneyes"
+            }
+          ]
         }
       ],
       "_help": "Venue websites read directly. reader: admitone (needs venueId, from the venue site's events page) webflow or squarespace (need url of the event list). enabled: false skips one. hints: what the venue mostly hosts, to help sort events into types."
@@ -248,8 +283,33 @@
     },
     "ical": {
       "enabled": true,
-      "feeds": [],
-      "_help": "Add public venue/promoter iCal feeds as { \"name\": \"Venue name\", \"url\": \"https://.../?ical=1\", \"homepage\": \"https://.../events/\" }. Your own calendar link goes in the PRIVATE_ICAL_URL secret, never here."
+      "feeds": [
+        {
+          "name": "UBC Thunderbirds",
+          "url": "https://gothunderbirds.ca/calendar.ashx/calendar.ics?sport_id=0",
+          "homepage": "https://gothunderbirds.ca/calendar",
+          "onlyAt": "^Vancouver, B.C.",
+          "location": "city-first",
+          "hints": [
+            "usually:sports"
+          ]
+        },
+        {
+          "name": "SFU Red Leafs",
+          "url": "https://athletics.sfu.ca/calendar.ashx/calendar.ics?sport_id=0",
+          "homepage": "https://athletics.sfu.ca/calendar",
+          "onlyAt": "^Burnaby, B.C.",
+          "location": "city-first",
+          "rename": [
+            "Simon Fraser University",
+            "SFU"
+          ],
+          "hints": [
+            "usually:sports"
+          ]
+        }
+      ],
+      "_help": "Add public venue/promoter iCal feeds as { \"name\": \"Venue name\", \"url\": \"https://.../?ical=1\", \"homepage\": \"https://.../events/\" }. Your own calendar link goes in the PRIVATE_ICAL_URL secret, never here. onlyAt: a pattern a LOCATION must match (a team's home games); location \"city-first\" reads \"Vancouver, B.C., War Memorial Gymnasium\"."
     },
     "instagram": {
       "enabled": true,

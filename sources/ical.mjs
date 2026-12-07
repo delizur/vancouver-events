@@ -73,12 +73,20 @@ export function parseFeed(text, feed, ctx = {}) {
       const haystack = `${it.url || ''} ${it.description || ''} ${it.title} ${it.location || ''}`;
       if (!BANDSINTOWN.test(haystack)) continue; // not from Bandsintown: private, never published
     }
-    const link = it.url || firstUrl(it.description) || (feed.private ? null : feed.homepage || null);
+    // Only events at these places (a team's home games): a pattern for LOCATION.
+    if (feed.onlyAt && !new RegExp(feed.onlyAt, 'i').test(it.location || '')) continue;
+    const link = (it.url || firstUrl(it.description) || (feed.private ? null : feed.homepage || null))?.replace(/&amp;/g, '&');
     if (!link) continue; // every event needs a link back to where it's listed
-    const [venueLine, ...rest] = (it.location || '').split(/\n|,\s(?=\d)/);
+    let [venueLine, ...rest] = (it.location || '').split(/\n|,\s(?=\d)/);
+    // "Vancouver, B.C., War Memorial Gymnasium" (university sports feeds): the city first.
+    if (feed.location === 'city-first') {
+      const parts = (it.location || '').split(',').map((p) => p.trim()).filter(Boolean);
+      [venueLine, rest] = [parts.slice(2).join(', ') || null, [parts.slice(0, 2).join(', ')]];
+    }
     out.push({
       sourceId: `${it.uid || it.title}|${it.start.date}`,
-      title: it.title,
+      // rename: ["Simon Fraser University", "SFU"] shortens a long name in titles.
+      title: feed.rename ? it.title.split(feed.rename[0]).join(feed.rename[1]) : it.title,
       date: it.start.date,
       start: it.start.time,
       endDate: it.end?.date || null,

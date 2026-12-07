@@ -16,6 +16,9 @@
 //   gcal     - a public Google Calendar, through the official API
 //   eventorg - WordPress "Event Organiser" iCal feed (ACC Vancouver's trips)
 //   bcmc     - BC Mountaineering Club's trip list and trip pages
+//   bcplace  - BC Place's event records, plus each event's page for the date
+//   nhl      - an NHL team's home games (the NHL's schedule data)
+//   warriors - the Vancouver Warriors' schedule page (the games' data in it)
 // The event guides (sources/guides.mjs) use the same readers.
 // One venue failing doesn't stop the others; the message lists each venue's
 // count, so a venue whose website changed shows up as a problem.
@@ -40,6 +43,9 @@ import * as gcal from '../lib/venues/gcal.mjs';
 import * as cinematheque from '../lib/venues/cinematheque.mjs';
 import * as eventorg from '../lib/venues/eventorg.mjs';
 import * as bcmc from '../lib/venues/bcmc.mjs';
+import * as bcplace from '../lib/venues/bcplace.mjs';
+import * as nhl from '../lib/venues/nhl.mjs';
+import * as warriors from '../lib/venues/warriors.mjs';
 
 export const id = 'venues';
 export const name = 'Venue websites';
@@ -47,11 +53,11 @@ export const keyName = null;
 export const fixture = 'venues.json';
 
 export const READERS = {
-  admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque, tribe, jsonld, aletrail, dirtyapron, farmersmarket, gcal, eventorg, bcmc,
+  admitone, webflow, squarespace, rickshaw, rio, civic, viff, cinematheque, tribe, jsonld, aletrail, dirtyapron, farmersmarket, gcal, eventorg, bcmc, bcplace, nhl, warriors,
 };
 const CACHE_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'cache', 'venue-pages.json');
 const CACHE_DAYS = 30;
-const NEEDS_DATE = ['webflow', 'viff', 'jsonld', 'dirtyapron', 'farmersmarket', 'eventorg', 'bcmc'];
+const NEEDS_DATE = ['webflow', 'viff', 'jsonld', 'dirtyapron', 'farmersmarket', 'eventorg', 'bcmc', 'bcplace'];
 
 export function sitesFor(ctx, key = id) {
   return (ctx.config.sources?.[key]?.sites || []).filter((s) => s && s.name && READERS[s.reader] && s.enabled !== false);
