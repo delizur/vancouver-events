@@ -114,3 +114,8 @@ test('Fitness / Outdoors (taking part) and Sports Games (watching) are apart', (
   // A film's running time isn't running.
   assert.notEqual(t('[TEST] Some Film', [], 'Running time: 95 min. A documentary.'), 'sports');
 });
+
+test("A university team's away game in town is a game too", () => {
+  assert.equal(t("UBC Men's Rugby at Meraloma RC", ['usually:games'], 'UBC Men\'s Rugby at Meraloma RC'), 'games');
+  assert.equal(t("Women's Hockey Drop-In"), 'sports');
+});
