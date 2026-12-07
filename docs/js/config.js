@@ -22,7 +22,7 @@ export const FALLBACK_TYPES = [
   { id: 'stage', label: 'Comedy / Theatre', icon: 'masks' },
   { id: 'film', label: 'Film / Movies', icon: 'film' },
   { id: 'sports', label: 'Fitness / Outdoors', icon: 'mountain' },
-  { id: 'games', label: 'Sports Games', icon: 'ball' },
+  { id: 'games', label: 'Sports Matches', icon: 'ball' },
   { id: 'tours', label: 'Tours / Food & Drink', icon: 'fork' },
   { id: 'trivia', label: 'Trivia / Games', icon: 'dice' },
   { id: 'other', label: 'Other', icon: 'pin' },

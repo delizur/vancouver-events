@@ -99,7 +99,7 @@ test('account types: Vantek always a rave; vanravecommunity usually; fun runs; c
   assert.equal(t('Sauder Capital Markets Challenge 2027', [], 'Teams from across Canada compete.'), 'other');
 });
 
-test('Fitness / Outdoors (taking part) and Sports Games (watching) are apart', () => {
+test('Fitness / Outdoors (taking part) and Sports Matches (watching) are apart', () => {
   // Watching: teams, "vs", "AWAY @ HOME", viewing parties, fight nights.
   for (const title of ['Washington Capitals at Vancouver Canucks', "UBC Women's Basketball vs University of Victoria",
     'TSUNAMI @ STEELERS', 'MAN U VIEWING PARTY - Sunday, December 13th', 'WWE', 'Vancouver Goldeneyes vs Boston Fleet']) {
