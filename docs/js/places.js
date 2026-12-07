@@ -33,14 +33,16 @@ const SAME = [
   [/^donnellans/, 'donnellans'],
   [/^(?:the )?pit(?: pub)?$/, 'pit'],
   [/^revue stage/, 'revue stage'],
+  [/^bc place(?: stadium)?$/, 'bc place'], // a name, though it reads like an address ("... Place")
 ];
 const GENERIC = /\b(?:theatre|theater|cabaret|nightclub|night club|lounge|vancouver|bc)\b/g;
 
 /** A venue's name without the words that differ from site to site; null when it isn't a place. */
 export function venueKey(venue) {
   const v = plain(venue);
-  if (!v || NO_VENUE.test(v) || ADDRESS.test(v)) return null;
+  if (!v || NO_VENUE.test(v)) return null;
   for (const [re, k] of SAME) if (re.test(v)) return k;
+  if (ADDRESS.test(v)) return null;
   const short = v.replace(/^the /, '').replace(GENERIC, ' ').replace(/\s+/g, ' ').trim();
   return short || v;
 }
@@ -118,13 +120,14 @@ const KNOWN = {
   Strathcona: ['The Heatley', 'The Astoria', 'MakerLabs', "Lana Lou's", 'Rickshaw Theatre', 'Ivanhoe Pub', 'The Cobalt'],
   'Mount Pleasant': ['Biltmore Cabaret', 'The Birdhouse', 'Anza Club', 'Red Gate', 'Red Gate Arts Society', 'Steamworks Mount Pleasant', 'Fable Diner', 'Electric Bicycle Brewing', 'Take Your Time', 'Creekside Community Recreation Centre', 'Fox Cabaret'],
   [DRIVE]: ['Rio Theatre', 'Princeton Pub', 'Princeton Pub & Grill', 'WISE Hall', 'Green Auto', 'Strange Fellows Brewing', 'East Van Brewing', 'York Theatre', 'The Cultch', 'Commercial Legion #179', 'Pivot Theatre'],
-  'Hastings-Sunrise': ["Baaad Anna's", 'Famee Furlane', 'PNE'],
+  'Hastings-Sunrise': ["Baaad Anna's", 'Famee Furlane', 'PNE', 'Pacific Coliseum', 'PNE Forum'],
   Kitsilano: ["Wolf & Hound", "The Wolf & Hound", 'Billy Bishop Legion', 'Mel Lehan Hall', 'Hollywood Theatre', 'Kitsilano Farmers Market'],
   'Riley Park': ["Hero's Welcome", 'The Main', 'Riley Park Farmers Market'],
   Fairview: ['The Improv Centre', 'Improv Centre', 'Granville Island', 'Revue Stage', 'Waterfront Theatre'],
   'South Cambie': ['Douglas Park Community Centre'],
   Richmond: ['Gateway Theatre'],
-  UBC: ["Koerner's Pub", 'The Pit', 'The Pit Pub', 'Chan Centre', 'Chan Centre for the Performing Arts', 'UBC'],
+  UBC: ["Koerner's Pub", 'The Pit', 'The Pit Pub', 'Chan Centre', 'Chan Centre for the Performing Arts', 'UBC',
+    'War Memorial Gymnasium', 'Doug Mitchell Thunderbird Sports Centre', 'Thunderbird Stadium', 'UBC Aquatic Centre', 'Gerald McGavin UBC Rugby Centre'],
 };
 const knownVenue = new Map(Object.entries(KNOWN).flatMap(([area, list]) => list.map((v) => [venueKey(v) || plain(v), area])));
 
