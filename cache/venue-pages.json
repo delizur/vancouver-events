@@ -372,7 +372,7 @@
  },
  "https://rickshawtheatre.com/show_listings/the-meteors/": {
   "v": 1,
-  "at": "2026-12-15T07:43:09.233Z",
+  "at": "2026-12-18T16:17:10.840Z",
   "date": "2027-05-19",
   "start": "19:00",
   "doors": "19:00",
@@ -838,12 +838,12 @@
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351271": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "Turning the camera's scrutinizing eye back onto \"To Catch a Predator‘s\" journalistic legacy, director Lance Oppenheim‘s (YOU CAN SEE EVERYTHING) PRIMETIME interrogates the slippery boundary between justice and lurid spectacle with crackling style, and an outstanding (if not career-best) performance from Robert Pattinson as the show's legendary host, Chris Hansen. With Merritt Weaver, Skylar Gisondo, Alex Winter, Anna Faris, Phoebe Bridgers.\n\nPRIMETIME (Lance Oppenheim, 2026 / 109 mins / 14A) In 2006, \"To Catch a Predator\" host Chris Hansen sets out to make television history."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351388": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "When a basket maker constructs a wicker husband for a local fisherwoman, he proves more spectacular than she ever could have imagined. His soulful spirit and unique prowess soon awakens something inside her, setting off a wave of jealousy, fascination and upheaval that threatens the very fabric of her village. With Olivia Colman, Alexander Skarsgård, Peter Dinklage, Elizabeth Debicki, Richard E. Grant.\n\nWICKER (Alex Huston Fischer & Eleanor Wilson, 2026 / 14A / 105 mins) An ostracized fisherwoman commissions the local basketmaker to weave her a husband, but when her wicker creation proves unexpectedly extraordinary, his presence ignites jealousy and upheaval that threatens their quiet village."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351383": {
@@ -2223,7 +2223,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/greylab-presents-home-from-the-holidays": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-01-09",
   "start": "19:00",
   "doors": "19:00",
@@ -2231,7 +2231,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/emily-mcdonald---rewire-your-brain-2027-tour": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-03-22",
   "start": "20:00",
   "doors": "19:00",
@@ -2244,7 +2244,7 @@
  },
  "https://discoversurreybc.com/events/noel-holiday-light-festival-and-bright-nights/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Noël Holiday Light Festival & Bright Nights | Discover Surrey BC",
@@ -2267,7 +2267,7 @@
  },
  "https://discoversurreybc.com/events/outdoor-skating-surrey-civic-plaza/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Outdoor Skating at Surrey Civic Plaza",
@@ -2290,7 +2290,7 @@
  },
  "https://discoversurreybc.com/events/bear-creek-christmas-train/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Bear Creek Christmas Train",
@@ -2541,7 +2541,7 @@
  },
  "https://discoversurreybc.com/events/family-movie-nights/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Family Movie Nights",
@@ -2598,7 +2598,7 @@
  },
  "https://discoversurreybc.com/events/jack-and-the-beanstalk-panto/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Jack and the Beanstalk | Surrey Arts Centre, Dec 18–27 | Discover Surrey BC",
@@ -2723,7 +2723,7 @@
  },
  "https://discoversurreybc.com/events/lets-celebrate-at-historic-stewart-farm/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Let's Celebrate at Historic Stewart Farm",
@@ -2746,7 +2746,7 @@
  },
  "https://discoversurreybc.com/events/wickfest/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Wickenheiser World Female Hockey Festival | Discover Surrey BC",
@@ -2769,7 +2769,7 @@
  },
  "https://discoversurreybc.com/events/music-city-showcase/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Music City Showcase | Live Music Event in Surrey | Discover Surrey BC",
@@ -2792,7 +2792,7 @@
  },
  "https://discoversurreybc.com/events/ramadan-fest-and-night-market/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Ramadan Fest & Night Market",
@@ -2815,7 +2815,7 @@
  },
  "https://discoversurreybc.com/events/the-reluctant-princess-and-her-extraordinary-band-of-pirates/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "The Reluctant Princess & Her Extraordinary Band of Pirates",
@@ -2889,7 +2889,7 @@
  },
  "https://discoversurreybc.com/events/vaisakhi-parade/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Vaisakhi Parade",
@@ -2912,7 +2912,7 @@
  },
  "https://discoversurreybc.com/events/cloverdale-bed-races/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Cloverdale Bed Races & Bike Parade",
@@ -2952,7 +2952,7 @@
  },
  "https://discoversurreybc.com/events/cloverdale-rodeo-and-country-fair/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Cloverdale Rodeo & Country Fair 2027",
@@ -3060,7 +3060,7 @@
  },
  "https://discoversurreybc.com/events/cloverdale-rodeo-parade/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Annual Cloverdale Rodeo Parade",
@@ -3083,7 +3083,7 @@
  },
  "https://discoversurreybc.com/events/surrey-canada-day/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Surrey Canada Day",
@@ -3106,14 +3106,14 @@
  },
  "https://discoversurreybc.com/events/fvded-in-the-park/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "FVDED In The Park 2027",
     "date": "2027-07-09",
-    "start": "11:00",
+    "start": "14:00",
     "endDate": "2027-07-11",
-    "end": "08:00",
+    "end": "11:00",
     "venue": null,
     "address": null,
     "region": null,
@@ -3129,7 +3129,7 @@
  },
  "https://discoversurreybc.com/events/naija-food-fest/": {
   "v": 1,
-  "at": "2026-12-15T07:44:40.034Z",
+  "at": "2026-12-18T16:18:50.322Z",
   "events": [
    {
     "title": "Naija Food Fest",
@@ -3152,7 +3152,7 @@
  },
  "https://www.visitrichmondbc.com/calendar-events/kwantlen-farmers-market/": {
   "v": 1,
-  "at": "2026-12-15T07:45:20.591Z",
+  "at": "2026-12-18T16:19:31.353Z",
   "events": [
    {
     "title": "Kwantlen Farmers Market",
@@ -3179,7 +3179,7 @@
  },
  "https://www.visitrichmondbc.com/calendar-events/42nd-street/": {
   "v": 1,
-  "at": "2026-12-15T07:45:20.591Z",
+  "at": "2026-12-18T16:19:31.353Z",
   "events": [
    {
     "title": "42nd Street",
@@ -3206,7 +3206,7 @@
  },
  "https://www.visitrichmondbc.com/calendar-events/something-blue-wedding-show/": {
   "v": 1,
-  "at": "2026-12-15T07:45:20.591Z",
+  "at": "2026-12-18T16:19:31.353Z",
   "events": [
    {
     "title": "Something Blue Wedding Show",
@@ -3249,7 +3249,7 @@
  },
  "https://eatlocal.org/markets/riley-park-winter/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "Riley Park",
    "day": 6,
@@ -3266,7 +3266,7 @@
  },
  "https://eatlocal.org/markets/kitsilano-winter/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "Kitsilano",
    "day": 0,
@@ -3283,7 +3283,7 @@
  },
  "https://eatlocal.org/markets/trout-lake/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "Trout Lake",
    "day": 6,
@@ -3297,7 +3297,7 @@
  },
  "https://eatlocal.org/markets/riley-park/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "Riley Park – Summer",
    "day": 6,
@@ -3311,7 +3311,7 @@
  },
  "https://eatlocal.org/markets/west-end/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "West End",
    "day": 6,
@@ -3325,7 +3325,7 @@
  },
  "https://eatlocal.org/markets/kitsilano/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "Kitsilano",
    "day": 0,
@@ -3339,7 +3339,7 @@
  },
  "https://eatlocal.org/markets/mount-pleasant/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "Mount Pleasant",
    "day": 0,
@@ -3353,7 +3353,7 @@
  },
  "https://eatlocal.org/markets/downtown/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "Downtown",
    "day": 3,
@@ -3367,7 +3367,7 @@
  },
  "https://eatlocal.org/markets/false-creek/": {
   "v": 2,
-  "at": "2026-12-15T07:44:07.885Z",
+  "at": "2026-12-18T16:18:19.405Z",
   "market": {
    "name": "False Creek",
    "day": 4,
@@ -3381,7 +3381,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/vincen-garcia": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-02-14",
   "start": "20:00",
   "doors": "19:00",
@@ -3389,7 +3389,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/snail-mail-solo": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-03-18",
   "start": "20:00",
   "doors": "19:00",
@@ -3397,7 +3397,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/yoke-lore-i25o9": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-03-21",
   "start": null,
   "doors": null,
@@ -3405,7 +3405,7 @@
  },
  "https://rickshawtheatre.com/show_listings/anna-ash/": {
   "v": 1,
-  "at": "2026-12-15T07:43:09.233Z",
+  "at": "2026-12-18T16:17:10.840Z",
   "date": "2027-04-14",
   "start": "19:30",
   "doors": "19:30",
@@ -3421,31 +3421,31 @@
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_event/351458": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "Jordan Jensen is a stand-up comedian and actor whose critically acclaimed hour long comedy special, TAKE ME WITH YOU, debuted on Netflix and was praised by Decider as “a winning comedy debut that takes on femininity standards”.\n\nJordan is currently on tour, selling out venues and adding shows by popular demand. She has amassed nearly 2 million followers across her social media platforms and has over 2.5 million views on her YouTube special. Jordan has built a strong digital following alongside her podcasts — co-hosting “Bein’ Ian with Jordan” and hosting her own, \"RIP Jordan Jensen.\"\n\nJordan can be seen in Bradley Cooper's feature IS THIS THING ON? for Searchlight starring Will Arnett and was recently a staff writer on Season 2 of Tom Segura’s Netflix series BAD THOUGHTS. In 2025, Jordan was spotlighted in Deadline's \"The Future Of Funny: 15 Comedians Ready To Break Out In 2025\", following her earlier recognition in Vulture’s “Comedians You Should and Will Know”. She has appeared on The Late Late Show with James Corden, Comedy Central Features, Don’t Tell Comedy, Vice’s Super Maximum Retro Show with Chris Distefano and voiced the lead character in Adult Swim's \"The Elephant\". In 2021, she became the first female comic to win NY’s Funniest Stand-Up Award at the New York Comedy Festival\n\nThursday, January 8\n\nDoors 6:00 pm | Show 7:00 pm *Start times are subject to change. Please arrive on time.\n\nTickets HERE\n\nThis is a venue upgrade and all tickets for the original venue will be honoured for this show."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351509": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "\"GRIEF IS LOVE THAT HAS NOWHERE TO GO.\"\n\nJUST OUR HEART explores the profound journey of grief and how grieving can lead to transformation, through the eyes of five women who work with the theme of grief. Each dedicates her life to helping others navigate personal and ecological grief using ancient and contemporary rituals. At its heart are individuals grappling with loss, from the death of a parent to ecological grief, including participants in experimental ayahuasca research. As collective rites of passage rapidly disappear, the film reflects on how to navigate despair in uncertain times.\n\nFollowing the screening of Just Our Heart, stay for a discussion touching on the films themes, with Dennis McKenna and other guests TBD\n\nPresented by MAPS Canada & McKenna Academy\n\nThursday, February 4\n\nFeaturing a Post-Show Q&A\n\nDoors 5:00 pm l Movie 5:45 pm\n\nPanel: 7:45 – 8:45 PM\n\n*Start times subject to change. Please arrive on time\n\nJUST OUR HEART (Maartje Nevejan, 2026 / 104 mins / NR) is a feature documentary that treats grief not as something to get over, but as a path to connection, transformation and collective resistance."
  },
  "https://vancouvercivictheatres.com/events/vrs-arielle-beck-jan-24-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "15:00",
   "doors": null,
   "performances": []
  },
  "https://vancouvercivictheatres.com/events/friends-of-chamber-music-sitkovetsky-trio-mar-2-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "19:30",
   "doors": "18:30",
   "performances": []
  },
  "https://vancouvercivictheatres.com/events/letterkenny-live-mar-2-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "19:00",
   "doors": null,
   "performances": []
@@ -3745,7 +3745,7 @@
  },
  "https://vancouvercivictheatres.com/events/ballet-bc-everything-you-ever-mar-4-5-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": null,
   "doors": null,
   "performances": []
@@ -3759,7 +3759,7 @@
  },
  "https://vancouvercivictheatres.com/events/vso-masterworks-strauss-schumann-respighi-mar-5-6-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": null,
   "doors": null,
   "performances": []
@@ -4855,7 +4855,7 @@
  },
  "https://www.bcplace.com/?event=canada-super-60-2-2-3": {
   "v": 1,
-  "at": "2026-12-15T07:44:22.161Z",
+  "at": "2026-12-18T16:18:33.918Z",
   "title": "Canada Super 60 Day 1",
   "date": "2026-09-29",
   "endDate": null,
@@ -4863,7 +4863,7 @@
  },
  "https://www.bcplace.com/?event=vancouver-whitecaps-fc-vs-houston-dynamo-fc": {
   "v": 1,
-  "at": "2026-12-15T07:44:22.161Z",
+  "at": "2026-12-18T16:18:33.918Z",
   "title": null,
   "date": null,
   "endDate": null,
@@ -4871,7 +4871,7 @@
  },
  "https://www.bcplace.com/?event=bc-lions-vs-edmonton-elks": {
   "v": 1,
-  "at": "2026-12-15T07:44:22.161Z",
+  "at": "2026-12-18T16:18:33.918Z",
   "title": null,
   "date": null,
   "endDate": null,
@@ -4879,7 +4879,7 @@
  },
  "https://www.bcplace.com/?event=bc-lions-vs-calgary-stampeders": {
   "v": 1,
-  "at": "2026-12-15T07:44:22.161Z",
+  "at": "2026-12-18T16:18:33.918Z",
   "title": null,
   "date": null,
   "endDate": null,
@@ -4887,7 +4887,7 @@
  },
  "https://www.bcplace.com/?event=bc-lions-vs-toronto-argonauts": {
   "v": 1,
-  "at": "2026-12-15T07:44:22.161Z",
+  "at": "2026-12-18T16:18:33.918Z",
   "title": null,
   "date": null,
   "endDate": null,
@@ -4895,7 +4895,7 @@
  },
  "https://www.bcplace.com/?event=bc-lions-vs-ottawa-redblacks": {
   "v": 1,
-  "at": "2026-12-15T07:44:22.161Z",
+  "at": "2026-12-18T16:18:33.918Z",
   "title": null,
   "date": null,
   "endDate": null,
@@ -4903,7 +4903,7 @@
  },
  "https://www.bcplace.com/?event=bc-lions-vs-montreal-alouettes": {
   "v": 1,
-  "at": "2026-12-15T07:44:22.161Z",
+  "at": "2026-12-18T16:18:33.918Z",
   "title": null,
   "date": null,
   "endDate": null,
@@ -4911,7 +4911,7 @@
  },
  "https://www.bcplace.com/?event=2025-world-supercross": {
   "v": 1,
-  "at": "2026-12-15T07:44:22.161Z",
+  "at": "2026-12-18T16:18:33.918Z",
   "title": null,
   "date": null,
   "endDate": null,
@@ -4919,7 +4919,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/sleazepop": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-01-15",
   "start": "22:00",
   "doors": "22:00",
@@ -4927,7 +4927,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/bayaan": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-03-20",
   "start": "20:00",
   "doors": "19:00",
@@ -4940,26 +4940,26 @@
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351523": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "FATHERLAND centers on the relationship between the Nobel Prize-winning writer Thomas Mann (Hans Zischler) and his daughter Erika (Oscar-nominee Sandra Hüller, ANATOMY OF A FALL ) — actress, writer and rally driver. In the summer of 1949, at the height of the Cold War, father and daughter embark on a challenging and emotional road trip in a black Buick taking them across a Germany in ruins — from US dominated Frankfurt to Soviet controlled Weimar. Returning home after sixteen years in exile in the US, Thomas Mann has to face not only a divided fatherland, but also a deep fracture within his own family. With FATHERLAND, acclaimed filmmaker Pawel Pawlikowski picks up where he left off with his award-winning IDA and COLD WAR, exploring — in his elliptic, distilled style — the themes of identity, family, love and guilt amid the turmoil and confusion of post-war Europe.\n\nWinner, Palm d'Or Best Director, Cannes Film Festival 2026, Golden Globe Nominated!!\n\nFATHERLAND (Pawel Pawlikowski, 2026 / 82 mins / PG / Polish & German w. EST) At the height of the Cold War, ‘Fatherland' centers on the relationship between the writer Thomas Mann and his daughter Erika—actress, writer and rally driver—as they embark on a road trip in a black Buick cruiser across a Germany in ruins."
  },
  "https://vancouvercivictheatres.com/events/vrs-benjamin-appl-ksenija-sidorova-mar-7-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "15:00",
   "doors": null,
   "performances": []
  },
  "https://vancouvercivictheatres.com/events/vam-symphony-orchestra-rachmaninoff-symphonic-dances-mar-7-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "14:00",
   "doors": "13:00",
   "performances": []
  },
  "https://vancouvercivictheatres.com/events/charley-crockett-north-american-tour-mar-7-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "20:00",
   "doors": "19:00",
   "performances": []
@@ -4989,7 +4989,7 @@
  },
  "https://bcmc.ca/events/kalmiopsis-peak-packing-leach-loop-with-20-summits-oregon": {
   "v": 1,
-  "at": "2026-12-15T07:45:27.302Z",
+  "at": "2026-12-18T16:19:38.003Z",
   "title": "Kalmiopsis \"Peak Packing\" — Leach Loop with 20 Summits, Oregon",
   "start": {
    "date": "2027-05-29",
@@ -5006,7 +5006,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/the-free-label-2027": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-03-13",
   "start": "20:00",
   "doors": "20:00",
@@ -5014,7 +5014,7 @@
  },
  "https://rickshawtheatre.com/show_listings/strangelove-the-depeche-mode-experience-5/": {
   "v": 1,
-  "at": "2026-12-15T07:43:09.233Z",
+  "at": "2026-12-18T16:17:10.840Z",
   "date": "2027-02-21",
   "start": "19:00",
   "doors": "19:00",
@@ -5025,7 +5025,7 @@
  },
  "https://rickshawtheatre.com/show_listings/stephen-steinbrink/": {
   "v": 1,
-  "at": "2026-12-15T07:43:09.233Z",
+  "at": "2026-12-18T16:17:10.840Z",
   "date": "2027-02-28",
   "start": "19:00",
   "doors": "19:00",
@@ -5041,27 +5041,27 @@
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/219061": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "\"What is it you want, Mary? You want the moon? Just say the word and I'll throw a lasso around it and pull it down.”\n\nHot Dog! At this time of year, we get inundated with audience requests for the \"holiday classic to define all holiday classics, \"Frank Capra‘s IT'S A WONDERFUL LIFE, and are continuing our tradition of giving it the big viewing it so richly deserves.\n\nFor movie-lovers around the world, this bittersweet yet optimistic sentimental comedy drama is as essential a holiday tradition as chestnuts roasting on an open fire. And we couldn't agree more! Beyond its own charming warmth, IT'S A WONDERFUL LIFE is one of the most influential fantasy films ever made and one of the most universally adored example of old-school Hollywood. Come on out to dance by the light of the moon and get put under the magic spell (again!) of this transcendent cinematic masterpiece – with the newly restored, big-screen viewing it so richly deserves.\n\nJimmy Stewart gives one of his all-time best performances as George Bailey, a good man with a big heart. Though George is the guiding force behind the modest local building and loan company he inherited from his own generous father, he is eternally in debt himself, and has spent his entire life giving of himself to the people of Bedford Falls. George has always longed to travel beyond his idyllic small town and see the world, but he never has, lest the local rich despot Mr. Potter (Lionel Barrymore, in a role that provided the DNA for The Simpsons' Mr. Burns) take over – all that prevents him from doing so is George and his company. But on Christmas Eve 1946, George's Uncle Billy loses the business' entire $8,000 while intending to deposit it in the bank. When Mr. Potter finds the misplaced money, he hides it. In a pivotal moment of sheer desperation, George wishes he was never born, at which point a bumbling angel named Clarence (he needs to get his wings!) is sent from beyond to show him what his life would look like – without him in it. Also starring Donna Reed and Henry Travers.\n\nSaturday, December 19\n\nDoors 1:45 pm | Movie 2:15 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nThursday, December 24\n\nDoors 5:30 pm | Movie 6:00 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nIT'S A WONDERFUL LIFE (Frank Capra, 1946 / 130 mins / G) After George Bailey wishes he had never been born, an angel is sent to earth to make George's wish come true. George starts to realize how many lives he has changed and impacted, and how they would be different if he was never there."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/218869": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "The Muppets perform the classic Charles Dickens holiday tale, with Kermit the Frog playing Bob Cratchit, the put-upon clerk of stingy Ebenezer Scrooge (Michael Caine). Other Muppets –Miss Piggy, Gonzo, Fozzie Bear and Sam the Eagle — weave in and out of the story, while Scrooge receives visits from spirits of three Christmases — past, present and future. They show him the error of his self-serving ways, but the miserable old man seems to be past any hope of redemption and happiness.\n\nMonday, December 21\n\nDoors 12:30 pm | Movie 1:00 pm  *Start time subject to change. Please arrive on time.\n\nAll tickets $12 HERE\n\nThursday, December 24\n\nDoors 3:15 pm | Movie 3:45 pm *Start time subject to change. Please arrive on time.\n\nAll tickets $12 HERE\n\nTHE MUPPET CHRISTMAS CAROL (Brian Henson, 1992 / G / 85 mins) A retelling of the classic Dickens tale of Ebenezer Scrooge, miser extraordinaire. He is held accountable for his dastardly ways during night-time visitations by the Ghosts of Christmas Past, Present, and future."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_event/213182": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "For information on how you can rent the Rio Theatre for a private event, please send an email with your name and query to <bookings@riotheatre.ca>."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/215841": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "\"Yippee ki yay, motherfudger!\"\n\nSend your movie-loving' self into Christmas overdrive with what is – hands down – one of the absolute biggest, baddest motherfudging edge-of-your-seat big screen thrill rides ever, DIE HARD. In (arguably) his signature performance, Bruce Willis shines as a streetsmart (and mostly barefoot!) cop tasked with outsmarting a group of terrorists who have taken over a building in downtown LA. Also starring the late, great Alan Rickman (Hans Gruber!) and Bonnie Bedelia.\n\nDIE HARD (John McTiernan, 1988 / 131 mins / 18A) New York City Detective John McClane has just arrived in Los Angeles to spend Christmas with his wife. Unfortunately, it is not going to be a Merry Christmas for everyone. A group of terrorists, led by Hans Gruber, is holding everyone in the Nakatomi Plaza building hostage – including Mrs. McClane! With no way of anyone getting in or out, it’s up to the street-smart (and barefoot) McClane to stop them all and save the day."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_event/351533": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "Just For Laughs Vancouver Presents\n\nTimmy No Brakes\n\nThursday, February 25\n\nDoors 9:00 pm | Show 9:30 pm *Start time subject to change. Please arrive on time.\n\nTickets HERE\n\nTimmy No Brakes is comedy's most unhinged rising star. A Kill Tony viral menace and Golden Ticket winner, Timmy's off-the-rails energy has lit up everything from the International Space Station (don't fact-check that) to iconic stages like The Cenote Coffee Open Mic. His live shows are a collision of heterosexual character work, high-octane rants, and pure, uncut stupidity delivered with deranged confidence. He hates bills, loves tits, and insists he's 18. Buckle the fuck up. Timmy No Brakes is cumming.\n\nJUST FOR LAUGHS VANCOUVER is Western Canada's biggest comedy festival, and a notable tourist attraction that brings thousands of comedy-lovers to see high-profile national and international comedians alongside local talent to Vancouver in February each year, at multiple venues throughout Vancouver.\n\nJoin us on social media:\n\n#JFLVAN2027\n\nFacebook: JFLVAN\n\nX: @JFLVancouver\n\nInstagram: @JFLVancouver\n\nTikTok: @JFLVancouver"
  },
  "https://bcmc.ca/events/indoor-climbing-at-cb5-north-vancouver-uncntq": {
@@ -5083,7 +5083,7 @@
  },
  "https://bcmc.ca/events/red-heather-romp-garibaldi-100th-anniversary-trip": {
   "v": 1,
-  "at": "2026-12-15T07:45:27.302Z",
+  "at": "2026-12-18T16:19:38.003Z",
   "title": "Red Heather Romp (Garibaldi 100th anniversary trip)",
   "start": {
    "date": "2027-01-16",
@@ -5100,7 +5100,7 @@
  },
  "https://bcmc.ca/events/duffey-fest-2027": {
   "v": 1,
-  "at": "2026-12-15T07:45:27.302Z",
+  "at": "2026-12-18T16:19:38.003Z",
   "title": "DUFFEY FEST 2027",
   "start": {
    "date": "2027-03-26",
@@ -5209,7 +5209,7 @@
  },
  "https://www.hollywoodtheatre.ca/events/the-aces-the-kiss-tour": {
   "v": 2,
-  "at": "2026-12-15T07:42:56.368Z",
+  "at": "2026-12-18T16:16:59.386Z",
   "date": "2027-05-22",
   "start": "18:30",
   "doors": "18:30",
@@ -5217,32 +5217,32 @@
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/222160": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "The stages of life are told through multiple sketches and songs by the British comedy troupe. The seven parts of life cover birth, growing up, war, middle age, organ transplants, old age and death. Not all stages are singular: \"Part I: The Miracle of Birth\" is from the perspective of an ignored woman in labor, and of a Roman Catholic couple with too many children, and \"Part VII: Death\" encompasses a funeral and heaven. Added are three unrelated skits placed in the beginning, middle and end.\n\nJoin us on January 1, 2027 for our annual New Year's Day Hangover Movie Marathon (featuring titles including, MONTY PYTHON'S THE MEANING OF LIFE, Kids in the Hall's BRAIN CANDY, David Lynch's DUNE, and THE BIG LEBOWSKI), and see any two or more films for the low, low price of just $20.27\n\nGet your The Meaning of Life single movie ticket HERE!\n\nGet your NYD Marathon ticket HERE!\n\nMONTY PYTHON'S THE MEANING OF LIFE (Terry Jones, 1983 / 107 mins / 14A) The comedy team takes a look at life in all of its stages in their own uniquely silly way."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351565": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "In 1996, Canadian comedy icons Kids in the Hall (aka Scott Foley, Kevin McDonald, Cruch McCulloch, Scott Thompson, Mark McKinney) took their gig to the big screen with the satirical BRAIN CANDY. A struggling pharmaceutical company pushes an obsessed scientist to rush out a new antidepressant called Gleemonex. The pill makes users relive their happiest memories, sending the country into a euphoric frenzy before unexpected side effects start spiraling out of control.\n\nJoin us on January 1, 2027 for our annual New Year's Day Hangover Movie Marathon (featuring titles including, MONTY PYTHON'S THE MEANING OF LIFE, Kids in the Hall's BRAIN CANDY, David Lynch's DUNE, and THE BIG LEBOWSKI), and see any two or more films for the low, low price of just $20.27\n\nKids in the Hall BRAIN Candy SINGLE FILM TICKET HERE!\n\nGet your NYD MARATHON TICKETS HERE!\n\nBRAIN CANDY (Kelly Malkin, 2026 / 90 mins / PG) A pharmaceutical scientist who develops a happiness-inducing antidepressant called Gleemonex, only for the drug to cause bizarre, unintended side effects."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/215637": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "\"He who controls the Spice, controls the universe!\"\n\nAs Denis Villeneuve's final installment of his epic sci-fi franchise takes over screens everywhere, we though the time was right to re-visit David Lynch‘s notoriously polarizing 1984 oddity, DUNE. Based on Frank Herbert‘s epic novel, the story was famously deemed \"unadaptable\" for years before Lynch's infamous foray. Mocked by some and genuinely revered by others, Lynch's DUNE is an enigmatic, cinematic sci-fi curiosity that remains, still, something of an \"arthouse blockbuster.\"\n\nSet in the year 10191, a spice called \"melange\" is the most valuable substance known in the universe, and its only source is the desert planet Arrakis. A royal decree awards Arrakis to Duke Leto Atreides and ousts his bitter enemies, the Harkonnens. However, when the Harkonnens violently seize back their fiefdom, it is up to Paul (Kyle MacLachlan), Leto's son, to lead the Fremen, the natives of Arrakis, in a battle for control of the planet and its spice. With José Ferrer,  Patrick Stewart, Sean Young, Sting, Virginia Madsen, Dean Stockwell, Francesca Annis.\n\nJoin us on January 1, 2027 for our annual New Year's Day Hangover Movie Marathon (featuring titles including, MONTY PYTHON'S THE MEANING OF LIFE, Kids in the Hall's BRAIN CANDY, David Lynch's DUNE, and THE BIG LEBOWSKI), and see any two or more films for the low, low price of just $20.27\n\nGet your David Lynch's DUNE SINGLE MOVIE TICKET HERE!\n\nGet your NYD MARATHONG TICKETS HERE!\n\nDUNE (David Lynch, 1984 / 137 mins / PG / 18A) | A Duke's son leads desert warriors against the galactic emperor and his father's evil nemesis when they assassinate his father and free their desert world from the emperor's rule."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/215811": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "“That’s just, like, your opinion, man.”\n\nIn 1998, the Coen brothers delivered THE BIG LEBOWSKI into the movie universe, and we've all been collectively quoting it ever since. This is a title that has authentically grown into its status as a true \"cult classic.\" A quirky, quasi-neo-noir story, truly glorious visual sequences, some hilarious dialogue and standout performances from an A-list cast really tie the whole thing together, man. Jeff Bridges abides as unemployed stoner Jeff Lebowski (aka, \"The Dude\"), a laid-back, easygoing burnout who just happens to have the same name as a millionaire whose wife Bunny owes a lot of dangerous people (nihilists?) a whole bunch of money. When some bad guys break into The Dude's house and pee on his rug, he seeks out the other Lebowski, which sends him spiraling into a weird trip through Los Angeles' even weirder underworld. Also starring John Goodman, Julianne Moore, Steve Buscemi, Philip Seymour Hoffman, David Huddleston, John Turturro, Tara Reid, and Flea.\n\nThis fan favourite is best enjoyed chillin' with friends (maybe in your pajamas, an old bathrobe, or a comfy Cowichan sweater – your call, we can abide with however you roll) and maybe an adult beverage (perhaps a delicious White Russian or two – you deserve it! And yes, they will be on special at the bar!)\n\nJoin us on January 1, 2027 for our annual New Year's Day Hangover Movie Marathon (featuring titles including, MONTY PYTHON'S THE MEANING OF LIFE, Kids in the Hall's BRAIN CANDY, David Lynch's DUNE, and THE BIG LEBOWSKI), and see any two or more films for the low, low price of just $20.27!\n\nGet your THE BIG LEBOWSKI single movie ticket HERE! (Late Night Date Night! Bring a nihilistic friend and get two-for-one entry!)\n\nGet your NYD Marathon tickets HERE!\n\nTHE BIG LEBOWSKI (Joel and Ethan Coen, 1998 / 117 minutes / 14A) | Jeff `The Dude' Leboswki is mistaken for Jeffrey Lebowski, who is The Big Lebowski. Which explains why he's roughed up and has his precious rug peed on. In search of recompense, The Dude tracks down his namesake, who offers him a job. His wife has been kidnapped and he needs a reliable bagman. Aided and hindered by his pals Walter Sobchak, a Vietnam vet, and Donny, master of stupidity."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351598": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "Join us at the Rio Theatre for WARREN MILLER'S DAYS OFF, the 77th annual Warren Miller ski and snowboard film! Follow host Katie Burrell as the world's best athletes show you what they do on their days off: no agenda, no competition, just pure, unscripted joy across Alaska, Japan, Deer Valley, Chamonix, and Canada's best.\n\nThursday, January 7\n\nDoors: 6:00 pm | Movie: 6:30 pm *Start time is subject to change. Please arrive on time.\n\nTickets HERE\n\nPlus, stick around after the film for a live Q&A with director and host Katie Burrell!\n\nWARREN MILLER'S DAYS OFF (2026 / 77 mins / NR) Warren Miller's 77th annual film follows host Katie Burrell as the world's best athletes spend their days off in Alaska, Japan, Deer Valley, Chamonix, and across Canada."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/215888": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "\"In 9 hours and 23 minutes… You'll be mine.\"\n\nWe are tipping our hat to the late, great, David Bowie (on his birthday!) with a Friday Late Night Movie screening of the puppet-filled fantasy fable LABYRINTH.\n\nJim Henson‘s wildly imaginative and highly entertaining LABRYRINTH is an all-time audience favourite – and one of our most regularly requested titles! This totally awesome 80's fantasy adventure features David Bowie making all kinds of music, magic and mischief as a Goblin King who kidnaps a baby while tormenting a young Jennifer Connelly.\n\nWear your dancing pants… Audience costumes very welcome and encouraged!\n\nLate Night Date Night! Tickets are two-for-one entry HERE\n\nLABYRINTH (Jim Henson, 1986 / 101 mins / 14A) | Fifteen-year-old Sarah resents her baby brother Toby and secretly wishes that he will just disappear. Her wish comes true when goblins kidnap the boy. Feeling responsible and guilty about his abduction, she sets forth to retrieve him, and finds herself on the adventure of a lifetime. To rescue her brother, she must sneak into the castle of the Goblin King, which is in the center of a fantastical labyrinth. But, the task is easier said than done, for the maze is filled with strange creatures and mind-bending puzzles, and nothing is really as it seems."
  },
  "https://thecinematheque.ca/films/2026/simone-barbes-virtue": {
@@ -5457,7 +5457,7 @@
  },
  "https://www.visitrichmondbc.com/calendar-events/holiday-magic-takes-over-lansdowne-centre-this-season/": {
   "v": 1,
-  "at": "2026-12-15T07:45:20.591Z",
+  "at": "2026-12-18T16:19:31.353Z",
   "events": [
    {
     "title": "Holiday Magic Takes Over Lansdowne Centre This Season!",
@@ -5484,7 +5484,7 @@
  },
  "https://www.visitrichmondbc.com/calendar-events/new-years-day-skate-2/": {
   "v": 1,
-  "at": "2026-12-15T07:45:20.591Z",
+  "at": "2026-12-18T16:19:31.353Z",
   "events": [
    {
     "title": "New Year&#8217;s Day Skate",
@@ -5511,7 +5511,7 @@
  },
  "https://bcmc.ca/events/frontcountry-skiing-at-cypress": {
   "v": 1,
-  "at": "2026-12-15T07:45:27.302Z",
+  "at": "2026-12-18T16:19:38.003Z",
   "title": "Frontcountry skiing at Cypress",
   "start": {
    "date": "2026-12-21",
@@ -5528,7 +5528,7 @@
  },
  "https://bcmc.ca/events/stawamus-chief-midwinter-hike": {
   "v": 1,
-  "at": "2026-12-15T07:45:27.302Z",
+  "at": "2026-12-18T16:19:38.003Z",
   "title": "Stawamus Chief Midwinter Hike",
   "start": {
    "date": "2026-12-23",
@@ -5545,7 +5545,7 @@
  },
  "https://bcmc.ca/events/castle-towers-helm-horn": {
   "v": 1,
-  "at": "2026-12-15T07:45:27.302Z",
+  "at": "2026-12-18T16:19:38.003Z",
   "title": "Castle Towers & Helm Horn",
   "start": {
    "date": "2027-08-27",
@@ -5562,7 +5562,7 @@
  },
  "https://rickshawtheatre.com/show_listings/piss-all-ages-matinee/": {
   "v": 1,
-  "at": "2026-12-15T07:43:09.233Z",
+  "at": "2026-12-18T16:17:10.840Z",
   "date": "2027-01-23",
   "start": "13:00",
   "doors": "13:00",
@@ -5887,53 +5887,53 @@
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351624": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "Tired of January being the least fun month for indie film events? Well, that's about to change.\n\nShot with Sparky's Night is a FREE SCREENING/PARTY celebrating the amazing work that has exploded from our film community since Sparky's opened its doors just a few years ago. This event will feature Short Films, Music Videos, Webisodes, and Trailers that used gear provided by Sparky's rentals. It's a fun night of mingling and showing off the insane achievements of the Vancouver Indie Film community.\n\nWednesday, January 13\n\nDoors at 6:30 | Show at 7pm *Start time is subject to change. Please arrive on time.\n\nCost : Free\n\nPlease note: RSVP is required for entry, tickets are first come first served."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_event/351621": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "A copious cavalcade of top notch talent and captivating cabaret await at The Rio Theatre Burlesque and Variety Show on Saturday January 23! Local luminary April O’Peel has curated a show full of wonder sure to dazzle and delight our fun loving audience! The theme is NO THEME! That’s right! These talented performers will each be performing one act of their choosing! What act will they decide to bring to The Rio Theatre Burlesque and Variety Show!? Find out on Saturday January 23 as these stars align for one night only!\n\nFeaturing performances from:\n\nAlice Carte & Calliope De Muse\n\nApril O'Peel\n\nBoom, Sizzle, Pop\n\nDaisy Sapphire\n\nHomo Hardward\n\nLady Chiffon\n\nMonday Blues\n\nRuthe Ordare\n\nTina Bobina\n\nVeronica Vex\n\nViktoria Court\n\nZynth & Co\n\nHosted by Dandy\n\nSaturday, January 23\n\nDoors at 8pm | Show at 9pm *Showtimes are subject to change. Please arrive on time.\n\n$20 + s/c Early Bird tickets until Jan 1 using promo code\n\nTickets $30 +s/c advance  | $35 + s/c at door\n\nVIP $40 \n\nSquad Pass 4 | $100\n\n19+ with ID www.riotheatretickets.ca"
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_movie/351639": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
-  "description": "Director Robert Lester is a professional expedition athlete, environmental steward, filmmaker, and writer whose work explores the intersection of adventure, conservation, and the protection of wild places. He is known for his first film, the award-winning documentary The Columbia River Canoe Project, chronicles his 52-day, 1,300-mile human-powered canoe expedition down the Clark Fork of the Columbia River from Butte, Montana to the Pacific Ocean. His work combines firsthand expedition experience with environmental storytelling, using exploration, writing, photography, and film to bring attention to landscapes and conservation issues that are often difficult to experience firsthand. \n\nRoadless follows three adventurers as they set out on foot in the Alaskan wilderness. Their goal: to follow the 211-mile length of the proposed Ambler Mining Road. Crossing vast tundra, wild rivers, and pristine forests, the team brings audiences directly into one of the most remote and ecologically intact landscapes in North America.\n\n160 miles north of the Arctic Circle; as the miles accumulate, so do the challenges—injuries, exhaustion, hunger, relentless mosquitoes, and the harsh reality of traveling challenging terrain without roads or trails. But the team also reveals a landscape few people will ever experience firsthand. Encounters with wildlife, experiencing 24-hour sunlight, and the vast Arctic ecosystem offer a glimpse into a remarkable environment that has remained untouched by human development.\n\nRoadless takes viewers on an adventure of endurance, and natural beauty while exploring what could be lost if the Ambler Road is built.\n\nPlus, special guest speaker in attendance Jens Wieting. Jens has over 20 years of international experience protecting forests and supporting climate action, guided by the realization that we cannot stabilize the climate without intact forests, and we cannot save intact forests without a stable climate. He promotes science-based solutions to safeguard biodiversity and wind down fossil fuels while respecting and incorporating Indigenous rights and knowledge and leaving no one behind.\n\nWednesday, January 27\n\nDoors 6:00 pm | Event 6:30 pm *Start time is subject to change. Please arrive on time."
+  "at": "2026-12-18T16:17:19.141Z",
+  "description": "Director Robert Lester is a professional expedition athlete, environmental steward, filmmaker, and writer whose work explores the intersection of adventure, conservation, and the protection of wild places. He is known for his first film, the award-winning documentary The Columbia River Canoe Project, chronicles his 52-day, 1,300-mile human-powered canoe expedition down the Clark Fork of the Columbia River from Butte, Montana to the Pacific Ocean. His work combines firsthand expedition experience with environmental storytelling, using exploration, writing, photography, and film to bring attention to landscapes and conservation issues that are often difficult to experience firsthand.\n\nROADLESS follows three adventurers as they set out on foot in the Alaskan wilderness. Their goal: to follow the 211-mile length of the proposed Ambler Mining Road. Crossing vast tundra, wild rivers, and pristine forests, the team brings audiences directly into one of the most remote and ecologically intact landscapes in North America.\n\n160 miles north of the Arctic Circle; as the miles accumulate, so do the challenges—injuries, exhaustion, hunger, relentless mosquitoes, and the harsh reality of traveling challenging terrain without roads or trails. But the team also reveals a landscape few people will ever experience firsthand. Encounters with wildlife, experiencing 24-hour sunlight, and the vast Arctic ecosystem offer a glimpse into a remarkable environment that has remained untouched by human development.\n\nROADLESS takes viewers on an adventure of endurance, and natural beauty while exploring what could be lost if the Ambler Road is built.\n\nPlus, special guest speaker in attendance Sierra Club BC senior campaigner Jens Wieting. Jens has over 20 years of international experience protecting forests and supporting climate action. He promotes science-based solutions to safeguard biodiversity and wind down fossil fuels while respecting and incorporating Indigenous rights and knowledge and leaving no one behind. Sierra Club BC is the longest-running environmental charity in B.C. with over 55 years of experience speaking up for forests, biodiversity and a stable climate.\n\nWednesday, January 27\n\nDoors 6:00 pm | Event 6:30 pm *Start time is subject to change. Please arrive on time. \n\nROADLESS (Robert Lester / 2026 / 62 mins / NR) Follows three adventurers as they set out on foot through the Alaskan wilderness with a goal: to follow the entire 211-mile length of the proposed Ambler Mining Road."
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_event/351628": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "Mike WT Allen's Space Elevator is taking over the Rio Theatre once again, and they're bringing friends!\n\nJoin the twenty person jazz-metal powerhouse as they blast through prog-rock epics, indo-jazz fusion, folk pop, and brass band chaos while joined on stage by some absolute legends of the Vancouver music scene.\n\nGuest appearances by Brass Camel, Red Haven, Mary Ancheta, Shruti Ramani, Francis Baptiste, Anna Katarina, Bo Henrick & Adewolf, Cordie M Sad, Lazy Syrup Orchestra, and the Carnival Band!\n\nGet stoked!\n\nSaturday, February 6\n\nDoors 8:00 pm | Show 9:00 pm *Start time subject to change. Please arrive on time.\n\nEarly Bird Tickets $20+ Fees (Until December 27) \n\nAdult Entry $35 + fees\n\nTickets HERE\n\nDescribed by Discorder Magazine, as \"a compositional tour de force\" Mike WT Allen is a composer/performer/bandleader based out of Vancouver, BC who has written music for the Vancouver Symphony Orchestra, Hard Rubber Orchestra, Redshift Music, award winning films, as well as his own weird musical experiments. Mike is also often seen performing on festival stages or touring internationally with groups like Five Alarm Funk, History of Gunpowder, Balkan Shmalkan, as well as being spotted on stage with just about every other band in the city whenever they need a shiny over the top guy with a saxophone. Space Elevator is the 20 person jazz-metal orchestra formed by Mike WT Allen as a vehicle to deliver his weird ideas of what large ensemble music can sound like.Debuting in 2016 to a sold out Fox Cabaret the band has been making a lot of noise around the city, most recently (\"recently\" by pandemic standards, at least) being invited to perform on the main stage at the Vancouver Jazz Festival in the summer of 2019. In addition to their original music which is filled with \"complex charts [that] combine crunching metal guitars with a billowing horn section and prog-rock keys\" (The Georgia Straight) the band has covered everything from classical music to post-punk bands to a little blues ditty Mike's uncle wrote once. You never know what to expect at a Space Elevator show, but you know it's going to be loud, so bring ear plugs.\n\nWe acknowledge that this event takes place on the unceded territories of the Sḵwx̱wú7mesh (Squamish), səl̓ilw̓ətaʔɬ (Tsleil-Waututh) and xʷməθkʷəy̓əm (Musqueam) peoples. We are forever thankful to be able to live and create art on this land.\n\nWe are aggressively accepting of all people at any Space Elevator event, there will be no racism, sexism, or bigotry of any kind tolerated at this concert. Don't be a dick!"
  },
  "https://riotheatre.ca/wp-json/wp/v2/barker_event/351617": {
   "v": 1,
-  "at": "2026-12-15T07:43:15.812Z",
+  "at": "2026-12-18T16:17:19.141Z",
   "description": "OFF WITH THEIR HEARTS! This is not another gay romance. Celebrate Valentine's day with award-winning host, DANDY, in a lavish and horrific ode to romance. Featuring the hottest in Drag, Burlesque and Comedy, experience a love letter to the darker side of love. Perfect for couples looking for an edgy date night or singles ready to toast to their exes' demise! The only Valentines Show where getting ghosted is part of the VIP experience. (VIP includes interactive prob bags!)\n\nDress code is BLOOD SOAKED VERSAILLES. Wear corsets, powdered wigs, crimson and funeral chic!\n\nDahlings, your Valentine's plans just got EXECUTED!\n\nFriday, February 12th\n\nDoors 7pm | Show 8pm *Start time is subject to change. Please arrive on time.\n\nEB VIP Tickets – First 4 Rows: $35 + s/c\n\nEB Main Floor – Assigned Seating: $25 + s/c\n\nVIP Tickets – First 4 Rows: $40 + s/c\n\nMain Floor – Assigned Seating: $30 + s/c | $35 + s/c at the door\n\nBalcony: $30 + s/c\n\n‘Broken Hearts Club’ 4 Pack: $25 per ticket + s/c (Available online only)\n\nCast & Crew: $5 + s/c (Only with promo code)"
  },
  "https://vancouvercivictheatres.com/events/lunar-new-year-with-the-vso-jan-31-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "16:00",
   "doors": "14:45",
   "performances": []
  },
  "https://vancouvercivictheatres.com/events/vrs-leif-ove-andsnes-mar-14-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "15:00",
   "doors": null,
   "performances": []
  },
  "https://vancouvercivictheatres.com/events/muzewest-concerts-jeremy-ledbetter-and-canefire-mar-15-2027/": {
   "v": 1,
-  "at": "2026-12-15T07:43:38.862Z",
+  "at": "2026-12-18T16:17:40.395Z",
   "start": "19:30",
   "doors": "18:30",
   "performances": []
  },
  "https://bcmc.ca/events/chelan-sawtooth-traverse-wish-sawtooth-slam": {
   "v": 1,
-  "at": "2026-12-15T07:45:27.302Z",
+  "at": "2026-12-18T16:19:38.003Z",
   "title": "Chelan-Sawtooth Traverse - Wish & Sawtooth Slam",
   "start": {
    "date": "2027-07-28",
@@ -6218,6 +6218,153 @@
   "meeting": "st Davids Church",
   "category": "Backcountry Skiing",
   "description": "Overnight trip to Brew Hut (Sq / Whistler), for experienced people.\n\nAmazing weather in the forecast! A lot of fresh pow + sunny, cold days. Arrive to the hut on Sun late afternoon, a lap around the hut. Monday some laps around and come back.\n\nMost of the approach is easy and gentle on FSR, with beautiful views. Later in the forest gets a bit more technical. I'm on a split board.\n\n_______________________________________\n\nELEVATION GAIN: 1200 m\nDISTANCE: 11 km\nPace: moderate\n\nThat's my estimate, maybe we are able to drive up further on Roe fsr (awd with chains required).\n\n https://www.alltrails.com/trail/canada/british-columbia/brew-mountain-from-roe-creek-fsr \n______________________________________\n\nHut's capacity up to 20 ppl. Price: $15. For no party is registered for that date. I can drive 3 ppl.\nhttps://huts.ubc-voc.com/Brew/\n\nAST, beacon, shovel, probe required.",
+  "membersOnly": true
+ },
+ "https://www.hollywoodtheatre.ca/events/heated-dance-party-the-ultimate-rivalry-night": {
+  "v": 2,
+  "at": "2026-12-18T16:16:59.386Z",
+  "date": "2027-02-19",
+  "start": "22:30",
+  "doors": "22:30",
+  "description": "HEATED DANCE PARTY: The Ultimate Rivalry Night\nWe’re bringing the cottage back to the dance floor. Pull up ready to rep your team, scream every lyric, and dance it out all night as the ultimate rivalry showdown comes to life. Expect iconic queer anthems, hits from everyone’s favorite hockey series soundtrack, and all the pop throwbacks you know by heart."
+ },
+ "https://rickshawtheatre.com/show_listings/emo-night-brooklyn-2027/": {
+  "v": 1,
+  "at": "2026-12-18T16:17:10.840Z",
+  "date": "2027-02-06",
+  "start": "20:00",
+  "doors": "20:00",
+  "description": "Expect every emo and pop punk anthem you grew up on, played back to back by our DJs, in a room that still knows every word. Get ready to scream your lungs out, mosh, and dance to all your favorite songs with your friends, and leave with a few more.\n\nPlaying all the bangers from:\n\nMy Chemical Romance, Fall Out Boy, Paramore, Panic! At The Disco, All Time Low, The Used, Simple Plan, Good Charlotte, Sum 41, Taking Back Sunday, blink-182, Boys Like Girls, Jimmy Eat World, Hawthorne Heights, Dashboard Confessional, New Found Glory, The Red Jumpsuit Apparatus, Yellowcard, Senses Fail, Coheed and Cambria, Motion City Soundtrack, Mayday Parade, Anberlin, AFI, The Starting Line, Alkaline Trio, Jack's Mannequin, The Academy Is…, Underoath, Story of the Year, Silverstein & more!",
+  "price": "$17 +S/C adv - Early Bird $20 +S/C adv - General Admission",
+  "ages": "+19 (with 2 pieces of govt issued ID)",
+  "presenter": "The Rickshaw presents"
+ },
+ "https://rickshawtheatre.com/show_listings/unto-others/": {
+  "v": 1,
+  "at": "2026-12-18T16:17:10.840Z",
+  "date": "2027-05-14",
+  "start": "18:00",
+  "doors": "18:00",
+  "description": "Unto Others brings their ‘Nothing Lasts Forever' Tour to the Rickshaw with support from Pallbearer and Wayfarer!",
+  "price": "$32.50 +S/C adv",
+  "ages": "+19 (with 2 pieces of govt issued ID)",
+  "presenter": "The Invisible Orange presents"
+ },
+ "https://vancouvercivictheatres.com/events/just-for-laughs-vancouver-seth-meyers-feb-26-2027/": {
+  "v": 1,
+  "at": "2026-12-18T16:17:40.395Z",
+  "start": "19:00",
+  "doors": "18:00",
+  "performances": []
+ },
+ "https://vancouvercivictheatres.com/events/rupauls-drag-race-werq-the-world-mar-18-2027/": {
+  "v": 1,
+  "at": "2026-12-18T16:17:40.395Z",
+  "start": "20:00",
+  "doors": "19:00",
+  "performances": []
+ },
+ "https://discoversurreybc.com/events/bc-halal-food-fest/": {
+  "v": 1,
+  "at": "2026-12-18T16:18:50.322Z",
+  "events": [
+   {
+    "title": "BC Halal Food Fest",
+    "date": "2027-07-25",
+    "start": "14:00",
+    "endDate": "2027-07-27",
+    "end": "22:00",
+    "venue": null,
+    "address": null,
+    "region": null,
+    "city": null,
+    "geo": null,
+    "online": false,
+    "price": null,
+    "status": null,
+    "description": "Experience the lively atmosphere of BC Halal Food Fest. Cultural food, summer thrills, and amusement rides await.",
+    "url": "https://discoversurreybc.com/events/bc-halal-food-fest/"
+   }
+  ]
+ },
+ "https://discoversurreybc.com/events/salmon-sessions-music-festival/": {
+  "v": 1,
+  "at": "2026-12-18T16:18:50.322Z",
+  "events": [
+   {
+    "title": "Salmon Sessions Music Festival",
+    "date": "2027-08-21",
+    "start": "14:00",
+    "endDate": null,
+    "end": "20:00",
+    "venue": null,
+    "address": null,
+    "region": null,
+    "city": null,
+    "geo": null,
+    "online": false,
+    "price": null,
+    "status": null,
+    "description": "Salmon Sessions Music Festival-goers can look forward to live music, guided tours of the hatchery, and the peaceful surroundings of the Little Campbell River, all in support of the vital conservation work led by the SFGC.",
+    "url": "https://discoversurreybc.com/events/salmon-sessions-music-festival/"
+   }
+  ]
+ },
+ "https://discoversurreybc.com/events/runsurreyrun/": {
+  "v": 1,
+  "at": "2026-12-18T16:18:50.322Z",
+  "events": [
+   {
+    "title": "RunSurreyRun",
+    "date": "2027-09-11",
+    "start": null,
+    "endDate": null,
+    "end": null,
+    "venue": null,
+    "address": null,
+    "region": null,
+    "city": null,
+    "geo": null,
+    "online": false,
+    "price": null,
+    "status": null,
+    "description": "Surrey’s premier road race featuring certified 5 km and 10 km courses",
+    "url": "https://discoversurreybc.com/events/runsurreyrun/"
+   }
+  ]
+ },
+ "https://bcmc.ca/events/climb-base5-coquitlam-meetup-tcznlv": {
+  "v": 1,
+  "at": "2026-12-18T16:19:38.003Z",
+  "title": "Climb Base5 Coquitlam Meetup",
+  "start": {
+   "date": "2026-12-22",
+   "time": "19:00"
+  },
+  "end": {
+   "date": "2026-12-22",
+   "time": "21:00"
+  },
+  "meeting": "Climb Base5 Coquitlam",
+  "category": "Indoor Climbing",
+  "description": "This is a recurring BCMC climbing meetup running every 4th Tuesday of the month. \n\nRegister here and on the Climb Base5 website here.\n\nThe cost to register is $20 per person, instead of the regular $31 day pass. This event will start at 7pm and will run until your skin is raw. This is a casual trip with no skill requirement. \n\nClimb Base5 does have a waiver for you to fill out if it's your first time here.\n\nThings to note: -No formal instruction is permitted at the gym as this presents a liability to the owner. \n\n-Successful completion of a belay test at a Climb Base5 location is required to top rope belay\n\n-Successful completion of a lead test at a Climb Base5 location is required to lead\n\n-Lead and belay tests can be done during the meetup, subject to staffing\n\n-Shoe, harness, belay device, and chalk can all be rented",
+  "membersOnly": true
+ },
+ "https://bcmc.ca/events/backcountry-emergency-management-practice-coquihalla": {
+  "v": 1,
+  "at": "2026-12-18T16:19:38.003Z",
+  "title": "Backcountry Emergency Management Practice - Coquihalla",
+  "start": {
+   "date": "2027-01-30",
+   "time": "07:00"
+  },
+  "end": {
+   "date": "2027-01-30",
+   "time": "18:00"
+  },
+  "meeting": "Carvolth Exchange",
+  "category": "Training",
+  "description": "We will again ski or split board tour into the backcountry to practice backcountry emergency management skills.\n\nThe goal of the session is to have a peer-based, non-instructional avalanche burial skills, first aid and casualty evacuation review and practice.\n\n++DISCLAIMER++ This is not an instructional course. We will be a group of peers reviewing and practicing already-learned skills. What I will also lead is practice in how to package an injured person and begin moving them out of the backcountry.\n\nParking at the Hwy 5 exit to Falls Lake, we will tour up to Zoa Peak, where we will practice skills. While terrain ranges from ATES simple to challenging, we can remain in simple terrain if the rating is 4 (high) or greater. While this tour will be at a moderate pace, you will be expected to be a strong skier/split-boarder, experienced and  proficient in transitions, skinning and gear management.\n\nRequirements:\nAST 1 (or equivalent) minimum\nDigital transceiver, shovel, probe\nStrong skier or split-boarder\nKnowledge of and experience in winter travel in mountain terrain\nProper clothing, equipment and safety essentials for a winter environment\nRescue tarp or basic tarp and rope to practice packaging (we will only need 2 sets and I have one)\n\nWe will set up a group chat to plan closer-to the date.\n\nParticipants are welcome to car pool from anywhere along the route, we will meet at Carvolth Exchange and again in Hope.",
   "membersOnly": true
  }
 }
