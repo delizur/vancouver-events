@@ -120,6 +120,41 @@
     },
     "twin": null
    }
+  },
+  {
+   "id": "3950887becd08dba",
+   "title": "For Real Fridays in Vancouver",
+   "date": "2026-12-23",
+   "endDate": null,
+   "start": "19:30",
+   "venue": "Celebrities Nightclub",
+   "urls": [
+    "https://www.vancouver-concerts.com/for-real-fridays-tickets"
+   ],
+   "scope": "date",
+   "reason": "wrong-info",
+   "note": "Should be Friday",
+   "added": "2026-12-23",
+   "evidence": {
+    "event": {
+     "title": "For Real Fridays in Vancouver",
+     "date": "2026-12-23",
+     "endDate": null,
+     "start": "19:30",
+     "venue": "Celebrities Nightclub",
+     "address": "Vancouver",
+     "lat": null,
+     "lon": null,
+     "src": "tavily",
+     "sources": [
+      {
+       "name": "vancouver-concerts.com",
+       "url": "https://www.vancouver-concerts.com/for-real-fridays-tickets"
+      }
+     ]
+    },
+    "twin": null
+   }
   }
  ]
 }
