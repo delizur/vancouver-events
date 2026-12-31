@@ -6547,7 +6547,7 @@
  },
  "https://vancouvercivictheatres.com/events/clutch-give-the-people-what-they-want-mar-14-2027/": {
   "v": 1,
-  "at": "2026-12-25T17:16:18.688Z",
+  "at": "2026-12-31T17:56:22.698Z",
   "start": "20:00",
   "doors": "19:00",
   "performances": []
@@ -6755,6 +6755,47 @@
   "meeting": "Manning Park Nordic Centre",
   "category": "Downhill Skiing",
   "description": "Once again I am organizing the Learn How to Cross Country Ski in beautiful Cascadian mountains of Manning park.\n\n$50 for Trail pass, rentals and Lessons (+ transportation costs)\n(This is a great deal! usually it costs $104)\n\nThere are also group discounts available if you have your own equipment and/or want a trail pass. \n\nThis will be a whole day activity but there is a winter camping overnight add-on activity that night if you would like to join.\n\n90 minute lesson are available in the morning or afternoon you have the rest of the day to explore the trails.\nUsually people eat by the fire in the warming huts but there is a restaurant available. Night skiing is optional.\n\nBring:\nWarm comfortable clothing, food and snacks, (headlamp if you want to go night skiing), your happy self.\n\nCoordination:\n\nIt is up the the participants to arrange their own transport. Please arrange with driver your contribution for gas and maintenance.\n\nPlease coordinate transportation and lessons using the sign-up sheet:\nhttps://docs.google.com/spreadsheets/d/1WM8NnqP4vycvgYYFy5cRm-FQeDWMWXT9SGbSm4YmkNg/edit?usp=sharing\n\n******Because Manning park has to book staff in advance for this event:\nYOU MUST PAY IN ADVANCE BY January 29, 2027. Payments will be collected by me via e-transfer, I will provide details if you confrim you are attending via email (mail(at)owenlee.org). This is just because Manning park does not want to collect group bookings from individuals, there is no profit for the organizers however any remaining funds will be donated to our meetup hosting fees.",
+  "membersOnly": true
+ },
+ "https://vancouvercivictheatres.com/events/theory-of-a-deadman-northern-chaos-tour-mar-31-2027/": {
+  "v": 1,
+  "at": "2026-12-31T17:56:22.698Z",
+  "start": "20:00",
+  "doors": "19:00",
+  "performances": []
+ },
+ "https://bcmc.ca/events/last-minute-plan-sea-to-summit": {
+  "v": 1,
+  "at": "2026-12-31T17:57:04.168Z",
+  "title": "Last Minute Plan Sea To Summit",
+  "start": {
+   "date": "2027-01-02",
+   "time": "08:00"
+  },
+  "end": {
+   "date": "2027-01-02",
+   "time": "15:00"
+  },
+  "meeting": "St. David's United Church 1525 Taylor Way (Taylor Way & Hwy #1) West Vancouver, BC · West Vancouver",
+  "category": "Hiking",
+  "description": "Please do not sign up for this hiking event if you have a commitment that requires you to be home by a specific time.\nMountain conditions are unpredictable, and the hike may take longer than expected. In some cases, you may need to stay overnight on the mountain.\n\nI appreciate your understanding.\n\nThe gondola ride-down ticket is $20\n\nSea To Summit Trail\nLevel of difficulty: Intermediate\nDistance: 7.5 km one way\nEstimated time: 3 - 5 hours\nElevation Gain: 918 m\nPlease bring:\nHiking boots\nMid Crampons\nWarm dress with layers\nGloves, gaiters\nHot water, tea, coffee, and snacks\nThe 10 Essentials ( http://www.northshorerescue.com/education/what-to-bring/)\n& your good energy.\nColorful Outfits ( Optional )\n\nBe on time, please.\n\nKeep reading the updates for any changes to this event!\n\nTrip Photos",
+  "membersOnly": false
+ },
+ "https://bcmc.ca/events/sea-to-sky-gondola-to-sadium-glacier": {
+  "v": 1,
+  "at": "2026-12-31T17:57:04.168Z",
+  "title": "Sea to Sky Gondola to Sadium Glacier",
+  "start": {
+   "date": "2027-01-02",
+   "time": "08:45"
+  },
+  "end": {
+   "date": "2027-01-02",
+   "time": "17:00"
+  },
+  "meeting": "7:45am at St. Davids, or the gondola parking lot at 8:45am. The gondola opens at 9:00am.",
+  "category": "Backcountry Skiing",
+  "description": "Simple, fun trip up the Sea to Sky Gondola to ski in the Stadium Glacier area. It's roughly 16 km and 1,200 m of climbing, so this is a full, rewarding day. We'll move at a sustained moderate pace: not racing, not slow. We plan to be out before dark. If conditions are touchy, we'll stick to the trees for great skiing. There are no crazy chutes or couloirs planned.\n\nI am not a guide. I have never been in this area before, so please don't expect a guide. This is a group trip, and we'll make decisions together, including route, timing, and whether to continue. Everyone needs to be comfortable leading, navigating, and taking part in a group safety discussion. You should be comfortable making and sharing decisions as a team. We'll regroup often and stay as a team.\n\nA single adult round-trip gondola ticket is $81.95 at the window, BCMC members get 15% of that price.\nAnnual gondola pass: $169, down from $219, it's valid for 12 months. The sale ends December 31.\n\nMUST have:\nAST1 training\nAbility to ski or ride black runs in any conditions\nAvalanche beacon, shovel, and probe\nTouring setup: skis or splitboard, skins, boots, and poles\nHelmet\nSunscreen and goggles or sunglasses \nHeadlamp with spare batteries\nWarm layers and a waterproof shell\nWarm hat, gloves, and spare mitts\nFood and water for the whole day\nNavigation: map, GPS, or phone with offline maps\nFirst aid kit and personal medications  \n\nPreferred: 2 to 5 years of backcountry ski or split experience.\n\nAll gear must be in working order. Your skins should grip, your bindings should release, your beacon should transmit, and your boots shouldn't betray you on the first climb. If this is your first time using your gear this season, please have it checked over before the trip.",
   "membersOnly": true
  }
 }
